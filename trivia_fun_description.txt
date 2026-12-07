@@ -1,0 +1,105 @@
+TRIVIA FUN
+Trivia Fun is a web app for playing trivia with your friends. It should be intuitive, easy to use, fun and simple. No sign-up is needed to play.
+GAME MODES
+There are three ways to play:
+- 
+Individual
+- 
+Game Master
+- 
+Daily Challenge
+1. 
+Individual
+Individual is for one player to play trivia. The player sets the game rules before starting (in no particular order):
+- 
+Time per question
+- 
+Open-ended answers or multiple choice (4 options)
+- 
+Number of questions
+- 
+Categories and difficulty to play (for example only science, or only easy questions)
+When the game finishes, the player sees a summary with:
+- 
+Score
+- 
+Time taken
+- 
+Best streak of correct answers in a row
+A personal best record is saved on the device (no servers). The summary shows when the player beats it.
+2. 
+Game Master
+Game Master is for someone to host a trivia game with contestants.
+Setup:
+- 
+The host adds the people playing.
+- 
+The host sets how many points the game is played to.
+Playing:
+- 
+Questions keep coming until someone reaches the target number of points or the host exits.
+- 
+The host can skip questions.
+- 
+After each question, the host can add points to the player who got it right, and subtract points in case of mistakes.
+There are two windows:
+- 
+Host window: the host's controls. It shows the question, the answer, the score controls, and the Reveal and Skip buttons.
+- 
+TV window: a second window the host casts to the TV so the players can see it. It shows the current question and the live score of every participant. The answer only appears on the TV after the host clicks Reveal, together with the fun fact. Score changes made by the host show up live on the TV.
+3. 
+Daily Challenge
+Every day there is a daily challenge of 10 questions that can be completed once per day. Everyone gets the same 10 questions on the same day, so friends can compare their scores.
+QUESTIONS
+The questions should come from every category. It is everything trivia!!!
+There should be thousands of questions, researched and curated into a dataset. Each question includes:
+- 
+ID: a short permanent ID (for example sci-0142), used to remember which questions were already played
+- 
+Question
+- 
+Correct answer
+- 
+Other accepted answers (for example "USA" and "United States")
+- 
+3 wrong options, so any question works in multiple-choice mode
+- 
+Category, so players can filter (for example only science)
+- 
+Difficulty (easy, medium, hard), so players can filter (for example only easy questions)
+- 
+Fun fact: a short fun fact shown after the answer is revealed
+LOOK AND FEEL
+The look should be fun and simple, in the style of https://monkeytype.com/:
+- 
+Several color themes to choose from
+- 
+Full keyboard shortcuts (1-4 to answer, Enter to continue)
+- 
+Works well on phones
+- 
+Optional sounds that can be turned on or off
+- 
+No sign-up needed to play
+ARCHITECTURE
+- 
+Frontend: React with TypeScript, built with Vite.
+- 
+No server and no accounts for now. Everything runs in the browser.
+- 
+Questions: JSON files that ship with the site, split by category, so the app only loads the categories being played.
+- 
+TV window: opened as a second browser window on the host's computer and kept in sync with the host window inside the browser, so no server is needed.
+- 
+Daily Challenge: the date is used to pick the same 10 questions for everyone, so no server is needed.
+How it remembers what you've played (no accounts):
+The browser's built-in storage (localStorage) keeps the following on your device:
+- 
+IDs of questions already played, so they don't repeat until most of a category has been seen
+- 
+Settings and color theme
+- 
+Personal best records
+- 
+Daily Challenge results
+This history stays in that browser on that device. Clearing browser data or using private mode erases it.
