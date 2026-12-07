@@ -105,3 +105,15 @@ export interface HostGameState {
   questionsAsked: number;
   hasEnded: boolean;
 }
+
+// A player's name and current points, as shown on scoreboards.
+export interface PlayerScore {
+  name: string;
+  score: number;
+}
+
+// A question ready to show: the question plus its 4 options in the shuffled order.
+export interface ShownQuestion {
+  question: Question;
+  options: string[];
+}

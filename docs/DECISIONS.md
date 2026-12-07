@@ -14,3 +14,13 @@ Short log of choices the build instructions did not settle, and why.
 - **`ignore-scripts=true` works with every allowed package.** Vite 8 ships its native bundler as
   a normal optional package, so no install script is needed and no exception is required.
 - **`.github/` is excluded from lint.** It holds an editor tool's files, not app code.
+- **Validators split in two.** `src/data/validate.ts` checks questions and typed input;
+  `src/data/validateSaved.ts` checks data read back from the device. One file would be over 250
+  lines.
+- **Symbol answers.** `normalise("@")` is empty, so answer comparisons fall back to the trimmed
+  original text when normalising leaves nothing. Found through question `tec-0072`, which is correct.
+- **TV message checks live in `src/sync/tvMessages.ts`**, as the Phase 3 plan says, not in
+  `validate.ts`.
+- **"Reset my history" also resets settings.** Section 6.6 says to clear everything under the prefix.
+- **Host closing the window** sends a `tvState` message with an empty view, so the TV goes back to
+  "Waiting for the host…" without a third message type.
