@@ -5,7 +5,7 @@
 // Uses only Node's standard library; Node 24 runs this TypeScript file directly.
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { CATEGORIES } from "../src/data/categories.ts";
 import { findQuestionProblems, isRecord } from "../src/data/validate.ts";
 import type { CategoryIndexEntry, MasterQuestion, Question } from "../src/data/types.ts";
@@ -123,7 +123,11 @@ function writeOutput(
 }
 
 // When run as a script (not imported by a test), build the real data and report the result.
-if (import.meta.main) {
+// Compares file paths because test runners can report import.meta.main as true on import,
+// which would rebuild public/questions while other tests are reading it.
+const isRunDirectly =
+  process.argv[1] !== undefined && resolve(process.argv[1]) === import.meta.filename;
+if (isRunDirectly) {
   try {
     buildQuestions(SOURCE_FOLDER, OUTPUT_FOLDER);
     process.stdout.write(`Questions checked and written to ${OUTPUT_FOLDER}/\n`);
