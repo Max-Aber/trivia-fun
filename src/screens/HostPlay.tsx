@@ -1,15 +1,17 @@
 // HostPlay.tsx
-// The running Game Master game on the host window, and the winner screen at the end.
+// The running Game Master game on the host window (the end screen is HostFinished.tsx).
 // It saves the game after every change and keeps the TV window in sync over the TV channel.
 // Skip and Next question do the same thing (show a new question); only their labels and keys differ.
 
 import { useEffect, useMemo, useReducer, useRef, useState } from "react";
 import { Button } from "../components/Button.tsx";
 import { ConfirmBox } from "../components/ConfirmBox.tsx";
+import { HostFinished } from "./HostFinished.tsx";
+import { HostQuestionArea } from "./HostQuestionArea.tsx";
 import { Scoreboard } from "../components/Scoreboard.tsx";
 import { QuestionLoadError, loadQuestions } from "../data/loadQuestions.ts";
 import type { HostGameState, Question } from "../data/types.ts";
-import { computeScores, findWinner, hostGameReducer } from "../game/hostGame.ts";
+import { computeScores, hostGameReducer } from "../game/hostGame.ts";
 import { pickQuestions } from "../game/pickQuestions.ts";
 import { showQuestion } from "../game/random.ts";
 import { useKeyboard } from "../hooks/useKeyboard.ts";
@@ -25,7 +27,7 @@ import { openTvChannel, type TvChannel } from "../sync/tvChannel.ts";
 import { buildTvView, type TvView } from "../sync/tvMessages.ts";
 
 // Where the question download stands.
-type LoadState =
+export type LoadState =
   | { status: "loading" }
   | { status: "failed"; message: string }
   | { status: "ready"; questions: Question[] };
@@ -166,7 +168,7 @@ export function HostPlay(props: { initialGame: HostGameState; onNewGame: () => v
         <span className="muted">First to {game.targetPoints} points</span>
       </header>
       {freshNote && <p className="note">{freshNote}</p>}
-      <QuestionArea
+      <HostQuestionArea
         loadState={loadState}
         question={currentQuestion}
         options={game.currentOptions}
@@ -238,69 +240,4 @@ function useTvSync(view: TvView) {
     viewRef.current = view;
     channelRef.current?.send({ type: "tvState", view });
   }, [view]);
-}
-
-// The question, answer, options and fun fact, or why they can't be shown.
-function QuestionArea(props: {
-  loadState: LoadState;
-  question: Question | null;
-  options: readonly string[];
-  hasNoMatch: boolean;
-  onRetry: () => void;
-}) {
-  const { loadState, question } = props;
-  if (loadState.status === "failed") {
-    return (
-      <div className="stack">
-        <p className="error-message">{loadState.message}</p>
-        <Button onClick={props.onRetry}>Try again</Button>
-      </div>
-    );
-  }
-  if (props.hasNoMatch) {
-    return <p className="error-message">No questions match these categories and difficulties.</p>;
-  }
-  if (loadState.status === "loading" || question === null) {
-    return <p className="muted">Loading questionsÃ¢â‚¬Â¦</p>;
-  }
-  return (
-    <section className="question-card stack">
-      <p className="question-meta">
-        {question.category} Ã‚Â· {question.difficulty}
-      </p>
-      <p className="question-text">{question.question}</p>
-      <ol className="options-grid">
-        {props.options.map((option) => (
-          <li key={option} className={option === question.answer ? "option-correct" : undefined}>
-            {option}
-          </li>
-        ))}
-      </ol>
-      <p className="answer-reveal">
-        Answer: {question.answer}
-        {question.acceptedAnswers.length > 0 && ` (also: ${question.acceptedAnswers.join(", ")})`}
-      </p>
-      <p className="fun-fact">{question.funFact}</p>
-    </section>
-  );
-}
-
-// The end screen: the winner (if any) and the final standings.
-function HostFinished(props: { game: HostGameState; onNewGame: () => void }) {
-  const winner = findWinner(props.game);
-  return (
-    <main className="screen fade-in">
-      <h1 className="tv-winner">{winner === null ? "Game over" : `${winner} wins!`}</h1>
-      <h2 className="field-label">Final standings</h2>
-      <Scoreboard scores={computeScores(props.game)} variant="tv" />
-      <div className="row">
-        <Button variant="primary" onClick={props.onNewGame}>
-          New game
-        </Button>
-        <a className="link" href="#/">
-          Home
-        </a>
-      </div>
-    </main>
-  );
 }
