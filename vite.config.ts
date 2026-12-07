@@ -23,5 +23,5 @@ function readSecurityHeaders(): Record<string, string> {
 export default defineConfig({
   plugins: [react()],
   preview: { headers: readSecurityHeaders() },
-  test: { include: ["src/**/*.test.ts", "scripts/**/*.test.ts"], passWithNoTests: true },
+  test: { include: ["src/**/*.test.ts", "scripts/**/*.test.ts"] },
 });
