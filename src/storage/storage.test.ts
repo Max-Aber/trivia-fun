@@ -96,7 +96,7 @@ describe("storage with a working localStorage", () => {
       players: ["Ana", "Bo"],
       targetPoints: 5,
       showOptionsOnTv: false,
-      categories: [],
+      categories: ["gen"],
       difficulties: ["hard"],
       scoreChanges: [],
       currentQuestionId: null,

@@ -98,6 +98,10 @@ describe("parseHostGame", () => {
       { ...goodHostGame, scoreChanges: [{ playerName: "Ana", delta: 5 }] },
       { ...goodHostGame, categories: ["zzz"] },
       { ...goodHostGame, currentQuestionId: "nope" },
+      { ...goodHostGame, questionsAsked: 200000 },
+      { ...goodHostGame, players: ["Ana"], scoreChanges: [] },
+      { ...goodHostGame, categories: [] },
+      { ...goodHostGame, difficulties: [] },
     ];
     for (const game of brokenGames) {
       expect(parseHostGame(game)).toBeNull();

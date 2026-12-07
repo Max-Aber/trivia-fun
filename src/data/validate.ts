@@ -18,6 +18,8 @@ export const MAX_PLAYERS = 12;
 // Game Master target points.
 export const MIN_TARGET_POINTS = 1;
 export const MAX_TARGET_POINTS = 100;
+// More questions than any real Game Master game asks; shared by saved games and TV messages.
+export const MAX_QUESTIONS_ASKED = 100000;
 // Typed answers are cut to this length before checking.
 export const MAX_TYPED_ANSWER_LENGTH = 100;
 // Wrong options per question (plus the answer makes 4 choices).

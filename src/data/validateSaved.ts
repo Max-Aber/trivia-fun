@@ -7,6 +7,8 @@ import { findCategory } from "./categories.ts";
 import {
   DIFFICULTIES,
   MAX_PLAYERS,
+  MAX_QUESTIONS_ASKED,
+  MIN_PLAYERS,
   MAX_QUESTION_TEXT_LENGTH,
   MAX_TARGET_POINTS,
   MIN_TARGET_POINTS,
@@ -117,6 +119,7 @@ export function parseHostGame(value: unknown): HostGameState | null {
   }
   const players = value.players;
   const hasValidPlayers =
+    players.length >= MIN_PLAYERS &&
     players.length <= MAX_PLAYERS &&
     players.every((name, index) => checkPlayerName(name, players.slice(0, index)).isValid);
   const categories = Array.isArray(value.categories) ? value.categories : [];
@@ -125,13 +128,15 @@ export function parseHostGame(value: unknown): HostGameState | null {
     hasValidPlayers &&
     isWholeNumberBetween(value.targetPoints, MIN_TARGET_POINTS, MAX_TARGET_POINTS) &&
     typeof value.showOptionsOnTv === "boolean" &&
+    categories.length > 0 &&
+    difficulties.length > 0 &&
     categories.every((prefix) => findCategory(String(prefix)) !== undefined) &&
     difficulties.every((level) => DIFFICULTIES.some((known) => known === level)) &&
     (value.currentQuestionId === null || isQuestionId(value.currentQuestionId)) &&
     value.currentOptions.length <= WRONG_OPTION_COUNT + 1 &&
     value.currentOptions.every((option) => option.length <= MAX_QUESTION_TEXT_LENGTH) &&
     typeof value.isRevealed === "boolean" &&
-    isWholeNumberBetween(value.questionsAsked, 0, Number.MAX_SAFE_INTEGER) &&
+    isWholeNumberBetween(value.questionsAsked, 0, MAX_QUESTIONS_ASKED) &&
     typeof value.hasEnded === "boolean";
   const targetPoints = isValid ? (value.targetPoints as number) : 0;
   const scoreChanges = parseScoreChanges(value.scoreChanges, players, targetPoints);

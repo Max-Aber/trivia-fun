@@ -9,6 +9,7 @@ import {
   MAX_PLAYER_NAME_LENGTH,
   MAX_PLAYERS,
   MAX_QUESTION_TEXT_LENGTH,
+  MAX_QUESTIONS_ASKED,
   isRecord,
   isWholeNumberBetween,
 } from "../data/validate.ts";
@@ -18,7 +19,6 @@ const MAX_TV_TEXT_LENGTH = MAX_QUESTION_TEXT_LENGTH; // question, answer, fun fa
 const MAX_CATEGORY_NAME_LENGTH = 50;
 const MAX_TV_OPTIONS = 4;
 const MAX_SCORE = 1000;
-const MAX_QUESTION_NUMBER = 100000;
 
 // Which screen the TV shows: a question, or the final standings.
 export type TvPhase = "question" | "finished";
@@ -156,7 +156,7 @@ function isTvView(value: unknown): value is TvView {
     value.winnerName === null || isTextUpTo(value.winnerName, MAX_PLAYER_NAME_LENGTH);
   return (
     isPhaseValid &&
-    isWholeNumberBetween(value.questionNumber, 0, MAX_QUESTION_NUMBER) &&
+    isWholeNumberBetween(value.questionNumber, 0, MAX_QUESTIONS_ASKED) &&
     (value.question === null || isTvQuestion(value.question)) &&
     isOptionList(value.options) &&
     (!("reveal" in value) || isTvReveal(value.reveal)) &&
