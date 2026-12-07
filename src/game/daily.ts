@@ -4,14 +4,8 @@
 // Same date + same question data = same result on every device, because the random numbers
 // come from a seed made from the date, never from Math.random.
 
-import type { Difficulty, Question } from "../data/types.ts";
-import {
-  createSeededRandom,
-  shuffle,
-  showQuestion,
-  type RandomNumber,
-  type ShownQuestion,
-} from "./random.ts";
+import type { Difficulty, Question, ShownQuestion } from "../data/types.ts";
+import { createSeededRandom, shuffle, showQuestion, type RandomNumber } from "./random.ts";
 import { countScore, formatDuration } from "./stats.ts";
 
 // Daily rules. Changing any of these changes every player's daily questions.

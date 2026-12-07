@@ -2,16 +2,10 @@
 // Random numbers that can be repeated from a seed, shuffling, and shuffling a question's options.
 // The Daily Challenge uses a seed (the date) so every device gets the same questions and order.
 
-import type { Question } from "../data/types.ts";
+import type { Question, ShownQuestion } from "../data/types.ts";
 
 // A function that returns a number from 0 (included) up to 1 (not included), like Math.random.
 export type RandomNumber = () => number;
-
-// A question ready to show: the question plus its 4 options in the order they appear.
-export interface ShownQuestion {
-  question: Question;
-  options: string[];
-}
 
 // Turns any text into the same sequence of random numbers every time.
 // The text is hashed with cyrb53 (public domain, by bryc: github.com/bryc/code, jshash),
