@@ -133,7 +133,8 @@ export function parseHostGame(value: unknown): HostGameState | null {
     typeof value.isRevealed === "boolean" &&
     isWholeNumberBetween(value.questionsAsked, 0, Number.MAX_SAFE_INTEGER) &&
     typeof value.hasEnded === "boolean";
-  const scoreChanges = parseScoreChanges(value.scoreChanges, players);
+  const targetPoints = isValid ? (value.targetPoints as number) : 0;
+  const scoreChanges = parseScoreChanges(value.scoreChanges, players, targetPoints);
   if (!isValid || scoreChanges === null) {
     return null;
   }
@@ -153,12 +154,18 @@ export function parseHostGame(value: unknown): HostGameState | null {
   };
 }
 
-// Reads the list of +1/−1 changes; every change must name an existing player.
-function parseScoreChanges(value: unknown, players: string[]): ScoreChange[] | null {
+// Reads the list of +1/−1 changes. Every change must name an existing player, and replaying
+// them must keep every score between 0 and the target, as a real game always does.
+function parseScoreChanges(
+  value: unknown,
+  players: string[],
+  targetPoints: number,
+): ScoreChange[] | null {
   if (!Array.isArray(value)) {
     return null;
   }
   const changes: ScoreChange[] = [];
+  const runningScores = new Map<string, number>();
   for (const item of value) {
     if (!isRecord(item) || typeof item.playerName !== "string") {
       return null;
@@ -167,6 +174,11 @@ function parseScoreChanges(value: unknown, players: string[]): ScoreChange[] | n
     if (!players.includes(item.playerName) || (delta !== 1 && delta !== -1)) {
       return null;
     }
+    const newScore = (runningScores.get(item.playerName) ?? 0) + delta;
+    if (newScore < 0 || newScore > targetPoints) {
+      return null;
+    }
+    runningScores.set(item.playerName, newScore);
     changes.push({ playerName: item.playerName, delta });
   }
   return changes;

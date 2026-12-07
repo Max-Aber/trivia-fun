@@ -104,3 +104,12 @@ describe("parseHostGame", () => {
     }
   });
 });
+
+describe("parseHostGame score replay", () => {
+  it("rejects saved changes that would push a score below 0 or past the target", () => {
+    const belowZero = { ...goodHostGame, scoreChanges: [{ playerName: "Ana", delta: -1 }] };
+    const tooMany = Array.from({ length: 11 }, () => ({ playerName: "Ana", delta: 1 }));
+    expect(parseHostGame(belowZero)).toBeNull();
+    expect(parseHostGame({ ...goodHostGame, scoreChanges: tooMany })).toBeNull();
+  });
+});
