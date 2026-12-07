@@ -7,6 +7,10 @@ import { App } from "./App.tsx";
 import { loadSettings } from "./storage/storage.ts";
 import "./styles/themes.css";
 import "./styles/base.css";
+import "./styles/controls.css";
+import "./styles/play.css";
+import "./styles/tv.css";
+import "./styles/motion.css";
 
 // Apply the saved theme before the first paint so the page never flashes the wrong colours.
 document.documentElement.dataset.theme = loadSettings().theme;

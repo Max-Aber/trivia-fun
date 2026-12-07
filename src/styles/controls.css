@@ -1,0 +1,180 @@
+/* controls.css
+   Buttons, chips, links, theme swatches and form fields, shared by every screen.
+   Colours come only from the theme variables in themes.css. */
+
+/* ---------- Buttons ---------- */
+
+.button,
+.chip,
+.link {
+  min-height: 44px;
+  font: inherit;
+  cursor: pointer;
+  border-radius: 8px;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease,
+    transform 150ms ease;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.25rem;
+  border: 2px solid transparent;
+  text-decoration: none;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button-primary {
+  background: var(--color-accent);
+  color: var(--color-bg);
+  font-weight: 600;
+}
+
+.button-primary:hover:not(:disabled) {
+  background: var(--color-text);
+}
+
+.button-secondary {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-muted);
+}
+
+.button-secondary:hover:not(:disabled) {
+  border-color: var(--color-accent);
+}
+
+.button-ghost {
+  background: transparent;
+  color: var(--color-muted);
+}
+
+.button-ghost:hover:not(:disabled) {
+  color: var(--color-text);
+}
+
+.button-big {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  width: 100%;
+  padding: 1.25rem 1.5rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-align: left;
+}
+
+.button-big:hover {
+  border-color: var(--color-accent);
+}
+
+.button-big-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.button-big-description {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: transparent;
+  color: var(--color-muted);
+  border: 2px solid var(--color-surface);
+}
+
+.chip:hover {
+  color: var(--color-text);
+}
+
+.chip[aria-pressed="true"] {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+  background: var(--color-surface);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background: transparent;
+  border: none;
+  color: var(--color-muted);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--color-accent);
+}
+
+/* Small preview of a theme; data-theme on it makes the variables come from that theme. */
+.theme-swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 1px solid var(--color-muted);
+}
+
+.theme-swatch-accent {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+/* ---------- Forms ---------- */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  text-transform: lowercase;
+  letter-spacing: 0.04em;
+}
+
+.text-input {
+  min-height: 44px;
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 2px solid var(--color-surface);
+  border-radius: 8px;
+  transition: border-color 150ms ease;
+}
+
+.text-input:focus {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.field-error {
+  color: var(--color-wrong);
+  font-size: 0.875rem;
+}
