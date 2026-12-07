@@ -1,0 +1,2111 @@
+[
+  {
+    "id": "tv-0001",
+    "question": "What is the name of the coffeehouse where the six friends hang out in the sitcom Friends?",
+    "answer": "Central Perk",
+    "acceptedAnswers": [
+      "Central Perk Cafe"
+    ],
+    "wrongOptions": [
+      "Monk's Cafe",
+      "Luke's Diner",
+      "The Peach Pit"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Early in development the show was titled Insomnia Cafe, then Friends Like Us, before becoming Friends.",
+    "sources": [
+      "https://www.britannica.com/topic/Friends",
+      "https://www.ebsco.com/research-starters/arts-and-entertainment/friends-tv-series"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0002",
+    "question": "In SpongeBob SquarePants, what type of home does SpongeBob live in?",
+    "answer": "A pineapple",
+    "acceptedAnswers": [
+      "Pineapple",
+      "A giant pineapple"
+    ],
+    "wrongOptions": [
+      "A moai-style stone head",
+      "A rock",
+      "A sunken ship"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Creator Stephen Hillenburg was a marine biology teacher before turning to animation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+      "https://www.npr.org/2024/05/01/1247526187/spongebob-squarepants-anniversary-25-years"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0003",
+    "question": "Where does Oscar the Grouch live on Sesame Street?",
+    "answer": "In a trash can",
+    "acceptedAnswers": [
+      "Trash can",
+      "A garbage can",
+      "Garbage can",
+      "Dustbin"
+    ],
+    "wrongOptions": [
+      "In a treehouse",
+      "In a mailbox",
+      "In a cave"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Oscar was orange rather than green in the show's first season.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oscar_the_Grouch",
+      "https://katu.com/news/entertainment/carroll-spinney-dead-big-bird-oscar-the-grouch-sesame-street",
+      "https://www.mentalfloss.com/article/23640/oscar-grouch-used-be-orange"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0004",
+    "question": "At the start of each episode of Mister Rogers' Neighborhood, Fred Rogers swapped his suit jacket for which garment?",
+    "answer": "A cardigan sweater",
+    "acceptedAnswers": [
+      "Cardigan",
+      "Sweater",
+      "A zip-up sweater"
+    ],
+    "wrongOptions": [
+      "A tweed blazer",
+      "A denim vest",
+      "A raincoat"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Fred Rogers said his mother knitted him a sweater every Christmas; one is held by the Smithsonian.",
+    "sources": [
+      "https://www.smithsonianmag.com/arts-culture/behind-scenes-quest-find-mister-rogers-signature-cardigans-180973283/",
+      "https://si.edu/es/object/mister-rogers-sweater%3Anmah_680637"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0005",
+    "question": "In the original UK version of Who Wants to Be a Millionaire?, how many lifelines does a contestant get?",
+    "answer": "Three",
+    "acceptedAnswers": [
+      "3"
+    ],
+    "wrongOptions": [
+      "Two",
+      "Four",
+      "Five"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The UK original launched in 1998 and its format has since been licensed to dozens of countries.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire%3F_(British_game_show)",
+      "https://www.irishtimes.com/news/who-wants-to-be-a-millionaire-at-any-price-1.165242"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0006",
+    "question": "On the quiz show Jeopardy!, in what form must contestants phrase their responses?",
+    "answer": "As a question",
+    "acceptedAnswers": [
+      "In the form of a question",
+      "A question"
+    ],
+    "wrongOptions": [
+      "In rhyme",
+      "As a single word",
+      "As a true-or-false statement"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Jeopardy! first aired on NBC in 1964, hosted by Art Fleming.",
+    "sources": [
+      "https://www.britannica.com/topic/Jeopardy-American-television-game-show",
+      "https://www.smithsonianmag.com/arts-culture/How-Merv-Griffin-Came-Up-With-That-Weird-Question-Answer-Format-for-Jeopardy-180949815/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0007",
+    "question": "In which prehistoric-style town do Fred and Wilma live in the cartoon The Flintstones?",
+    "answer": "Bedrock",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Springfield",
+      "Quahog",
+      "Arlen"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The series was reportedly first developed under the title The Flagstones.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Flintstones",
+      "https://www.ebsco.com/research-starters/arts-and-entertainment/flintstones-popularizes-prime-time-cartoons"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0008",
+    "question": "Which Teletubby is purple?",
+    "answer": "Tinky Winky",
+    "acceptedAnswers": [
+      "Tinky-Winky"
+    ],
+    "wrongOptions": [
+      "Dipsy",
+      "Laa-Laa",
+      "Po"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Teletubbies first aired on the BBC in 1997 and was created by Anne Wood and Andrew Davenport.",
+    "sources": [
+      "https://britannica.com/topic/Teletubbies",
+      "https://en.wikipedia.org/wiki/Teletubbies"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0009",
+    "question": "What is the name of Peppa Pig's little brother?",
+    "answer": "George",
+    "acceptedAnswers": [
+      "George Pig"
+    ],
+    "wrongOptions": [
+      "Danny",
+      "Freddy",
+      "Richard"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "George is rarely without his favourite toy, a dinosaur.",
+    "sources": [
+      "https://peppapigworld.co.uk/pages/george-pig",
+      "https://en.wikipedia.org/wiki/Peppa_Pig"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0010",
+    "question": "Which British comedian plays the almost-silent Mr. Bean?",
+    "answer": "Rowan Atkinson",
+    "acceptedAnswers": [
+      "Atkinson"
+    ],
+    "wrongOptions": [
+      "Hugh Laurie",
+      "Stephen Fry",
+      "Hugh Grant"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Atkinson co-created the character with Richard Curtis; the first episode aired on ITV on 1 January 1990.",
+    "sources": [
+      "https://www.britannica.com/topic/Mr-Bean",
+      "https://storymuseum.org.uk/1001-stories/mr-bean"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0011",
+    "question": "Who has hosted the American version of Survivor since its debut in 2000?",
+    "answer": "Jeff Probst",
+    "acceptedAnswers": [
+      "Probst"
+    ],
+    "wrongOptions": [
+      "Phil Keoghan",
+      "Tom Bergeron",
+      "Ryan Seacrest"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The first season's winner, Richard Hatch, took home one million dollars.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+      "https://www.mentalfloss.com/entertainment/tv/survivor-cbs-tv-show-facts"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0012",
+    "question": "What breed of dog is the title character of the Australian children's cartoon Bluey?",
+    "answer": "Australian cattle dog",
+    "acceptedAnswers": [
+      "Blue heeler",
+      "Heeler",
+      "Cattle dog",
+      "Australian Cattle Dog"
+    ],
+    "wrongOptions": [
+      "Border collie",
+      "Dalmatian",
+      "Labrador"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Bluey is made by Ludo Studio in Brisbane and first aired on ABC Kids in 2018.",
+    "sources": [
+      "https://www.bluey.tv/media-hub/about-bluey/",
+      "https://www.screenaustralia.gov.au/screen-guide/bluey-series-1-36100/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0013",
+    "question": "Which actor played the brilliant but socially awkward physicist Sheldon Cooper in The Big Bang Theory?",
+    "answer": "Jim Parsons",
+    "acceptedAnswers": [
+      "Parsons"
+    ],
+    "wrongOptions": [
+      "Johnny Galecki",
+      "Simon Helberg",
+      "Kunal Nayyar"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Parsons won four Emmy Awards for playing Sheldon.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Big-Bang-Theory",
+      "https://www.britannica.com/biography/Jim-Parsons"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0014",
+    "question": "On which long-running game show do contestants spin a large wheel and guess letters to solve word puzzles?",
+    "answer": "Wheel of Fortune",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Family Feud",
+      "The Price Is Right",
+      "Deal or No Deal"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The daytime version debuted on NBC in 1975, and a syndicated nighttime version began in 1983.",
+    "sources": [
+      "https://www.britannica.com/topic/Wheel-of-Fortune",
+      "https://www.history.com:443/this-day-in-history/wheel-of-fortune-premieres-nbc"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0015",
+    "question": "What is the name of the fictional town where the Simpson family lives?",
+    "answer": "Springfield",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Quahog",
+      "South Park",
+      "Langley Falls"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Matt Groening has said the name was inspired by Springfield, Oregon, where he grew up near.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Simpsons",
+      "https://en.wikipedia.org/wiki/The_Simpsons"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0016",
+    "question": "In the cartoon Scooby-Doo, Where Are You!, who is Scooby's best friend and owner?",
+    "answer": "Shaggy",
+    "acceptedAnswers": [
+      "Shaggy Rogers",
+      "Norville Rogers"
+    ],
+    "wrongOptions": [
+      "Fred",
+      "Velma",
+      "Daphne"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Shaggy's real first name is Norville, and the show premiered on CBS in September 1969.",
+    "sources": [
+      "https://www.britannica.com/topic/Scooby-Doo",
+      "https://www.britannica.com/topic/Scooby-Doo-Where-Are-You"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0017",
+    "question": "In the US version of The Office, what product does the Dunder Mifflin company sell?",
+    "answer": "Paper",
+    "acceptedAnswers": [
+      "Office paper"
+    ],
+    "wrongOptions": [
+      "Office furniture",
+      "Cardboard boxes",
+      "Printer ink"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Steve Carell played Michael Scott in a series that ran nine seasons on NBC.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/1271530/The-Office",
+      "https://en.wikipedia.org/wiki/Dunder_Mifflin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0018",
+    "question": "Which puppeteer created Kermit the Frog and the Muppets?",
+    "answer": "Jim Henson",
+    "acceptedAnswers": [
+      "Henson"
+    ],
+    "wrongOptions": [
+      "Walt Disney",
+      "Shari Lewis",
+      "Fred Rogers"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The first Kermit was reportedly made from Henson's mother's old green coat, with ping-pong-ball eyes.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Muppet-Show",
+      "https://www.npr.org/2002/11/14/841807/the-muppet-show-goes-on"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0019",
+    "question": "In the Pokemon anime, which Pokemon is Ash Ketchum's constant companion?",
+    "answer": "Pikachu",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Charmander",
+      "Bulbasaur",
+      "Squirtle"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Ash got Pikachu as his first Pokemon after oversleeping, when the usual starter choices were gone.",
+    "sources": [
+      "https://www.britannica.com/topic/Pokemon-fictional-characters",
+      "https://en.wikipedia.org/wiki/Ash_Ketchum"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0020",
+    "question": "The reality show Big Brother takes its name from a character in which dystopian novel?",
+    "answer": "Nineteen Eighty-Four",
+    "acceptedAnswers": [
+      "1984",
+      "Nineteen Eighty Four",
+      "George Orwell's 1984"
+    ],
+    "wrongOptions": [
+      "Brave New World",
+      "Fahrenheit 451",
+      "Lord of the Flies"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The format was created by John de Mol and first aired in the Netherlands in 1999.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Big_Brother_(franchise)",
+      "https://www.museum.tv/tvencyclopedia2/big-brother"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0021",
+    "question": "Which British talent show was the model for American Idol?",
+    "answer": "Pop Idol",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Britain's Got Talent",
+      "The X Factor",
+      "Opportunity Knocks"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Both were created by Simon Fuller, and Kelly Clarkson won the first American Idol in 2002.",
+    "sources": [
+      "https://www.britannica.com/topic/American-Idol",
+      "https://www.britannica.com/biography/Simon-Fuller"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0022",
+    "question": "The Simpsons first appeared as short cartoon segments on which sketch comedy show in 1987?",
+    "answer": "The Tracey Ullman Show",
+    "acceptedAnswers": [
+      "Tracey Ullman Show"
+    ],
+    "wrongOptions": [
+      "Saturday Night Live",
+      "In Living Color",
+      "The Carol Burnett Show"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Matt Groening named the family members after his own relatives.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Simpsons",
+      "https://en.wikipedia.org/wiki/The_Simpsons_shorts"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0023",
+    "question": "On what date is the Seinfeld-inspired holiday Festivus celebrated?",
+    "answer": "December 23",
+    "acceptedAnswers": [
+      "23 December",
+      "Dec 23",
+      "Dec. 23",
+      "23rd December"
+    ],
+    "wrongOptions": [
+      "December 25",
+      "December 31",
+      "December 15"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Festivus features an unadorned aluminum pole and was based on a holiday invented by writer Dan O'Keefe's father.",
+    "sources": [
+      "https://www.history.com/articles/festivus-meaning",
+      "https://en.wikipedia.org/wiki/Festivus",
+      "https://blogs.loc.gov/folklife/2020/12/festivus-and-family-lore/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0024",
+    "question": "Which member of the Monty Python troupe was born in the United States?",
+    "answer": "Terry Gilliam",
+    "acceptedAnswers": [
+      "Gilliam"
+    ],
+    "wrongOptions": [
+      "Eric Idle",
+      "Michael Palin",
+      "John Cleese"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Gilliam created the troupe's surreal cut-out animations.",
+    "sources": [
+      "https://www.britannica.com/topic/Monty-Pythons-Flying-Circus",
+      "https://britannica.com/biography/Terry-Gilliam"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0025",
+    "question": "Fawlty Towers is set in a hotel in which English seaside town?",
+    "answer": "Torquay",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Brighton",
+      "Blackpool",
+      "Bournemouth"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The idea came from a rude hotel owner John Cleese met while Monty Python stayed in Torquay.",
+    "sources": [
+      "https://www.museum.tv/tv-encyclopedia-6/fawlty-towers",
+      "https://en.wikipedia.org/wiki/Fawlty_Towers"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0026",
+    "question": "What make and model of three-wheeled van does Del Boy drive in Only Fools and Horses?",
+    "answer": "Reliant Regal",
+    "acceptedAnswers": [
+      "Reliant",
+      "Reliant Regal Supervan"
+    ],
+    "wrongOptions": [
+      "Bond Bug",
+      "Morris Minor",
+      "Ford Transit"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The yellow van's side reads 'Trotters Independent Traders, New York - Paris - Peckham'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Only_Fools_and_Horses",
+      "https://www.scotsman.com/read-this/only-fools-and-horses-del-boys-iconic-three-wheeled-reliant-regal-supervan-from-goes-up-for-auction-4145691"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0027",
+    "question": "In which US city is the sitcom Frasier set?",
+    "answer": "Seattle",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Chicago",
+      "Denver",
+      "Portland"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Frasier spun off from Cheers in 1993 and ran for 11 seasons.",
+    "sources": [
+      "https://www.britannica.com/topic/Frasier",
+      "https://www.ebsco.com/research-starters/arts-and-entertainment/frasier-tv-series"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0028",
+    "question": "Which clergyman wrote the Railway Series books that introduced Thomas the Tank Engine?",
+    "answer": "Wilbert Awdry",
+    "acceptedAnswers": [
+      "W. Awdry",
+      "Rev. W. Awdry",
+      "Reverend Awdry",
+      "Awdry"
+    ],
+    "wrongOptions": [
+      "A. A. Milne",
+      "Enid Blyton",
+      "Beatrix Potter"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Thomas first appeared in the second book, published in 1946.",
+    "sources": [
+      "https://www.npr.org/2010/09/24/129628790/full-steam-ahead-thomas-the-tank-engine-turns-65",
+      "https://en.wikipedia.org/wiki/W._V._Awdry"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0029",
+    "question": "Which Mexican comedian created and starred as the title character of El Chavo del Ocho?",
+    "answer": "Roberto Gomez Bolanos",
+    "acceptedAnswers": [
+      "Chespirito",
+      "Roberto Gómez Bolaños"
+    ],
+    "wrongOptions": [
+      "Cantinflas",
+      "Eugenio Derbez",
+      "Gabriel Iglesias"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "His nickname Chespirito means 'little Shakespeare'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chespirito",
+      "https://www.aarp.org/espanol/entretenimiento/musica-cultura/info-2014/chespirito-gomez-bolanos-21-cosas-no-sabias.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0030",
+    "question": "Which Swedish reality series inspired the American show Survivor?",
+    "answer": "Expedition Robinson",
+    "acceptedAnswers": [
+      "Robinson"
+    ],
+    "wrongOptions": [
+      "Fort Boyard",
+      "Island Escape",
+      "Wild Swedes"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Expedition Robinson began in Sweden in 1997 and was created by Charlie Parsons.",
+    "sources": [
+      "https://www.britannica.com/topic/Expedition-Robinson",
+      "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0031",
+    "question": "Which vegetable is the servant Baldrick famously obsessed with in Blackadder?",
+    "answer": "Turnip",
+    "acceptedAnswers": [
+      "Turnips"
+    ],
+    "wrongOptions": [
+      "Carrot",
+      "Cabbage",
+      "Parsnip"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Each Blackadder series is set in a different era, from medieval England to the First World War.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baldrick",
+      "https://www.scotsman.com/read-this/blackadder-at-35-why-the-writers-completely-reinvented-him-after-one-series-46688"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0032",
+    "question": "In the animated series King of the Hill, Hank Hill works selling which product?",
+    "answer": "Propane",
+    "acceptedAnswers": [
+      "Propane and propane accessories"
+    ],
+    "wrongOptions": [
+      "Charcoal",
+      "Lawn mowers",
+      "Pickup trucks"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The show was co-created by Mike Judge and Greg Daniels and debuted in 1997.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hank_Hill",
+      "https://www.mentalfloss.com/entertainment/tv/15-texas-sized-facts-about-king-hill"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0033",
+    "question": "Which famous director narrates the comedy Arrested Development?",
+    "answer": "Ron Howard",
+    "acceptedAnswers": [
+      "Ronald Howard"
+    ],
+    "wrongOptions": [
+      "Kevin Costner",
+      "Morgan Freeman",
+      "Rob Reiner"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Fox cancelled the show in 2006, and Netflix revived it in 2013.",
+    "sources": [
+      "https://www.britannica.com/topic/Arrested-Development",
+      "https://www.npr.org/2013/06/05/187343353/arrested-no-more-hurwitz-on-why-the-bluths-are-back"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0034",
+    "question": "In Schitt's Creek, what did the wealthy Rose family once buy as a joke gift and later have to move to?",
+    "answer": "The town of Schitt's Creek",
+    "acceptedAnswers": [
+      "The town",
+      "Schitt's Creek"
+    ],
+    "wrongOptions": [
+      "A ski resort",
+      "A vineyard",
+      "A Paris hotel"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "It swept all seven major comedy categories at the 2020 Emmy Awards.",
+    "sources": [
+      "https://www.thecanadianencyclopedia.ca/en/article/schitts-creek",
+      "https://www.cbc.ca/1.5471387",
+      "https://variety.com/2020/tv/news/schitts-creek-wins-emmy-comedy-series-1234765334"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0035",
+    "question": "On which fictional street in Erinsborough is the Australian soap Neighbours set?",
+    "answer": "Ramsay Street",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Coronation Street",
+      "Albert Square",
+      "Summer Bay"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Exterior scenes are filmed on Pin Oak Court in Vermont South, Melbourne.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ramsay_Street",
+      "https://itv.com/news/2022-07-29/10-things-you-never-knew-about-neighbours"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0036",
+    "question": "In Futurama, which interplanetary delivery company employs Fry, Leela and Bender?",
+    "answer": "Planet Express",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Globex Corporation",
+      "Spacely Sprockets",
+      "Acme Couriers"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Fry is frozen on New Year's Eve 1999 and wakes up in the year 2999.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Futurama",
+      "https://sf-encyclopedia.com/entry/futurama"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0037",
+    "question": "What are the names of the two grumpy old men who heckle from the balcony on The Muppet Show?",
+    "answer": "Statler and Waldorf",
+    "acceptedAnswers": [
+      "Statler & Waldorf"
+    ],
+    "wrongOptions": [
+      "Beaker and Bunsen",
+      "Pepe and Rizzo",
+      "Bert and Ernie"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "They are named after two famous New York hotels, the Statler and the Waldorf.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Muppet-Show",
+      "https://en.wikipedia.org/wiki/Statler_and_Waldorf"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0038",
+    "question": "Which comedian co-created and starred as David Brent in the original British version of The Office?",
+    "answer": "Ricky Gervais",
+    "acceptedAnswers": [
+      "Gervais"
+    ],
+    "wrongOptions": [
+      "Steve Coogan",
+      "Simon Pegg",
+      "Peter Kay"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The BBC Two series began in 2001 and was later adapted in several countries.",
+    "sources": [
+      "https://www.ebsco.com/research-starters/arts-and-entertainment/office-tv-series",
+      "https://en.wikipedia.org/wiki/The_Office"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0039",
+    "question": "'Where Everybody Knows Your Name' is the theme song of which TV sitcom?",
+    "answer": "Cheers",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Taxi",
+      "Wings",
+      "Night Court"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Gary Portnoy co-wrote and sang the theme.",
+    "sources": [
+      "https://www.britannica.com/topic/Cheers",
+      "https://www.ebsco.com/research-starters/arts-and-entertainment/cheers-tv-series"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0040",
+    "question": "Which TV mogul created both Jeopardy! and Wheel of Fortune?",
+    "answer": "Merv Griffin",
+    "acceptedAnswers": [
+      "Griffin",
+      "Mervyn Griffin"
+    ],
+    "wrongOptions": [
+      "Chuck Barris",
+      "Mark Goodson",
+      "Monty Hall"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Griffin also composed the 'Think!' music that plays during Final Jeopardy!.",
+    "sources": [
+      "https://www.smithsonianmag.com/arts-culture/How-Merv-Griffin-Came-Up-With-That-Weird-Question-Answer-Format-for-Jeopardy-180949815/",
+      "https://www.history.com:443/this-day-in-history/wheel-of-fortune-premieres-nbc"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0041",
+    "question": "How many episodes of the sitcom Fawlty Towers were made in total?",
+    "answer": "Twelve",
+    "acceptedAnswers": [
+      "12"
+    ],
+    "wrongOptions": [
+      "Six",
+      "Twenty-four",
+      "Thirty-six"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "John Cleese and Connie Booth wrote them across two series of six, in 1975 and 1979.",
+    "sources": [
+      "https://www.museum.tv/tv-encyclopedia-6/fawlty-towers",
+      "https://comedy.co.uk/tv/fawlty_towers/trivia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0042",
+    "question": "Which animated series, premiering on ABC in 1960, was the first to air in US prime time?",
+    "answer": "The Flintstones",
+    "acceptedAnswers": [
+      "Flintstones"
+    ],
+    "wrongOptions": [
+      "The Jetsons",
+      "Yogi Bear",
+      "Rocky and Bullwinkle"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "It was loosely modelled on the live-action sitcom The Honeymooners.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/first-prime-time-animation-show",
+      "https://www.ebsco.com/research-starters/arts-and-entertainment/flintstones-popularizes-prime-time-cartoons"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0043",
+    "question": "Which 1973 PBS series, following the Loud family, is often called the first reality TV show?",
+    "answer": "An American Family",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Candid Camera",
+      "The Real World",
+      "The Osbournes"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "Son Lance Loud became one of the first openly gay people on American television.",
+    "sources": [
+      "https://britannica.com/topic/An-American-Family",
+      "https://www.npr.org/2009/07/01/106161851/loud-family-paved-way-for-reality-tv"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0044",
+    "question": "Before becoming a bartender, Sam Malone of Cheers was a relief pitcher for which Major League Baseball team?",
+    "answer": "Boston Red Sox",
+    "acceptedAnswers": [
+      "Red Sox"
+    ],
+    "wrongOptions": [
+      "New York Yankees",
+      "Chicago Cubs",
+      "Los Angeles Dodgers"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "His nickname as a pitcher was 'Mayday'.",
+    "sources": [
+      "https://sabr.org/bioproj/person/sam-malone/",
+      "https://vault.si.com/vault/1993/05/24/everybody-knows-his-name-cheers-for-sam-malone-the-ex-bosox-reliever-who-served-em-up-both-on-and-off-the-field"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0045",
+    "question": "What is the invented gibberish language spoken by the claymation penguin Pingu and his family called?",
+    "answer": "Penguinese",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Pinglish",
+      "Iglooese",
+      "Noot-tongue"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "Pingu was created by Otmar Gutmann in Switzerland, and the voices were improvised by Carlo Bonomi.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pingu",
+      "https://slate.com/culture/2008/02/when-will-america-embrace-pingu.html",
+      "https://languagehat.com/pingu/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0046",
+    "question": "Who devised the comedy panel show Taskmaster and appears as the Taskmaster's assistant?",
+    "answer": "Alex Horne",
+    "acceptedAnswers": [
+      "Horne"
+    ],
+    "wrongOptions": [
+      "Richard Osman",
+      "Romesh Ranganathan",
+      "Rob Brydon"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "Taskmaster began as an Edinburgh Fringe show in 2010 before reaching television.",
+    "sources": [
+      "https://www.channel4.com/press/news/interview-greg-davies-and-alex-horne",
+      "https://en.wikipedia.org/wiki/Taskmaster_(TV_series)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0047",
+    "question": "How many episodes of Monty Python's Flying Circus were made across its four series?",
+    "answer": "45",
+    "acceptedAnswers": [
+      "Forty-five",
+      "Forty five"
+    ],
+    "wrongOptions": [
+      "26",
+      "52",
+      "39"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "The first episode aired on the BBC on 5 October 1969.",
+    "sources": [
+      "https://www.britannica.com/topic/Monty-Pythons-Flying-Circus",
+      "https://www.ebsco.com/research-starters/arts-and-entertainment/monty-python"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0048",
+    "question": "Which musician was the original narrator of the 1984 TV series Thomas the Tank Engine & Friends?",
+    "answer": "Ringo Starr",
+    "acceptedAnswers": [
+      "Ringo"
+    ],
+    "wrongOptions": [
+      "Phil Collins",
+      "Elton John",
+      "Paul McCartney"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "He also played Mr. Conductor in the US spin-off Shining Time Station.",
+    "sources": [
+      "https://faroutmagazine.co.uk/ringo-starr-thomas-the-tank-engine/",
+      "https://en.wikipedia.org/wiki/Thomas_the_Tank_Engine",
+      "https://www.npr.org/2010/09/24/129628790/full-steam-ahead-thomas-the-tank-engine-turns-65"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0049",
+    "question": "Which Christmas-themed episode, broadcast in December 1989, was the first full-length episode of The Simpsons?",
+    "answer": "Simpsons Roasting on an Open Fire",
+    "acceptedAnswers": [
+      "Simpsons Roasting"
+    ],
+    "wrongOptions": [
+      "Bart the Genius",
+      "Treehouse of Horror",
+      "Marge Be Not Proud"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "The family's dog Santa's Little Helper joins the household in that episode.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Simpsons",
+      "https://www.britannica.com/question/How-long-has-The-Simpsons-been-on-air"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0050",
+    "question": "On which Japanese network did the game show Takeshi's Castle originally air from 1986?",
+    "answer": "TBS",
+    "acceptedAnswers": [
+      "Tokyo Broadcasting System"
+    ],
+    "wrongOptions": [
+      "NHK",
+      "Fuji TV",
+      "TV Asahi"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "Its footage was re-dubbed in the US as the show MXC.",
+    "sources": [
+      "https://www.britannica.com/topic/Takeshis-Castle",
+      "https://en.wikipedia.org/wiki/Takeshi%27s_Castle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0051",
+    "question": "What was Walter White's day job at the start of Breaking Bad?",
+    "answer": "High school chemistry teacher",
+    "acceptedAnswers": [
+      "Chemistry teacher",
+      "Teacher",
+      "High school teacher"
+    ],
+    "wrongOptions": [
+      "Pharmacist",
+      "Dentist",
+      "Accountant"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "To make ends meet before turning to crime, Walter also worked part-time at a car wash.",
+    "sources": [
+      "https://www.britannica.com/topic/Walter-White-fictional-character",
+      "https://en.wikipedia.org/wiki/Walter_White_(Breaking_Bad)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0052",
+    "question": "Which author wrote the fantasy novel series that HBO adapted as Game of Thrones?",
+    "answer": "George R. R. Martin",
+    "acceptedAnswers": [
+      "George Martin",
+      "GRRM",
+      "George RR Martin"
+    ],
+    "wrongOptions": [
+      "Brandon Sanderson",
+      "Robert Jordan",
+      "Patrick Rothfuss"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The series is based on A Song of Ice and Fire, whose first book, A Game of Thrones, was published in 1996.",
+    "sources": [
+      "https://www.britannica.com/topic/Game-of-Thrones",
+      "https://en.wikipedia.org/wiki/Game_of_Thrones"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0053",
+    "question": "In Stranger Things, what is the name of the fictional Indiana town where the story is set?",
+    "answer": "Hawkins",
+    "acceptedAnswers": [
+      "Hawkins, Indiana"
+    ],
+    "wrongOptions": [
+      "Derry",
+      "Haddonfield",
+      "Castle Rock"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Despite the Indiana setting, the show is largely filmed in Georgia.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stranger_Things",
+      "https://georgia.org/blogs/stranger-things-season-4-how-georgia-economy-benefited-latest-installment-sci-fi-series"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0054",
+    "question": "What is the real name of the character fans nicknamed Baby Yoda in The Mandalorian?",
+    "answer": "Grogu",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Yaddle",
+      "Kuiil",
+      "Zeb"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "His name was not revealed until the second season, about a year after the show debuted.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grogu",
+      "https://www.syfy.com/syfywire/dave-filoni-on-baby-yoda-name-in-the-mandalorian"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0055",
+    "question": "In which country was the heist drama La Casa de Papel, known in English as Money Heist, originally produced?",
+    "answer": "Spain",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Argentina",
+      "Mexico",
+      "Portugal"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "It first aired on Spain's Antena 3 to modest ratings before Netflix re-edited it and made it a worldwide hit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Money_Heist",
+      "https://en.ara.cat/media/money-heist-the-antena-3-series-that-only-netflix-knew-how-to-transform-into-global-phenomenon_1_5825203.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0056",
+    "question": "Which actor played New Jersey mob boss Tony Soprano in HBO's The Sopranos?",
+    "answer": "James Gandolfini",
+    "acceptedAnswers": [
+      "Gandolfini"
+    ],
+    "wrongOptions": [
+      "Joe Pesci",
+      "Ray Liotta",
+      "Robert De Niro"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Gandolfini won three Emmy Awards for lead actor in a drama for the role.",
+    "sources": [
+      "https://www.britannica.com/biography/James-Gandolfini",
+      "https://www.britannica.com/topic/The-Sopranos"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0057",
+    "question": "In Doctor Who, what does the acronym TARDIS stand for?",
+    "answer": "Time And Relative Dimension(s) In Space",
+    "acceptedAnswers": [
+      "Time and Relative Dimensions in Space",
+      "Time and Relative Dimension in Space"
+    ],
+    "wrongOptions": [
+      "Temporal And Reversible Dimensional Interface System",
+      "Transit And Relative Distance In Space",
+      "Time Arc Relocation Device In Space"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Its police box shape is stuck because the ship's chameleon circuit is broken.",
+    "sources": [
+      "https://www.doctorwho.tv/news-and-features/what-is-the-tardis",
+      "https://en.wikipedia.org/wiki/TARDIS"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0058",
+    "question": "Which American cable network first aired the zombie drama The Walking Dead?",
+    "answer": "AMC",
+    "acceptedAnswers": [
+      "American Movie Classics"
+    ],
+    "wrongOptions": [
+      "HBO",
+      "Showtime",
+      "FX"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The series is based on a comic by Robert Kirkman, and its pilot premiered on Halloween 2010.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Walking_Dead_(TV_series)",
+      "https://www.georgiaencyclopedia.org/articles/arts-culture/walking-dead"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0059",
+    "question": "Which real-life monarch is the central figure of Netflix's drama The Crown?",
+    "answer": "Queen Elizabeth II",
+    "acceptedAnswers": [
+      "Elizabeth II",
+      "Elizabeth the Second",
+      "Queen Elizabeth"
+    ],
+    "wrongOptions": [
+      "Queen Victoria",
+      "Queen Elizabeth I",
+      "Queen Mary"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Creator Peter Morgan had earlier written the screenplay for the 2006 film The Queen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Crown_(TV_series)",
+      "https://www.bfi.org.uk/sight-and-sound/features/crown-peter-morgans-majestic-windsor-saga"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0060",
+    "question": "In the anime One Piece, what title does Monkey D. Luffy dream of winning?",
+    "answer": "King of the Pirates",
+    "acceptedAnswers": [
+      "Pirate King"
+    ],
+    "wrongOptions": [
+      "Shogun of the Seas",
+      "Admiral of the Ocean",
+      "Lord of the Tides"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The anime adapts Eiichiro Oda's manga, which began serialization in 1997.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/One_Piece_(1999_TV_series)",
+      "https://www.ebsco.com/research-starters/literature-and-writing/one-piece"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0061",
+    "question": "Which American city is the setting of HBO's crime drama The Wire?",
+    "answer": "Baltimore",
+    "acceptedAnswers": [
+      "Baltimore, Maryland"
+    ],
+    "wrongOptions": [
+      "Philadelphia",
+      "Detroit",
+      "Chicago"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Creator David Simon was a police reporter at the Baltimore Sun before writing the show.",
+    "sources": [
+      "https://www.britannica.com/biography/David-Simon",
+      "https://en.wikipedia.org/wiki/The_Wire"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0062",
+    "question": "What industry do the main characters of Mad Men work in?",
+    "answer": "Advertising",
+    "acceptedAnswers": [
+      "Ad industry",
+      "Advertising agency"
+    ],
+    "wrongOptions": [
+      "Publishing",
+      "Banking",
+      "Television news"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Don Draper is really Dick Whitman, who took a dead officer's identity during the Korean War.",
+    "sources": [
+      "https://www.britannica.com/topic/Mad-Men",
+      "https://en.wikipedia.org/wiki/Don_Draper",
+      "https://www.wearethemighty.com/popular/mad-men-korean-war-swap/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0063",
+    "question": "Which actress plays Wednesday Addams in Netflix's series Wednesday?",
+    "answer": "Jenna Ortega",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Millie Bobby Brown",
+      "Anya Taylor-Joy",
+      "Sadie Sink"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Tim Burton directed four of the first season's eight episodes and also served as an executive producer.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wednesday_(TV_series)",
+      "https://www.netflix.com/tudum/articles/jenna-ortega-wednesday-addams-netflix-video"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0064",
+    "question": "The Netflix period drama Bridgerton is based on the romance novels of which author?",
+    "answer": "Julia Quinn",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Jane Austen",
+      "Philippa Gregory",
+      "Georgette Heyer"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Julia Quinn's eight Bridgerton novels were published between 2000 and 2006.",
+    "sources": [
+      "https://www.ebsco.com/research-starters/literature-and-writing/bridgerton-novel-series",
+      "https://www.hollywoodreporter.com/live-feed/how-the-bridgerton-novels-made-it-to-netflix"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0065",
+    "question": "Which actor stars as a modern-day Sherlock Holmes in the BBC series Sherlock, first broadcast in 2010?",
+    "answer": "Benedict Cumberbatch",
+    "acceptedAnswers": [
+      "Cumberbatch"
+    ],
+    "wrongOptions": [
+      "Tom Hiddleston",
+      "Eddie Redmayne",
+      "Robert Downey Jr."
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Co-creator Mark Gatiss also appears on screen as Sherlock's brother Mycroft.",
+    "sources": [
+      "https://www.pbs.org/wgbh/masterpiece/shows/sherlock-s1",
+      "https://en.wikipedia.org/wiki/Sherlock_(TV_series)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0066",
+    "question": "Who is the captain of the starship USS Enterprise in the original 1960s Star Trek series?",
+    "answer": "James T. Kirk",
+    "acceptedAnswers": [
+      "Captain Kirk",
+      "Kirk",
+      "Jim Kirk"
+    ],
+    "wrongOptions": [
+      "Jean-Luc Picard",
+      "Benjamin Sisko",
+      "Kathryn Janeway"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The series premiered on NBC in September 1966.",
+    "sources": [
+      "https://www.britannica.com/topic/James-T-Kirk",
+      "https://www.britannica.com/topic/Star-Trek"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0067",
+    "question": "In the TV series Lost, what is the flight number of the Oceanic Airlines plane that crashes on the island?",
+    "answer": "815",
+    "acceptedAnswers": [
+      "Oceanic 815",
+      "Flight 815"
+    ],
+    "wrongOptions": [
+      "237",
+      "616",
+      "1013"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The doomed flight was traveling from Sydney to Los Angeles.",
+    "sources": [
+      "https://www.britannica.com/topic/Lost-American-television-program",
+      "https://en.wikipedia.org/wiki/Lost_(TV_series)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0068",
+    "question": "Who created the dystopian tech anthology series Black Mirror?",
+    "answer": "Charlie Brooker",
+    "acceptedAnswers": [
+      "Brooker"
+    ],
+    "wrongOptions": [
+      "Ricky Gervais",
+      "Armando Iannucci",
+      "Russell T Davies"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "The show started on Britain's Channel 4 in 2011 before moving to Netflix.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Mirror",
+      "https://sf-encyclopedia.com/entry/black_mirror"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0069",
+    "question": "In which country is the survival drama Squid Game set?",
+    "answer": "South Korea",
+    "acceptedAnswers": [
+      "Korea",
+      "Republic of Korea"
+    ],
+    "wrongOptions": [
+      "Japan",
+      "China",
+      "Thailand"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Its deadly contests are based on Korean children's games such as Red Light, Green Light.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Squid_Game",
+      "https://www.netflix.com/tudum/articles/squid-game-season-2-cast"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0070",
+    "question": "In HBO's The Last of Us, which organism causes the collapse of civilization by infecting people?",
+    "answer": "Cordyceps fungus",
+    "acceptedAnswers": [
+      "Cordyceps",
+      "A fungus",
+      "Fungus"
+    ],
+    "wrongOptions": [
+      "A mutated virus",
+      "A parasitic worm",
+      "A bacterium"
+    ],
+    "category": "TV Shows",
+    "difficulty": "easy",
+    "funFact": "Real Cordyceps fungi do infect and control insects such as ants, but none is known to infect humans.",
+    "sources": [
+      "https://www.popsci.com/environment/zombie-fungus-last-of-us/",
+      "https://screenrant.com/last-of-us-real-life-fungus-infection/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0071",
+    "question": "What is the name of the media conglomerate run by the Roy family in Succession?",
+    "answer": "Waystar Royco",
+    "acceptedAnswers": [
+      "Waystar"
+    ],
+    "wrongOptions": [
+      "Argus Holdings",
+      "Dunmore Media",
+      "Veridian Group"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Creator Jesse Armstrong previously wrote for British comedies such as Peep Show and The Thick of It.",
+    "sources": [
+      "https://www.britannica.com/topic/Succession",
+      "https://en.wikipedia.org/wiki/Succession_(TV_series)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0072",
+    "question": "Which English castle provides the exterior of Downton Abbey in the TV series?",
+    "answer": "Highclere Castle",
+    "acceptedAnswers": [
+      "Highclere"
+    ],
+    "wrongOptions": [
+      "Alnwick Castle",
+      "Blenheim Palace",
+      "Chatsworth House"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Highclere in Hampshire is the home of the Earls of Carnarvon, whose 5th Earl funded the Tutankhamun excavation.",
+    "sources": [
+      "https://www.visit-hampshire.co.uk/downtonabbey",
+      "https://www.visitbritain.com/en/things-to-do/visit-downton-abbey-filming-locations-britain"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0073",
+    "question": "Under which pen name do Daniel Abraham and Ty Franck write the novels behind The Expanse?",
+    "answer": "James S. A. Corey",
+    "acceptedAnswers": [
+      "James SA Corey",
+      "James Corey"
+    ],
+    "wrongOptions": [
+      "Philip J. Warden",
+      "John W. Hartley",
+      "Arthur C. Delaney"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Ty Franck was once George R. R. Martin's assistant.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_S._A._Corey",
+      "https://www.hachettebookgroup.com/contributor/james-s-a-corey/?lens=hachette-audio"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0074",
+    "question": "What is the name of the spaceship crewed by Captain Mal Reynolds in Firefly?",
+    "answer": "Serenity",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Nostromo",
+      "Bebop",
+      "Heart of Gold"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Fox aired only 11 of the 14 episodes made, but fans helped win a 2005 feature film also called Serenity.",
+    "sources": [
+      "https://britannica.com/topic/Firefly%2DAmerican%2Dtelevision%2Dseries",
+      "https://en.wikipedia.org/wiki/Firefly_(TV_series)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0075",
+    "question": "The mystery of whose murder drives the plot of Twin Peaks?",
+    "answer": "Laura Palmer",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Audrey Horne",
+      "Shelly Johnson",
+      "Donna Hayward"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The series was co-created by David Lynch and Mark Frost and premiered on ABC in 1990.",
+    "sources": [
+      "https://www.britannica.com/topic/Twin-Peaks-American-television-show",
+      "https://en.wikipedia.org/wiki/Twin_Peaks"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0076",
+    "question": "Which writer created and starred in the comedy-drama Fleabag, which began as a one-woman stage show?",
+    "answer": "Phoebe Waller-Bridge",
+    "acceptedAnswers": [
+      "Waller-Bridge"
+    ],
+    "wrongOptions": [
+      "Michaela Coel",
+      "Sharon Horgan",
+      "Olivia Colman"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The play premiered at the Edinburgh Festival Fringe in 2013.",
+    "sources": [
+      "https://www.edfringe.com/about-us/news-and-blog/phoebe-waller-bridge-and-fleabag-at-the-fringe-10-years-on/",
+      "https://en.wikipedia.org/wiki/Fleabag"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0077",
+    "question": "In which country was the telenovela Yo soy Betty, la fea, which inspired Ugly Betty, made?",
+    "answer": "Colombia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mexico",
+      "Venezuela",
+      "Argentina"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Guinness World Records lists it as the most-remade telenovela ever.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/90883-most-adapted-telenovela",
+      "https://en.wikipedia.org/wiki/Yo_soy_Betty,_la_fea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0078",
+    "question": "What type of being is Ryuk, who drops the notebook in the anime Death Note?",
+    "answer": "Shinigami",
+    "acceptedAnswers": [
+      "Death god",
+      "God of death",
+      "Grim reaper"
+    ],
+    "wrongOptions": [
+      "Oni",
+      "Kitsune",
+      "Yokai"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Ryuk is famously obsessed with apples.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ryuk_(Death_Note)",
+      "https://myanimelist.net/anime/1535/Death_Note"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0079",
+    "question": "Who created the HBO miniseries Chernobyl?",
+    "answer": "Craig Mazin",
+    "acceptedAnswers": [
+      "Mazin"
+    ],
+    "wrongOptions": [
+      "Vince Gilligan",
+      "Peter Morgan",
+      "Jesse Armstrong"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Before Chernobyl, Mazin was best known for writing comedies such as Scary Movie sequels.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craig_Mazin",
+      "https://wnyc.org/story/writing-scary-movie-3-was-vastly-harder-than-writing-chernobyl/",
+      "https://emmys.com/node/501361"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0080",
+    "question": "Netflix's 2017 time-travel mystery Dark was its first original series made in which language?",
+    "answer": "German",
+    "acceptedAnswers": [
+      "German language",
+      "Deutsch"
+    ],
+    "wrongOptions": [
+      "Swedish",
+      "Dutch",
+      "Danish"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The time-travel mystery is set in the fictional town of Winden, near a nuclear power plant.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+      "https://about.netflix.com/en/news/from-baran-bo-odar-director-of-who-am-i-and-the-producers-of-the-lives-of-others-comes-the-first-german-netflix-original-series-dark",
+      "https://goethe.de/ins/au/en/kul/sup/kio/21914522.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0081",
+    "question": "In which English city is the crime drama Peaky Blinders set?",
+    "answer": "Birmingham",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Liverpool",
+      "Manchester",
+      "Leeds"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The real Peaky Blinders were a Birmingham street gang of the late 1800s, but Tommy Shelby is fictional.",
+    "sources": [
+      "https://www.netflix.com/tudum/articles/peaky-blinders-real-life-true-story",
+      "https://www.smithsonianmag.com/history/who-were-real-peaky-blinders-180973328/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0082",
+    "question": "The Witcher stories were first written by an author from which country?",
+    "answer": "Poland",
+    "acceptedAnswers": [
+      "Polish"
+    ],
+    "wrongOptions": [
+      "Czech Republic",
+      "Russia",
+      "Lithuania"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Before Netflix, the stories became hit video games from the Polish studio CD Projekt Red.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrzej_Sapkowski",
+      "https://www.thecollector.com/creator-the-witcher-andrej-sapkowski/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0083",
+    "question": "Which fictional gentleman thief inspires Assane Diop in the Netflix series Lupin?",
+    "answer": "Arsène Lupin",
+    "acceptedAnswers": [
+      "Arsene Lupin"
+    ],
+    "wrongOptions": [
+      "Fantômas",
+      "Sherlock Holmes",
+      "Jean Valjean"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Arsène Lupin was created by French author Maurice Leblanc in 1905.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+      "https://marieclaire.com/culture/a35353357/lupin-book-series-netflix"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0084",
+    "question": "What is the birth name of lawyer Saul Goodman in Better Call Saul?",
+    "answer": "Jimmy McGill",
+    "acceptedAnswers": [
+      "James McGill",
+      "James Morgan McGill"
+    ],
+    "wrongOptions": [
+      "Jimmy Ehrmantraut",
+      "Jimmy Salamanca",
+      "Jimmy Schweikart"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "His alias is a pun: it sounds like the phrase \"S'all good, man.\"",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saul_Goodman",
+      "https://www.npr.org/2022/07/11/1110808669/better-call-saul-breaking-bad-bob-odenkirk-review"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0085",
+    "question": "In the Apple TV+ comedy Ted Lasso, which sport did Ted coach before moving to England?",
+    "answer": "American football",
+    "acceptedAnswers": [
+      "Football",
+      "College football",
+      "Gridiron"
+    ],
+    "wrongOptions": [
+      "Baseball",
+      "Basketball",
+      "Ice hockey"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The character began in a 2013 series of promos for NBC Sports' coverage of English Premier League soccer.",
+    "sources": [
+      "https://www.si.com/soccer/2020/08/11/ted-lasso-jason-sudeikis-apple-tv-series-nbc",
+      "https://en.wikipedia.org/wiki/Ted_Lasso"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0086",
+    "question": "In which year did Doctor Who first air on the BBC?",
+    "answer": "1963",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1959",
+      "1967",
+      "1971"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The first episode aired the day after President Kennedy was assassinated, which hurt early viewing.",
+    "sources": [
+      "https://www.britannica.com/topic/Doctor-Who",
+      "https://www.historyhit.com/culture/1963-episode-doctor-aired/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0087",
+    "question": "Who created and hosted the anthology series The Twilight Zone?",
+    "answer": "Rod Serling",
+    "acceptedAnswers": [
+      "Serling"
+    ],
+    "wrongOptions": [
+      "Alfred Hitchcock",
+      "Boris Karloff",
+      "Orson Welles"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Serling wrote 92 of the original series' 156 episodes.",
+    "sources": [
+      "https://www.britannica.com/biography/Rod-Serling",
+      "https://en.wikipedia.org/wiki/The_Twilight_Zone_(1959_TV_series)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0088",
+    "question": "Which Marvel Studios series was the first MCU show released on Disney+, premiering in January 2021?",
+    "answer": "WandaVision",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Loki",
+      "Hawkeye",
+      "The Falcon and the Winter Soldier"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Its early episodes imitate sitcoms from different decades, starting with the 1950s.",
+    "sources": [
+      "https://www.marvel.com/articles/tv-shows/marvel-studios-wandavision-premiere-january-15",
+      "https://www.hollywoodreporter.com/heat-vision/marvels-wandavision-moves-to-january-2021"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0089",
+    "question": "In the Korean drama Crash Landing on You, a South Korean heiress accidentally lands in which country after a paragliding accident?",
+    "answer": "North Korea",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "China",
+      "Japan",
+      "Russia"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "Leads Hyun Bin and Son Ye-jin married in real life in 2022.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crash_Landing_on_You",
+      "https://www.netflix.com/title/81159258"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0090",
+    "question": "What alias does Walter White adopt as a drug kingpin in Breaking Bad?",
+    "answer": "Heisenberg",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Oppenheimer",
+      "Einstein",
+      "Schrodinger"
+    ],
+    "category": "TV Shows",
+    "difficulty": "medium",
+    "funFact": "The name nods to physicist Werner Heisenberg, famous for the uncertainty principle.",
+    "sources": [
+      "https://www.britannica.com/topic/Walter-White-fictional-character",
+      "https://en.wikipedia.org/wiki/Walter_White_(Breaking_Bad)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0091",
+    "question": "The Breaking Bad episode \"Ozymandias\" takes its title from a sonnet by which poet?",
+    "answer": "Percy Bysshe Shelley",
+    "acceptedAnswers": [
+      "Shelley",
+      "P. B. Shelley"
+    ],
+    "wrongOptions": [
+      "Lord Byron",
+      "John Keats",
+      "William Wordsworth"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "Bryan Cranston read the sonnet aloud in a teaser for the show's final season.",
+    "sources": [
+      "https://www.openculture.com/2013/07/bryan-cranston-reads-shelleys-sonnet-ozymandias-in-ominous-teaser-for-breaking-bads-last-season.html",
+      "https://en.wikipedia.org/wiki/Ozymandias_(Breaking_Bad)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0092",
+    "question": "Which linguist created the Dothraki language for Game of Thrones?",
+    "answer": "David J. Peterson",
+    "acceptedAnswers": [
+      "David Peterson",
+      "Peterson"
+    ],
+    "wrongOptions": [
+      "Marc Okrand",
+      "Paul Frommer",
+      "Mark Rosenfelder"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "He also built High Valyrian for the show after winning an HBO contest among language creators.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_J._Peterson",
+      "https://ideas.ted.com/?p=111825"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0093",
+    "question": "Which BBC Radiophonic Workshop musician realized Ron Grainer's Doctor Who theme in 1963?",
+    "answer": "Delia Derbyshire",
+    "acceptedAnswers": [
+      "Derbyshire"
+    ],
+    "wrongOptions": [
+      "Daphne Oram",
+      "Suzanne Ciani",
+      "Wendy Carlos"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "Grainer reportedly asked, \"Did I write that?\" and she is said to have replied, \"Most of it.\"",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Delia_Derbyshire",
+      "https://nfsa.gov.au/collection/curated/asset/102424-doctor-who-theme-ron-grainer-composer-and-delia-derbyshire-musician"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0094",
+    "question": "Which song plays during the final scene of The Sopranos before the screen cuts to black?",
+    "answer": "Don't Stop Believin'",
+    "acceptedAnswers": [
+      "Dont Stop Believin",
+      "Don't Stop Believing"
+    ],
+    "wrongOptions": [
+      "Livin' on a Prayer",
+      "More Than a Feeling",
+      "I Want to Know What Love Is"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "The song was by Journey, and the scene takes place in a New Jersey diner.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Made_in_America_(The_Sopranos)",
+      "https://americansongwriter.com/the-story-behind-how-journeys-dont-stop-believin-made-its-way-into-the-final-scene-of-the-sopranos/",
+      "https://www.studiobinder.com/blog/sopranos-ending-explained/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0095",
+    "question": "The 1967 series The Prisoner shot its mysterious Village in which Welsh location?",
+    "answer": "Portmeirion",
+    "acceptedAnswers": [
+      "Portmeirion village"
+    ],
+    "wrongOptions": [
+      "Llandudno",
+      "Beaumaris",
+      "Tenby"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "Patrick McGoohan's character is known only as Number Six.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Prisoner",
+      "https://en.wikipedia.org/wiki/The_Village_(The_Prisoner)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0096",
+    "question": "HBO's Chernobyl used a decommissioned nuclear plant in which country as a stand-in for the Chernobyl reactor?",
+    "answer": "Lithuania",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ukraine",
+      "Belarus",
+      "Poland"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "The Ignalina plant has the same RBMK reactor design as Chernobyl and was shut down in 2009.",
+    "sources": [
+      "https://variety.com/2019/artisans/production/hbo-chernobyl-lithuania-nuclear-plant-1203208391",
+      "https://www.pbs.org/newshour/arts/chernobyl-hbo-series-encourages-curious-tourists-to-visit-lithuania"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0097",
+    "question": "In what year did Neon Genesis Evangelion first air on TV Tokyo?",
+    "answer": "1995",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1991",
+      "1998",
+      "2001"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "It was directed by Hideaki Anno, whose studio Gainax produced the series.",
+    "sources": [
+      "https://www.tokyoweekender.com/entertainment/anime-and-manga/neon-genesis-evangelion-premieres-on-tv-tokyo/",
+      "https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0098",
+    "question": "Who created the 1990s space-station series Babylon 5?",
+    "answer": "J. Michael Straczynski",
+    "acceptedAnswers": [
+      "Straczynski",
+      "JMS"
+    ],
+    "wrongOptions": [
+      "Gene Roddenberry",
+      "Joss Whedon",
+      "Ronald D. Moore"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "He wrote the great majority of the episodes himself, an unusual feat for a US drama.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Babylon_5",
+      "https://gizmodo.com/5876320/everything-you-need-to-know-about-babylon-5"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0099",
+    "question": "Which composer wrote the dreamy music for Twin Peaks, including Laura Palmer's Theme?",
+    "answer": "Angelo Badalamenti",
+    "acceptedAnswers": [
+      "Badalamenti"
+    ],
+    "wrongOptions": [
+      "Danny Elfman",
+      "Hans Zimmer",
+      "Ennio Morricone"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "Laura Palmer's Theme was reportedly written in about ten minutes while Badalamenti and David Lynch sat at a piano.",
+    "sources": [
+      "https://www.npr.org/2022/12/14/1142894262/twin-peaks-composer-angelo-badalamenti-died-sunday-at-age-85",
+      "https://www.songfacts.com/articles/written-in-10-minutes-remembered-among-1990s-tv-fans-forever-the-story-behind-laura-palmers-theme-from-twin-peaks/",
+      "https://www.slashfilm.com/1136715/angelo-badalamentis-twin-peaks-theme-music-is-unlike-any-other-score-and-its-perfect"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tv-0100",
+    "question": "What player number is Seong Gi-hun in Squid Game?",
+    "answer": "456",
+    "acceptedAnswers": [
+      "Player 456",
+      "No. 456",
+      "Number 456"
+    ],
+    "wrongOptions": [
+      "001",
+      "067",
+      "218"
+    ],
+    "category": "TV Shows",
+    "difficulty": "hard",
+    "funFact": "The number echoes the 45.6 billion won prize pool.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seong_Gi-hun",
+      "https://time.com/7203902/squid-game-prize-money/"
+    ],
+    "timeSensitive": false
+  }
+]

@@ -1,0 +1,2145 @@
+[
+  {
+    "id": "spo-0001",
+    "question": "Which country hosted the 2022 men's World Cup, the first held in the Arab world?",
+    "answer": "Qatar",
+    "acceptedAnswers": [
+      "State of Qatar"
+    ],
+    "wrongOptions": [
+      "Saudi Arabia",
+      "United Arab Emirates",
+      "Egypt"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "To avoid the Gulf summer heat it was played in November and December, the first World Cup not held in May to July.",
+    "sources": [
+      "https://www.britannica.com/sports/2022-FIFA-World-Cup",
+      "https://inside.fifa.com/tournament-organisation/world-cup-2022-in-numbers/fifa-world-cup-qatar-2022-at-a-glance",
+      "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0002",
+    "question": "Which team beat Germany in the 2002 World Cup final to win a record fifth title?",
+    "answer": "Brazil",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Argentina",
+      "Italy",
+      "Spain"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Ronaldo scored both goals in the 2-0 win in Yokohama and finished as the tournament's top scorer with eight.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_final",
+      "https://www.fifa.com/en/news/titans-meet-in-yokohama-2844523"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0003",
+    "question": "Which country won the very first football World Cup, in 1930?",
+    "answer": "Uruguay",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Argentina",
+      "Brazil",
+      "Italy"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Only 13 teams took part, and just four of them travelled from Europe by ship.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+      "https://www.aljazeera.com/sports/2022/10/11/fifa-world-cup-1930",
+      "https://ipt.fifa.com/tournaments/mens/worldcup/1930uruguay"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0004",
+    "question": "How many interlocking rings appear on the Olympic flag?",
+    "answer": "Five",
+    "acceptedAnswers": [
+      "5"
+    ],
+    "wrongOptions": [
+      "Four",
+      "Six",
+      "Seven"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Designed in 1913, the rings stand for the world's inhabited continents joined together.",
+    "sources": [
+      "https://olympics.com/ioc/olympic-rings",
+      "https://www.britannica.com/sports/Olympic-Games/Olympic-symbols"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0005",
+    "question": "How long is an official marathon, in kilometres?",
+    "answer": "42.195",
+    "acceptedAnswers": [
+      "42.195 km",
+      "42.2",
+      "42.195 kilometres"
+    ],
+    "wrongOptions": [
+      "35.5",
+      "40",
+      "45"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The odd distance dates from the 1908 London Olympics, when the course ran from Windsor Castle to the stadium.",
+    "sources": [
+      "https://www.britannica.com/sports/Why-Is-a-Marathon-26-2-Miles",
+      "https://www.olympics.com/ioc/news/the-inaugural-modern-olympic-marathon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0006",
+    "question": "In which city were the first modern Olympic Games held, in 1896?",
+    "answer": "Athens",
+    "acceptedAnswers": [
+      "Athína"
+    ],
+    "wrongOptions": [
+      "Paris",
+      "London",
+      "Rome"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Greek shepherd Spyridon Louis won the marathon, to the delight of the home crowd.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/972056/Athens-1896-Olympic-Games",
+      "https://olympics.com/en/olympic-games/athens-1896"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0007",
+    "question": "Which city hosted the 2016 Summer Olympics?",
+    "answer": "Rio de Janeiro",
+    "acceptedAnswers": [
+      "Rio"
+    ],
+    "wrongOptions": [
+      "Buenos Aires",
+      "Lima",
+      "Bogotá"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "It was the first Games in South America, won in a 2009 vote against Madrid, Tokyo and Chicago.",
+    "sources": [
+      "https://www.britannica.com/print/article/2065606",
+      "https://olympics.com/en/sport-events/rio-2016",
+      "https://www.aljazeera.com/news/2009/10/3/rio-to-host-2016-olympic-games"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0008",
+    "question": "Which Jamaican sprinter ran the 100 m in 9.58 seconds at the 2009 World Championships in Berlin?",
+    "answer": "Usain Bolt",
+    "acceptedAnswers": [
+      "Bolt"
+    ],
+    "wrongOptions": [
+      "Yohan Blake",
+      "Asafa Powell",
+      "Justin Gatlin"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "At the same Berlin championships he also ran 19.19 seconds in the 200 m, another world record.",
+    "sources": [
+      "https://worldathletics.org/news/news/bolt-again-958-world-record-in-berlin-updat",
+      "https://www.guinnessworldrecords.com/world-records/fastest-run-100-metres-(male)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0009",
+    "question": "How many gold medals did Jesse Owens win at the 1936 Berlin Olympics?",
+    "answer": "Four",
+    "acceptedAnswers": [
+      "4"
+    ],
+    "wrongOptions": [
+      "Two",
+      "Three",
+      "Five"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Carl Lewis matched the feat in the same four events at the 1984 Los Angeles Games.",
+    "sources": [
+      "https://www.britannica.com/biography/Jesse-Owens",
+      "https://olympics.com/en/athletes/jesse-owens"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0010",
+    "question": "Against which national team did Diego Maradona score his infamous 'Hand of God' goal at the 1986 World Cup?",
+    "answer": "England",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "West Germany",
+      "Belgium",
+      "Italy"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Minutes later he slalomed past much of England's defence for a goal later voted FIFA's Goal of the Century.",
+    "sources": [
+      "https://www.uefa.com/uefaeuro/history/news/0253-0d818e7ae229-235c7915f403-1000--30-years-on-maradonas-hand-of-god/",
+      "https://en.wikipedia.org/wiki/Argentina_v_England_(1986_FIFA_World_Cup)",
+      "https://africa.espn.com/football/story/_/id/37372670/argentina-2-1-england-1986-world-cup"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0011",
+    "question": "Which team beat France on penalties in the 2006 World Cup final, which ended with Zinedine Zidane's red card?",
+    "answer": "Italy",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Germany",
+      "Portugal",
+      "Brazil"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Zidane had opened the scoring with a chipped penalty and was still named the tournament's best player.",
+    "sources": [
+      "https://www.npr.org/2006/07/09/5544686/italy-outlasts-france-to-win-4th-world-cup-title",
+      "https://www.aljazeera.com/news/2006/7/9/italy-are-champions",
+      "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_final"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0012",
+    "question": "How many events make up the decathlon?",
+    "answer": "Ten",
+    "acceptedAnswers": [
+      "10"
+    ],
+    "wrongOptions": [
+      "Seven",
+      "Eight",
+      "Twelve"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The Olympic decathlon champion is traditionally nicknamed the world's greatest athlete.",
+    "sources": [
+      "https://www.britannica.com/sports/decathlon",
+      "https://worldathletics.org/disciplines/combined-event/decathlon",
+      "https://en.wikipedia.org/wiki/Decathlon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0013",
+    "question": "Which country won its first men's World Cup in 2010 by beating the Netherlands in the final?",
+    "answer": "Spain",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Germany",
+      "Uruguay",
+      "Argentina"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Andrés Iniesta's winner came in the 116th minute of extra time in Johannesburg.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_final",
+      "https://www.fifa.com/en/news/pride-for-africa-spain-strike-gold-2247372",
+      "https://www.upi.com/Sports_News/2010/07/11/WORLD-CUP-Spain-1-Netherlands-0-OT/UPI-57331278883055/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0014",
+    "question": "What was the score when Germany beat host Brazil in the 2014 World Cup semi-final?",
+    "answer": "7-1",
+    "acceptedAnswers": [
+      "7-1 to Germany",
+      "7:1"
+    ],
+    "wrongOptions": [
+      "5-0",
+      "6-0",
+      "4-1"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Miroslav Klose scored in it, becoming the World Cup's all-time leading scorer with 16 goals.",
+    "sources": [
+      "https://uefa.com/european-qualifiers/news/0252-0d0418c40e31-19034f5e2ebb-1000--klose-breaks-record-for-seven-goal-germany",
+      "https://www.cbsnews.com/news/world-cup-7-stunning-facts-about-germanys-rout-of-brazil",
+      "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0015",
+    "question": "Which football club plays its home games at the Camp Nou?",
+    "answer": "FC Barcelona",
+    "acceptedAnswers": [
+      "Barcelona",
+      "Barca",
+      "Barça"
+    ],
+    "wrongOptions": [
+      "Real Madrid",
+      "Atlético Madrid",
+      "Valencia"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The name is Catalan for 'New Field', and the stadium opened in September 1957.",
+    "sources": [
+      "https://www.fcbarcelona.com/en/club/facilities/spotify-camp-nou/history",
+      "https://en.wikipedia.org/wiki/Camp_Nou",
+      "https://www.enciclopedia.cat/gran-enciclopedia-catalana/camp-nou"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0016",
+    "question": "In which country were the 2018 Winter Olympics held?",
+    "answer": "South Korea",
+    "acceptedAnswers": [
+      "Republic of Korea",
+      "Korea"
+    ],
+    "wrongOptions": [
+      "Japan",
+      "China",
+      "Norway"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Pyeongchang won the hosting rights in 2011 on its third bid, beating Munich and Annecy.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2018_Winter_Olympics",
+      "https://www.aljazeera.com/sports/2011/7/6/pyeongchang-chosen-to-host-winter-games",
+      "https://olympics.com/en/olympic-games/pyeongchang-2018"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0017",
+    "question": "Which two countries co-hosted the 2002 World Cup, the first held in Asia?",
+    "answer": "Japan and South Korea",
+    "acceptedAnswers": [
+      "South Korea and Japan",
+      "Korea and Japan",
+      "Korea/Japan"
+    ],
+    "wrongOptions": [
+      "China and Japan",
+      "South Korea and North Korea",
+      "Japan and Australia"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "South Korea reached the semi-finals, still the best finish by any Asian team.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup",
+      "https://www.aljazeera.com/sports/2022/11/15/profile-fifa-world-cup-2002",
+      "https://www.espn.com/soccer/story/_/id/37364035/2002"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0018",
+    "question": "How old was Pelé when he won his first World Cup, in 1958?",
+    "answer": "17",
+    "acceptedAnswers": [
+      "17 years old",
+      "seventeen"
+    ],
+    "wrongOptions": [
+      "15",
+      "19",
+      "21"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "He scored twice in the 5-2 final win over hosts Sweden.",
+    "sources": [
+      "https://www.fifa.com/news/behind-the-world-cup-record-pele",
+      "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_final",
+      "https://guinnessworldrecords.com/world-records/112330-youngest-winner-of-the-football-soccer-fifa-world-cup"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0019",
+    "question": "In which year were the Games named 'Tokyo 2020' actually held?",
+    "answer": "2021",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "2020",
+      "2022",
+      "2023"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "It was the first time the Olympics were postponed rather than cancelled, and most venues stayed empty of spectators.",
+    "sources": [
+      "https://www.npr.org/sections/coronavirus-live-updates/2020/03/24/820590204/japan-says-tokyo-summer-olympics-will-be-postponed",
+      "https://www.aljazeera.com/sports/2020/03/24/relief-and-sadness-as-tokyo-olympic-games-postponed-to-2021/",
+      "https://www.si.com/olympics/2020/03/24/tokyo-olympics-postponed-summer-2021-coronavirus-pandemic"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0020",
+    "question": "Which Romanian gymnast scored the first perfect 10 in Olympic gymnastics, at Montreal in 1976?",
+    "answer": "Nadia Comăneci",
+    "acceptedAnswers": [
+      "Nadia Comaneci",
+      "Comaneci",
+      "Comăneci"
+    ],
+    "wrongOptions": [
+      "Olga Korbut",
+      "Larisa Latynina",
+      "Ludmilla Tourischeva"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The scoreboard could not display a 10.00, so it showed 1.00 instead.",
+    "sources": [
+      "https://www.britannica.com/topic/Nadia-Comaneci-Perfection",
+      "https://www.olympics.com/ioc/news/snapped-reflections-and-revelations-on-comaneci-s-perfect-10",
+      "https://en.wikipedia.org/wiki/Perfect_10_(gymnastics)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0021",
+    "question": "Which country hosted the first Winter Olympics, in 1924?",
+    "answer": "France",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Switzerland",
+      "Norway",
+      "Germany"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Held in Chamonix, it was billed as an International Winter Sports Week and recognised as the first Winter Games afterwards.",
+    "sources": [
+      "https://www.britannica.com/event/Chamonix-1924-Olympic-Winter-Games",
+      "https://olympics.com/en/olympic-games/chamonix-1924"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0022",
+    "question": "Which French Dominican friar coined the Latin phrase 'Citius, Altius, Fortius', later the Olympic motto?",
+    "answer": "Henri Didon",
+    "acceptedAnswers": [
+      "Père Didon",
+      "Father Didon"
+    ],
+    "wrongOptions": [
+      "Jean-Baptiste Lacordaire",
+      "Pierre Teilhard de Chardin",
+      "Charles de Foucauld"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Pierre de Coubertin borrowed it for the IOC in 1894, and 'Together' was added to the motto in 2021.",
+    "sources": [
+      "https://olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-olympic-motto",
+      "https://www.britannica.com/sports/Olympic-Games/Olympic-symbols",
+      "https://olympics.com/ioc/olympic-motto"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0023",
+    "question": "Which Ethiopian became the first Black African Olympic champion by winning the 1960 Rome marathon?",
+    "answer": "Abebe Bikila",
+    "acceptedAnswers": [
+      "Bikila"
+    ],
+    "wrongOptions": [
+      "Haile Gebrselassie",
+      "Mamo Wolde",
+      "Kipchoge Keino"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "He ran that race barefoot, then won again in Tokyo in 1964 wearing shoes and setting a world best.",
+    "sources": [
+      "https://worldathletics.org/news/news/abebe-bikila-1960-olympic-marathon-victory",
+      "https://www.britannica.com/biography/Abebe-Bikila",
+      "https://en.wikipedia.org/wiki/Abebe_Bikila"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0024",
+    "question": "Which Kenyan ran a marathon in 1:59:40 in Vienna in 2019, the first sub-two-hour time, though it was not ratified as a record?",
+    "answer": "Eliud Kipchoge",
+    "acceptedAnswers": [
+      "Kipchoge"
+    ],
+    "wrongOptions": [
+      "Kenenisa Bekele",
+      "Haile Gebrselassie",
+      "Mo Farah"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Rotating pacemakers and a laser guide line were used, which is why it did not count as an official record.",
+    "sources": [
+      "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna",
+      "https://www.npr.org/2019/10/12/769732863/eliud-kipchoge-dashes-past-2-hour-marathon-barrier-in-assisted-event",
+      "https://en.wikipedia.org/wiki/Ineos_1:59_Challenge"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0025",
+    "question": "Which English referee invented football's yellow and red cards, inspired by traffic lights?",
+    "answer": "Ken Aston",
+    "acceptedAnswers": [
+      "Kenneth Aston"
+    ],
+    "wrongOptions": [
+      "Stanley Rous",
+      "Jack Taylor",
+      "Arthur Ellis"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "The cards were first used at the 1970 World Cup in Mexico.",
+    "sources": [
+      "https://www.history.com/articles/yellow-red-cards-1966-world-cup",
+      "https://en.wikipedia.org/wiki/Ken_Aston",
+      "https://www.fifa.com/news/1966-world-cup-gripping-tales-and-inspirational-traffic-lights-2812820"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0026",
+    "question": "Which club won the Premier League in 2015-16 after starting the season at bookmakers' odds of 5000-1?",
+    "answer": "Leicester City",
+    "acceptedAnswers": [
+      "Leicester"
+    ],
+    "wrongOptions": [
+      "Southampton",
+      "Stoke City",
+      "Swansea City"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Claudio Ranieri's side were crowned when Tottenham failed to beat Chelsea in early May 2016.",
+    "sources": [
+      "https://www.skysports.com/football/news/11712/10261535/premier-league-201516-how-the-odds-changed-as-leicester-claimed-the-title",
+      "https://africa.espn.com/chalk/story/_/id/15435633/chalk-five-key-betting-turning-points-leicester-city-season",
+      "https://en.wikipedia.org/wiki/2015%E2%80%9316_Premier_League"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0027",
+    "question": "At which Olympic Games was the torch relay from Olympia to the host city first held?",
+    "answer": "Berlin 1936",
+    "acceptedAnswers": [
+      "1936",
+      "Berlin"
+    ],
+    "wrongOptions": [
+      "Paris 1924",
+      "London 1948",
+      "Helsinki 1952"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "The idea came from organiser Carl Diem, and the flame travelled around 3,000 km across seven countries.",
+    "sources": [
+      "https://olympics.com/ioc/faq/olympic-symbol-and-identity/when-was-the-first-olympic-torch-relay-held",
+      "https://en.wikipedia.org/wiki/1936_Summer_Olympics_torch_relay",
+      "https://www.history.com/articles/the-olympic-torch-relays-surprising-origins"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0028",
+    "question": "Which Dutch athlete won four gold medals at the 1948 London Olympics, as a 30-year-old mother of two?",
+    "answer": "Fanny Blankers-Koen",
+    "acceptedAnswers": [
+      "Blankers-Koen",
+      "Fanny Blankers Koen"
+    ],
+    "wrongOptions": [
+      "Betty Cuthbert",
+      "Babe Didrikson",
+      "Irena Szewinska"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "The press nicknamed her the Flying Housewife, and she also held world records in the high jump and long jump.",
+    "sources": [
+      "https://www.britannica.com/biography/Fanny-Blankers-Koen",
+      "https://www.olympics.com/ioc/news/snapped-the-day-fanny-blankers-koen-ripped-up-the-rulebook",
+      "https://en.wikipedia.org/wiki/Fanny_Blankers-Koen"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0029",
+    "question": "Which American sprinter, who wore a leg brace as a child after polio, won three golds at the 1960 Rome Olympics?",
+    "answer": "Wilma Rudolph",
+    "acceptedAnswers": [
+      "Rudolph"
+    ],
+    "wrongOptions": [
+      "Wyomia Tyus",
+      "Florence Griffith Joyner",
+      "Alice Coachman"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Doctors had told her she might never walk without a brace, yet she became the fastest woman in the world.",
+    "sources": [
+      "https://worldathletics.org/women-in-athletics/news/wilma-rudolph-1960-olympics-100m-usa",
+      "https://www.britannica.com/biography/Wilma-Rudolph-The-Chattanooga-Choo-Choo-1936023",
+      "https://en.wikipedia.org/wiki/Wilma_Rudolph"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0030",
+    "question": "How far did Bob Beamon jump to win the 1968 Olympic long jump in Mexico City?",
+    "answer": "8.90 metres",
+    "acceptedAnswers": [
+      "8.90 m",
+      "8.90",
+      "8.9 m",
+      "8.9 metres"
+    ],
+    "wrongOptions": [
+      "8.40 metres",
+      "9.20 metres",
+      "9.50 metres"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "His record stood for almost 23 years, until Mike Powell jumped 8.95 m in 1991.",
+    "sources": [
+      "https://worldathletics.org/competitions/heritage/news/bob-beamon-890m-long-jump-world-record-50th-a",
+      "https://www.britannica.com/biography/Bob-Beamon-Beyond-Imagination-1936057",
+      "https://en.wikipedia.org/wiki/Bob_Beamon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0031",
+    "question": "Which American high jumper changed his event by going over the bar backwards at the 1968 Olympics?",
+    "answer": "Dick Fosbury",
+    "acceptedAnswers": [
+      "Richard Fosbury",
+      "Fosbury"
+    ],
+    "wrongOptions": [
+      "Dwight Stones",
+      "Valeriy Brumel",
+      "Jacek Wszola"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "He won gold with an Olympic record of 2.24 m, and the technique became known as the Fosbury Flop.",
+    "sources": [
+      "https://www.britannica.com/biography/Dick-Fosbury",
+      "https://olympics.com/en/news/when-high-jumper-dick-fosbury-changed-the-game-forever",
+      "https://en.wikipedia.org/wiki/Dick_Fosbury"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0032",
+    "question": "Which country hosted the first FIFA Women's World Cup, in 1991?",
+    "answer": "China",
+    "acceptedAnswers": [
+      "People's Republic of China",
+      "PR China"
+    ],
+    "wrongOptions": [
+      "United States",
+      "Sweden",
+      "Japan"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "The United States won it, beating Norway 2-1 in the final in Guangzhou.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1991_FIFA_Women%27s_World_Cup",
+      "https://inside.fifa.com/en/news/remembering-the-first-womens-world-cup-final",
+      "https://ussoccer.com/stories/2021/11/the-first-star"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0033",
+    "question": "Which African debutant beat defending champion France 1-0 in the opening match of the 2002 World Cup?",
+    "answer": "Senegal",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cameroon",
+      "Nigeria",
+      "Ghana"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Papa Bouba Diop scored, and Senegal went on to reach the quarter-finals in their first World Cup.",
+    "sources": [
+      "https://www.fifa.com/news/diouf-interview-senegal-france-2002-fifa-world-cup",
+      "https://www.irishtimes.com/news/sensational-senegal-shock-france-1.425149",
+      "https://africa.espn.com/football/match/_/gameId/46457/senegal-france"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0034",
+    "question": "Which Soviet goalkeeper, nicknamed the Black Spider, won the 1963 Ballon d'Or?",
+    "answer": "Lev Yashin",
+    "acceptedAnswers": [
+      "Yashin"
+    ],
+    "wrongOptions": [
+      "Gordon Banks",
+      "Dino Zoff",
+      "Sepp Maier"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "He spent his whole career at Dynamo Moscow and also played ice hockey for the club.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963_Ballon_d%27Or",
+      "https://www.tbsnews.net/node/293563",
+      "https://www.topendsports.com/sport/soccer/awards/ballondor-1963.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0035",
+    "question": "Which Indigenous Australian sprinter won the 400 m at the 2000 Sydney Olympics days after lighting the Olympic cauldron?",
+    "answer": "Cathy Freeman",
+    "acceptedAnswers": [
+      "Freeman"
+    ],
+    "wrongOptions": [
+      "Debbie Flintoff-King",
+      "Raelene Boyle",
+      "Marion Jones"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "She raced the final in a hooded full-body suit.",
+    "sources": [
+      "https://www.britannica.com/biography/Cathy-Freeman",
+      "https://nma.gov.au/defining-moments/resources/cathy-freeman",
+      "https://olympics.com/en/news/cathy-freeman-at-sydney-2000-moments-of-magic"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0036",
+    "question": "In which Canadian city did the Jamaican bobsleigh team make its Winter Olympics debut in 1988?",
+    "answer": "Calgary",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Vancouver",
+      "Montreal",
+      "Lake Placid"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Their four-man sled crashed, and the crew carried it across the finish line.",
+    "sources": [
+      "https://www.history.com/articles/jamaican-bobsled-team-1988-sensation",
+      "https://en.wikipedia.org/wiki/Jamaica_at_the_1988_Winter_Olympics",
+      "https://olympics.com/en/news/devon-harris-and-chris-stokes-famous-jamaica-bobsleigh-interview"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0037",
+    "question": "Which Italian marathoner was disqualified at the 1908 London Olympics after officials helped him over the finish line?",
+    "answer": "Dorando Pietri",
+    "acceptedAnswers": [
+      "Pietri"
+    ],
+    "wrongOptions": [
+      "Emil Zátopek",
+      "Alain Mimoun",
+      "Spyridon Louis"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Queen Alexandra presented him with a gilded silver cup in consolation.",
+    "sources": [
+      "https://www.britannica.com/topic/1908-Olympic-Games-Falling-at-the-Finish-1367949",
+      "https://olympics.com/en/news/marathon-man-pietri-wins-hearts-but-no-gold",
+      "https://en.wikipedia.org/wiki/Dorando_Pietri"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0038",
+    "question": "Which Scottish runner refused to race his 100 m heat on a Sunday at the 1924 Paris Olympics and won the 400 m instead?",
+    "answer": "Eric Liddell",
+    "acceptedAnswers": [
+      "Liddell"
+    ],
+    "wrongOptions": [
+      "Douglas Lowe",
+      "Wyndham Halswelle",
+      "Chris Brasher"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "He set a world record of 47.6 seconds and later died in a Japanese internment camp in China in 1945.",
+    "sources": [
+      "https://www.britannica.com/biography/Eric-Liddell",
+      "https://olympics.com/en/news/liddell-finds-salvation-with-record-breaking-400m-triumph",
+      "https://en.wikipedia.org/wiki/Eric_Liddell"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0039",
+    "question": "Which Algerian runner won the 1500 m at the 1992 Barcelona Olympics despite hostile criticism at home?",
+    "answer": "Hassiba Boulmerka",
+    "acceptedAnswers": [
+      "Boulmerka"
+    ],
+    "wrongOptions": [
+      "Maria Mutola",
+      "Tatyana Kazankina",
+      "Derartu Tulu"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "She was already world champion from 1991 and faced death threats from critics who said she showed too much of her body racing.",
+    "sources": [
+      "https://olympics.com/en/news/hassiba-boulmerka-the-trailblazing-algerian-star-who-defied-death-threats-to-win-olympic-gold",
+      "https://www.britannica.com/topic/1992-Olympic-Games-Testing-Her-Faith-1117799",
+      "https://en.wikipedia.org/wiki/Hassiba_Boulmerka"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0040",
+    "question": "What event prompted US President Jimmy Carter to call for a boycott of the 1980 Moscow Olympics?",
+    "answer": "The Soviet invasion of Afghanistan",
+    "acceptedAnswers": [
+      "Soviet invasion of Afghanistan",
+      "invasion of Afghanistan"
+    ],
+    "wrongOptions": [
+      "The Cuban Missile Crisis",
+      "The building of the Berlin Wall",
+      "The shooting down of Korean Air Lines Flight 007"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "More than 60 nations stayed away, and some athletes competed under the Olympic flag instead.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/march-21/carter-announces-olympic-boycott",
+      "https://www.britannica.com/event/Moscow-1980-Olympic-Games",
+      "https://en.wikipedia.org/wiki/1980_Summer_Olympics_boycott"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0041",
+    "question": "Which team did West Germany beat 3-2 in the 1954 World Cup final, known as the Miracle of Bern?",
+    "answer": "Hungary",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Austria",
+      "Czechoslovakia",
+      "Uruguay"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "Hungary had hammered West Germany 8-3 in the group stage and led the final 2-0 early on.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final",
+      "https://www.irishtimes.com/sport/soccer/international/world-cup-moments-the-miracle-of-bern-in-1954-1.3486836",
+      "https://www.aljazeera.com/sports/2022/10/26/profile-fifa-world-cup-1954"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0042",
+    "question": "Which French striker scored a record 13 goals at the 1958 World Cup?",
+    "answer": "Just Fontaine",
+    "acceptedAnswers": [
+      "Fontaine"
+    ],
+    "wrongOptions": [
+      "Sándor Kocsis",
+      "Gerd Müller",
+      "Eusébio"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "He scored in every match France played, including four in the third-place play-off against West Germany.",
+    "sources": [
+      "https://www.fifa.com/en/news/fontaine-s-record-13-goal-haul-2837513",
+      "https://www.guinnessworldrecords.com/world-records/most-goals-in-a-single-football-(soccer)-fifa-world-cup",
+      "https://en.wikipedia.org/wiki/Just_Fontaine"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0043",
+    "question": "Which Uruguayan scored the winning goal against Brazil at the Maracanã in the decisive 1950 World Cup match?",
+    "answer": "Alcides Ghiggia",
+    "acceptedAnswers": [
+      "Ghiggia"
+    ],
+    "wrongOptions": [
+      "Obdulio Varela",
+      "Óscar Míguez",
+      "Juan Alberto Schiaffino"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "The 1950 tournament had no final, and Brazil needed only a draw in this last group match to be champions.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maracanazo",
+      "https://www.history.com/articles/the-maracana-blow-brazils-stunning-world-cup-defeat",
+      "https://datencenter.dfb.de/en/data-center/fifa-world-cup/1950-in-brasil/final-round/uruguay-brazil-136851"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0044",
+    "question": "Which Korean runner won the 1936 Olympic marathon while competing for Japan under the name Kitei Son?",
+    "answer": "Sohn Kee-chung",
+    "acceptedAnswers": [
+      "Sohn Kee-Chung",
+      "Son Kitei",
+      "Kitei Son",
+      "Sohn Kijong"
+    ],
+    "wrongOptions": [
+      "Nam Sung-yong",
+      "Juan Carlos Zabala",
+      "Delfo Cabrera"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "Korea was under Japanese rule at the time, and in 1988 he carried the torch into the Seoul Olympic Stadium.",
+    "sources": [
+      "https://www.britannica.com/topic/Sohn-Kee-Chung-The-Defiant-One-1367969",
+      "https://en.wikipedia.org/wiki/Sohn_Kee-chung",
+      "https://www.olympedia.org/athletes/72608"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0045",
+    "question": "Which British tennis player became the first individual female Olympic champion, at the 1900 Paris Games?",
+    "answer": "Charlotte Cooper",
+    "acceptedAnswers": [
+      "Charlotte Cooper Sterry",
+      "Charlotte Sterry"
+    ],
+    "wrongOptions": [
+      "Dorothea Lambert Chambers",
+      "Lottie Dod",
+      "Suzanne Lenglen"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "She won Wimbledon five times, the last in 1908 at the age of 37.",
+    "sources": [
+      "https://www.olympedia.org/athletes/45",
+      "https://en.wikipedia.org/wiki/Charlotte_Cooper_(tennis)",
+      "https://olympics.com/en/news/blast-from-the-past-a-winner-without-a-medal"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0046",
+    "question": "How old was Cameroon's Roger Milla when he scored against Russia at the 1994 World Cup?",
+    "answer": "42",
+    "acceptedAnswers": [
+      "42 years old",
+      "forty-two"
+    ],
+    "wrongOptions": [
+      "38",
+      "40",
+      "45"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "Four years earlier his corner-flag dance had made him a star as Cameroon became the first African quarter-finalist.",
+    "sources": [
+      "https://www.fifa.com/news/roger-milla-my-record-will-be-very-difficult-to-beat",
+      "https://www.guinnessworldrecords.com/world-records/oldest-goalscorer-in-a-football-(soccer)-fifa-world-cup",
+      "https://en.wikipedia.org/wiki/Roger_Milla"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0047",
+    "question": "Which African team stunned West Germany 2-1 in their opening match at the 1982 World Cup?",
+    "answer": "Algeria",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cameroon",
+      "Morocco",
+      "Egypt"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "A later West Germany-Austria result in the group, the Disgrace of Gijón, led FIFA to play final group games simultaneously.",
+    "sources": [
+      "https://www.dfb.de/news/detail/wm-1982-als-algerien-das-deutsche-nationalteam-schockte-60086/",
+      "https://en.wikipedia.org/wiki/Disgrace_of_Gijon",
+      "https://arabnews.com/node/1689261/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0048",
+    "question": "Which two events did Jim Thorpe win at the 1912 Stockholm Olympics, before being stripped of his medals?",
+    "answer": "Pentathlon and decathlon",
+    "acceptedAnswers": [
+      "Decathlon and pentathlon"
+    ],
+    "wrongOptions": [
+      "Long jump and high jump",
+      "100 m and 200 m",
+      "Marathon and 10,000 m"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "The IOC named him sole winner of both events in 2022, 110 years later.",
+    "sources": [
+      "https://www.npr.org/2022/07/15/1111739166/jim-thorpe-reinstated-1912-olympics",
+      "https://olympics.com/ioc/news/ioc-to-display-the-name-of-jim-thorpe-as-sole-stockholm-1912-pentathlon-and-decathlon-gold-medallist",
+      "https://www.britannica.com/topic/Jim-Thorpe-Glory-Restored"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0049",
+    "question": "Which city was the first in Asia to host the Winter Olympics, in 1972?",
+    "answer": "Sapporo",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Nagano",
+      "Harbin",
+      "Beijing"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "Japanese ski jumpers swept all three medals in the 70 m normal hill event.",
+    "sources": [
+      "https://olympics.com/en/news/sapporo-1972-the-first-winter-olympics-in-asia",
+      "https://www.britannica.com/event/Sapporo-1972-Olympic-Winter-Games",
+      "https://en.wikipedia.org/wiki/1972_Winter_Olympics"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0050",
+    "question": "What poison was Thomas Hicks given, mixed with brandy, by his trainers during the 1904 St. Louis Olympic marathon?",
+    "answer": "Strychnine",
+    "acceptedAnswers": [
+      "Strychnine sulfate"
+    ],
+    "wrongOptions": [
+      "Arsenic",
+      "Cyanide",
+      "Mercury"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "Cuban runner Andarín Carvajal stopped in an orchard for rotten apples, then napped mid-race, yet still finished fourth.",
+    "sources": [
+      "https://www.olympics.com/ioc/news/the-strange-case-of-the-st-louis-1904-marathon",
+      "https://www.smithsonianmag.com/history/how-the-1904-marathon-became-one-of-the-weirdest-olympic-events-of-all-time-14910747/",
+      "https://en.wikipedia.org/wiki/Thomas_Hicks_(athlete)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0051",
+    "question": "What did James Naismith nail to the walls of a Springfield gym in 1891 to serve as the first basketball goals?",
+    "answer": "Peach baskets",
+    "acceptedAnswers": [
+      "Peach basket",
+      "Baskets"
+    ],
+    "wrongOptions": [
+      "Metal hoops",
+      "Wooden barrels",
+      "Rope nets"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The baskets still had bottoms, so after each score someone had to climb a ladder to fetch the ball out.",
+    "sources": [
+      "https://www.britannica.com/biography/James-Naismith",
+      "https://www.history.com/this-day-in-history/basketball-invention-james-naismith"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0052",
+    "question": "Which NBA star scored 100 points in a single game in March 1962?",
+    "answer": "Wilt Chamberlain",
+    "acceptedAnswers": [
+      "Chamberlain",
+      "Wilt the Stilt"
+    ],
+    "wrongOptions": [
+      "Bill Russell",
+      "Oscar Robertson",
+      "Elgin Baylor"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Playing for the Philadelphia Warriors in Hershey, Pennsylvania, he also made 28 of 32 free throws that night.",
+    "sources": [
+      "https://www.nba.com/history/top-moments/1962-wilt-chamberlain-100-points",
+      "https://www.history.com/this-day-in-history/March-2/wilt-chamberlain-scores-100-points"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0053",
+    "question": "Jackie Robinson broke Major League Baseball's colour barrier in 1947 playing for which team?",
+    "answer": "Brooklyn Dodgers",
+    "acceptedAnswers": [
+      "Dodgers",
+      "Brooklyn"
+    ],
+    "wrongOptions": [
+      "New York Yankees",
+      "Boston Red Sox",
+      "St. Louis Cardinals"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "In 1997 MLB retired his number 42 across all teams, and players now wear it on Jackie Robinson Day.",
+    "sources": [
+      "https://www.britannica.com/summary/Jackie-Robinson",
+      "https://baseballhall.org/hof/robinson-jackie"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0054",
+    "question": "The Super Bowl trophy is named after which legendary Green Bay Packers coach?",
+    "answer": "Vince Lombardi",
+    "acceptedAnswers": [
+      "Lombardi"
+    ],
+    "wrongOptions": [
+      "Don Shula",
+      "Bill Walsh",
+      "Tom Landry"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The sterling-silver trophy is handcrafted by Tiffany & Co. and renamed in Lombardi's honour after his death in 1970.",
+    "sources": [
+      "https://www.profootballhof.com/news/vince-lombardi-trophy",
+      "https://www.topendsports.com/events/super-bowl/trophy.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0055",
+    "question": "What colour is the jacket traditionally awarded to the winner of the Masters golf tournament?",
+    "answer": "Green",
+    "acceptedAnswers": [
+      "Green jacket"
+    ],
+    "wrongOptions": [
+      "Red",
+      "Navy blue",
+      "Yellow"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The tradition began in 1949, when Sam Snead became the first champion to receive the jacket.",
+    "sources": [
+      "https://www.golfchannel.com/news/masters-tournament-history-of-the-green-jacket",
+      "https://www.nbcsports.com/golf/news/masters-tournament-history-of-the-green-jacket"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0056",
+    "question": "What is the term for finishing a golf hole three strokes under par, known as a double eagle in the United States?",
+    "answer": "Albatross",
+    "acceptedAnswers": [
+      "Double eagle"
+    ],
+    "wrongOptions": [
+      "Birdie",
+      "Condor",
+      "Bogey"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Gene Sarazen's albatross on the 15th at Augusta in 1935 became famous as the 'shot heard round the world'.",
+    "sources": [
+      "https://golfmonthly.com/features/what-is-an-albatross-in-golf",
+      "https://en.wikipedia.org/wiki/Par_(golf)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0057",
+    "question": "How many legal deliveries make up a standard over in modern cricket?",
+    "answer": "Six",
+    "acceptedAnswers": [
+      "6"
+    ],
+    "wrongOptions": [
+      "Four",
+      "Five",
+      "Eight"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Eight-ball overs were used in Tests in Australia until the late 1970s.",
+    "sources": [
+      "https://www.espncricinfo.com/print/story/353235",
+      "https://en.wikipedia.org/wiki/Over_(cricket)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0058",
+    "question": "Which national rugby team performs the Ka Mate haka before its matches?",
+    "answer": "New Zealand",
+    "acceptedAnswers": [
+      "All Blacks",
+      "New Zealand All Blacks"
+    ],
+    "wrongOptions": [
+      "Samoa",
+      "Fiji",
+      "Australia"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The chant was composed around 1820 by Ngati Toa chief Te Rauparaha after he escaped pursuers.",
+    "sources": [
+      "https://www.allblacks.com/our-legacy/haka/ka-mate",
+      "https://teara.govt.nz/en/music/3918/chant-composed-by-te-rauparaha"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0059",
+    "question": "How many Formula One drivers' world championships did Michael Schumacher win?",
+    "answer": "Seven",
+    "acceptedAnswers": [
+      "7"
+    ],
+    "wrongOptions": [
+      "Five",
+      "Six",
+      "Eight"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Five of them came consecutively with Ferrari from 2000 to 2004.",
+    "sources": [
+      "https://www.britannica.com/biography/Michael-Schumacher",
+      "https://www.formula1.com/en/drivers/hall-of-fame/Michael_Schumacher.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0060",
+    "question": "What was heavyweight boxing legend Muhammad Ali's birth name?",
+    "answer": "Cassius Clay",
+    "acceptedAnswers": [
+      "Cassius Marcellus Clay",
+      "Cassius Marcellus Clay Jr."
+    ],
+    "wrongOptions": [
+      "Joe Louis Barrow",
+      "Walker Smith",
+      "Rubin Carter"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "He won light heavyweight Olympic gold in Rome in 1960 and took the name Muhammad Ali after beating Sonny Liston in 1964.",
+    "sources": [
+      "https://www.britannica.com/biography/Muhammad-Ali-boxer",
+      "https://www.history.com/topics/boxing/muhammad-ali"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0061",
+    "question": "Which country won the 1995 Rugby World Cup, the first one it hosted after the end of apartheid?",
+    "answer": "South Africa",
+    "acceptedAnswers": [
+      "Springboks"
+    ],
+    "wrongOptions": [
+      "New Zealand",
+      "Australia",
+      "England"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The final against New Zealand ended 15-12 after extra time, with Nelson Mandela presenting the trophy in a Springbok jersey.",
+    "sources": [
+      "https://www.world.rugby/news/572348/1995-mandela-williams-pienaar-afrique-du-sud",
+      "https://en.wikipedia.org/wiki/1995_Rugby_World_Cup_final"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0062",
+    "question": "How many Super Bowl titles did Tom Brady win as a player?",
+    "answer": "Seven",
+    "acceptedAnswers": [
+      "7"
+    ],
+    "wrongOptions": [
+      "Four",
+      "Five",
+      "Six"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Six came with the Patriots and one with the Buccaneers in 2021, more than any single NFL franchise has won.",
+    "sources": [
+      "https://www.cbssports.com/nfl/news/tom-brady-retires-from-the-nfl-a-timeline-of-all-the-buccaneers-patriots-legends-super-bowl-wins/",
+      "https://www.buccaneers.com/news/tom-brady-retires-22-nfl-seasons-bucs-quarterback"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0063",
+    "question": "How many NBA championships did Michael Jordan win with the Chicago Bulls?",
+    "answer": "Six",
+    "acceptedAnswers": [
+      "6"
+    ],
+    "wrongOptions": [
+      "Three",
+      "Four",
+      "Eight"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "He was named Finals MVP in all six of the Bulls' title runs, which came as two separate three-peats.",
+    "sources": [
+      "https://www.nba.com/news/chicago-bulls-nba-championships",
+      "https://en.wikipedia.org/wiki/Michael_Jordan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0064",
+    "question": "Which country, a big underdog, beat the West Indies in the 1983 Cricket World Cup final at Lord's?",
+    "answer": "India",
+    "acceptedAnswers": [
+      "Team India"
+    ],
+    "wrongOptions": [
+      "Pakistan",
+      "Australia",
+      "England"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "India made only 183 and then bowled the two-time defending champions out for 140.",
+    "sources": [
+      "https://www.icc-cricket.com/tournaments/cricketworldcup/news/on-this-day-india-win-the-1983-world-cup",
+      "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0065",
+    "question": "Which country is the home of sumo wrestling, where the highest rank is yokozuna?",
+    "answer": "Japan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "South Korea",
+      "Mongolia",
+      "China"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Bouts often last only seconds, and the ring is purified with salt before each match.",
+    "sources": [
+      "https://www.britannica.com/sports/sumo-sport",
+      "https://en.wikipedia.org/wiki/Sumo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0066",
+    "question": "Which microstate hosts the Formula One race that winds through the streets of Monte Carlo?",
+    "answer": "Monaco",
+    "acceptedAnswers": [
+      "Principality of Monaco"
+    ],
+    "wrongOptions": [
+      "San Marino",
+      "Luxembourg",
+      "Liechtenstein"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The first race there, in 1929, was won by William Grover-Williams driving a Bugatti.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monaco_Grand_Prix",
+      "https://www.motorsportmagazine.com/database/races/1929-monaco-grand-prix/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0067",
+    "question": "Which sport did Apollo 14 astronaut Alan Shepard play on the Moon in 1971?",
+    "answer": "Golf",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Baseball",
+      "Tennis",
+      "Cricket"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "He swung a six-iron head attached to a lunar sample tool and hit two balls.",
+    "sources": [
+      "https://www.space.com/17465-apollo-14-facts.html",
+      "https://www.usga.org/content/usga/home-page/articles/2021/02/shepard-moon-club-50th-anniversary-usga-museum.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0068",
+    "question": "How many innings are in a regulation Major League Baseball game, if the score is not tied?",
+    "answer": "Nine",
+    "acceptedAnswers": [
+      "9"
+    ],
+    "wrongOptions": [
+      "Seven",
+      "Eight",
+      "Ten"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Baseball has no clock, so a tied game keeps going in extra innings until one team leads.",
+    "sources": [
+      "https://www.mlb.com/glossary/rules/regulation-game",
+      "https://en.wikipedia.org/wiki/Official_game_(baseball)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0069",
+    "question": "How many points does a touchdown score in American football, before any extra-point attempt?",
+    "answer": "Six",
+    "acceptedAnswers": [
+      "6"
+    ],
+    "wrongOptions": [
+      "Three",
+      "Five",
+      "Seven"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "The value was raised to six points in 1912.",
+    "sources": [
+      "https://www.britannica.com/sports/touchdown",
+      "https://www.footballarchaeology.com/p/why-touchdowns-are-worth-six-points"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0070",
+    "question": "The 1974 Ali versus Foreman 'Rumble in the Jungle' took place in Kinshasa, in which country at the time?",
+    "answer": "Zaire",
+    "acceptedAnswers": [
+      "Democratic Republic of the Congo",
+      "DR Congo",
+      "DRC"
+    ],
+    "wrongOptions": [
+      "Nigeria",
+      "Ghana",
+      "Kenya"
+    ],
+    "category": "Sports",
+    "difficulty": "easy",
+    "funFact": "Ali won by knockout in the eighth round using his 'rope-a-dope' tactic.",
+    "sources": [
+      "https://origins.osu.edu/milestones/the-rumble-in-the-jungle",
+      "https://www.history.com/this-day-in-history/muhammad-ali-wins-the-rumble-in-the-jungle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0071",
+    "question": "In which African country was NBA Hall of Famer Hakeem Olajuwon born?",
+    "answer": "Nigeria",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ghana",
+      "Senegal",
+      "Cameroon"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "He won back-to-back NBA titles with the Houston Rockets in 1994 and 1995 after being the top pick in 1984.",
+    "sources": [
+      "https://www.britannica.com/biography/Hakeem-Olajuwon",
+      "https://about.fiba.basketball/en/fiba-hall-of-fame/hall-of-famers/hakeem-olajuwon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0072",
+    "question": "What was Hank Aaron's career home run total, which stood as the MLB record from 1974 until 2007?",
+    "answer": "755",
+    "acceptedAnswers": [
+      "755 home runs"
+    ],
+    "wrongOptions": [
+      "714",
+      "762",
+      "660"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "He passed Babe Ruth's 714 with number 715 on April 8, 1974, off Al Downing of the Dodgers.",
+    "sources": [
+      "https://www.mlb.com/news/hank-aaron-passes-babe-ruth",
+      "https://www.britannica.com/biography/Hank-Aaron"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0073",
+    "question": "Which team won the very first Super Bowl, played in January 1967?",
+    "answer": "Green Bay Packers",
+    "acceptedAnswers": [
+      "Packers"
+    ],
+    "wrongOptions": [
+      "Dallas Cowboys",
+      "Kansas City Chiefs",
+      "Baltimore Colts"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "The game was officially titled the AFL-NFL World Championship Game, and the Packers beat the Chiefs 35-10.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/january-15/packers-beat-chiefs-in-first-super-bowl",
+      "https://www.nfl.com/100/originals/100-greatest/games-53"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0074",
+    "question": "Which NFL team went 17-0, including the Super Bowl, in the 1972 season?",
+    "answer": "Miami Dolphins",
+    "acceptedAnswers": [
+      "Dolphins"
+    ],
+    "wrongOptions": [
+      "Pittsburgh Steelers",
+      "Oakland Raiders",
+      "Minnesota Vikings"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Coached by Don Shula, they beat Washington 14-7 in Super Bowl VII.",
+    "sources": [
+      "https://www.nfl.com/_amp/1972-miami-dolphins-the-inside-story-of-the-only-perfect-season-in-nfl-history",
+      "https://www.history.com/this-day-in-history/January-14/nfl-unbeaten-season-miami-dolphins-1972"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0075",
+    "question": "Which American won the 2010 Wimbledon first-round match that lasted 11 hours and 5 minutes over three days?",
+    "answer": "John Isner",
+    "acceptedAnswers": [
+      "Isner"
+    ],
+    "wrongOptions": [
+      "Andy Roddick",
+      "Sam Querrey",
+      "Mardy Fish"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "The fifth set finished 70-68, and the scoreboard on Court 18 broke down at 47-47.",
+    "sources": [
+      "https://guinnessworldrecords.com/world-records/longest-professional-tennis-match",
+      "https://en.wikipedia.org/wiki/Isner-Mahut_match"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0076",
+    "question": "At which Grand Slam tournament did Naomi Osaka win her first major title in 2018, as Japan's first Grand Slam singles champion?",
+    "answer": "US Open",
+    "acceptedAnswers": [
+      "U.S. Open"
+    ],
+    "wrongOptions": [
+      "Australian Open",
+      "Wimbledon",
+      "French Open"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "She beat her idol Serena Williams in the final.",
+    "sources": [
+      "https://www.wtatennis.com/news/1439589/osaka-stuns-serena-captures-first-grand-slam-title-at-us-open",
+      "https://itftennis.com/en/news-and-media/articles/osaka-wins-dramatic-us-open-final-for-first-major-title"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0077",
+    "question": "Which Australian tennis star won the calendar-year Grand Slam in both 1962 and 1969?",
+    "answer": "Rod Laver",
+    "acceptedAnswers": [
+      "Laver"
+    ],
+    "wrongOptions": [
+      "Ken Rosewall",
+      "Roy Emerson",
+      "John Newcombe"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "His 1969 sweep came in only the second year of the Open era, when professionals could finally enter the majors.",
+    "sources": [
+      "https://www.britannica.com/biography/Rod-Laver",
+      "https://www.tennismajors.com/our-features/on-this-day/september-9-1969-the-day-rod-laver-completed-his-second-grand-slam-487356.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0078",
+    "question": "Which Japanese golfer won the 2021 Masters, becoming the first Japanese man to win a major?",
+    "answer": "Hideki Matsuyama",
+    "acceptedAnswers": [
+      "Matsuyama"
+    ],
+    "wrongOptions": [
+      "Jumbo Ozaki",
+      "Shigeki Maruyama",
+      "Ryo Ishikawa"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Ten years earlier, as a 19-year-old amateur, he had been the Masters' low amateur.",
+    "sources": [
+      "https://www.npr.org/2021/04/12/986316714/hideki-matsuyama-wins-masters-makes-history-for-japan",
+      "https://olympics.com/en/news/five-things-matsuyama-hideki-japan-masters"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0079",
+    "question": "How many men's major championships did Jack Nicklaus win?",
+    "answer": "18",
+    "acceptedAnswers": [
+      "Eighteen"
+    ],
+    "wrongOptions": [
+      "14",
+      "15",
+      "20"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "His last was the 1986 Masters, which he won at age 46.",
+    "sources": [
+      "https://www.pgatour.com/article/news/stats-report/2023/05/30/eighteen-of-the-most-remarkable-jack-nicklaus-statistics",
+      "https://en.wikipedia.org/wiki/Jack_Nicklaus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0080",
+    "question": "How many international centuries did Sachin Tendulkar score in Tests and ODIs combined?",
+    "answer": "100",
+    "acceptedAnswers": [
+      "One hundred"
+    ],
+    "wrongOptions": [
+      "89",
+      "95",
+      "110"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "His hundredth came against Bangladesh at Mirpur in the 2012 Asia Cup, though India lost the match.",
+    "sources": [
+      "https://www.espncricinfo.com/print/story/557526",
+      "https://www.icc-cricket.com/news/tendulkar-ton-overshadows-bangladesh-win"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0081",
+    "question": "What Test batting average did Sir Donald Bradman finish his career with?",
+    "answer": "99.94",
+    "acceptedAnswers": [
+      "99.94 runs"
+    ],
+    "wrongOptions": [
+      "89.94",
+      "95.14",
+      "101.2"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "He needed just four runs in his last innings to reach an average of 100 but was bowled for a duck.",
+    "sources": [
+      "https://www.cricket.com.au/news/3289631",
+      "https://www.espncricinfo.com/print/story/424464"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0082",
+    "question": "Which Sri Lankan spinner became the first bowler to take 800 Test wickets, reaching the mark in his final Test in 2010?",
+    "answer": "Muttiah Muralitharan",
+    "acceptedAnswers": [
+      "Muralitharan",
+      "Murali"
+    ],
+    "wrongOptions": [
+      "Rangana Herath",
+      "Lasith Malinga",
+      "Chaminda Vaas"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "His 800th wicket was India's Pragyan Ojha, in Galle.",
+    "sources": [
+      "https://www.cricket.com.au/news/muthiah-muralidaran-murali-last-test-800-wickets-sri-lanka-india-on-this-day-2010/2018-07-22",
+      "https://www.espncricinfo.com/print/story/468414"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0083",
+    "question": "Which team did Japan stun 34-32 at the 2015 Rugby World Cup in Brighton?",
+    "answer": "South Africa",
+    "acceptedAnswers": [
+      "Springboks"
+    ],
+    "wrongOptions": [
+      "Scotland",
+      "Wales",
+      "Argentina"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Karne Hesketh scored the winning try in the final minute, and the upset is often called the greatest in Rugby World Cup history.",
+    "sources": [
+      "https://www.world.rugby/tournaments/videos/94910/rugby-world-cup-2015/match-highlights-japan-shock-south-africa",
+      "https://www.skysports.com/rugby-union/south-africa-vs-japan/69519"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0084",
+    "question": "Which country did five-time Formula One world champion Juan Manuel Fangio come from?",
+    "answer": "Argentina",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Brazil",
+      "Uruguay",
+      "Italy"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "His titles came with four different manufacturers: Alfa Romeo, Mercedes, Ferrari and Maserati.",
+    "sources": [
+      "https://www.britannica.com/biography/Juan-Manuel-Fangio",
+      "https://www.formula1.com/en/drivers/hall-of-fame/Juan_Manuel_Fangio.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0085",
+    "question": "From which European capital did the first Dakar Rally set off in 1978?",
+    "answer": "Paris",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Madrid",
+      "Lisbon",
+      "Rome"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Founder Thierry Sabine conceived it after getting lost in the Ténéré desert during the 1975 Abidjan-Nice rally.",
+    "sources": [
+      "https://www.motorsport.com/dakar/news/a-look-back-on-the-origins-of-the-dakar-rally-665597/?tp=18&s=1",
+      "https://en.wikipedia.org/wiki/Dakar_Rally"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0086",
+    "question": "At what age did Mike Tyson become the youngest heavyweight world champion in boxing history in 1986?",
+    "answer": "20",
+    "acceptedAnswers": [
+      "20 years old",
+      "Twenty"
+    ],
+    "wrongOptions": [
+      "18",
+      "22",
+      "24"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "He beat Trevor Berbick by second-round TKO in Las Vegas to win the WBC title.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/november-22/mike-tyson-becomes-the-youngest-heavyweight-champ-in-history",
+      "https://www.britannica.com/biography/Mike-Tyson"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0087",
+    "question": "Who founded the martial art and sport of judo in Japan in 1882?",
+    "answer": "Jigoro Kano",
+    "acceptedAnswers": [
+      "Kano Jigoro",
+      "Kano"
+    ],
+    "wrongOptions": [
+      "Gichin Funakoshi",
+      "Morihei Ueshiba",
+      "Masutatsu Oyama"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "Kano was also Asia's first member of the International Olympic Committee.",
+    "sources": [
+      "https://www.britannica.com/biography/Kano-Jigoro",
+      "https://www.ndl.go.jp/portrait/e/datas/253"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0088",
+    "question": "In how many different weight divisions did Manny Pacquiao win world titles?",
+    "answer": "Eight",
+    "acceptedAnswers": [
+      "8"
+    ],
+    "wrongOptions": [
+      "Four",
+      "Six",
+      "Ten"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "The Filipino star, from General Santos City, was the first boxer to win world titles in eight divisions.",
+    "sources": [
+      "https://www.britannica.com/print/article/1272819",
+      "https://www.ebsco.com/research-starters/sports-and-leisure/manny-pacquiao"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0089",
+    "question": "Which Brazilian jiu-jitsu fighter won the first UFC tournament in 1993?",
+    "answer": "Royce Gracie",
+    "acceptedAnswers": [
+      "Gracie"
+    ],
+    "wrongOptions": [
+      "Ken Shamrock",
+      "Art Jimmerson",
+      "Gerard Gordeau"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "He won three of the first four UFC tournaments despite being smaller than most opponents.",
+    "sources": [
+      "https://www.ufc.com/news/revisiting-ufc-1",
+      "https://www.sherdog.com/news/articles/By-The-Numbers-UFC-1-188128"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0090",
+    "question": "Which racket sport is named after the Gloucestershire country estate of the Duke of Beaufort?",
+    "answer": "Badminton",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Squash",
+      "Racquetball",
+      "Pickleball"
+    ],
+    "category": "Sports",
+    "difficulty": "medium",
+    "funFact": "A forerunner called 'Poona' was played by British army officers in India before reaching England.",
+    "sources": [
+      "https://www.britannica.com/sports/badminton",
+      "https://en.wikipedia.org/wiki/Badminton_House"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0091",
+    "question": "Which Japanese slugger, who retired in 1980, hit 868 home runs in Nippon Professional Baseball?",
+    "answer": "Sadaharu Oh",
+    "acceptedAnswers": [
+      "Oh Sadaharu",
+      "Sadaharu Oh",
+      "Oh"
+    ],
+    "wrongOptions": [
+      "Shigeo Nagashima",
+      "Hideki Matsui",
+      "Ichiro Suzuki"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "He was known for a one-legged 'flamingo' batting stance and spent his whole career with the Yomiuri Giants.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/515772/Oh-Sadaharu",
+      "https://sabr.org/bioproj/person/sadaharu-oh/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0092",
+    "question": "Who pitched the only perfect game in World Series history, against the Brooklyn Dodgers in 1956?",
+    "answer": "Don Larsen",
+    "acceptedAnswers": [
+      "Larsen"
+    ],
+    "wrongOptions": [
+      "Whitey Ford",
+      "Yogi Berra",
+      "Allie Reynolds"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "Larsen had been knocked out early in Game 2 of that same series.",
+    "sources": [
+      "https://baseballhall.org/discover/inside-pitch/larsen-perfect-game",
+      "https://www.history.com/this-day-in-history/october-8/don-larsen-world-series-perfect-games-no-hitters"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0093",
+    "question": "Which Steelers running back made the controversial deflected catch known as the Immaculate Reception in 1972?",
+    "answer": "Franco Harris",
+    "acceptedAnswers": [
+      "Harris"
+    ],
+    "wrongOptions": [
+      "Rocky Bleier",
+      "Lynn Swann",
+      "Terry Bradshaw"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "The play gave Pittsburgh its first playoff win in franchise history.",
+    "sources": [
+      "https://www.profootballhof.com/football-history/the-immaculate-reception/",
+      "https://www.nfl.com/100/originals/100-greatest/plays-1"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0094",
+    "question": "Which West Indian batter scored an unbeaten 400 against England in Antigua in 2004?",
+    "answer": "Brian Lara",
+    "acceptedAnswers": [
+      "Lara"
+    ],
+    "wrongOptions": [
+      "Chris Gayle",
+      "Shivnarine Chanderpaul",
+      "Viv Richards"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "He regained the Test record from Australia's Matthew Hayden, who had scored 380 only six months earlier.",
+    "sources": [
+      "https://www.espncricinfo.com/print/story/237200",
+      "https://www.guinnessworldrecords.com/world-records/most-runs-scored-by-a-player-in-a-test-match-innings-(male)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0095",
+    "question": "Which Argentine golfer missed a 1968 Masters play-off after signing a scorecard with an incorrect score?",
+    "answer": "Roberto De Vicenzo",
+    "acceptedAnswers": [
+      "De Vicenzo",
+      "Roberto Vicenzo"
+    ],
+    "wrongOptions": [
+      "Angel Cabrera",
+      "Eduardo Romero",
+      "Vicente Fernandez"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "Playing partner Tommy Aaron marked a 4 instead of a 3 at the 17th, and Bob Goalby took the title.",
+    "sources": [
+      "https://augusta.com/masters/story/history/1968-de-vicenzo-signs-wrong-score-goalby-wins-masters",
+      "https://www.pga.com/archive/incorrect-scorecard-cost-roberto-de-vicenzo-masters-green-jacket"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0096",
+    "question": "The granite for most of the world's curling stones comes from which Scottish island?",
+    "answer": "Ailsa Craig",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Isle of Skye",
+      "Isle of Arran",
+      "Fair Isle"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "The uninhabited island in the Firth of Clyde is the source of the stones made by Kays of Scotland.",
+    "sources": [
+      "https://sedgwickmuseum.cam.ac.uk/explore/explore-collections-and-stories/riebeckite-microgranite-curling-stones",
+      "https://en.wikipedia.org/wiki/Kays_of_Scotland"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0097",
+    "question": "Which heavyweight champion retired in 1956 with a perfect 49-0 professional record?",
+    "answer": "Rocky Marciano",
+    "acceptedAnswers": [
+      "Marciano"
+    ],
+    "wrongOptions": [
+      "Joe Louis",
+      "Jack Dempsey",
+      "Floyd Patterson"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "Born Rocco Marchegiano, he had once failed a baseball tryout with a Chicago Cubs farm team.",
+    "sources": [
+      "https://www.britannica.com/biography/Rocky-Marciano",
+      "https://www.history.com/this-day-in-history/rocky-marciano-retires-as-world-heavyweight-champion"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0098",
+    "question": "Which horseback team sport, once played with a live duck in a basket, is Argentina's national sport?",
+    "answer": "Pato",
+    "acceptedAnswers": [
+      "El Pato"
+    ],
+    "wrongOptions": [
+      "Polo",
+      "Jineteada",
+      "Buzkashi"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "Today a leather ball with handles replaces the duck, and pato was declared Argentina's national sport in 1953.",
+    "sources": [
+      "https://www.argentina.gob.ar/pais/pato",
+      "https://turismo.buenosaires.gob.ar/en/article/4-things-understand-about-pato-argentinas-national-sport"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0099",
+    "question": "Which driver became the first Japanese winner of the Indianapolis 500 in 2017?",
+    "answer": "Takuma Sato",
+    "acceptedAnswers": [
+      "Sato"
+    ],
+    "wrongOptions": [
+      "Hiroshi Fushida",
+      "Kenny Brack",
+      "Scott Dixon"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "He beat Helio Castroneves in a closing-laps duel and won the race again in 2020.",
+    "sources": [
+      "https://www.indycar.com/news/2017/05/05-29-sato-500-winner",
+      "https://www.cbsnews.com/news/takuma-sato-wins-2017-indianapolis-500"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "spo-0100",
+    "question": "Which England off-spinner took 19 wickets in one Test against Australia at Old Trafford in 1956?",
+    "answer": "Jim Laker",
+    "acceptedAnswers": [
+      "Laker"
+    ],
+    "wrongOptions": [
+      "Fred Trueman",
+      "Alec Bedser",
+      "Brian Statham"
+    ],
+    "category": "Sports",
+    "difficulty": "hard",
+    "funFact": "He took 9 for 37 and 10 for 53 in the match, a record for any first-class game.",
+    "sources": [
+      "https://www.espncricinfo.com/ci/content/story/254714.html",
+      "https://en.wikipedia.org/wiki/Jim_Laker"
+    ],
+    "timeSensitive": false
+  }
+]

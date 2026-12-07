@@ -1,0 +1,2180 @@
+[
+  {
+    "id": "his-0001",
+    "question": "Which of the Seven Wonders of the Ancient World is the only one still largely standing today?",
+    "answer": "Great Pyramid of Giza",
+    "acceptedAnswers": [
+      "Great Pyramid",
+      "Pyramid of Khufu",
+      "Pyramid of Cheops"
+    ],
+    "wrongOptions": [
+      "Colossus of Rhodes",
+      "Hanging Gardens of Babylon",
+      "Lighthouse of Alexandria"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Built for the pharaoh Khufu around 2560 BC, it was the tallest human-made structure on Earth for roughly 3,800 years, until medieval cathedrals overtook it.",
+    "sources": [
+      "https://www.history.com/topics/ancient-history/seven-wonders-of-the-ancient-world",
+      "https://education.nationalgeographic.org/resource/seven-wonders-ancient-world/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0002",
+    "question": "Whose nearly intact tomb did Howard Carter discover in Egypt's Valley of the Kings in 1922?",
+    "answer": "Tutankhamun",
+    "acceptedAnswers": [
+      "King Tut",
+      "Tutankhamen",
+      "Tutankhamon"
+    ],
+    "wrongOptions": [
+      "Ramses II",
+      "Khufu",
+      "Akhenaten"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Tutankhamun took the throne as a child of about nine and died at around 19, so he was a fairly minor king in his own time.",
+    "sources": [
+      "https://www.britannica.com/question/Who-discovered-Tutankhamuns-tomb",
+      "https://www.nationalgeographic.com/history/article/10-things-to-know-about-the-discovery-of-king-tuts-tomb"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0003",
+    "question": "Who was the last active ruler of Egypt's Ptolemaic Kingdom before it became a Roman province in 30 BC?",
+    "answer": "Cleopatra",
+    "acceptedAnswers": [
+      "Cleopatra VII"
+    ],
+    "wrongOptions": [
+      "Nefertiti",
+      "Hatshepsut",
+      "Zenobia"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Although she ruled Egypt, Cleopatra belonged to a Macedonian Greek dynasty founded by Ptolemy I, a general of Alexander the Great.",
+    "sources": [
+      "https://www.worldhistory.org/Cleopatra_VII/",
+      "https://www.britannica.com/facts/Cleopatra-queen-of-Egypt"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0004",
+    "question": "Ancient Mesopotamia, home of Sumer and Babylon, lay between which two rivers?",
+    "answer": "Tigris and Euphrates",
+    "acceptedAnswers": [
+      "Euphrates and Tigris"
+    ],
+    "wrongOptions": [
+      "Nile and Jordan",
+      "Indus and Ganges",
+      "Danube and Rhine"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The name Mesopotamia comes from Greek and means 'land between the rivers'.",
+    "sources": [
+      "https://www.britannica.com/place/Mesopotamia-historical-region-Asia",
+      "https://www.etymonline.com/word/mesopotamia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0005",
+    "question": "Which Roman leader was assassinated by a group of senators on the Ides of March, 44 BC?",
+    "answer": "Julius Caesar",
+    "acceptedAnswers": [
+      "Caesar",
+      "Gaius Julius Caesar"
+    ],
+    "wrongOptions": [
+      "Pompey",
+      "Mark Antony",
+      "Cicero"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "He was stabbed during a Senate meeting in the Curia of Pompey, part of a theatre complex built by his old rival.",
+    "sources": [
+      "https://www.worldhistory.org/article/803/the-assassination-of-julius-caesar/",
+      "https://www.nationalgeographic.com/history/history-magazine/article/inside-the-conspiracy-to-kill-julius-caesar"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0006",
+    "question": "Who became the first emperor of Rome in 27 BC?",
+    "answer": "Augustus",
+    "acceptedAnswers": [
+      "Octavian",
+      "Caesar Augustus",
+      "Octavius"
+    ],
+    "wrongOptions": [
+      "Julius Caesar",
+      "Nero",
+      "Tiberius"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The month of August is named after him; before that it was called Sextilis.",
+    "sources": [
+      "https://www.britannica.com/biography/Augustus-Roman-emperor",
+      "https://www.history.com/articles/8-things-you-may-not-know-about-augustus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0007",
+    "question": "Which Roman town near Naples was buried under volcanic ash when Mount Vesuvius erupted in AD 79?",
+    "answer": "Pompeii",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ostia",
+      "Ravenna",
+      "Brindisi"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The only surviving eyewitness account comes from Pliny the Younger, whose uncle Pliny the Elder died during a rescue attempt.",
+    "sources": [
+      "https://www.nationalgeographic.com/history/article/who-was-pliny-the-younger",
+      "https://www.nationalgeographic.com/history/article/mount-vesuvius-eruption-pompeii"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0008",
+    "question": "At which sanctuary in southern Greece were the ancient Olympic Games held?",
+    "answer": "Olympia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Athens",
+      "Delphi",
+      "Sparta"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Ancient Olympic champions won no medals: their prize was a wreath of olive leaves.",
+    "sources": [
+      "https://www.metmuseum.org/perspectives/articles/2021/7/ancient-greek-olympic-games",
+      "https://www.getty.edu/news/the-getty-villa-guide-to-the-ancient-olympics/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0009",
+    "question": "Which ancient Greek city-state is credited with creating the first democracy, around 508 BC?",
+    "answer": "Athens",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sparta",
+      "Corinth",
+      "Thebes"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Athenians could exile a citizen for 10 years by scratching his name on pottery shards, a vote called ostracism.",
+    "sources": [
+      "https://www.worldhistory.org/cleisthenes/",
+      "https://www.worldhistory.org/ostracism/",
+      "https://en.wikipedia.org/wiki/Ostracism"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0010",
+    "question": "Which Spartan king led the famous last stand of 300 Spartans at Thermopylae in 480 BC?",
+    "answer": "Leonidas",
+    "acceptedAnswers": [
+      "Leonidas I"
+    ],
+    "wrongOptions": [
+      "Pericles",
+      "Xerxes",
+      "Lycurgus"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The Persians won after a local man, Ephialtes, showed them a mountain path around the pass so they could surround the Greeks.",
+    "sources": [
+      "https://www.britannica.com/biography/Leonidas-king-of-Sparta",
+      "https://www.history.com/articles/leonidas"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0011",
+    "question": "Which Greek philosopher was hired to tutor the teenage Alexander the Great?",
+    "answer": "Aristotle",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Socrates",
+      "Plato",
+      "Pythagoras"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Alexander's father, King Philip II of Macedon, hired Aristotle, who taught the prince at Mieza in Macedonia.",
+    "sources": [
+      "https://www.worldhistory.org/aristotle/",
+      "https://www.britannica.com/summary/Aristotle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0012",
+    "question": "In which country did farmers digging a well in 1974 stumble upon the Terracotta Army?",
+    "answer": "China",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Japan",
+      "South Korea",
+      "Vietnam"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The thousands of life-size clay soldiers were made to guard the tomb of the first emperor, and each face appears to be different.",
+    "sources": [
+      "https://www.history.com/articles/5-things-you-may-not-know-about-the-terra-cotta-army",
+      "https://www.nationalgeographic.com/history/article/emperor-qin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0013",
+    "question": "Which South American civilization built the mountain citadel of Machu Picchu?",
+    "answer": "Inca",
+    "acceptedAnswers": [
+      "Incas",
+      "Inca Empire",
+      "Incan"
+    ],
+    "wrongOptions": [
+      "Aztec",
+      "Maya",
+      "Olmec"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "It was probably built around 1450 as a royal estate for the Inca emperor Pachacuti.",
+    "sources": [
+      "https://www.britannica.com/place/Machu-Picchu",
+      "https://www.worldhistory.org/Machu_Picchu/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0014",
+    "question": "Which modern capital city stands on the site of the Aztec capital Tenochtitlan?",
+    "answer": "Mexico City",
+    "acceptedAnswers": [
+      "Ciudad de Mexico",
+      "CDMX"
+    ],
+    "wrongOptions": [
+      "Guatemala City",
+      "Lima",
+      "Bogota"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Tenochtitlan was built on an island in Lake Texcoco, joined to the shore by long causeways.",
+    "sources": [
+      "https://www.britannica.com/place/Tenochtitlan",
+      "https://education.nationalgeographic.org/resource/tenochtitlan/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0015",
+    "question": "Constantinople, capital of the Byzantine Empire for over 1,000 years, is known today by what name?",
+    "answer": "Istanbul",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ankara",
+      "Athens",
+      "Izmir"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Before Emperor Constantine made it his capital in 330, the city was a Greek colony called Byzantium.",
+    "sources": [
+      "https://www.britannica.com/place/Istanbul/Constantinople",
+      "https://www.history.com/topics/ancient-rome/constantinople"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0016",
+    "question": "Who founded the Mongol Empire in 1206?",
+    "answer": "Genghis Khan",
+    "acceptedAnswers": [
+      "Chinggis Khan",
+      "Temujin"
+    ],
+    "wrongOptions": [
+      "Kublai Khan",
+      "Attila",
+      "Tamerlane"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "After his death in 1227 the empire kept growing, becoming the largest connected land empire in history.",
+    "sources": [
+      "https://www.britannica.com/biography/Genghis-Khan",
+      "https://www.worldhistory.org/Genghis_Khan/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0017",
+    "question": "Which Norse explorer is believed to have reached North America around the year 1000, nearly 500 years before Columbus?",
+    "answer": "Leif Erikson",
+    "acceptedAnswers": [
+      "Leif Ericson",
+      "Leif Eriksson",
+      "Leif the Lucky"
+    ],
+    "wrongOptions": [
+      "Erik the Red",
+      "Ragnar Lothbrok",
+      "Harald Hardrada"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Norse ruins found in the 1960s at L'Anse aux Meadows, Newfoundland, prove the Vikings really did reach North America.",
+    "sources": [
+      "https://parks.canada.ca/lhn-nhs/nl/meadows/culture/saga",
+      "https://www.britannica.com/summary/Vinland",
+      "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0018",
+    "question": "What name is given to the hereditary warrior class of feudal Japan who served lords called daimyo?",
+    "answer": "Samurai",
+    "acceptedAnswers": [
+      "Bushi"
+    ],
+    "wrongOptions": [
+      "Mamluks",
+      "Janissaries",
+      "Cossacks"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The samurai class was officially abolished in the 1870s during Japan's Meiji Restoration.",
+    "sources": [
+      "https://www.britannica.com/topic/samurai",
+      "https://www.history.com/topics/japan/samurai-and-bushido"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0019",
+    "question": "What name is given to the plague pandemic that swept through Europe between 1347 and 1351?",
+    "answer": "Black Death",
+    "acceptedAnswers": [
+      "The Black Death"
+    ],
+    "wrongOptions": [
+      "Spanish flu",
+      "Plague of Justinian",
+      "Antonine Plague"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Estimates suggest it killed somewhere between 30 and 60 percent of Europe's entire population.",
+    "sources": [
+      "https://www.britannica.com/event/Black-Death",
+      "https://en.wikipedia.org/wiki/Black_Death",
+      "https://www.history.com/topics/inventions/black-death"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0020",
+    "question": "Which Venetian merchant became famous for his account of travelling to the court of Kublai Khan in the late 1200s?",
+    "answer": "Marco Polo",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Christopher Columbus",
+      "Ibn Battuta",
+      "Vasco da Gama"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "He dictated his story to a writer named Rustichello while both were prisoners of war in Genoa.",
+    "sources": [
+      "https://www.britannica.com/summary/Marco-Polo",
+      "https://www.history.com/articles/11-things-you-may-not-know-about-marco-polo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0021",
+    "question": "Which emperor of the Mali Empire made a lavish pilgrimage to Mecca in 1324, spending so much gold in Cairo that its value fell there?",
+    "answer": "Mansa Musa",
+    "acceptedAnswers": [
+      "Musa I",
+      "Musa I of Mali",
+      "Kanku Musa"
+    ],
+    "wrongOptions": [
+      "Sundiata Keita",
+      "Sunni Ali",
+      "Askia Muhammad"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "After his return, Mansa Musa had the Djinguereber Mosque built in Timbuktu, a mud-brick mosque that still stands.",
+    "sources": [
+      "https://www.britannica.com/biography/Musa-I-of-Mali",
+      "https://education.nationalgeographic.org/resource/mansa-musa-musa-i-mali/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0022",
+    "question": "China's first imperial dynasty, which unified the country in 221 BC and probably gave China its Western name, was called what?",
+    "answer": "Qin dynasty",
+    "acceptedAnswers": [
+      "Qin",
+      "Ch'in",
+      "Ch'in dynasty"
+    ],
+    "wrongOptions": [
+      "Han dynasty",
+      "Zhou dynasty",
+      "Tang dynasty"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Qin rulers standardized writing, coins, weights and measures, but the dynasty collapsed only about 15 years after unification.",
+    "sources": [
+      "https://www.history.com/articles/qin-dynasty",
+      "https://www.nationalgeographic.com/culture/article/qin-shi-huangdi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0023",
+    "question": "Which French scholar announced in 1822 that he had deciphered Egyptian hieroglyphs using the Rosetta Stone?",
+    "answer": "Jean-François Champollion",
+    "acceptedAnswers": [
+      "Champollion",
+      "Jean-Francois Champollion"
+    ],
+    "wrongOptions": [
+      "Thomas Young",
+      "Auguste Mariette",
+      "Gaston Maspero"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The Rosetta Stone carries the same decree in three scripts: hieroglyphic, Demotic and ancient Greek.",
+    "sources": [
+      "https://www.britannica.com/topic/hieroglyphic-writing/Discovery-of-the-Rosetta-Stone",
+      "https://www.history.com/this-day-in-history/september-27/rosetta-stone-code-cracked"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0024",
+    "question": "Which Babylonian king had a famous law code of 282 laws carved on a tall black stone stele, now displayed in the Louvre?",
+    "answer": "Hammurabi",
+    "acceptedAnswers": [
+      "Hammurapi",
+      "Hammurabi of Babylon"
+    ],
+    "wrongOptions": [
+      "Nebuchadnezzar II",
+      "Sargon of Akkad",
+      "Ashurbanipal"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The top of the stele shows Hammurabi standing before Shamash, the Mesopotamian god of the sun and justice.",
+    "sources": [
+      "https://www.louvre.fr/en/the-code-of-hammurabi",
+      "https://www.britannica.com/topic/Code-of-Hammurabi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0025",
+    "question": "Which Mauryan emperor of India embraced Buddhism after being horrified by the bloodshed of his conquest of Kalinga?",
+    "answer": "Ashoka",
+    "acceptedAnswers": [
+      "Asoka",
+      "Ashoka the Great"
+    ],
+    "wrongOptions": [
+      "Chandragupta Maurya",
+      "Bindusara",
+      "Samudragupta"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Ashoka's edicts were carved on rocks and pillars across South Asia, and his lion capital at Sarnath is now India's national emblem.",
+    "sources": [
+      "https://www.britannica.com/biography/Ashoka",
+      "https://www.worldhistory.org/Ashoka_the_Great/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0026",
+    "question": "Which Byzantine emperor built the great domed church of Hagia Sophia in Constantinople, completed in 537?",
+    "answer": "Justinian I",
+    "acceptedAnswers": [
+      "Justinian",
+      "Justinian the Great"
+    ],
+    "wrongOptions": [
+      "Constantine the Great",
+      "Theodosius II",
+      "Basil II"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "After the Ottoman conquest in 1453, Hagia Sophia became a mosque, and its four minarets were added in later centuries.",
+    "sources": [
+      "https://www.britannica.com/topic/Hagia-Sophia",
+      "https://www.worldhistory.org/Hagia_Sophia/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0027",
+    "question": "In which city did the Abbasid caliphs run the House of Wisdom, a famous centre for translating Greek science into Arabic?",
+    "answer": "Baghdad",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Damascus",
+      "Cairo",
+      "Córdoba"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The caliph al-Ma'mun was a major patron; scholars there translated works by Aristotle, Euclid, Galen and Ptolemy.",
+    "sources": [
+      "https://www.britannica.com/place/Bayt-al-Hikmah",
+      "https://www.middleeasteye.net/discover/iraq-baghdad-house-wisdom-uniting-east-west"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0028",
+    "question": "The word \"algorithm\" comes from the Latinized name of which 9th-century Persian mathematician?",
+    "answer": "al-Khwarizmi",
+    "acceptedAnswers": [
+      "Muhammad ibn Musa al-Khwarizmi",
+      "Al-Khwarazmi",
+      "Algoritmi"
+    ],
+    "wrongOptions": [
+      "Omar Khayyam",
+      "Ibn Sina",
+      "al-Biruni"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The word \"algebra\" also comes from him: it derives from \"al-jabr\" in the title of his book on solving equations.",
+    "sources": [
+      "https://www.britannica.com/biography/al-Khwarizmi",
+      "https://mathshistory.st-andrews.ac.uk/DSB/Al-Khwarizmi.pdf"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0029",
+    "question": "Kublai Khan, grandson of Genghis Khan, founded which Chinese dynasty in 1271?",
+    "answer": "Yuan dynasty",
+    "acceptedAnswers": [
+      "Yuan"
+    ],
+    "wrongOptions": [
+      "Ming dynasty",
+      "Song dynasty",
+      "Qing dynasty"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Kublai built his capital Dadu, called Khanbaliq by the Mongols, on the site of today's Beijing.",
+    "sources": [
+      "https://www.britannica.com/summary/Yuan-dynasty",
+      "https://www.worldhistory.org/Kublai_Khan/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0030",
+    "question": "Which city on the Niger River, home of the Sankore and Djinguereber mosques, became a famous centre of Islamic learning in the Mali and Songhai empires?",
+    "answer": "Timbuktu",
+    "acceptedAnswers": [
+      "Tombouctou",
+      "Timbuctoo"
+    ],
+    "wrongOptions": [
+      "Djenné",
+      "Gao",
+      "Niani"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Families in Timbuktu kept hundreds of thousands of manuscripts, and many were smuggled to safety when militants occupied the city in 2012.",
+    "sources": [
+      "https://whc.unesco.org/en/list/119",
+      "https://www.nationalgeographic.com/history/history-magazine/article/timbuktu-true-treasure-is-its-libraries"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0031",
+    "question": "Which medieval southern African city, whose ruins give a modern country its name, was built of granite walls laid without mortar?",
+    "answer": "Great Zimbabwe",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mapungubwe",
+      "Kilwa Kisiwani",
+      "Aksum"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "In the Shona language, \"dzimba dza mabwe\" is usually translated as \"houses of stone\", the source of the name Zimbabwe.",
+    "sources": [
+      "https://whc.unesco.org/en/list/364",
+      "https://www.metmuseum.org/essays/great-zimbabwe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0032",
+    "question": "A Viking raid in 793 on the monastery of which island off northeast England is often taken as the start of the Viking Age?",
+    "answer": "Lindisfarne",
+    "acceptedAnswers": [
+      "Holy Island",
+      "Holy Island of Lindisfarne"
+    ],
+    "wrongOptions": [
+      "Iona",
+      "Isle of Man",
+      "Anglesey"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The scholar Alcuin wrote that never before had such a terror appeared in Britain as the attack on Lindisfarne.",
+    "sources": [
+      "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid",
+      "https://www.britannica.com/facts/Lindisfarne-Raid"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0033",
+    "question": "The Japanese word \"kamikaze\", meaning \"divine wind\", originally referred to typhoons that wrecked whose invasion fleets in 1274 and 1281?",
+    "answer": "The Mongols",
+    "acceptedAnswers": [
+      "Mongols",
+      "Kublai Khan",
+      "Mongol Empire",
+      "Yuan dynasty"
+    ],
+    "wrongOptions": [
+      "The Koreans",
+      "The Portuguese",
+      "The Ming Chinese"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Japanese suicide pilots of World War II were named after these legendary storms that saved Japan.",
+    "sources": [
+      "https://www.britannica.com/event/kamikaze-of-1274-and-1281",
+      "https://www.nationalgeographic.com/science/article/141104-kamikaze-kublai-khan-winds-typhoon-japan-invasion"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0034",
+    "question": "Which Roman emperor, together with Licinius, issued the Edict of Milan in 313, granting tolerance to Christians?",
+    "answer": "Constantine the Great",
+    "acceptedAnswers": [
+      "Constantine",
+      "Constantine I"
+    ],
+    "wrongOptions": [
+      "Diocletian",
+      "Nero",
+      "Theodosius I"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Constantine later founded a new capital on the site of Byzantium, which was named Constantinople after him.",
+    "sources": [
+      "https://www.britannica.com/topic/Edict-of-Milan",
+      "https://christianhistoryinstitute.org/magazine/article/edict-of-milan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0035",
+    "question": "Which teenage emperor, deposed by the Germanic leader Odoacer in 476, is usually counted as the last Western Roman emperor?",
+    "answer": "Romulus Augustulus",
+    "acceptedAnswers": [
+      "Romulus Augustus"
+    ],
+    "wrongOptions": [
+      "Valentinian III",
+      "Julius Nepos",
+      "Honorius"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "His name joined Rome's legendary founder Romulus with its first emperor Augustus; \"Augustulus\" means \"little Augustus\".",
+    "sources": [
+      "https://britannica.com/biography/Romulus-Augustulus",
+      "https://www.history.com/articles/last-roman-emperor-romulus-augustulus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0036",
+    "question": "Which female pharaoh ruled Egypt in the 1400s BC and was often portrayed wearing the pharaoh's false beard?",
+    "answer": "Hatshepsut",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Nefertiti",
+      "Cleopatra VII",
+      "Nefertari"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Her terraced mortuary temple at Deir el-Bahari near Luxor is one of the most striking buildings of ancient Egypt.",
+    "sources": [
+      "https://www.metmuseum.org/en/perspectives/hatshepsut-female-pharaoh-egypt",
+      "https://www.nationalgeographic.com/culture/people/reference/hatshepsut/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0037",
+    "question": "The Battle of Marathon in 490 BC ended in defeat for an invading army sent by which Persian king?",
+    "answer": "Darius I",
+    "acceptedAnswers": [
+      "Darius",
+      "Darius the Great"
+    ],
+    "wrongOptions": [
+      "Xerxes I",
+      "Cyrus the Great",
+      "Artaxerxes I"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "His son Xerxes I led a much larger invasion of Greece ten years later, fighting at Thermopylae and Salamis.",
+    "sources": [
+      "https://www.history.com/topics/ancient-greece/battle-of-marathon",
+      "https://www.worldhistory.org/marathon/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0038",
+    "question": "Mohenjo-daro, with its brick-lined \"Great Bath\", was one of the largest cities of which Bronze Age civilization?",
+    "answer": "Indus Valley Civilization",
+    "acceptedAnswers": [
+      "Harappan civilization",
+      "Indus civilization",
+      "Harappan"
+    ],
+    "wrongOptions": [
+      "Sumerian civilization",
+      "Minoan civilization",
+      "Shang civilization"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Mohenjo-daro, in today's Pakistan, had a planned grid of streets and covered drains around 4,500 years ago.",
+    "sources": [
+      "https://www.britannica.com/place/Mohenjo-daro",
+      "https://whc.unesco.org/en/list/138"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0039",
+    "question": "Which ancient Mesoamerican culture carved colossal basalt heads, some taller than a grown man, on Mexico's Gulf Coast?",
+    "answer": "Olmec",
+    "acceptedAnswers": [
+      "Olmecs",
+      "The Olmec"
+    ],
+    "wrongOptions": [
+      "Maya",
+      "Aztec",
+      "Toltec"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The Olmec are often called the \"mother culture\" of Mesoamerica, and 17 colossal heads have been found so far.",
+    "sources": [
+      "https://www.worldhistory.org/article/672/olmec-colossal-stone-heads/",
+      "https://en.wikipedia.org/wiki/Olmec_colossal_heads"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0040",
+    "question": "On Christmas Day 800, which Frankish king was crowned emperor in Rome by Pope Leo III?",
+    "answer": "Charlemagne",
+    "acceptedAnswers": [
+      "Charles the Great",
+      "Charles I",
+      "Karl der Grosse"
+    ],
+    "wrongOptions": [
+      "Clovis I",
+      "Pepin the Short",
+      "Charles Martel"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Historians often count him as the first Holy Roman Emperor, though the title \"Holy Roman Empire\" came into use centuries later.",
+    "sources": [
+      "https://www.britannica.com/biography/Charlemagne/Emperor-of-the-Romans",
+      "https://www.historytoday.com/archive/imperial-coronation-charlemagne"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0041",
+    "question": "Who founded Japan's Kamakura shogunate and received the title of shogun from the emperor in 1192?",
+    "answer": "Minamoto no Yoritomo",
+    "acceptedAnswers": [
+      "Yoritomo",
+      "Minamoto Yoritomo"
+    ],
+    "wrongOptions": [
+      "Ashikaga Takauji",
+      "Tokugawa Ieyasu",
+      "Taira no Kiyomori"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "His clan won the Genpei War at the sea battle of Dan-no-ura in 1185, where the child emperor Antoku drowned.",
+    "sources": [
+      "https://www.britannica.com/biography/Minamoto-Yoritomo",
+      "https://education.nationalgeographic.org/resource/first-shogunate-japan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0042",
+    "question": "Which ruler, hero of a famous West African epic, founded the Mali Empire after defeating the Sosso king Sumanguru at the Battle of Kirina?",
+    "answer": "Sundiata Keita",
+    "acceptedAnswers": [
+      "Sundiata",
+      "Sunjata",
+      "Sunjata Keita",
+      "Mari Djata"
+    ],
+    "wrongOptions": [
+      "Mansa Musa",
+      "Sunni Ali",
+      "Askia Muhammad"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "The Epic of Sundiata is still performed by griots, the hereditary oral historians and musicians of West Africa.",
+    "sources": [
+      "https://www.britannica.com/biography/Sundiata-Keita",
+      "https://www.worldhistory.org/Sundiata_Keita/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0043",
+    "question": "At which 751 battle in Central Asia did an Abbasid army defeat the forces of Tang dynasty China?",
+    "answer": "Battle of Talas",
+    "acceptedAnswers": [
+      "Talas",
+      "Battle of the Talas River",
+      "Battle of Artlakh"
+    ],
+    "wrongOptions": [
+      "Battle of the Yarmuk",
+      "Battle of al-Qadisiyyah",
+      "Battle of Tours"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "Tradition says Chinese prisoners taken there taught papermaking in Samarkand, though historians still debate the story.",
+    "sources": [
+      "https://www.historyofinformation.com/detail.php?id=5028",
+      "https://archive.aramcoworld.com/issue/196402/samarkand.751.a.d.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0044",
+    "question": "At which 1260 battle in Palestine did Egypt's Mamluks inflict the first decisive defeat on an invading Mongol army?",
+    "answer": "Battle of Ain Jalut",
+    "acceptedAnswers": [
+      "Ain Jalut",
+      "Ayn Jalut",
+      "Battle of Ayn Jalut"
+    ],
+    "wrongOptions": [
+      "Battle of Hattin",
+      "Battle of Manzikert",
+      "Battle of Mohi"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "Baybars, a commander in the battle, killed Sultan Qutuz weeks later on the way home and took the Mamluk throne himself.",
+    "sources": [
+      "https://www.britannica.com/event/Battle-of-Ayn-Jalut",
+      "https://archive.aramcoworld.com/issue/200704/history.s.hinge.ain.jalut.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0045",
+    "question": "Which Egyptian pharaoh promoted worship of the sun disk Aten above the old gods and built a new capital at Amarna?",
+    "answer": "Akhenaten",
+    "acceptedAnswers": [
+      "Amenhotep IV",
+      "Akhenaton",
+      "Ikhnaton"
+    ],
+    "wrongOptions": [
+      "Ramesses II",
+      "Thutmose III",
+      "Amenhotep III"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "Tutankhamun, probably his son, was born Tutankhaten and changed his name as the traditional gods were restored.",
+    "sources": [
+      "https://www.britannica.com/biography/Akhenaten",
+      "https://www.worldhistory.org/amarna/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0046",
+    "question": "Which Mesopotamian king, who ruled from about 2334 BC, is often credited with creating the world's first empire?",
+    "answer": "Sargon of Akkad",
+    "acceptedAnswers": [
+      "Sargon",
+      "Sargon the Great",
+      "Sargon I"
+    ],
+    "wrongOptions": [
+      "Hammurabi",
+      "Gilgamesh",
+      "Ur-Nammu"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "A later legend says that as a baby Sargon was set adrift on the Euphrates in a reed basket and found by a water-drawer.",
+    "sources": [
+      "https://www.britannica.com/biography/Sargon",
+      "https://www.worldhistory.org/Sargon_of_Akkad/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0047",
+    "question": "Monks Mound, the largest prehistoric earthwork in the Americas, stands at which ancient Mississippian city near modern St. Louis?",
+    "answer": "Cahokia",
+    "acceptedAnswers": [
+      "Cahokia Mounds"
+    ],
+    "wrongOptions": [
+      "Chaco Canyon",
+      "Mesa Verde",
+      "Poverty Point"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "UNESCO describes Cahokia as the largest pre-Columbian settlement north of Mexico; it became a World Heritage Site in 1982.",
+    "sources": [
+      "https://whc.unesco.org/en/list/198",
+      "https://www.britannica.com/place/Cahokia-Mounds"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0048",
+    "question": "King Ezana adopted Christianity in the 4th century as ruler of which ancient kingdom in today's Ethiopia and Eritrea?",
+    "answer": "Aksum",
+    "acceptedAnswers": [
+      "Axum",
+      "Kingdom of Aksum",
+      "Kingdom of Axum",
+      "Aksumite Empire"
+    ],
+    "wrongOptions": [
+      "Kush",
+      "Meroë",
+      "Nubia"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "Aksum minted its own coins in gold, silver and bronze, and its rulers raised giant carved granite stelae over their tombs.",
+    "sources": [
+      "https://www.worldhistory.org/Kingdom_of_Aksum/",
+      "https://www.metmuseum.org/essays/monumental-architecture-and-stelae-of-the-aksumite-empire"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0049",
+    "question": "What was the name of the elite Byzantine imperial bodyguard recruited mainly from Norsemen and Rus, and later from Anglo-Saxons?",
+    "answer": "Varangian Guard",
+    "acceptedAnswers": [
+      "Varangians",
+      "The Varangian Guard"
+    ],
+    "wrongOptions": [
+      "Praetorian Guard",
+      "Janissaries",
+      "Immortals"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "Harald Hardrada served in the guard before becoming king of Norway; he died invading England at Stamford Bridge in 1066.",
+    "sources": [
+      "https://www.worldhistory.org/Varangian_Guard/",
+      "https://en.wikipedia.org/wiki/Varangian_Guard"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0050",
+    "question": "Which Ming dynasty admiral led seven great treasure-fleet voyages between 1405 and 1433, reaching as far as East Africa?",
+    "answer": "Zheng He",
+    "acceptedAnswers": [
+      "Cheng Ho",
+      "Ma He"
+    ],
+    "wrongOptions": [
+      "Yu Dayou",
+      "Wang Zhi",
+      "Koxinga"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "The fleet brought a giraffe from Africa to the Yongle Emperor's court, where it was likened to the mythical qilin.",
+    "sources": [
+      "https://www.nationalgeographic.com/history/world-history-magazine/article/china-zheng-he-naval-explorer-sailed-treasure-fleet-east-africa",
+      "https://www.worldhistory.org/article/1334/the-seven-voyages-of-zheng-he"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0051",
+    "question": "Which Portuguese-born navigator led the Spanish fleet that set out in 1519 on the first voyage around the world?",
+    "answer": "Ferdinand Magellan",
+    "acceptedAnswers": [
+      "Magellan",
+      "Fernão de Magalhães"
+    ],
+    "wrongOptions": [
+      "Vasco da Gama",
+      "Christopher Columbus",
+      "Francis Drake"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Magellan never finished the trip himself: he was killed in the Philippines in 1521, and just one ship made it back to Spain.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/september-6/magellans-expedition-circumnavigates-globe",
+      "https://www.nationalgeographic.com/history/history-magazine/article/this-man-was-actually-first-to-sail-around-the-world",
+      "https://www.worldhistory.org/Ferdinand_Magellan_/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0052",
+    "question": "In what year did the Berlin Wall fall?",
+    "answer": "1989",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1987",
+      "1991",
+      "1985"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The border opened partly by accident: an East German spokesman wrongly announced that new travel rules took effect immediately.",
+    "sources": [
+      "https://britannica.com/question/When-did-the-Berlin-Wall-fall",
+      "https://www.history.com/this-day-in-history/November-9/east-germany-opens-the-berlin-wall"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0053",
+    "question": "Who was the first person to walk on the Moon?",
+    "answer": "Neil Armstrong",
+    "acceptedAnswers": [
+      "Armstrong"
+    ],
+    "wrongOptions": [
+      "Buzz Aldrin",
+      "John Glenn",
+      "Michael Collins"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Armstrong and Buzz Aldrin spent about two and a half hours outside their lander on the lunar surface in July 1969.",
+    "sources": [
+      "https://www.nasa.gov/feature/50-years-ago-one-small-step-one-giant-leap",
+      "https://airandspace.si.edu/amp-stories/neil-armstrong"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0054",
+    "question": "Who became the first human to travel into space, in April 1961?",
+    "answer": "Yuri Gagarin",
+    "acceptedAnswers": [
+      "Gagarin",
+      "Yuri Alekseyevich Gagarin"
+    ],
+    "wrongOptions": [
+      "Alan Shepard",
+      "John Glenn",
+      "Gherman Titov"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "His Vostok 1 flight made a single orbit of Earth and lasted only 108 minutes.",
+    "sources": [
+      "https://www.nasa.gov/image-article/april-1961-first-human-entered-space/",
+      "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/I_see_Earth!_It_is_so_beautiful!"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0055",
+    "question": "Which British ocean liner sank on its maiden voyage in April 1912 after striking an iceberg?",
+    "answer": "Titanic",
+    "acceptedAnswers": [
+      "RMS Titanic",
+      "The Titanic"
+    ],
+    "wrongOptions": [
+      "Lusitania",
+      "Britannic",
+      "Queen Mary"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The wreck lay undiscovered for 73 years until a French-American team found it in 1985, about 3,800 m deep.",
+    "sources": [
+      "https://www.britannica.com/topic/Titanic",
+      "https://www.rmg.co.uk/discover/explore/rms-titanic-fact-sheet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0056",
+    "question": "What was the name of the ship that carried the Pilgrims from England to New England in 1620?",
+    "answer": "Mayflower",
+    "acceptedAnswers": [
+      "The Mayflower"
+    ],
+    "wrongOptions": [
+      "Santa Maria",
+      "Susan Constant",
+      "Discovery"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The Mayflower was aiming for the Hudson River area but landed far to the north, on Cape Cod, with about 102 passengers aboard.",
+    "sources": [
+      "https://www.history.com/topics/colonial-america/mayflower",
+      "https://www.worldhistory.org/Mayflower/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0057",
+    "question": "Who led the 1930 Salt March in India to protest the British tax on salt?",
+    "answer": "Mahatma Gandhi",
+    "acceptedAnswers": [
+      "Gandhi",
+      "Mohandas Gandhi",
+      "Mohandas Karamchand Gandhi"
+    ],
+    "wrongOptions": [
+      "Jawaharlal Nehru",
+      "Subhas Chandra Bose",
+      "Muhammad Ali Jinnah"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The marchers walked about 240 miles (385 km) over 24 days to the coastal village of Dandi to make their own salt.",
+    "sources": [
+      "https://www.britannica.com/event/Salt-March",
+      "https://www.history.com/topics/india/salt-march"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0058",
+    "question": "What Paris fortress-prison was stormed by a crowd on 14 July 1789, an early flashpoint of the French Revolution?",
+    "answer": "The Bastille",
+    "acceptedAnswers": [
+      "Bastille"
+    ],
+    "wrongOptions": [
+      "The Conciergerie",
+      "The Louvre",
+      "Château de Vincennes"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "When the crowd broke in, only seven prisoners were being held inside.",
+    "sources": [
+      "https://www.worldhistory.org/Storming_of_the_Bastille",
+      "https://www.history.com/this-day-in-history/July-14/french-revolutionaries-storm-bastille"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0059",
+    "question": "Who was crowned Emperor of the French at Notre-Dame Cathedral in December 1804?",
+    "answer": "Napoleon Bonaparte",
+    "acceptedAnswers": [
+      "Napoleon",
+      "Napoleon I"
+    ],
+    "wrongOptions": [
+      "Louis XVI",
+      "Louis XVIII",
+      "Charles X"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Although Pope Pius VII attended, Napoleon placed the crown on his own head.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/december-2/napoleon-crowned-emperor",
+      "https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-coronation-of-napoleon-i",
+      "https://www.worldhistory.org/article/2251/coronation-of-napoleon-i/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0060",
+    "question": "Near which North Carolina town did the Wright brothers make the first powered airplane flight in 1903?",
+    "answer": "Kitty Hawk",
+    "acceptedAnswers": [
+      "Kill Devil Hills"
+    ],
+    "wrongOptions": [
+      "Raleigh",
+      "Wilmington",
+      "Asheville"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Orville flew the first attempt, which lasted 12 seconds and covered just 120 feet (37 m).",
+    "sources": [
+      "https://www.nps.gov/articles/firstflight.htm",
+      "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/",
+      "https://www.airandspace.si.edu/stories/editorial/wright-brothers-made-history-kitty-hawk"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0061",
+    "question": "From which European country did Mexico win its independence in 1821?",
+    "answer": "Spain",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Portugal",
+      "France",
+      "United Kingdom"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Independent Mexico's first ruler was the army officer Agustín de Iturbide, who had himself crowned emperor in 1822.",
+    "sources": [
+      "https://www.britannica.com/story/viva-mxico",
+      "https://britannica.com/biography/Agustin-de-Iturbide",
+      "https://blog.oup.com/2021/06/mexican-independence-from-spain-and-the-first-mexican-emperor/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0062",
+    "question": "Which Mughal emperor built the Taj Mahal as a tomb for his wife Mumtaz Mahal?",
+    "answer": "Shah Jahan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Akbar",
+      "Aurangzeb",
+      "Humayun"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Shah Jahan was later deposed by his son Aurangzeb, and he now lies buried beside Mumtaz Mahal inside the Taj.",
+    "sources": [
+      "https://www.britannica.com/topic/Taj-Mahal",
+      "https://www.nationalgeographic.com/history/history-magazine/article/a-husbands-love-built-the-taj-mahal-but-cost-him-an-empire"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0063",
+    "question": "In which city was Archduke Franz Ferdinand of Austria assassinated in June 1914?",
+    "answer": "Sarajevo",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Vienna",
+      "Belgrade",
+      "Budapest"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The gunman got his chance only after the Archduke's driver took a wrong turn and stopped right in front of him.",
+    "sources": [
+      "https://www.history.com/news/how-a-wrong-turn-started-world-war-i",
+      "https://www.worldhistory.org/article/2814/assassination-of-archduke-franz-ferdinand/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0064",
+    "question": "Which country carried out the surprise attack on Pearl Harbor, Hawaii, on 7 December 1941?",
+    "answer": "Japan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Germany",
+      "Italy",
+      "Soviet Union"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "President Franklin D. Roosevelt called it \"a date which will live in infamy\" and the US declared war on Japan the next day.",
+    "sources": [
+      "https://www.nationalww2museum.org/war/topics/pearl-harbor-december-7-1941",
+      "https://history.navy.mil/pearlharbor"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0065",
+    "question": "In which country did the Industrial Revolution begin in the 18th century?",
+    "answer": "Great Britain",
+    "acceptedAnswers": [
+      "Britain",
+      "United Kingdom",
+      "UK",
+      "England"
+    ],
+    "wrongOptions": [
+      "France",
+      "Germany",
+      "United States"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "James Watt's improved steam engine, patented in 1769, became one of its most important inventions.",
+    "sources": [
+      "https://www.britannica.com/event/Industrial-Revolution",
+      "https://worldhistory.org/British_Industrial_Revolution"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0066",
+    "question": "Which British leader warned in a 1946 speech that an 'iron curtain' had descended across Europe?",
+    "answer": "Winston Churchill",
+    "acceptedAnswers": [
+      "Churchill"
+    ],
+    "wrongOptions": [
+      "Clement Attlee",
+      "Neville Chamberlain",
+      "Anthony Eden"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "He gave the speech at a small college in Fulton, Missouri, with US President Harry Truman in the audience.",
+    "sources": [
+      "https://www.britannica.com/topic/Iron-Curtain-Speech",
+      "https://www.nationalarchives.gov.uk/education/resources/cold-war-on-file/iron-curtain-speech/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0067",
+    "question": "Which South American country took its name from the independence hero known as 'El Libertador'?",
+    "answer": "Bolivia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Peru",
+      "Paraguay",
+      "Ecuador"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "When it declared independence in 1825, the new country was first called the Republic of Bolívar.",
+    "sources": [
+      "https://www.britannica.com/biography/Simon-Bolivar/Bolivia",
+      "https://en.wikipedia.org/wiki/Bolivian_Declaration_of_Independence"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0068",
+    "question": "In which Washington, D.C. theatre was Abraham Lincoln shot in April 1865?",
+    "answer": "Ford's Theatre",
+    "acceptedAnswers": [
+      "Fords Theatre",
+      "Ford's Theater"
+    ],
+    "wrongOptions": [
+      "The National Theatre",
+      "Willard Theatre",
+      "Grover's Theatre"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Lincoln was carried across the street to the Petersen House, where he died the next morning, 15 April 1865.",
+    "sources": [
+      "https://www.nps.gov/foth/learn/historyculture/faq-the-assassination.htm",
+      "https://www.loc.gov/item/today-in-history/april-14/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0069",
+    "question": "In what year did World War II end?",
+    "answer": "1945",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1944",
+      "1946",
+      "1918"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "Japan's formal surrender was signed aboard the battleship USS Missouri in Tokyo Bay on 2 September 1945.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/september-2/japan-surrenders",
+      "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/japan-surrenders"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0070",
+    "question": "Which empire, ruled by sultans for more than 600 years, was abolished in 1922 in the aftermath of World War I?",
+    "answer": "Ottoman Empire",
+    "acceptedAnswers": [
+      "Ottomans",
+      "The Ottoman Empire"
+    ],
+    "wrongOptions": [
+      "Austro-Hungarian Empire",
+      "Russian Empire",
+      "Mughal Empire"
+    ],
+    "category": "History",
+    "difficulty": "easy",
+    "funFact": "The Republic of Turkey was proclaimed the following year, in 1923, with Mustafa Kemal Atatürk as its first president.",
+    "sources": [
+      "https://www.britannica.com/place/Turkey/History",
+      "https://www.worldhistory.org/Ottoman_Empire"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0071",
+    "question": "What was the name of the ship in which Francis Drake sailed around the world between 1577 and 1580?",
+    "answer": "Golden Hind",
+    "acceptedAnswers": [
+      "The Golden Hind",
+      "Golden Hinde"
+    ],
+    "wrongOptions": [
+      "Mayflower",
+      "Mary Rose",
+      "Revenge"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The ship set out as the Pelican and was renamed partway through the voyage.",
+    "sources": [
+      "https://www.loc.gov/collections/sir-francis-drake/articles-and-essays/drake-biography/the-famous-voyage",
+      "https://www.worldhistory.org/article/1574/francis-drakes-circumnavigation-of-the-globe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0072",
+    "question": "Who founded the Mughal Empire after winning the First Battle of Panipat in 1526?",
+    "answer": "Babur",
+    "acceptedAnswers": [
+      "Zahir-ud-din Muhammad Babur"
+    ],
+    "wrongOptions": [
+      "Akbar",
+      "Humayun",
+      "Sher Shah Suri"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Babur, descended from both Timur and Genghis Khan, wrote a frank autobiography known as the Baburnama.",
+    "sources": [
+      "https://www.britannica.com/biography/Babur",
+      "https://www.worldhistory.org/Babur/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0073",
+    "question": "Which Ottoman sultan, ruling from 1520 to 1566, is known in Europe as 'the Magnificent' and in Turkey as 'the Lawgiver'?",
+    "answer": "Suleiman I",
+    "acceptedAnswers": [
+      "Suleiman the Magnificent",
+      "Suleiman",
+      "Süleyman I",
+      "Süleyman"
+    ],
+    "wrongOptions": [
+      "Mehmed II",
+      "Selim I",
+      "Murad III"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "His 46-year reign was the longest of any Ottoman sultan.",
+    "sources": [
+      "https://origins.osu.edu/milestones/suleyman-suleiman-the-magnificent-ottoman-empire",
+      "https://www.ebsco.com/research-starters/history/reign-suleyman"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0074",
+    "question": "Which 1842 treaty ended the First Opium War and handed Hong Kong Island to Britain?",
+    "answer": "Treaty of Nanking",
+    "acceptedAnswers": [
+      "Treaty of Nanjing",
+      "Nanking",
+      "Nanjing"
+    ],
+    "wrongOptions": [
+      "Treaty of Tianjin",
+      "Treaty of Shimonoseki",
+      "Treaty of Beijing"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The treaty also opened five Chinese ports to British trade; Hong Kong was returned to China in 1997.",
+    "sources": [
+      "https://www.britannica.com/event/Treaty-of-Nanjing",
+      "https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay04.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0075",
+    "question": "Which Mexican priest launched the 1810 uprising against Spanish rule with the 'Cry of Dolores'?",
+    "answer": "Miguel Hidalgo",
+    "acceptedAnswers": [
+      "Hidalgo",
+      "Miguel Hidalgo y Costilla"
+    ],
+    "wrongOptions": [
+      "José María Morelos",
+      "Benito Juárez",
+      "Vicente Guerrero"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Each year on the night of 15 September, Mexico's president re-enacts the cry from the National Palace in Mexico City.",
+    "sources": [
+      "https://www.britannica.com/eb/article-9038161/Grito-de-Dolores",
+      "https://www.history.com/this-day-in-history/september-16/mexican-war-of-independence-begins"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0076",
+    "question": "Which formerly enslaved general led the uprising in the French colony of Saint-Domingue that eventually gave birth to Haiti?",
+    "answer": "Toussaint Louverture",
+    "acceptedAnswers": [
+      "Toussaint L'Ouverture",
+      "Toussaint"
+    ],
+    "wrongOptions": [
+      "Simón Bolívar",
+      "José de San Martín",
+      "Bernardo O'Higgins"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Captured by the French in 1802, he died in 1803 in the Fort de Joux prison in the Jura Mountains, months before Haiti declared independence.",
+    "sources": [
+      "https://www.britannica.com/biography/Toussaint-Louverture",
+      "https://heritage.bnf.fr/france-ameriques/en/node/6339",
+      "https://en.wikipedia.org/wiki/Toussaint_Louverture"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0077",
+    "question": "On which island off Cape Town did Nelson Mandela spend 18 of his 27 years in prison?",
+    "answer": "Robben Island",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Devil's Island",
+      "Alcatraz Island",
+      "Spike Island"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The former prison island became a UNESCO World Heritage Site in 1999, and its name is Dutch for 'seal island'.",
+    "sources": [
+      "https://www.nationalgeographic.com/travel/world-heritage/article/robben-island",
+      "https://whc.unesco.org/en/news/2132",
+      "https://en.wikipedia.org/wiki/Robben_Island"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0078",
+    "question": "In 1868, the year of the Meiji Restoration, the shogun's old capital Edo was given what new name?",
+    "answer": "Tokyo",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Kyoto",
+      "Osaka",
+      "Yokohama"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Tokyo means 'eastern capital', and the young Emperor Meiji moved there from Kyoto, the imperial seat for over a thousand years.",
+    "sources": [
+      "https://www.britannica.com/summary/Tokyo",
+      "https://en.wikipedia.org/wiki/1868_in_Japan",
+      "https://www.worldhistory.org/timeline/Meiji_Restoration"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0079",
+    "question": "Which Portuguese prince declared Brazil's independence in 1822 and became the country's first emperor?",
+    "answer": "Pedro I",
+    "acceptedAnswers": [
+      "Dom Pedro I",
+      "Pedro I of Brazil",
+      "Pedro"
+    ],
+    "wrongOptions": [
+      "João VI",
+      "Pedro II",
+      "Maximilian I"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "In 1826 he also briefly became King Pedro IV of Portugal, but soon gave up that crown in favour of his young daughter Maria.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pedro_I_of_Brazil",
+      "https://www.globalsecurity.org/military/world/brazil/history-41.htm",
+      "https://www.thecollector.com/emperor-pedro-i-brazil/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0080",
+    "question": "In 1893, which became the first self-governing country in the world to give women the vote in national elections?",
+    "answer": "New Zealand",
+    "acceptedAnswers": [
+      "NZ"
+    ],
+    "wrongOptions": [
+      "Australia",
+      "Finland",
+      "Norway"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Kate Sheppard, who led the campaign and its huge petition to Parliament, now appears on New Zealand's $10 note.",
+    "sources": [
+      "https://nzhistory.govt.nz/politics/womens-suffrage",
+      "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_New_Zealand",
+      "https://blogs.loc.gov/law/2018/09/125-years-of-womens-suffrage-in-new-zealand/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0081",
+    "question": "Which French diplomat was the driving force behind the Suez Canal, which opened in 1869?",
+    "answer": "Ferdinand de Lesseps",
+    "acceptedAnswers": [
+      "de Lesseps",
+      "Lesseps"
+    ],
+    "wrongOptions": [
+      "Gustave Eiffel",
+      "Georges-Eugène Haussmann",
+      "Napoleon III"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "In the 1880s de Lesseps tried to repeat his success with a canal across Panama, but the French project collapsed in failure.",
+    "sources": [
+      "https://www.britannica.com/topic/Suez-Canal/History",
+      "https://www.history.com/this-day-in-history/november-17/suez-canal-opens",
+      "https://heritage.bnf.fr/bibliothequesorient/en/suez-canal"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0082",
+    "question": "The 13-day superpower standoff of October 1962 was triggered by Soviet nuclear missiles placed on which island?",
+    "answer": "Cuba",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Puerto Rico",
+      "Jamaica",
+      "Hispaniola"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "It ended when Khrushchev agreed to remove the missiles, while the US secretly agreed to withdraw its own missiles from Turkey.",
+    "sources": [
+      "https://www.jfklibrary.org/JFK/JFK-in-History/Cuban-Missile-Crisis.aspx",
+      "https://www.archives.gov/publications/prologue/2012/fall/cuban-missiles.html",
+      "https://millercenter.org/the-presidency/educational-resources/jfk-and-cuban-missile-crisis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0083",
+    "question": "What was Ghana called as a British colony before it became independent in 1957?",
+    "answer": "Gold Coast",
+    "acceptedAnswers": [
+      "The Gold Coast"
+    ],
+    "wrongOptions": [
+      "Ivory Coast",
+      "Northern Rhodesia",
+      "Gambia"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The new name honoured the medieval Ghana Empire, which actually lay hundreds of kilometres to the northwest of the modern country.",
+    "sources": [
+      "https://www.britannica.com/place/Ghana",
+      "https://www.worldhistory.org/Ghana_Empire/",
+      "https://www.ebsco.com/research-starters/history/ghana-gains-independence-united-kingdom"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0084",
+    "question": "In which room of the Palace of Versailles was the 1919 peace treaty with Germany signed?",
+    "answer": "Hall of Mirrors",
+    "acceptedAnswers": [
+      "Galerie des Glaces",
+      "Hall of Glass"
+    ],
+    "wrongOptions": [
+      "Royal Chapel",
+      "King's Bedchamber",
+      "Royal Opera"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The choice was pointed: the German Empire had been proclaimed in the very same hall in January 1871.",
+    "sources": [
+      "https://en.chateauversailles.fr/discover/history/key-dates/treaty-versailles-1919",
+      "https://en.versailles-tourisme.com/visit-and-explore-versailles-the-royal-town/palace-of-versailles-visits/the-palace-of-versailles/the-treaty-of-versailles",
+      "https://www.nationalgeographic.com/culture/article/treaty-versailles-ended-wwi-started-wwii"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0085",
+    "question": "The battlefield where Napoleon was finally defeated in 1815 at Waterloo lies in which present-day country?",
+    "answer": "Belgium",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "France",
+      "Netherlands",
+      "Germany"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "In the 1820s an artificial hill over 40 metres high, the Lion's Mound, was raised on the battlefield and topped with a statue of a lion.",
+    "sources": [
+      "https://www.britannica.com/event/Battle-of-Waterloo",
+      "https://en.wikipedia.org/wiki/Lion%27s_Mound",
+      "https://visitwallonia.com/content/lions-mound-part-waterloo-battlefield"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0086",
+    "question": "Which Spanish conquistador led the conquest of the Aztec Empire, taking its capital Tenochtitlan in 1521?",
+    "answer": "Hernán Cortés",
+    "acceptedAnswers": [
+      "Hernan Cortes",
+      "Cortés",
+      "Cortes",
+      "Hernando Cortés"
+    ],
+    "wrongOptions": [
+      "Francisco Pizarro",
+      "Hernando de Soto",
+      "Francisco de Orellana"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "His interpreter and adviser, a Nahua woman known as La Malinche or Doña Marina, was crucial to his dealings with the Aztecs.",
+    "sources": [
+      "https://www.britannica.com/biography/Hernan-Cortes",
+      "https://www.worldhistory.org/article/916/cortes--the-fall-of-the-aztec-empire/",
+      "https://www.history.com/this-day-in-history/August-13/aztec-capital-falls-to-cortes"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0087",
+    "question": "Which 1648 settlement, negotiated in Münster and Osnabrück, ended the Thirty Years' War?",
+    "answer": "Peace of Westphalia",
+    "acceptedAnswers": [
+      "Treaty of Westphalia",
+      "Westphalia"
+    ],
+    "wrongOptions": [
+      "Peace of Augsburg",
+      "Treaty of Utrecht",
+      "Congress of Vienna"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The settlement also formally recognised the independence of the Dutch Republic and the Swiss Confederation.",
+    "sources": [
+      "https://britannica.com/event/Peace-of-Westphalia",
+      "https://blogs.loc.gov/law/2017/10/the-peace-of-westphalia/",
+      "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0088",
+    "question": "By the modern Gregorian calendar, in which month did Russia's 1917 'October Revolution' actually take place?",
+    "answer": "November",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "October",
+      "September",
+      "December"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Russia still used the old Julian calendar in 1917, which ran 13 days behind; it switched to the Gregorian calendar in early 1918.",
+    "sources": [
+      "https://www.britannica.com/question/Why-is-it-called-the-October-Revolution-if-it-took-place-in-November",
+      "https://www.britannica.com/topic/October-Revolution-Russian-history",
+      "https://en.wikipedia.org/wiki/October_Revolution"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0089",
+    "question": "What was the name of the dog that became the first animal to orbit Earth, aboard Sputnik 2 in 1957?",
+    "answer": "Laika",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Belka",
+      "Strelka",
+      "Zvezdochka"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "Laika was a stray picked up from the streets of Moscow, as Soviet scientists thought strays would cope best with harsh conditions.",
+    "sources": [
+      "https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/",
+      "https://www.britannica.com/topic/Laika",
+      "https://www.space.com/38660-laika-space-dog-launch-60th-anniversary.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0090",
+    "question": "Which Manchu-led dynasty ruled China from 1644 until 1912?",
+    "answer": "Qing dynasty",
+    "acceptedAnswers": [
+      "Qing",
+      "Ch'ing",
+      "Manchu dynasty"
+    ],
+    "wrongOptions": [
+      "Ming dynasty",
+      "Yuan dynasty",
+      "Song dynasty"
+    ],
+    "category": "History",
+    "difficulty": "medium",
+    "funFact": "The Qing required Han Chinese men to wear the Manchu 'queue', a shaved forehead with a long braid at the back.",
+    "sources": [
+      "https://www.britannica.com/topic/Qing-dynasty",
+      "https://www.history.com/topics/china/qing-dynasty",
+      "https://en.wikipedia.org/wiki/Qing_dynasty"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0091",
+    "question": "At which 1571 naval battle, a Holy League victory over the Ottoman fleet, did Miguel de Cervantes lose the use of his left hand?",
+    "answer": "Battle of Lepanto",
+    "acceptedAnswers": [
+      "Lepanto"
+    ],
+    "wrongOptions": [
+      "Battle of Preveza",
+      "Battle of Trafalgar",
+      "Siege of Malta"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "Lepanto was the last major naval battle fought mainly between oared galleys, and Cervantes remained proud of his part in it all his life.",
+    "sources": [
+      "https://www.britannica.com/event/Battle-of-Lepanto",
+      "https://encyclopedia.com/history/modern-europe/wars-and-battles/battle-lepanto",
+      "https://en.wikipedia.org/wiki/Miguel_de_Cervantes"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0092",
+    "question": "What name is given to the syncretic spiritual movement founded around 1582 by the Mughal emperor Akbar?",
+    "answer": "Din-i Ilahi",
+    "acceptedAnswers": [
+      "Din-e Ilahi",
+      "Din-i-Ilahi",
+      "Divine Faith",
+      "Tawhid-i-Ilahi"
+    ],
+    "wrongOptions": [
+      "Bábism",
+      "Wahhabism",
+      "Sikhism"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "It drew on several faiths but attracted only a small circle of followers and faded away after Akbar died in 1605.",
+    "sources": [
+      "https://www.britannica.com/topic/Din-i-Ilahi",
+      "https://britannica.com/question/What-did-Akbar-believe-in",
+      "https://en.wikipedia.org/wiki/Din-i_Ilahi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0093",
+    "question": "Who led China's 19th-century Taiping Rebellion, claiming to be the younger brother of Jesus Christ?",
+    "answer": "Hong Xiuquan",
+    "acceptedAnswers": [
+      "Hung Hsiu-ch'üan",
+      "Hung Hsiu-chuan"
+    ],
+    "wrongOptions": [
+      "Zeng Guofan",
+      "Li Hongzhang",
+      "Sun Yat-sen"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "Hong had failed the imperial civil-service exams several times before the visions that convinced him of his divine mission.",
+    "sources": [
+      "https://www.britannica.com/biography/Hong-Xiuquan",
+      "https://www.history.com/topics/china/taiping-rebellion",
+      "https://en.wikipedia.org/wiki/Hong_Xiuquan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0094",
+    "question": "At which 1896 battle did Emperor Menelik II's Ethiopian army decisively defeat an invading Italian force?",
+    "answer": "Battle of Adwa",
+    "acceptedAnswers": [
+      "Adwa",
+      "Adowa",
+      "Adua",
+      "Battle of Adowa"
+    ],
+    "wrongOptions": [
+      "Battle of Isandlwana",
+      "Battle of Omdurman",
+      "Battle of Magdala"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "The victory forced Italy to recognise Ethiopia's independence in the Treaty of Addis Ababa later that same year.",
+    "sources": [
+      "https://www.britannica.com/event/Battle-of-Adwa",
+      "https://www.history.com/news/battle-adwa-ethiopia-africa-colonization",
+      "https://www.ebsco.com/research-starters/military-history-and-science/battle-adowa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0095",
+    "question": "Which Spanish explorer crossed the Isthmus of Panama in 1513 and became the first European to see the Pacific from the Americas?",
+    "answer": "Vasco Núñez de Balboa",
+    "acceptedAnswers": [
+      "Balboa",
+      "Vasco Nunez de Balboa"
+    ],
+    "wrongOptions": [
+      "Juan Ponce de León",
+      "Francisco Pizarro",
+      "Pedro de Alvarado"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "He called it the 'South Sea', and Panama's official currency, the balboa, is named in his honour.",
+    "sources": [
+      "https://www.britannica.com/biography/Vasco-Nunez-de-Balboa",
+      "https://www.worldhistory.org/Vasco_Nunez_de_Balboa/",
+      "https://exploration.marinersmuseum.org/subject/vasco-de-balboa/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0096",
+    "question": "What was the name of the Soviet robot that in 1970 became the first remote-controlled rover to drive on another world?",
+    "answer": "Lunokhod 1",
+    "acceptedAnswers": [
+      "Lunokhod"
+    ],
+    "wrongOptions": [
+      "Sojourner",
+      "Luna 9",
+      "Yutu"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "Steered by a crew of drivers on Earth, it covered about 10 kilometres of the Moon's surface over roughly ten months.",
+    "sources": [
+      "https://space.com/35090-lunokhod-1.html",
+      "https://www.guinnessworldrecords.com/world-records/564575-first-lunar-planetary-rover",
+      "https://en.wikipedia.org/wiki/Lunokhod_1"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0097",
+    "question": "Which American pilot was captured after his U-2 spy plane was shot down over the Soviet Union in May 1960?",
+    "answer": "Francis Gary Powers",
+    "acceptedAnswers": [
+      "Gary Powers"
+    ],
+    "wrongOptions": [
+      "Chuck Yeager",
+      "John Glenn",
+      "Alan Shepard"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "In 1962 he was swapped for the Soviet spy Rudolf Abel on Berlin's Glienicke Bridge, later nicknamed the 'Bridge of Spies'.",
+    "sources": [
+      "https://www.cia.gov/stories/story/may-day-over-moscow-the-francis-gary-powers-story",
+      "https://history.state.gov/milestones/1953-1960/u2-incident",
+      "https://www.britannica.com/event/U-2-Affair"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0098",
+    "question": "Who was the last Mughal emperor, exiled to Rangoon by the British after the Indian Rebellion of 1857?",
+    "answer": "Bahadur Shah II",
+    "acceptedAnswers": [
+      "Bahadur Shah Zafar",
+      "Bahadur Shah"
+    ],
+    "wrongOptions": [
+      "Aurangzeb",
+      "Shah Alam II",
+      "Akbar II"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "He was also a respected Urdu poet who wrote under the pen name 'Zafar', meaning 'victory'.",
+    "sources": [
+      "https://www.britannica.com/biography/Bahadur-Shah-II",
+      "https://indianculture.gov.in/stories/bahadur-shah-zafar",
+      "https://en.wikipedia.org/wiki/Bahadur_Shah_II"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0099",
+    "question": "At which 1600 battle did Tokugawa Ieyasu defeat his rivals, opening the way for his family's rule over Japan?",
+    "answer": "Battle of Sekigahara",
+    "acceptedAnswers": [
+      "Sekigahara"
+    ],
+    "wrongOptions": [
+      "Battle of Nagashino",
+      "Battle of Okehazama",
+      "Battle of Dan-no-ura"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "Ieyasu was named shogun in 1603, and the Tokugawa shogunate went on to rule Japan for over 250 years, until 1867.",
+    "sources": [
+      "https://www.britannica.com/event/Battle-of-Sekigahara",
+      "https://www.ebsco.com/research-starters/military-history-and-science/battle-sekigahara",
+      "https://en.wikipedia.org/wiki/Battle_of_Sekigahara"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "his-0100",
+    "question": "Which man, who abdicated as China's emperor in 1912 as a small child, was later installed by Japan as ruler of Manchukuo?",
+    "answer": "Puyi",
+    "acceptedAnswers": [
+      "Pu Yi",
+      "Aisin-Gioro Puyi",
+      "Xuantong Emperor"
+    ],
+    "wrongOptions": [
+      "Guangxu Emperor",
+      "Yuan Shikai",
+      "Zhang Zuolin"
+    ],
+    "category": "History",
+    "difficulty": "hard",
+    "funFact": "His life story inspired Bernardo Bertolucci's 1987 film 'The Last Emperor', which won nine Academy Awards.",
+    "sources": [
+      "https://www.britannica.com/biography/Puyi",
+      "https://www.britannica.com/EBchecked/topic/331080/The-Last-Emperor",
+      "https://en.wikipedia.org/wiki/The_Last_Emperor"
+    ],
+    "timeSensitive": false
+  }
+]

@@ -1,0 +1,2223 @@
+[
+ {
+  "id": "sci-0001",
+  "question": "Which precious metal has the chemical symbol Au?",
+  "answer": "Gold",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Silver",
+   "Platinum",
+   "Copper"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "The symbol Au comes from aurum, the Latin word for gold.",
+  "sources": [
+   "https://www.britannica.com/summary/gold-chemical-element",
+   "https://en.wikipedia.org/wiki/Gold"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0002",
+  "question": "What is the lightest chemical element?",
+  "answer": "Hydrogen",
+  "acceptedAnswers": [
+   "H"
+  ],
+  "wrongOptions": [
+   "Helium",
+   "Lithium",
+   "Oxygen"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Its name was coined by Antoine Lavoisier from Greek words meaning 'water former'.",
+  "sources": [
+   "https://www.britannica.com/science/hydrogen",
+   "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier",
+   "https://en.wikipedia.org/wiki/Hydrogen"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0003",
+  "question": "In Einstein's famous equation E = mc², what does the letter c stand for?",
+  "answer": "The speed of light",
+  "acceptedAnswers": [
+   "speed of light",
+   "light speed",
+   "the speed of light in a vacuum"
+  ],
+  "wrongOptions": [
+   "The charge of an electron",
+   "The gravitational constant",
+   "The heat capacity"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Einstein first published the idea in 1905, his 'miracle year', in a short follow-up paper on relativity.",
+  "sources": [
+   "https://sites.pitt.edu/~jdnorton/teaching/HPS_0410/chapters/E=mcsquared/index.html",
+   "https://www.asc.ohio-state.edu/kilcup.1/2301/pdf/e_mc2.pdf",
+   "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0004",
+  "question": "Which English scientist set out the three laws of motion in his 1687 book Principia?",
+  "answer": "Isaac Newton",
+  "acceptedAnswers": [
+   "Newton",
+   "Sir Isaac Newton"
+  ],
+  "wrongOptions": [
+   "Galileo Galilei",
+   "Robert Hooke",
+   "Johannes Kepler"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Principia was written in Latin; its full title means 'Mathematical Principles of Natural Philosophy'.",
+  "sources": [
+   "https://www.britannica.com/topic/Principia",
+   "https://www.britannica.com/biography/Isaac-Newton/The-Principia",
+   "https://en.wikipedia.org/wiki/Philosophi%C3%A6_Naturalis_Principia_Mathematica"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0005",
+  "question": "Which metal is a liquid at normal room temperature?",
+  "answer": "Mercury",
+  "acceptedAnswers": [
+   "Hg",
+   "quicksilver"
+  ],
+  "wrongOptions": [
+   "Lead",
+   "Tin",
+   "Aluminium"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Its symbol Hg comes from the Latin hydrargyrum, meaning 'liquid silver'.",
+  "sources": [
+   "https://www.britannica.com/science/mercury-chemical-element",
+   "https://en.wikipedia.org/wiki/Mercury_(element)"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0006",
+  "question": "Diamonds are made almost entirely of which chemical element?",
+  "answer": "Carbon",
+  "acceptedAnswers": [
+   "C"
+  ],
+  "wrongOptions": [
+   "Silicon",
+   "Nitrogen",
+   "Calcium"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Graphite, the 'lead' in pencils, is also pure carbon; only the arrangement of the atoms is different.",
+  "sources": [
+   "https://www.britannica.com/topic/diamond-gemstone",
+   "https://www.scientificamerican.com/article/how-can-graphite-and-diam/",
+   "https://en.wikipedia.org/wiki/Diamond"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0007",
+  "question": "Which noble gas gives classic advertising signs their bright red-orange glow?",
+  "answer": "Neon",
+  "acceptedAnswers": [
+   "Ne"
+  ],
+  "wrongOptions": [
+   "Argon",
+   "Krypton",
+   "Xenon"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Neon was discovered in 1898 by William Ramsay and Morris Travers, and its name comes from the Greek for 'new'.",
+  "sources": [
+   "https://www.sciencehistory.org/stories/magazine/a-blaze-of-crimson-light-the-story-of-neon/",
+   "https://en.wikipedia.org/wiki/Neon_sign",
+   "https://en.wikipedia.org/wiki/Neon"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0008",
+  "question": "What is the chemical name for ordinary table salt?",
+  "answer": "Sodium chloride",
+  "acceptedAnswers": [
+   "NaCl"
+  ],
+  "wrongOptions": [
+   "Calcium carbonate",
+   "Potassium nitrate",
+   "Sodium bicarbonate"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "It is made from sodium, a metal that reacts violently with water, and chlorine, a poisonous green gas.",
+  "sources": [
+   "https://www.britannica.com/science/salt",
+   "https://www.chm.bris.ac.uk/motm/sodium-chloride/naclh.htm",
+   "https://en.wikipedia.org/wiki/Sodium_chloride"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0009",
+  "question": "Which subatomic particle carries a negative electric charge?",
+  "answer": "Electron",
+  "acceptedAnswers": [
+   "the electron"
+  ],
+  "wrongOptions": [
+   "Proton",
+   "Neutron",
+   "Photon"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "British physicist J.J. Thomson announced the discovery of the electron in 1897.",
+  "sources": [
+   "https://www.aps.org/apsnews/2000/10/discovery-of-the-electron",
+   "https://www.history.com/this-day-in-history/april-30/jj-thomson-announces-discovery-of-electrons"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0010",
+  "question": "Sound can travel through air, water and steel, but not through what?",
+  "answer": "A vacuum",
+  "acceptedAnswers": [
+   "vacuum",
+   "empty space",
+   "a perfect vacuum"
+  ],
+  "wrongOptions": [
+   "Wood",
+   "Glass",
+   "Ice"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Sound moves about four times faster in water than in air, and faster still in steel.",
+  "sources": [
+   "https://howthingsfly.si.edu/ask-an-explainer/how-does-sound-travel-through-space",
+   "https://www.sfu.ca/sonic-studio-webdav/handbook/Speed__Of_Sound.html"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0011",
+  "question": "What wedge-shaped block of glass splits white light into a rainbow of colours?",
+  "answer": "A prism",
+  "acceptedAnswers": [
+   "prism",
+   "glass prism",
+   "triangular prism"
+  ],
+  "wrongOptions": [
+   "A lens",
+   "A mirror",
+   "A filter"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "In the 1660s Isaac Newton used prisms to show that white light is a mixture of all the colours.",
+  "sources": [
+   "https://www.cabinet.ox.ac.uk/node/4307",
+   "https://catalogue.museogalileo.it/multimedia/PrismExperimentBis.html"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0012",
+  "question": "What is the everyday name for the reddish-brown iron oxide that forms when iron is exposed to water and oxygen?",
+  "answer": "Rust",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Verdigris",
+   "Tarnish",
+   "Limescale"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Both are needed: iron kept in perfectly dry air, or in water with no oxygen, does not rust.",
+  "sources": [
+   "https://www.chemguide.co.uk/14to16/metals/rusting.html",
+   "https://britannica.com/science/How-Does-Metal-Rust",
+   "https://en.wikipedia.org/wiki/Rust"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0013",
+  "question": "Dry ice is the solid form of which gas?",
+  "answer": "Carbon dioxide",
+  "acceptedAnswers": [
+   "CO2"
+  ],
+  "wrongOptions": [
+   "Nitrogen",
+   "Oxygen",
+   "Helium"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "It skips the liquid stage and turns straight into gas at about −78.5 °C, a process called sublimation.",
+  "sources": [
+   "https://www.usgs.gov/media/images/frozen-carbon-dioxide-dry-ice-sublimates-directly-a-vapor",
+   "https://britannica.com/technology/dry-ice",
+   "https://en.wikipedia.org/wiki/Dry_ice"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0014",
+  "question": "Which gas is most commonly used to fill party balloons so that they float?",
+  "answer": "Helium",
+  "acceptedAnswers": [
+   "He"
+  ],
+  "wrongOptions": [
+   "Nitrogen",
+   "Carbon dioxide",
+   "Argon"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Helium was spotted in the Sun's light in 1868, years before it was found on Earth; its name comes from the Greek helios, 'sun'.",
+  "sources": [
+   "https://www.aps.org/apsnews/2014/08/discovery-of-helium-1868",
+   "https://www.smithsonianmag.com/history/how-scientists-discovered-helium-first-alien-element-1868-180970057/"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0015",
+  "question": "Who was the first woman to win a Nobel Prize?",
+  "answer": "Marie Curie",
+  "acceptedAnswers": [
+   "Curie",
+   "Marie Skłodowska-Curie",
+   "Marie Sklodowska Curie",
+   "Madame Curie"
+  ],
+  "wrongOptions": [
+   "Rosalind Franklin",
+   "Ada Lovelace",
+   "Florence Nightingale"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "She is still the only person to win Nobel Prizes in two different sciences: physics in 1903 and chemistry in 1911.",
+  "sources": [
+   "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts",
+   "https://www.britannica.com/summary/Marie-Curies-Achievements"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0016",
+  "question": "Which everyday metal is represented by the symbol Fe?",
+  "answer": "Iron",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Lead",
+   "Tin",
+   "Zinc"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Fe comes from the Latin ferrum, which also gives us the word 'ferrous'.",
+  "sources": [
+   "https://www.britannica.com/summary/iron-chemical-element",
+   "https://kids.britannica.com/students/article/iron/275091",
+   "https://en.wikipedia.org/wiki/Iron"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0017",
+  "question": "On the pH scale, what number indicates a neutral solution such as pure water?",
+  "answer": "7",
+  "acceptedAnswers": [
+   "seven",
+   "pH 7"
+  ],
+  "wrongOptions": [
+   "0",
+   "1",
+   "14"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "The scale is logarithmic, so each step down the scale means ten times more acidic.",
+  "sources": [
+   "https://www.sciencehistory.org/education/scientific-biographies/soren-sorensen/",
+   "https://en.wikipedia.org/wiki/PH"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0018",
+  "question": "What unit is used to measure the power of electrical appliances such as light bulbs?",
+  "answer": "Watt",
+  "acceptedAnswers": [
+   "watts",
+   "W"
+  ],
+  "wrongOptions": [
+   "Volt",
+   "Ampere",
+   "Coulomb"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "It is named after Scottish engineer James Watt and equals one joule of energy per second.",
+  "sources": [
+   "https://www.britannica.com/science/watt-unit-of-measurement",
+   "https://britannica.com/question/Is-the-watt-named-for-James-Watt",
+   "https://en.wikipedia.org/wiki/Watt"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0019",
+  "question": "How many colours are traditionally named in a rainbow?",
+  "answer": "Seven",
+  "acceptedAnswers": [
+   "7"
+  ],
+  "wrongOptions": [
+   "Five",
+   "Six",
+   "Eight"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Isaac Newton settled on seven, adding indigo, partly to match the seven notes of a musical scale.",
+  "sources": [
+   "https://metoffice.gov.uk/learning/rainbows/colours-of-the-rainbow",
+   "https://www.the-scientist.com/newtons-color-theory-ca-1665-31931"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0020",
+  "question": "At sea level, at what temperature in degrees Celsius does pure water boil?",
+  "answer": "100 °C",
+  "acceptedAnswers": [
+   "100",
+   "100 degrees",
+   "100 degrees Celsius",
+   "100C"
+  ],
+  "wrongOptions": [
+   "80 °C",
+   "90 °C",
+   "110 °C"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "On the summit of Mount Everest the low air pressure means water boils at only about 68 °C.",
+  "sources": [
+   "https://www.livescience.com/chemistry/whats-the-highest-temperature-water-can-freeze-and-the-lowest-it-can-boil-on-earth",
+   "https://britannica.com/question/When-does-water-boil",
+   "https://en.wikipedia.org/wiki/Boiling_point"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0021",
+  "question": "Which Russian chemist published a periodic table in 1869 that left gaps for elements not yet discovered?",
+  "answer": "Dmitri Mendeleev",
+  "acceptedAnswers": [
+   "Mendeleev",
+   "Mendeleyev",
+   "Dmitri Mendeleyev"
+  ],
+  "wrongOptions": [
+   "John Dalton",
+   "Mikhail Lomonosov",
+   "Robert Boyle"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "His predictions came true when gallium (1875), scandium (1879) and germanium (1886) were discovered.",
+  "sources": [
+   "https://www.britannica.com/biography/Dmitri-Mendeleev",
+   "https://www.sciencenews.org/article/periodic-table-history-chemical-elements-150-anniversary",
+   "https://en.wikipedia.org/wiki/Dmitri_Mendeleev"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0022",
+  "question": "What is the SI unit of electrical resistance?",
+  "answer": "Ohm",
+  "acceptedAnswers": [
+   "ohms",
+   "Ω"
+  ],
+  "wrongOptions": [
+   "Volt",
+   "Farad",
+   "Coulomb"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "It honours German physicist Georg Ohm, whose law linking voltage, current and resistance appeared in an 1827 book.",
+  "sources": [
+   "https://www.eia.gov/kids/history-of-energy/famous-people/ohm.php",
+   "https://www.britannica.com/biography/Georg-Ohm"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0023",
+  "question": "What element is represented by the letter K on the periodic table?",
+  "answer": "Potassium",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Krypton",
+   "Calcium",
+   "Carbon"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "K comes from 'kalium'; Humphry Davy first isolated the metal in 1807 by passing electricity through molten potash.",
+  "sources": [
+   "https://periodic-table.rsc.org/podcast/19/Potassium",
+   "https://www.britannica.com/science/potassium"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0024",
+  "question": "Pb on the periodic table stands for which heavy metal?",
+  "answer": "Lead",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Platinum",
+   "Palladium",
+   "Plutonium"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "The symbol comes from the Latin plumbum, which is also the root of the word 'plumber'.",
+  "sources": [
+   "https://www.etymonline.com/word/plumber",
+   "https://vanderkrogt.net/elements/element.php?num=82",
+   "https://en.wikipedia.org/wiki/Lead"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0025",
+  "question": "Which Indian physicist won the 1930 Nobel Prize in Physics for his work on how light scatters?",
+  "answer": "C. V. Raman",
+  "acceptedAnswers": [
+   "Raman",
+   "CV Raman",
+   "Chandrasekhara Venkata Raman",
+   "Sir C. V. Raman"
+  ],
+  "wrongOptions": [
+   "Homi Bhabha",
+   "Jagadish Chandra Bose",
+   "Meghnad Saha"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "India celebrates National Science Day every 28 February, the date in 1928 when he announced the Raman effect.",
+  "sources": [
+   "https://www.tribuneindia.com/news/anniversary/honouring-ramans-light-legacy",
+   "https://www.business-standard.com/india-news/national-science-day-cv-raman-effect-discovery-quantum-physics-125022800554_1.html",
+   "https://en.wikipedia.org/wiki/C._V._Raman"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0026",
+  "question": "Roughly how fast does sound travel through air at room temperature?",
+  "answer": "About 343 m/s",
+  "acceptedAnswers": [
+   "343 m/s",
+   "343",
+   "340 m/s",
+   "about 343 metres per second",
+   "343 meters per second"
+  ],
+  "wrongOptions": [
+   "About 34 m/s",
+   "About 3,430 m/s",
+   "About 300,000 km/s"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "That's why you can judge a storm's distance: thunder takes roughly three seconds to travel one kilometre.",
+  "sources": [
+   "https://www.sfu.ca/sonic-studio-webdav/handbook/Speed__Of_Sound.html",
+   "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+   "https://en.wikipedia.org/wiki/Speed_of_sound"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0027",
+  "question": "What effect explains why an ambulance siren seems to drop in pitch as it passes you?",
+  "answer": "The Doppler effect",
+  "acceptedAnswers": [
+   "Doppler effect",
+   "Doppler shift",
+   "Doppler"
+  ],
+  "wrongOptions": [
+   "The photoelectric effect",
+   "The Coriolis effect",
+   "The Hall effect"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "It was first tested in 1845 by having horn players perform on a moving train as it passed listeners.",
+  "sources": [
+   "https://www.lindahall.org/about/news/scientist-of-the-day/christian-doppler/",
+   "https://ebsco.com/research-starters/history/christian-doppler"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0028",
+  "question": "Which Swedish chemist and inventor patented dynamite in 1867?",
+  "answer": "Alfred Nobel",
+  "acceptedAnswers": [
+   "Nobel"
+  ],
+  "wrongOptions": [
+   "Anders Celsius",
+   "Jöns Jacob Berzelius",
+   "Carl Linnaeus"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "His will left most of his fortune to fund the Nobel Prizes, first awarded in 1901.",
+  "sources": [
+   "https://www.nobelprize.org/alfred_nobel/biographical/articles/life-work/",
+   "https://www.britannica.com/summary/Alfred-Nobel",
+   "https://en.wikipedia.org/wiki/Alfred_Nobel"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0029",
+  "question": "Absolute zero, the coldest possible temperature, is about how many degrees Celsius?",
+  "answer": "−273.15 °C",
+  "acceptedAnswers": [
+   "-273.15",
+   "-273",
+   "-273 °C",
+   "−273",
+   "minus 273"
+  ],
+  "wrongOptions": [
+   "−100 °C",
+   "−196 °C",
+   "−1,000 °C"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "It equals 0 on the Kelvin scale and, by the laws of physics, can be approached but never actually reached.",
+  "sources": [
+   "https://britannica.com/science/absolute-zero",
+   "https://www.ebsco.com/research-starters/physics/absolute-zero-temperature"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0030",
+  "question": "What collective name is given to the very unreactive elements in the far-right column of the periodic table?",
+  "answer": "Noble gases",
+  "acceptedAnswers": [
+   "the noble gases",
+   "inert gases",
+   "group 18"
+  ],
+  "wrongOptions": [
+   "Halogens",
+   "Alkali metals",
+   "Lanthanides"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "They were long thought unable to form compounds, until chemists made the first xenon compound in 1962.",
+  "sources": [
+   "https://www.britannica.com/science/noble-gas",
+   "https://ebsco.com/research-starters/chemistry/inert-gases"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0031",
+  "question": "Marie Curie named which radioactive element after her homeland?",
+  "answer": "Polonium",
+  "acceptedAnswers": [
+   "Po"
+  ],
+  "wrongOptions": [
+   "Radium",
+   "Francium",
+   "Curium"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Poland was not an independent country in 1898, so the name was partly meant to draw attention to its situation.",
+  "sources": [
+   "https://www.rsc.org/news-events/articles/2006/11-november/polonium-news",
+   "https://www.britannica.com/science/polonium"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0032",
+  "question": "Which New Zealand-born physicist discovered the atomic nucleus in 1911?",
+  "answer": "Ernest Rutherford",
+  "acceptedAnswers": [
+   "Rutherford",
+   "Lord Rutherford"
+  ],
+  "wrongOptions": [
+   "Niels Bohr",
+   "J. J. Thomson",
+   "James Chadwick"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "His portrait has appeared on New Zealand's $100 banknote since 1992.",
+  "sources": [
+   "https://www.rbnz.govt.nz/money-and-cash/banknotes-and-coins/banknotes-in-circulation/100-banknote",
+   "https://nzhistory.govt.nz/people/ernest-rutherford",
+   "https://teara.govt.nz/biographies/3r37/rutherford-ernest",
+   "https://en.wikipedia.org/wiki/New_Zealand_one_hundred-dollar_note"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0033",
+  "question": "The SI unit of magnetic flux density is named after which Serbian-American inventor?",
+  "answer": "Nikola Tesla",
+  "acceptedAnswers": [
+   "Tesla"
+  ],
+  "wrongOptions": [
+   "Thomas Edison",
+   "George Westinghouse",
+   "Alexander Graham Bell"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "The unit was adopted at the General Conference on Weights and Measures in Paris in 1960.",
+  "sources": [
+   "https://www.nist.gov/blogs/taking-measure/whats-name-tesla",
+   "https://en.wikipedia.org/wiki/Tesla_(unit)"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0034",
+  "question": "What gas, whose molecules are made of three oxygen atoms, forms a protective layer high in the atmosphere?",
+  "answer": "Ozone",
+  "acceptedAnswers": [
+   "O3"
+  ],
+  "wrongOptions": [
+   "Carbon dioxide",
+   "Methane",
+   "Argon"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Its name comes from the Greek 'ozein', meaning 'to smell', because of its sharp odour.",
+  "sources": [
+   "https://www.chm.bris.ac.uk/motm/ozone/ozoneh.htm",
+   "https://encyclopedia.airliquide.com/ozone",
+   "https://en.wikipedia.org/wiki/Ozone"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0035",
+  "question": "What name is given to a metal enclosure that blocks outside electric fields, like the shielding in a microwave oven?",
+  "answer": "Faraday cage",
+  "acceptedAnswers": [
+   "Faraday shield",
+   "a Faraday cage"
+  ],
+  "wrongOptions": [
+   "Tesla coil",
+   "Leyden jar",
+   "Wheatstone bridge"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "In 1836 Faraday lined a 12-foot room with metal foil at London's Royal Institution and showed no charge got inside.",
+  "sources": [
+   "https://livescience.com/what-is-a-faraday-cage",
+   "https://en.wikipedia.org/wiki/Faraday_cage"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0036",
+  "question": "Which French chemist, often called the father of modern chemistry, was guillotined in 1794?",
+  "answer": "Antoine Lavoisier",
+  "acceptedAnswers": [
+   "Lavoisier",
+   "Antoine-Laurent Lavoisier",
+   "Antoine-Laurent de Lavoisier"
+  ],
+  "wrongOptions": [
+   "Louis Pasteur",
+   "Joseph Priestley",
+   "Joseph Louis Gay-Lussac"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "He was executed over his job as a tax collector; his wife Marie-Anne was his scientific partner and illustrator.",
+  "sources": [
+   "https://www.sciencehistory.org/education/scientific-biographies/antoine-laurent-lavoisier",
+   "https://www.britannica.com/summary/Antoine-Lavoisier"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0037",
+  "question": "Which element is the most electronegative, ranking highest on the Pauling scale?",
+  "answer": "Fluorine",
+  "acceptedAnswers": [
+   "F"
+  ],
+  "wrongOptions": [
+   "Oxygen",
+   "Chlorine",
+   "Nitrogen"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "It was so dangerous to isolate that early researchers became known as 'fluorine martyrs'; Henri Moissan finally did it in 1886.",
+  "sources": [
+   "https://www.chm.bris.ac.uk/motm/fluorine/fluorinejs.htm",
+   "https://www.britannica.com/science/fluorine",
+   "https://nobelprize.org/laureate/165"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0038",
+  "question": "What is the name for the bending of light as it passes from one material into another, making a straw look bent in water?",
+  "answer": "Refraction",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Reflection",
+   "Diffraction",
+   "Polarization"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Eyeglasses, camera lenses and the lens in your own eye all focus light by refraction.",
+  "sources": [
+   "https://www.amnh.org/explore/ology/physics/see-the-light2/refraction",
+   "https://micro.magnet.fsu.edu/optics/lightandcolor/refraction.html"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0039",
+  "question": "What gas, used by dentists to relax patients, is commonly known as laughing gas?",
+  "answer": "Nitrous oxide",
+  "acceptedAnswers": [
+   "N2O",
+   "dinitrogen monoxide",
+   "dinitrogen oxide"
+  ],
+  "wrongOptions": [
+   "Nitrogen dioxide",
+   "Carbon monoxide",
+   "Ammonia"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Chemist Humphry Davy coined the name 'laughing gas' after testing it on himself and visitors in Bristol.",
+  "sources": [
+   "https://www.chm.bris.ac.uk/motm/n2o/n2oh.htm",
+   "https://ebsco.com/research-starters/history/earliest-anesthetics",
+   "https://en.wikipedia.org/wiki/Nitrous_oxide",
+   "https://www.open.edu/openlearn/history-the-arts/history-science-technology-medicine/humphry-davy-laughing-gas-and-the-era-self-experimentation"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0040",
+  "question": "Bronze is an alloy made mainly of copper and which other metal?",
+  "answer": "Tin",
+  "acceptedAnswers": [
+   "Sn"
+  ],
+  "wrongOptions": [
+   "Zinc",
+   "Iron",
+   "Silver"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "The alloy was so important that a whole era of human history, the Bronze Age, is named after it.",
+  "sources": [
+   "https://kids.britannica.com/students/article/bronze/273362",
+   "https://kids.britannica.com/students/article/Bronze-Age/442992",
+   "https://en.wikipedia.org/wiki/Bronze"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0041",
+  "question": "Which physicist became Japan's first Nobel laureate in 1949 for predicting the meson?",
+  "answer": "Hideki Yukawa",
+  "acceptedAnswers": [
+   "Yukawa"
+  ],
+  "wrongOptions": [
+   "Sin-Itiro Tomonaga",
+   "Leo Esaki",
+   "Hantaro Nagaoka"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "He proposed the particle in 1935; a matching particle, the pion, was finally found in cosmic rays in 1947.",
+  "sources": [
+   "https://physicsworld.com/a/particle-physicist-hideki-yukawa-japans-first-nobel-laureate/",
+   "https://www.nobelprize.org/prizes/physics/1949/yukawa/facts/"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0042",
+  "question": "Which Austrian physicist, working with her nephew Otto Frisch, gave the first explanation of nuclear fission in 1939?",
+  "answer": "Lise Meitner",
+  "acceptedAnswers": [
+   "Meitner"
+  ],
+  "wrongOptions": [
+   "Marie Curie",
+   "Irène Joliot-Curie",
+   "Emmy Noether"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "Otto Hahn alone got the 1944 Chemistry Nobel for fission, but element 109, meitnerium, now honours her.",
+  "sources": [
+   "https://www.aps.org/apsnews/2015/02/1939-meitner-frisch-nuclear-fission",
+   "https://theconversation.com/lise-meitner-the-forgotten-woman-of-nuclear-physics-who-deserved-a-nobel-prize-106220"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0043",
+  "question": "The symbol W on the periodic table stands for which metal?",
+  "answer": "Tungsten",
+  "acceptedAnswers": [
+   "Wolfram"
+  ],
+  "wrongOptions": [
+   "Vanadium",
+   "Osmium",
+   "Zinc"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "W comes from its other name, wolfram, and it has the highest melting point of any metal, about 3,400 °C.",
+  "sources": [
+   "https://www.britannica.com/science/tungsten-chemical-element",
+   "https://en.wikipedia.org/wiki/Tungsten"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0044",
+  "question": "Roughly how many particles are in one mole of a substance?",
+  "answer": "6.022 × 10^23",
+  "acceptedAnswers": [
+   "6.022 x 10^23",
+   "6.02 × 10^23",
+   "6.02 x 10^23",
+   "6.022e23",
+   "602 sextillion"
+  ],
+  "wrongOptions": [
+   "3.00 × 10^8",
+   "6.674 × 10^-11",
+   "1.602 × 10^-19"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "Since the 2019 SI revision, the Avogadro constant has been fixed at exactly 6.02214076 × 10^23 per mole.",
+  "sources": [
+   "https://www.nist.gov/si-redefinition/meet-constants",
+   "https://en.wikipedia.org/wiki/Avogadro_constant"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0045",
+  "question": "Which reddish-brown halogen is the only non-metallic element that is liquid at room temperature?",
+  "answer": "Bromine",
+  "acceptedAnswers": [
+   "Br"
+  ],
+  "wrongOptions": [
+   "Chlorine",
+   "Iodine",
+   "Fluorine"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "Its name comes from the Greek 'bromos', meaning stench, because of its strong, choking smell.",
+  "sources": [
+   "https://www.livescience.com/32072-bromine.html",
+   "https://www.britannica.com/science/bromine?oasmId=891",
+   "https://periodic.lanl.gov/35.shtml"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0046",
+  "question": "Which scholar, born in Basra around 965, wrote the Book of Optics explaining that we see because light enters the eye?",
+  "answer": "Ibn al-Haytham",
+  "acceptedAnswers": [
+   "Alhazen",
+   "Alhacen",
+   "al-Haytham",
+   "Ibn al Haytham"
+  ],
+  "wrongOptions": [
+   "Al-Khwarizmi",
+   "Avicenna",
+   "Al-Biruni"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "After failing to tame the Nile floods, he is said to have feigned madness and stayed confined at home until Caliph al-Hakim died in 1021.",
+  "sources": [
+   "https://www.britannica.com/biography/Ibn-al-Haytham",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0047",
+  "question": "Particles called bosons are named after which Indian physicist?",
+  "answer": "Satyendra Nath Bose",
+  "acceptedAnswers": [
+   "S. N. Bose",
+   "Bose",
+   "Satyendranath Bose",
+   "SN Bose"
+  ],
+  "wrongOptions": [
+   "Homi Bhabha",
+   "Meghnad Saha",
+   "Subrahmanyan Chandrasekhar"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "In 1924 he mailed a paper to Einstein, who translated it into German himself and got it published.",
+  "sources": [
+   "https://physicstoday.aip.org/news/satyendra-bose",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Bose/"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0048",
+  "question": "Which Chinese-American physicist's 1956 cobalt-60 experiment showed that the weak nuclear force can tell left from right?",
+  "answer": "Chien-Shiung Wu",
+  "acceptedAnswers": [
+   "Wu",
+   "C. S. Wu",
+   "Madame Wu",
+   "Chien Shiung Wu"
+  ],
+  "wrongOptions": [
+   "Maria Goeppert Mayer",
+   "Vera Rubin",
+   "Rosalind Franklin"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "Theorists Lee and Yang won the 1957 Nobel Prize for the idea her experiment confirmed, but Wu was not included.",
+  "sources": [
+   "https://www.britannica.com/biography/Chien-Shiung-Wu",
+   "https://aps.org/apsnews/2022/09/lee-yang-parity",
+   "https://en.wikipedia.org/wiki/Wu_experiment"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0049",
+  "question": "Which Danish chemist introduced the pH scale in 1909?",
+  "answer": "Søren Sørensen",
+  "acceptedAnswers": [
+   "Sørensen",
+   "Sorensen",
+   "Soren Sorensen",
+   "S. P. L. Sørensen",
+   "Søren Peder Lauritz Sørensen"
+  ],
+  "wrongOptions": [
+   "Niels Bohr",
+   "Svante Arrhenius",
+   "Johannes Brønsted"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "He came up with it at the Carlsberg Laboratory in Copenhagen, which was funded by the beer company.",
+  "sources": [
+   "https://www.sciencehistory.org/education/scientific-biographies/soren-sorensen/",
+   "https://www.museion.ku.dk/blog/100-years-with-ph/",
+   "https://en.wikipedia.org/wiki/S._P._L._S%C3%B8rensen"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0050",
+  "question": "Which French engineer first showed neon lighting to the public, at the 1910 Paris Motor Show?",
+  "answer": "Georges Claude",
+  "acceptedAnswers": [
+   "Claude"
+  ],
+  "wrongOptions": [
+   "Gustave Eiffel",
+   "Louis Blériot",
+   "André-Marie Ampère"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "He got his neon as a by-product of liquefying air, the business behind the company L'Air Liquide he co-founded in 1902.",
+  "sources": [
+   "https://aps.org/apsnews/2015/12/neon-lights",
+   "https://www.sciencehistory.org/stories/magazine/a-blaze-of-crimson-light-the-story-of-neon/"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0051",
+  "question": "Which organelle is nicknamed the \"powerhouse of the cell\" because it produces most of the cell's energy?",
+  "answer": "Mitochondrion",
+  "acceptedAnswers": [
+   "Mitochondria",
+   "Mitochondrion (mitochondria)"
+  ],
+  "wrongOptions": [
+   "Ribosome",
+   "Nucleus",
+   "Golgi apparatus"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Nearly all of your mitochondria, and the small loop of DNA they carry, are inherited from your mother.",
+  "sources": [
+   "https://www.britannica.com/science/mitochondrion",
+   "https://britannica.com/question/What-do-the-mitochondria-do",
+   "https://www.ebsco.com/research-starters/science/mitochondria"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0052",
+  "question": "Which naturalist published \"On the Origin of Species\" in 1859, setting out the theory of evolution by natural selection?",
+  "answer": "Charles Darwin",
+  "acceptedAnswers": [
+   "Darwin"
+  ],
+  "wrongOptions": [
+   "Gregor Mendel",
+   "Jean-Baptiste Lamarck",
+   "Louis Pasteur"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "The first printing of about 1,250 copies sold out on the first day of the publisher's trade sale to booksellers.",
+  "sources": [
+   "https://britannica.com/topic/Origin-of-Species",
+   "https://darwin-online.org.uk/EditorialIntroductions/Chancellor_vanWyhe_Origin1st.html",
+   "https://en.wikipedia.org/wiki/Origin_of_Species",
+   "https://darwinproject.ac.uk/charles-darwin-and-his-publisher"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0053",
+  "question": "What twisted-ladder shape did Watson and Crick describe for the DNA molecule in 1953?",
+  "answer": "Double helix",
+  "acceptedAnswers": [
+   "A double helix",
+   "Helix"
+  ],
+  "wrongOptions": [
+   "Triple helix",
+   "Single spiral",
+   "Hollow sphere"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Francis Crick reportedly announced in Cambridge's Eagle pub that they had \"found the secret of life\".",
+  "sources": [
+   "https://www.pbs.org/newshour/health/the-pub-where-the-secret-of-life-was-first-announced",
+   "https://profiles.nlm.nih.gov/spotlight/sc/feature/doublehelix",
+   "https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0054",
+  "question": "What is the largest planet in our Solar System?",
+  "answer": "Jupiter",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Saturn",
+   "Neptune",
+   "Uranus"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Jupiter is more than twice as massive as all the other planets in the Solar System put together.",
+  "sources": [
+   "https://science.nasa.gov/jupiter/",
+   "https://www.space.com/7-jupiter-largest-planet-solar-system.html",
+   "https://www.ebsco.com/research-starters/astronomy-and-astrophysics/jupiter"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0055",
+  "question": "Which planet is nicknamed the \"Red Planet\" because of the rusty iron minerals in its dust?",
+  "answer": "Mars",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Venus",
+   "Mercury",
+   "Jupiter"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Mars has two small, potato-shaped moons, Phobos and Deimos, named after the sons of the Greek war god Ares.",
+  "sources": [
+   "https://science.nasa.gov/mars/facts/",
+   "https://www.esa.int/ESA_Multimedia/Images/2025/02/Why_is_Mars_red",
+   "https://www.livescience.com/facts-about-mars"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0056",
+  "question": "Which physicist wrote the 1988 popular-science bestseller A Brief History of Time?",
+  "answer": "Stephen Hawking",
+  "acceptedAnswers": [
+   "Hawking"
+  ],
+  "wrongOptions": [
+   "Carl Sagan",
+   "Richard Feynman",
+   "Neil deGrasse Tyson"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "The book has sold more than 25 million copies and has been translated into some 40 languages.",
+  "sources": [
+   "https://www.britannica.com/biography/Stephen-Hawking",
+   "https://en.wikipedia.org/wiki/A_Brief_History_of_Time"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0057",
+  "question": "Which planet has the largest and most spectacular ring system, made mostly of chunks of ice?",
+  "answer": "Saturn",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Jupiter",
+   "Uranus",
+   "Neptune"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Saturn is the only planet less dense than water, so in theory it would float in a big enough bathtub.",
+  "sources": [
+   "https://science.nasa.gov/saturn/facts",
+   "https://starchild.gsfc.nasa.gov/docs/StarChild/solar_system_level2/saturn.html",
+   "https://kids.britannica.com/students/article/Saturn/345008"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0058",
+  "question": "What is the closest star to Earth?",
+  "answer": "The Sun",
+  "acceptedAnswers": [
+   "Sun",
+   "Sol"
+  ],
+  "wrongOptions": [
+   "Proxima Centauri",
+   "Sirius",
+   "Polaris"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Sunlight takes about 8 minutes to reach Earth, so you always see the Sun as it was a few minutes ago.",
+  "sources": [
+   "https://www.esa.int/kids/en/learn/Our_Universe/The_Sun/Our_nearest_star",
+   "https://stardate.org/faq/what-is-the-nearest-star",
+   "https://spaceplace.nasa.gov/all-about-the-sun"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0059",
+  "question": "What is the name of the supercontinent that combined almost all of Earth's land before breaking apart around 200 million years ago?",
+  "answer": "Pangaea",
+  "acceptedAnswers": [
+   "Pangea"
+  ],
+  "wrongOptions": [
+   "Gondwana",
+   "Laurasia",
+   "Atlantis"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "The name comes from Greek and means \"all lands\" or \"all Earth\".",
+  "sources": [
+   "https://www.britannica.com/place/Pangea",
+   "https://www.livescience.com/38218-facts-about-pangaea.html",
+   "https://en.wikipedia.org/wiki/Pangaea"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0060",
+  "question": "Which Scottish scientist discovered penicillin in 1928 after noticing mould killing bacteria in a dish?",
+  "answer": "Alexander Fleming",
+  "acceptedAnswers": [
+   "Fleming",
+   "Sir Alexander Fleming"
+  ],
+  "wrongOptions": [
+   "Joseph Lister",
+   "Louis Pasteur",
+   "Edward Jenner"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Fleming spotted the mould on a dish of Staphylococcus bacteria when he came back from a summer holiday.",
+  "sources": [
+   "https://www.sciencehistory.org/historical-profile/alexander-fleming",
+   "https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic",
+   "https://www.livescience.com/health/science-history-alexander-fleming-wakes-up-to-funny-mold-in-his-petri-dish-and-accidentally-discovers-the-first-antibiotic-sept-28-1928"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0061",
+  "question": "What is molten rock called while it is still underground?",
+  "answer": "Magma",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Lava",
+   "Basalt",
+   "Obsidian"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Once that molten rock erupts onto the surface, geologists call it lava instead.",
+  "sources": [
+   "https://pubs.usgs.gov/gip/volcus/page42.html",
+   "https://pubs.usgs.gov/gip/volc/nature.html",
+   "https://en.wikipedia.org/wiki/Magma"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0062",
+  "question": "What type of rock forms when magma or lava cools and hardens?",
+  "answer": "Igneous",
+  "acceptedAnswers": [
+   "Igneous rock"
+  ],
+  "wrongOptions": [
+   "Sedimentary",
+   "Metamorphic",
+   "Clastic"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "\"Igneous\" comes from the Latin word ignis, meaning fire. Granite and basalt are two common examples.",
+  "sources": [
+   "https://www.usgs.gov/faqs/what-are-igneous-rocks",
+   "https://www.dictionary.com/browse/igneous",
+   "https://volcanoes.usgs.gov/vsc/glossary/igneous.html"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0063",
+  "question": "Which planet is the hottest in the Solar System, even though it is not the closest to the Sun?",
+  "answer": "Venus",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Mercury",
+   "Mars",
+   "Jupiter"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Venus spins backwards compared with most planets, and one Venus day lasts longer than its year.",
+  "sources": [
+   "https://spaceplace.nasa.gov/all-about-venus/",
+   "https://www.rmg.co.uk/stories/space-astronomy/interesting-facts-about-venus",
+   "https://www.space.com/15988-venus-planet-weird-facts.html"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0064",
+  "question": "What is the name of the instrument that detects and records the shaking of an earthquake?",
+  "answer": "Seismograph",
+  "acceptedAnswers": [
+   "Seismometer"
+  ],
+  "wrongOptions": [
+   "Barometer",
+   "Anemometer",
+   "Hygrometer"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "In AD 132, Chinese scholar Zhang Heng built an earthquake detector in which a bronze ball dropped into a toad's mouth.",
+  "sources": [
+   "https://www.britannica.com/science/seismograph",
+   "https://usgs.gov/faqs/what-was-first-instrument-actually-recorded-earthquake",
+   "https://collection.sciencemuseum.org.uk/objects/co54055/model-of-the-zhang-heng-seismoscope-seismoscope"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0065",
+  "question": "Which monk is called the father of genetics for his experiments breeding pea plants?",
+  "answer": "Gregor Mendel",
+  "acceptedAnswers": [
+   "Mendel"
+  ],
+  "wrongOptions": [
+   "Charles Darwin",
+   "Louis Pasteur",
+   "Carl Linnaeus"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Mendel published his results in 1866, but they were largely ignored until scientists rediscovered them in 1900.",
+  "sources": [
+   "https://nationalgeographic.com/science/article/gregor-mendel-genetics",
+   "https://www.jic.ac.uk/research-impact/molecules-from-nature/impact/peas/the-history-of-pea-research-at-the-john-innes-centre/gregor-mendel-the-father-of-genetics/",
+   "https://en.wikipedia.org/wiki/Gregor_Mendel"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0066",
+  "question": "What was the name of the first artificial satellite, launched by the Soviet Union in 1957?",
+  "answer": "Sputnik 1",
+  "acceptedAnswers": [
+   "Sputnik"
+  ],
+  "wrongOptions": [
+   "Explorer 1",
+   "Vostok 1",
+   "Telstar"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Sputnik was a metal ball about the size of a beach ball, and radio hobbyists worldwide could hear its beeping signal.",
+  "sources": [
+   "https://www.aps.org/apsnews/2007/10/soviets-launch-first-satellite-orbit",
+   "https://www.smithsonianmag.com/space/60-years-sputnik-180965102/",
+   "https://www.ebsco.com/research-starters/history/sputnik-i"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0067",
+  "question": "What is the name of the galaxy that contains our Solar System?",
+  "answer": "The Milky Way",
+  "acceptedAnswers": [
+   "Milky Way",
+   "Milky Way Galaxy"
+  ],
+  "wrongOptions": [
+   "Andromeda",
+   "Triangulum",
+   "Whirlpool Galaxy"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "The word \"galaxy\" itself comes from the Greek word for milk, after the milky band of light across the night sky.",
+  "sources": [
+   "https://www.space.com/34652-milky-way-name-origin.html",
+   "https://www.rmg.co.uk/stories/space-astronomy/guide-milky-way-our-home-galaxy",
+   "https://en.wikipedia.org/wiki/Milky_Way"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0068",
+  "question": "What is the name of Earth's thin, rocky outermost layer?",
+  "answer": "Crust",
+  "acceptedAnswers": [
+   "The crust",
+   "Earth's crust"
+  ],
+  "wrongOptions": [
+   "Mantle",
+   "Outer core",
+   "Inner core"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Under the oceans the crust can be only about 5 km thick, far thinner than under the continents.",
+  "sources": [
+   "https://education.nationalgeographic.org/resource/crust/",
+   "https://www.britannica.com/science/plate-tectonics/Earths-layers",
+   "https://en.wikipedia.org/wiki/Earth%27s_crust"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0069",
+  "question": "Of the eight planets orbiting the Sun, which one has the smallest diameter?",
+  "answer": "Mercury",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Mars",
+   "Venus",
+   "Earth"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "Mercury is only slightly wider than Earth's Moon, and it races around the Sun in just 88 Earth days.",
+  "sources": [
+   "https://science.nasa.gov/mercury/facts",
+   "https://spaceplace.nasa.gov/all-about-mercury/en",
+   "https://www.planetary.org/worlds/mercury"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0070",
+  "question": "What name is given to a series of giant sea waves usually caused by an undersea earthquake?",
+  "answer": "Tsunami",
+  "acceptedAnswers": [
+   "Tsunamis"
+  ],
+  "wrongOptions": [
+   "Monsoon",
+   "Typhoon",
+   "Rip current"
+  ],
+  "category": "Science",
+  "difficulty": "easy",
+  "funFact": "\"Tsunami\" is Japanese for \"harbour wave\".",
+  "sources": [
+   "https://www.noaa.gov/jetstream/tsunamis",
+   "https://www.npr.org/2011/03/18/134600508/history-of-tsunami-the-word-and-the-wave",
+   "https://earthweb.ess.washington.edu/tsunami/general/physics/meaning.html"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0071",
+  "question": "Which English scientist coined the biological term \"cell\" after studying thin slices of cork under a microscope?",
+  "answer": "Robert Hooke",
+  "acceptedAnswers": [
+   "Hooke"
+  ],
+  "wrongOptions": [
+   "Antonie van Leeuwenhoek",
+   "Matthias Schleiden",
+   "Rudolf Virchow"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Hooke published his drawings in the 1665 book Micrographia; the empty cork compartments reminded him of the small rooms, or cells, where monks lived.",
+  "sources": [
+   "https://ucmp.berkeley.edu/history/hooke.html",
+   "https://www.sciencefriday.com/articles/the-origin-of-the-word-cell/",
+   "https://en.wikipedia.org/wiki/Micrographia"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0072",
+  "question": "Born in Scotland in 1996, what was the name of the first mammal cloned from an adult body cell?",
+  "answer": "Dolly the sheep",
+  "acceptedAnswers": [
+   "Dolly"
+  ],
+  "wrongOptions": [
+   "Polly the goat",
+   "Snuppy the dog",
+   "Molly the cow"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Dolly was cloned from a mammary gland cell, so the Roslin team named her after the country singer Dolly Parton.",
+  "sources": [
+   "https://vet.ed.ac.uk/roslin/about/history/dolly/facts/life-of-dolly",
+   "https://www.nms.ac.uk/discover-catalogue/the-story-of-dolly-the-sheep",
+   "https://en.wikipedia.org/wiki/Dolly_(sheep)"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0073",
+  "question": "In the DNA double helix, the base adenine always pairs with which other base?",
+  "answer": "Thymine",
+  "acceptedAnswers": [
+   "T"
+  ],
+  "wrongOptions": [
+   "Guanine",
+   "Cytosine",
+   "Uracil"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Before the double helix was known, Erwin Chargaff found DNA always holds equal amounts of adenine and thymine, a clue to this pairing.",
+  "sources": [
+   "https://www.mun.ca/biology/scarr/Base_pairing_rules.html",
+   "https://courses.lumenlearning.com/suny-microbiology/chapter/structure-and-function-of-dna/",
+   "https://en.wikipedia.org/wiki/Chargaff%27s_rules"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0074",
+  "question": "Which moon of Saturn is the only moon in the Solar System with a thick atmosphere?",
+  "answer": "Titan",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Europa",
+   "Enceladus",
+   "Ganymede"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "In 2005 ESA's Huygens probe landed on Titan; as of 2025 it is still the most distant landing ever made on another world.",
+  "sources": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Celebrating_the_fifth_anniversary_of_Huygens_Titan_touchdown",
+   "https://www.nasa.gov/missions/cassini/nasa-and-esa-celebrate-10-years-since-titan-landing",
+   "https://en.wikipedia.org/wiki/Huygens_probe"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0075",
+  "question": "What is the name of the giant Martian shield volcano that is the tallest known volcano in the Solar System?",
+  "answer": "Olympus Mons",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Mauna Kea",
+   "Valles Marineris",
+   "Maxwell Montes"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Olympus Mons stands about 22 km high, roughly two and a half times the height of Mount Everest above sea level.",
+  "sources": [
+   "https://www.britannica.com/place/Olympus-Mons",
+   "https://www.ebsco.com/research-starters/astronomy-and-astrophysics/olympus-mons",
+   "https://en.wikipedia.org/wiki/Olympus_Mons"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0076",
+  "question": "Which space telescope, launched on Christmas Day 2021, observes the universe mainly in infrared light using a gold-coated mirror?",
+  "answer": "James Webb Space Telescope",
+  "acceptedAnswers": [
+   "JWST",
+   "Webb",
+   "James Webb"
+  ],
+  "wrongOptions": [
+   "Hubble Space Telescope",
+   "Spitzer Space Telescope",
+   "Kepler Space Telescope"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Webb's main mirror is 6.5 m wide and made of 18 hexagonal segments that had to unfold in space because it was too big to fit in the rocket.",
+  "sources": [
+   "https://science.nasa.gov/mission/webb/fact-sheet",
+   "https://esawebb.org/about/general/fact-sheet/",
+   "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0077",
+  "question": "Which German scientist proposed the theory of continental drift in 1912, decades before it was widely accepted?",
+  "answer": "Alfred Wegener",
+  "acceptedAnswers": [
+   "Wegener"
+  ],
+  "wrongOptions": [
+   "Arthur Holmes",
+   "Harry Hess",
+   "Charles Lyell"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Wegener was a meteorologist and polar explorer; he died on an expedition across the Greenland ice sheet in 1930.",
+  "sources": [
+   "https://www.britannica.com/biography/Alfred-Wegener",
+   "https://pubs.usgs.gov/gip/dynamic/wegener.html",
+   "https://en.wikipedia.org/wiki/Alfred_Wegener"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0078",
+  "question": "What is the nickname for the horseshoe-shaped belt of volcanoes and earthquake zones that surrounds the Pacific Ocean?",
+  "answer": "The Ring of Fire",
+  "acceptedAnswers": [
+   "Ring of Fire",
+   "Pacific Ring of Fire"
+  ],
+  "wrongOptions": [
+   "The Pacific Rim Belt",
+   "The Circle of Smoke",
+   "The Crescent of Ash"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "About 90% of the world's earthquakes happen along the Ring of Fire, which stretches roughly 40,000 km.",
+  "sources": [
+   "https://education.nationalgeographic.org/resource/plate-tectonics-ring-fire/",
+   "https://www.livescience.com/planet-earth/volcanos/what-is-the-pacific-ring-of-fire",
+   "https://en.wikipedia.org/wiki/Ring_of_Fire"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0079",
+  "question": "Which mineral, so soft it can be scratched with a fingernail, sits at number 1 on the Mohs hardness scale?",
+  "answer": "Talc",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Gypsum",
+   "Calcite",
+   "Quartz"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "German mineralogist Friedrich Mohs created his ten-mineral scale in 1812, with diamond at the top at 10.",
+  "sources": [
+   "https://www.britannica.com/science/mohs-hardness",
+   "https://www.sciencehistory.org/education/scientific-biographies/friedrich-mohs/",
+   "https://en.wikipedia.org/wiki/Mohs_scale"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0080",
+  "question": "Who became the first woman to travel into space, aboard Vostok 6 in June 1963?",
+  "answer": "Valentina Tereshkova",
+  "acceptedAnswers": [
+   "Tereshkova"
+  ],
+  "wrongOptions": [
+   "Svetlana Savitskaya",
+   "Sally Ride",
+   "Yelena Kondakova"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Before becoming a cosmonaut, Tereshkova worked in a textile factory and was an amateur skydiver; her radio call sign was Chaika, meaning seagull.",
+  "sources": [
+   "https://esa.int/About_Us/ESA_history/50_years_of_humans_in_space/First_woman_in_space_Valentina",
+   "https://www.space.com/21571-valentina-tereshkova.html",
+   "https://en.wikipedia.org/wiki/Valentina_Tereshkova"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0081",
+  "question": "Which NASA probe, launched in 1977, became the first human-made object to reach interstellar space in 2012?",
+  "answer": "Voyager 1",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Pioneer 10",
+   "Voyager 2",
+   "New Horizons"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Voyager 1 carries a gold-plated record with sounds and greetings from Earth, in case anyone ever finds it.",
+  "sources": [
+   "https://www.jpl.nasa.gov/news/nasa-spacecraft-embarks-on-historic-journey-into-interstellar-space",
+   "https://www.britannica.com/topic/Voyager-1",
+   "https://en.wikipedia.org/wiki/Voyager_1"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0082",
+  "question": "Which planet is tilted so far, about 98 degrees, that it spins on its side as it orbits the Sun?",
+  "answer": "Uranus",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Neptune",
+   "Saturn",
+   "Jupiter"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Because of its tilt, each pole of Uranus gets about 42 years of continuous sunlight followed by 42 years of darkness.",
+  "sources": [
+   "https://science.nasa.gov/Uranus/facts",
+   "https://airandspace.si.edu/explore/stories/uranus",
+   "https://earthsky.org/space/seasons-of-uranus-strange-sideways-world/"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0083",
+  "question": "In plant cells, which green organelle carries out photosynthesis?",
+  "answer": "Chloroplast",
+  "acceptedAnswers": [
+   "Chloroplasts"
+  ],
+  "wrongOptions": [
+   "Vacuole",
+   "Ribosome",
+   "Lysosome"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "They look green because their chlorophyll absorbs mostly red and blue light and reflects green.",
+  "sources": [
+   "https://www.britannica.com/science/chloroplast",
+   "https://microbiologysociety.org/resource/going-green-through-co-operation-the-origins-of-chloroplasts.html",
+   "https://en.wikipedia.org/wiki/Chloroplast"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0084",
+  "question": "The Triassic, Jurassic and Cretaceous periods together make up which geological era?",
+  "answer": "Mesozoic",
+  "acceptedAnswers": [
+   "Mesozoic Era"
+  ],
+  "wrongOptions": [
+   "Paleozoic",
+   "Cenozoic",
+   "Precambrian"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "The Mesozoic lasted from about 252 to 66 million years ago, beginning and ending with two of Earth's biggest mass extinctions.",
+  "sources": [
+   "https://www.britannica.com/science/Mesozoic-Era",
+   "https://www.usgs.gov/science-support/osqi/youth-education-science/mesozoic",
+   "https://en.wikipedia.org/wiki/Mesozoic"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0085",
+  "question": "Which British scientist's X-ray image of DNA, known as Photo 51, was key evidence for the double helix?",
+  "answer": "Rosalind Franklin",
+  "acceptedAnswers": [
+   "Franklin"
+  ],
+  "wrongOptions": [
+   "Dorothy Hodgkin",
+   "Maurice Wilkins",
+   "Barbara McClintock"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Photo 51 was taken at King's College London in 1952 by Franklin's PhD student Raymond Gosling, working under her direction.",
+  "sources": [
+   "https://www.kcl.ac.uk/the-story-behind-photograph-51",
+   "https://embryo.asu.edu/pages/photograph-51-rosalind-franklin-1952",
+   "https://en.wikipedia.org/wiki/Photo_51"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0086",
+  "question": "What name, meaning \"bacteria eater\", is given to a virus that infects bacteria?",
+  "answer": "Bacteriophage",
+  "acceptedAnswers": [
+   "Phage"
+  ],
+  "wrongOptions": [
+   "Prion",
+   "Plasmid",
+   "Retrovirus"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "French-Canadian microbiologist Félix d'Hérelle coined the name in 1917 and soon used phages to treat dysentery in patients.",
+  "sources": [
+   "https://www.pasteur.fr/en/institut-pasteur/history/felix-herelle-discoverer-bacteriophages",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2542891",
+   "https://en.wikipedia.org/wiki/F%C3%A9lix_d%27H%C3%A9relle"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0087",
+  "question": "Emmanuelle Charpentier and Jennifer Doudna shared the 2020 Nobel Prize in Chemistry for developing which gene-editing tool?",
+  "answer": "CRISPR-Cas9",
+  "acceptedAnswers": [
+   "CRISPR",
+   "CRISPR/Cas9"
+  ],
+  "wrongOptions": [
+   "PCR",
+   "TALEN",
+   "RNA interference"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "It was the first time two women had shared a science Nobel Prize without a male co-winner.",
+  "sources": [
+   "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "https://www.npr.org/2020/10/07/921043046/2-female-scientists-awarded-nobel-prize-in-chemistry-for-genome-editing-research",
+   "https://www.scientificamerican.com/article/nobel-prize-in-chemistry-goes-to-discovery-of-genetic-scissors-called-crispr-cas9",
+   "https://www.guinnessworldrecords.com/world-records/634458-first-all-female-nobel-prize-collaboration"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0088",
+  "question": "Which famous comet returns to the inner Solar System roughly every 76 years and is next expected in 2061?",
+  "answer": "Halley's Comet",
+  "acceptedAnswers": [
+   "Halley",
+   "Comet Halley",
+   "1P/Halley"
+  ],
+  "wrongOptions": [
+   "Hale-Bopp",
+   "Comet Shoemaker-Levy 9",
+   "Comet Hyakutake"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "Edmond Halley predicted its return for 1758; he died before it came back, but it arrived on schedule and was named after him.",
+  "sources": [
+   "https://science.nasa.gov/solar-system/comets/1p-halley",
+   "https://www.britannica.com/topic/Halleys-Comet",
+   "https://en.wikipedia.org/wiki/Halley%27s_Comet"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0089",
+  "question": "Which California fault marks the boundary where the Pacific and North American plates slide past each other?",
+  "answer": "San Andreas Fault",
+  "acceptedAnswers": [
+   "San Andreas"
+  ],
+  "wrongOptions": [
+   "New Madrid Fault",
+   "Denali Fault",
+   "Cascadia Subduction Zone"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "In 1906 the fault ruptured for about 477 km (296 miles), causing the great San Francisco earthquake.",
+  "sources": [
+   "https://pubs.usgs.gov/gip/earthq3/safaultgip.html",
+   "https://www.nps.gov/subjects/geology/plate-tectonics-transform-plate-boundaries.htm",
+   "https://en.wikipedia.org/wiki/San_Andreas_Fault",
+   "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0090",
+  "question": "Which country's Chandrayaan-3 mission made the first landing near the Moon's south pole in August 2023?",
+  "answer": "India",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "China",
+   "Japan",
+   "Israel"
+  ],
+  "category": "Science",
+  "difficulty": "medium",
+  "funFact": "The mission's lander was named Vikram and its small rover Pragyan, which means \"wisdom\" in Sanskrit.",
+  "sources": [
+   "https://www.space.com/india-chandrayaan-3-moon-landing-success",
+   "https://www.cbsnews.com/news/india-moon-landing-mission-chandrayaan-3-success/",
+   "https://en.wikipedia.org/wiki/Chandrayaan-3"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0091",
+  "question": "The buried impact crater linked to the extinction of the dinosaurs 66 million years ago lies beneath which peninsula?",
+  "answer": "Yucatán Peninsula",
+  "acceptedAnswers": [
+   "Yucatan",
+   "Yucatán",
+   "Yucatan Peninsula"
+  ],
+  "wrongOptions": [
+   "Baja California Peninsula",
+   "Florida Peninsula",
+   "Iberian Peninsula"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "The Chicxulub crater is about 180 km (110 miles) wide and is named after a small town near its centre.",
+  "sources": [
+   "https://www.britannica.com/place/Chicxulub",
+   "https://www.amnh.org/explore/ology/ology-cards/078-craters",
+   "https://en.wikipedia.org/wiki/Chicxulub_crater"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0092",
+  "question": "Which American biologist championed the theory that mitochondria and chloroplasts began as free-living bacteria swallowed by other cells?",
+  "answer": "Lynn Margulis",
+  "acceptedAnswers": [
+   "Margulis",
+   "Lynn Sagan"
+  ],
+  "wrongOptions": [
+   "Barbara McClintock",
+   "Rachel Carson",
+   "Jane Goodall"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "Her landmark 1967 paper on the idea was rejected by more than a dozen journals before it was finally published.",
+  "sources": [
+   "https://www.britannica.com/biography/Lynn-Margulis",
+   "https://evolution.berkeley.edu/the-history-of-evolutionary-thought/1900-to-present/endosymbiosis-lynn-margulis",
+   "https://en.wikipedia.org/wiki/Lynn_Margulis",
+   "https://undsci.berkeley.edu/cells-within-cells-an-extraordinary-claim-with-extraordinary-evidence/the-community-reacts/"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0093",
+  "question": "What short nickname is given to the boundary between Earth's crust and mantle, named after a Croatian seismologist?",
+  "answer": "The Moho",
+  "acceptedAnswers": [
+   "Moho",
+   "Mohorovičić discontinuity",
+   "Mohorovicic discontinuity"
+  ],
+  "wrongOptions": [
+   "The Gutenberg discontinuity",
+   "The Lehmann discontinuity",
+   "The Conrad discontinuity"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "Andrija Mohorovičić found it in 1909 after noticing that earthquake waves suddenly speed up below a certain depth.",
+  "sources": [
+   "https://www.britannica.com/biography/Andrija-Mohorovicic",
+   "https://lindahall.org/andrija-mohorovicic",
+   "https://en.wikipedia.org/wiki/Mohorovi%C4%8Di%C4%87_discontinuity"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0094",
+  "question": "What was the name of the European lander that made the first ever landing on a comet in November 2014, bouncing twice on comet 67P?",
+  "answer": "Philae",
+  "acceptedAnswers": [
+   "Philae lander"
+  ],
+  "wrongOptions": [
+   "Huygens",
+   "Beagle 2",
+   "Schiaparelli"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "Its mothership, Rosetta, and Philae were both named after objects that helped scholars decipher Egyptian hieroglyphs.",
+  "sources": [
+   "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_s_extraordinary_comet_landing_relived",
+   "https://www.dlr.de/en/blog/archive/2024/ten-years-ago-philae-becomes-first-probe-to-land-on-a-comet",
+   "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+   "https://www.esa.int/Newsroom/Press_Releases/Unlocking_the_secrets_of_the_universe_Rosetta_lander_named_Philae"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0095",
+  "question": "Which small asteroid moon did NASA's DART spacecraft deliberately crash into in September 2022 to test planetary defence?",
+  "answer": "Dimorphos",
+  "acceptedAnswers": [],
+  "wrongOptions": [
+   "Bennu",
+   "Ryugu",
+   "Itokawa"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "The impact shortened Dimorphos's 11-hour-55-minute orbit around its larger partner, Didymos, by 32 minutes.",
+  "sources": [
+   "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space",
+   "https://hub.jhu.edu/2022/10/11/dart-successfully-altered-asteroid-orbit/",
+   "https://www.npr.org/2022/10/11/1128132956/nasa-dart-success-asteroid-dimorphos"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0096",
+  "question": "Tiny 4.4-billion-year-old crystals of which mineral, found in Western Australia's Jack Hills, are the oldest known fragments of Earth's crust?",
+  "answer": "Zircon",
+  "acceptedAnswers": [
+   "Zircons"
+  ],
+  "wrongOptions": [
+   "Quartz",
+   "Diamond",
+   "Olivine"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "They suggest Earth's crust began forming just tens of millions of years after the young planet had been melted.",
+  "sources": [
+   "https://www.smithsonianmag.com/smart-news/little-gem-oldest-piece-earth-weve-ever-found-180949869/",
+   "https://www.npr.org/2014/02/24/280888059/at-4-4-billion-years-old-oz-crystals-confirmed-as-worlds-oldest",
+   "https://ui.adsabs.harvard.edu/abs/2001Natur.409..175W/abstract",
+   "https://en.wikipedia.org/wiki/Jack_Hills"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0097",
+  "question": "Which Northern Irish astrophysicist discovered the first pulsars in 1967 while she was a graduate student at Cambridge?",
+  "answer": "Jocelyn Bell Burnell",
+  "acceptedAnswers": [
+   "Jocelyn Bell",
+   "Bell Burnell"
+  ],
+  "wrongOptions": [
+   "Vera Rubin",
+   "Henrietta Swan Leavitt",
+   "Cecilia Payne-Gaposchkin"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "The signal was so regular it was jokingly labelled LGM-1, for 'Little Green Men'. In 2018 she gave away her $3 million Breakthrough Prize.",
+  "sources": [
+   "https://www.scientificamerican.com/article/jocelyn-bell-burnell-and-the-discovery-of-pulsars/",
+   "https://www.nationalgeographic.com/science/article/news-jocelyn-bell-burnell-breakthrough-prize-pulsars-astronomy",
+   "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+   "https://www.space.com/41733-jocelyn-bell-burnell-pulsar-discovery-breakthrough-prize.html"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0098",
+  "question": "Who was the last astronaut to walk on the Moon, climbing back into Apollo 17's lunar module in December 1972?",
+  "answer": "Eugene Cernan",
+  "acceptedAnswers": [
+   "Gene Cernan",
+   "Cernan"
+  ],
+  "wrongOptions": [
+   "Buzz Aldrin",
+   "Alan Shepard",
+   "John Young"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "Before leaving, Cernan traced his daughter Tracy's initials in the lunar dust.",
+  "sources": [
+   "https://www.space.com/20790-eugene-cernan-astronaut-biography.html",
+   "https://www.csmonitor.com/Science/2017/0117/NASA-hails-patriot-and-a-pioneer-Eugene-Cernan-the-last-man-on-the-moon",
+   "https://en.wikipedia.org/wiki/Eugene_Cernan"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0099",
+  "question": "Which American microbiologist identified the Archaea as a third domain of life in 1977 by comparing the ribosomal RNA of microbes?",
+  "answer": "Carl Woese",
+  "acceptedAnswers": [
+   "Woese"
+  ],
+  "wrongOptions": [
+   "Selman Waksman",
+   "Craig Venter",
+   "Stanley Miller"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "Archaea had long been lumped in with bacteria; many thrive in extreme places such as hot springs and very salty lakes.",
+  "sources": [
+   "https://www.the-scientist.com/discovering-archaea-1977-37878",
+   "https://news.illinois.edu/symposium-marks-30th-anniversary-of-discovery-of-third-domain-of-life/",
+   "https://en.wikipedia.org/wiki/Carl_Woese"
+  ],
+  "timeSensitive": false
+ },
+ {
+  "id": "sci-0100",
+  "question": "What is the name of the first planet found orbiting a Sun-like star, announced in 1995 by Michel Mayor and Didier Queloz?",
+  "answer": "51 Pegasi b",
+  "acceptedAnswers": [
+   "51 Peg b",
+   "Dimidium"
+  ],
+  "wrongOptions": [
+   "Proxima Centauri b",
+   "Kepler-22b",
+   "TRAPPIST-1e"
+  ],
+  "category": "Science",
+  "difficulty": "hard",
+  "funFact": "This 'hot Jupiter' circles its star in about four days, and its discovery earned a share of the 2019 Nobel Prize in Physics.",
+  "sources": [
+   "https://www.britannica.com/print/article/2153887",
+   "https://www.livescience.com/space/exoplanets/science-history-astronomers-spot-first-known-planet-around-a-sunlike-star-raising-hopes-for-extraterrestrial-life-nov-1-1995",
+   "https://en.wikipedia.org/wiki/51_Pegasi_b"
+  ],
+  "timeSensitive": false
+ }
+]

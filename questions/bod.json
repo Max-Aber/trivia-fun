@@ -1,0 +1,2166 @@
+[
+  {
+    "id": "bod-0001",
+    "question": "What is the largest organ of the human body?",
+    "answer": "Skin",
+    "acceptedAnswers": [
+      "The skin"
+    ],
+    "wrongOptions": [
+      "Liver",
+      "Brain",
+      "Lungs"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "An adult's skin covers an area of roughly 1.5 to 2 square metres.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/83791-largest-human-organ",
+      "https://www.livescience.com/27115-skin-facts-diseases-conditions.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0002",
+    "question": "How many bones are in a typical adult human skeleton?",
+    "answer": "206",
+    "acceptedAnswers": [
+      "Two hundred six",
+      "Two hundred and six"
+    ],
+    "wrongOptions": [
+      "186",
+      "226",
+      "312"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Newborns start out with roughly 270 to 300 bones, and many of them fuse together as the child grows.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_bones_of_the_human_skeleton",
+      "https://www.sciencefocus.com/the-human-body/how-many-bones-do-people-have"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0003",
+    "question": "Which middle-ear bone is the tiniest in the entire human skeleton?",
+    "answer": "Stapes",
+    "acceptedAnswers": [
+      "Stirrup",
+      "Stirrup bone"
+    ],
+    "wrongOptions": [
+      "Coccyx",
+      "Hyoid bone",
+      "Patella"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "It measures only about 2 to 3 mm, and its name means 'stirrup' in Medieval Latin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stapes",
+      "https://my.clevelandclinic.org/health/body/ossicles"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0004",
+    "question": "What is the longest bone in the human body?",
+    "answer": "Femur",
+    "acceptedAnswers": [
+      "Thigh bone",
+      "Thighbone"
+    ],
+    "wrongOptions": [
+      "Tibia",
+      "Humerus",
+      "Fibula"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Most adult femurs are around 45 cm (18 in) long, and the femur is also the body's strongest bone.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/22503-femur",
+      "https://healthline.com/human-body-maps/femur"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0005",
+    "question": "How many chambers does the human heart have?",
+    "answer": "4",
+    "acceptedAnswers": [
+      "Four"
+    ],
+    "wrongOptions": [
+      "2",
+      "3",
+      "6"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "At about 100,000 beats a day, the heart beats more than 2.5 billion times in an average lifetime.",
+    "sources": [
+      "https://www.sciencefocus.com/the-human-body/how-many-chambers-does-the-heart-have",
+      "https://health.clevelandclinic.org/facts-about-the-heart"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0006",
+    "question": "Which waste gas do your lungs get rid of each time you breathe out?",
+    "answer": "Carbon dioxide",
+    "acceptedAnswers": [
+      "CO2"
+    ],
+    "wrongOptions": [
+      "Oxygen",
+      "Helium",
+      "Ozone"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Breathed-out air still holds about 16 to 17% oxygen, compared with about 21% in the air you breathe in.",
+    "sources": [
+      "https://med.libretexts.org/Courses/Las_Positas_College/BIO_50:_Anatomy_and_Physiology_(Zingg)/11:_Respiratory_Systems/11.04:_A_Closer_Look_at_the_Air_We_Breathe",
+      "https://sciencing.com/chemical-composition-exhaled-air-human-lungs-11795.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0007",
+    "question": "What is the coloured part of the eye called?",
+    "answer": "Iris",
+    "acceptedAnswers": [
+      "The iris"
+    ],
+    "wrongOptions": [
+      "Pupil",
+      "Retina",
+      "Cornea"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Muscles in the iris widen or narrow the pupil to control how much light reaches the back of the eye.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/22502-iris",
+      "https://www.britannica.com/science/iris-eye"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0008",
+    "question": "What is the hardest substance in the human body?",
+    "answer": "Tooth enamel",
+    "acceptedAnswers": [
+      "Enamel"
+    ],
+    "wrongOptions": [
+      "Bone",
+      "Dentin",
+      "Cartilage"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Enamel is even harder than bone, but once it wears away the body cannot grow it back.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/24798-tooth-enamel",
+      "https://www.healthline.com/health/hardest-substance-in-the-human-body"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0009",
+    "question": "What is the medical name for the kneecap?",
+    "answer": "Patella",
+    "acceptedAnswers": [
+      "The patella"
+    ],
+    "wrongOptions": [
+      "Tibia",
+      "Fibula",
+      "Scapula"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "It is the body's largest sesamoid bone, a kind of bone that grows inside a tendon and is named for its sesame-seed shape.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/71431-largest-sesamoid-bone",
+      "https://pubmed.ncbi.nlm.nih.gov/30137819/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0010",
+    "question": "Which buttock muscle is the single biggest muscle in your body?",
+    "answer": "Gluteus maximus",
+    "acceptedAnswers": [
+      "Glute",
+      "Glutes",
+      "Gluteus"
+    ],
+    "wrongOptions": [
+      "Latissimus dorsi",
+      "Biceps brachii",
+      "Deltoid"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "It is the biggest and outermost of three buttock muscles; the smallest, the gluteus minimus, lies deepest.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/gluteal-muscles-glutes",
+      "https://en.wikipedia.org/wiki/Gluteus_maximus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0011",
+    "question": "The left half of the brain mainly controls the muscles on which side of the body?",
+    "answer": "Right side",
+    "acceptedAnswers": [
+      "Right",
+      "The right side"
+    ],
+    "wrongOptions": [
+      "Left side",
+      "Both sides equally",
+      "Only the upper half"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The crossover mostly happens in the brainstem, which is why a stroke on one side of the brain affects the opposite side of the body.",
+    "sources": [
+      "https://faculty.washington.edu/chudler/split.html",
+      "https://en.wikipedia.org/wiki/Lateralization_of_brain_function"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0012",
+    "question": "In which part of the body is the cochlea found?",
+    "answer": "Ear",
+    "acceptedAnswers": [
+      "Inner ear",
+      "The ear",
+      "The inner ear"
+    ],
+    "wrongOptions": [
+      "Eye",
+      "Nose",
+      "Throat"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The cochlea is a fluid-filled spiral tube that would be about 30 mm long if it were stretched out.",
+    "sources": [
+      "https://www.britannica.com/science/ear/Cochlea",
+      "https://en.wikipedia.org/wiki/Cochlea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0013",
+    "question": "What is the everyday name for the clavicle?",
+    "answer": "Collarbone",
+    "acceptedAnswers": [
+      "Collar bone",
+      "Keybone"
+    ],
+    "wrongOptions": [
+      "Shoulder blade",
+      "Breastbone",
+      "Shinbone"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "It is the only long bone in the body that lies horizontally, and it is one of the most commonly broken bones.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clavicle",
+      "https://www.merckmanuals.com/home/injuries-and-poisoning/fractures/collarbone-fractures"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0014",
+    "question": "Which organ makes the hormone insulin?",
+    "answer": "Pancreas",
+    "acceptedAnswers": [
+      "The pancreas"
+    ],
+    "wrongOptions": [
+      "Liver",
+      "Kidney",
+      "Spleen"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The same organ also makes digestive enzymes that help break down food in the small intestine.",
+    "sources": [
+      "https://www.hopkinsmedicine.org/health/conditions-and-diseases/the-pancreas",
+      "https://www.healthdirect.gov.au/anatomy/pancreas"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0015",
+    "question": "What is the muscular tube that carries swallowed food from the throat to the stomach?",
+    "answer": "Esophagus",
+    "acceptedAnswers": [
+      "Oesophagus",
+      "Gullet",
+      "Food pipe"
+    ],
+    "wrongOptions": [
+      "Trachea",
+      "Duodenum",
+      "Larynx"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "It is about 25 cm long, and waves of muscle squeezes called peristalsis push food through it in roughly 10 seconds.",
+    "sources": [
+      "https://www.britannica.com/science/esophagus",
+      "https://en.wikipedia.org/wiki/Esophagus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0016",
+    "question": "How many teeth are in a complete set of adult teeth?",
+    "answer": "32",
+    "acceptedAnswers": [
+      "Thirty-two"
+    ],
+    "wrongOptions": [
+      "24",
+      "30",
+      "36"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Four of them are wisdom teeth, so adults who have those removed are left with 28.",
+    "sources": [
+      "https://www.colgate.com/en-us/oral-health/mouth-and-teeth-anatomy/how-many-teeth-do-we-have",
+      "https://www.healthline.com/health/how-many-teeth-do-adults-have"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0017",
+    "question": "Which organ, tucked mostly under the right side of the ribcage, is the heaviest one inside the body?",
+    "answer": "Liver",
+    "acceptedAnswers": [
+      "The liver"
+    ],
+    "wrongOptions": [
+      "Brain",
+      "Heart",
+      "Stomach"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The liver can regrow damaged tissue: in a young, healthy person it can regenerate as much as 80% of the organ.",
+    "sources": [
+      "https://www.ebsco.com/research-starters/anatomy-and-physiology/liver",
+      "https://kids.britannica.com/students/article/liver/275505"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0018",
+    "question": "In adults, where in the body are most red blood cells made?",
+    "answer": "Bone marrow",
+    "acceptedAnswers": [
+      "Marrow",
+      "Red bone marrow"
+    ],
+    "wrongOptions": [
+      "Liver",
+      "Kidneys",
+      "Heart"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Before birth, red blood cells are first made in the yolk sac, then the liver and spleen, until bone marrow takes over.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/articles/24407-erythropoiesis",
+      "https://msdmanuals.com/home/blood-disorders/biology-of-blood/formation-of-blood-cells"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0019",
+    "question": "Which tiny structures inside our cells are nicknamed 'powerhouses' because they make most of the cell's energy?",
+    "answer": "Mitochondria",
+    "acceptedAnswers": [
+      "Mitochondrion"
+    ],
+    "wrongOptions": [
+      "Ribosomes",
+      "Nucleus",
+      "Golgi apparatus"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Mitochondria store the energy they make in a molecule called ATP, and they even carry their own small set of DNA.",
+    "sources": [
+      "https://www.genome.gov/genetics-glossary/Mitochondria",
+      "https://biobeat.nigms.nih.gov/2020/05/the-maternal-magic-of-mitochondria"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0020",
+    "question": "Which bone is commonly known as the shinbone?",
+    "answer": "Tibia",
+    "acceptedAnswers": [
+      "Shin bone"
+    ],
+    "wrongOptions": [
+      "Fibula",
+      "Femur",
+      "Radius"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "It is the second-longest bone in the body, typically around 35 to 40 cm (14 to 16 in) in adults.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/23026-tibia",
+      "https://www.healthline.com/human-body-maps/tibia-bone"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0021",
+    "question": "Which tiny middle-ear bone is nicknamed the anvil?",
+    "answer": "Incus",
+    "acceptedAnswers": [
+      "The incus"
+    ],
+    "wrongOptions": [
+      "Malleus",
+      "Stapes",
+      "Vomer"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Sound vibrations travel from the eardrum to the malleus (hammer), which strikes the anvil, which passes them to the stirrup.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/ossicles",
+      "https://en.wikipedia.org/wiki/Stapes"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0022",
+    "question": "What is the collective name for the three tiny bones inside the middle ear?",
+    "answer": "Ossicles",
+    "acceptedAnswers": [
+      "Auditory ossicles",
+      "Ear ossicles"
+    ],
+    "wrongOptions": [
+      "Sesamoids",
+      "Carpals",
+      "Phalanges"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Together they act as a lever system, carrying sound vibrations from the eardrum to the inner ear.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/ossicles",
+      "https://en.wikipedia.org/wiki/Ossicle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0023",
+    "question": "From which parent do people usually inherit their mitochondrial DNA?",
+    "answer": "Mother",
+    "acceptedAnswers": [
+      "Their mother",
+      "The mother",
+      "Mom",
+      "Mum",
+      "Maternal"
+    ],
+    "wrongOptions": [
+      "Father",
+      "Both parents equally",
+      "Paternal grandfather"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Human mitochondrial DNA is tiny compared with the DNA in the cell nucleus: it holds just 37 genes.",
+    "sources": [
+      "https://biobeat.nigms.nih.gov/2020/05/the-maternal-magic-of-mitochondria",
+      "https://www.genome.gov/genetics-glossary/Mitochondria"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0024",
+    "question": "How many teeth make up a full set of baby (milk) teeth?",
+    "answer": "20",
+    "acceptedAnswers": [
+      "Twenty"
+    ],
+    "wrongOptions": [
+      "16",
+      "24",
+      "28"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "They are split evenly, with 10 in the upper jaw and 10 in the lower jaw.",
+    "sources": [
+      "https://www.colgate.com/en-us/oral-health/mouth-and-teeth-anatomy/how-many-teeth-do-we-have",
+      "https://www.healthline.com/health/how-many-teeth-do-adults-have"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0025",
+    "question": "The name of the cochlea, the hearing organ of the inner ear, comes from a word meaning what?",
+    "answer": "Snail shell",
+    "acceptedAnswers": [
+      "Snail",
+      "Snail's shell",
+      "Spiral shell"
+    ],
+    "wrongOptions": [
+      "Drum",
+      "Horn",
+      "Bell"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "The coiled tube winds around a central bony pillar called the modiolus.",
+    "sources": [
+      "https://www.britannica.com/science/ear/Cochlea",
+      "https://en.wikipedia.org/wiki/Cochlea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0026",
+    "question": "What are the clusters of hormone-producing cells scattered through the pancreas called?",
+    "answer": "Islets of Langerhans",
+    "acceptedAnswers": [
+      "Pancreatic islets",
+      "Islets",
+      "Langerhans islets"
+    ],
+    "wrongOptions": [
+      "Peyer's patches",
+      "Nodes of Ranvier",
+      "Haversian canals"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "Named after Paul Langerhans, they make up only about 1% of the pancreas; the rest makes digestive juices.",
+    "sources": [
+      "https://www.hopkinsmedicine.org/health/conditions-and-diseases/the-pancreas",
+      "https://en.wikipedia.org/wiki/Pancreas"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0027",
+    "question": "Which nerve is responsible for the tingling jolt you feel when you bump your 'funny bone'?",
+    "answer": "Ulnar nerve",
+    "acceptedAnswers": [
+      "Ulnar"
+    ],
+    "wrongOptions": [
+      "Sciatic nerve",
+      "Radial nerve",
+      "Vagus nerve"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "The funny bone isn't a bone at all: the nerve runs close to the skin at the elbow, with little padding to protect it.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/21664-ulnar-nerve",
+      "https://www.mcgill.ca/oss/article/did-you-know/funny-bone-not-bone"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0028",
+    "question": "The right lung has three lobes; how many lobes does the left lung have?",
+    "answer": "2",
+    "acceptedAnswers": [
+      "Two"
+    ],
+    "wrongOptions": [
+      "1",
+      "3",
+      "4"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "The left lung is a little smaller because it makes room for the heart, leaving a dent called the cardiac notch.",
+    "sources": [
+      "https://teachmeanatomy.info/thorax/organs/lungs/",
+      "https://open.oregonstate.education/aandp/?p=1023"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0029",
+    "question": "What Japanese name is given to the savoury 'fifth taste', identified by chemist Kikunae Ikeda in 1908?",
+    "answer": "Umami",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Wasabi",
+      "Kokumi",
+      "Shoyu"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Ikeda traced the savoury taste of kombu seaweed broth to glutamate, and went on to patent MSG as a seasoning.",
+    "sources": [
+      "https://www.sciencehistory.org/stories/magazine/the-science-of-satisfaction/",
+      "https://en.wikipedia.org/wiki/Kikunae_Ikeda"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0030",
+    "question": "Which metal sits at the centre of haemoglobin and lets red blood cells grab oxygen?",
+    "answer": "Iron",
+    "acceptedAnswers": [
+      "Fe"
+    ],
+    "wrongOptions": [
+      "Copper",
+      "Zinc",
+      "Magnesium"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Iron-rich haemoglobin is what makes blood red; each haemoglobin molecule can carry four oxygen molecules.",
+    "sources": [
+      "https://www.britannica.com/science/hemoglobin",
+      "https://www.britannica.com/science/blood-biochemistry/Red-blood-cells-erythrocytes"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0031",
+    "question": "What small patch of tissue in the right atrium acts as the heart's natural pacemaker?",
+    "answer": "Sinoatrial node",
+    "acceptedAnswers": [
+      "SA node",
+      "Sinus node",
+      "Sinoatrial (SA) node"
+    ],
+    "wrongOptions": [
+      "Atrioventricular node",
+      "Mitral valve",
+      "Aortic arch"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Its electrical signals set the resting heartbeat, usually about 60 to 100 beats per minute in adults.",
+    "sources": [
+      "https://www.britannica.com/science/sinoatrial-node",
+      "https://en.wikipedia.org/wiki/Sinoatrial_node"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0032",
+    "question": "What are the hundreds of millions of tiny air sacs in the lungs where oxygen passes into the blood called?",
+    "answer": "Alveoli",
+    "acceptedAnswers": [
+      "Alveolus",
+      "Pulmonary alveoli"
+    ],
+    "wrongOptions": [
+      "Bronchi",
+      "Villi",
+      "Nephrons"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "An adult has roughly 300 to 500 million alveoli, giving a gas-exchange surface of around 70 square metres.",
+    "sources": [
+      "https://www.kenhub.com/en/library/anatomy/alveoli",
+      "https://radiopaedia.org/articles/alveoli?lang=us"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0033",
+    "question": "Which tiny cell fragments in the blood clump together to plug a cut and start clotting?",
+    "answer": "Platelets",
+    "acceptedAnswers": [
+      "Thrombocytes"
+    ],
+    "wrongOptions": [
+      "White blood cells",
+      "Red blood cells",
+      "Plasma cells"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Platelets have no nucleus: they are pinched off from giant bone-marrow cells called megakaryocytes.",
+    "sources": [
+      "https://www.britannica.com/science/platelet",
+      "https://my.clevelandclinic.org/health/body/22879-platelets"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0034",
+    "question": "Roughly how many days does a typical human red blood cell survive in circulation?",
+    "answer": "120",
+    "acceptedAnswers": [
+      "About 120 days",
+      "120 days",
+      "Four months"
+    ],
+    "wrongOptions": [
+      "7",
+      "30",
+      "365"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Worn-out red blood cells are mostly removed by the spleen and liver, and the iron inside them is recycled.",
+    "sources": [
+      "https://stanfordbloodcenter.org/how_long_do_red/",
+      "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101706"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0035",
+    "question": "How many vertebrae are in the human neck?",
+    "answer": "7",
+    "acceptedAnswers": [
+      "Seven"
+    ],
+    "wrongOptions": [
+      "5",
+      "12",
+      "10"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "A giraffe also has just seven neck vertebrae; each one is simply much longer than ours.",
+    "sources": [
+      "https://www.snopes.com/fact-check/giraffes-neck-bones-humans/",
+      "https://www.cam.ac.uk/research/news/how-sloths-got-their-long-neck"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0036",
+    "question": "What is the anatomical name of the heel bone, the largest bone in the foot?",
+    "answer": "Calcaneus",
+    "acceptedAnswers": [
+      "Calcaneum",
+      "Os calcis"
+    ],
+    "wrongOptions": [
+      "Talus",
+      "Cuboid",
+      "Navicular"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "The Achilles tendon, the body's strongest tendon, anchors onto the back of this bone.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calcaneus",
+      "https://www.kenhub.com/en/library/anatomy/calcaneus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0037",
+    "question": "Which part of the brain, whose Latin name means 'little brain', helps control balance and coordination?",
+    "answer": "Cerebellum",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Medulla oblongata",
+      "Thalamus",
+      "Hypothalamus"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Though it makes up only about a tenth of the brain's volume, the cerebellum holds more than half of its neurons.",
+    "sources": [
+      "https://www.britannica.com/science/cerebellum",
+      "https://en.wikiversity.org/wiki/WikiJournal_of_Medicine/The_Cerebellum"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0038",
+    "question": "Which light-sensing cells in the retina let us see in colour?",
+    "answer": "Cones",
+    "acceptedAnswers": [
+      "Cone cells"
+    ],
+    "wrongOptions": [
+      "Rods",
+      "Ganglion cells",
+      "Lens fibres"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Most people have three kinds of cones, tuned to short, medium and long wavelengths of light (roughly blue, green and red).",
+    "sources": [
+      "https://aao.org/eye-health/anatomy/cones",
+      "https://my.clevelandclinic.org/health/body/photoreceptors-rods-and-cones"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0039",
+    "question": "What leaf-shaped flap folds down over the windpipe when you swallow, keeping food out of your airway?",
+    "answer": "Epiglottis",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Uvula",
+      "Tonsil",
+      "Diaphragm"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "The epiglottis is made of flexible elastic cartilage, the same bendy type found in the outer ear.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/24278-epiglottis",
+      "https://en.wikipedia.org/wiki/Epiglottis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0040",
+    "question": "Which brain structure, vital for forming new memories, is named after the Greek word for seahorse because of its curled shape?",
+    "answer": "Hippocampus",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Amygdala",
+      "Pons",
+      "Pituitary gland"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "You have two of them, one deep inside each temporal lobe of the brain.",
+    "sources": [
+      "https://www.kpbs.org/news/health/2016/12/16/the-seahorse-in-your-brain-where-body-parts-got-their-names",
+      "https://www.dictionary.com/browse/genus%20hippocampus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0041",
+    "question": "Which blood type is known as the universal donor for red blood cells?",
+    "answer": "O negative",
+    "acceptedAnswers": [
+      "O-",
+      "O neg",
+      "O-negative"
+    ],
+    "wrongOptions": [
+      "AB positive",
+      "A negative",
+      "B positive"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Because it can be given to almost anyone, O negative is the blood emergency teams reach for when there's no time to test a patient's type.",
+    "sources": [
+      "https://www.redcrossblood.org/donate-blood/blood-types/o-blood-type.html",
+      "https://www.blood.co.uk/news-and-campaigns/the-donor/latest-stories/what-makes-o-negative-universal/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0042",
+    "question": "Which U-shaped bone in the neck, supporting the tongue, is the only bone in the body that does not form a joint with any other bone?",
+    "answer": "Hyoid bone",
+    "acceptedAnswers": [
+      "Hyoid",
+      "Os hyoideum"
+    ],
+    "wrongOptions": [
+      "Vomer",
+      "Sphenoid bone",
+      "Atlas"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "Muscles and ligaments hold it in place, and it helps with swallowing and speech.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/hyoid-bone",
+      "https://en.wikipedia.org/wiki/Hyoid_bone"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0043",
+    "question": "What is the longest muscle in the human body, running diagonally across the front of the thigh?",
+    "answer": "Sartorius",
+    "acceptedAnswers": [
+      "Sartorius muscle"
+    ],
+    "wrongOptions": [
+      "Gracilis",
+      "Rectus femoris",
+      "Biceps femoris"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "Its name comes from the Latin for tailor, after the cross-legged pose tailors once sat in while sewing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sartorius_muscle",
+      "https://radiopaedia.org/articles/sartorius-muscle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0044",
+    "question": "Which cranial nerve, whose name is Latin for 'wandering', runs from the brainstem all the way down into the abdomen?",
+    "answer": "Vagus nerve",
+    "acceptedAnswers": [
+      "Vagus",
+      "Cranial nerve X",
+      "Tenth cranial nerve"
+    ],
+    "wrongOptions": [
+      "Trigeminal nerve",
+      "Facial nerve",
+      "Optic nerve"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "It is the longest cranial nerve and helps slow the heart rate and keep the gut moving.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/vagus_nerve",
+      "https://www.kenhub.com/en/library/anatomy/the-vagus-nerve"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0045",
+    "question": "Which region of the frontal lobe, linked to producing speech, is named after a French physician who described it in 1861?",
+    "answer": "Broca's area",
+    "acceptedAnswers": [
+      "Broca area",
+      "Broca's region"
+    ],
+    "wrongOptions": [
+      "Wernicke's area",
+      "Brodmann area",
+      "Sylvian fissure"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "Paul Broca's key patient, Louis Victor Leborgne, was nicknamed 'Tan' because it was nearly the only syllable he could say.",
+    "sources": [
+      "https://www.scientificamerican.com/blog/literally-psyched/the-man-who-couldnt-speakand-how-he-revolutionized-psychology/",
+      "https://pubmed.ncbi.nlm.nih.gov/29452328/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0046",
+    "question": "The Adam's apple is a bump formed by which cartilage of the larynx?",
+    "answer": "Thyroid cartilage",
+    "acceptedAnswers": [
+      "Thyroid"
+    ],
+    "wrongOptions": [
+      "Cricoid cartilage",
+      "Arytenoid cartilage",
+      "Costal cartilage"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "It usually grows more prominent in males during puberty, as the larynx enlarges and the voice deepens.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/24656-adams-apple",
+      "https://www.ncbi.nlm.nih.gov/books/NBK535354/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0047",
+    "question": "What is the clear jelly that fills the large space between the lens and the retina of the eye?",
+    "answer": "Vitreous humour",
+    "acceptedAnswers": [
+      "Vitreous humor",
+      "Vitreous body",
+      "Vitreous"
+    ],
+    "wrongOptions": [
+      "Aqueous humour",
+      "Tear film",
+      "Sclera"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "It is about 99% water, and the little 'floaters' many people see drifting in their vision are clumps within it.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/body/24611-aqueous-humor-vitreous-humor",
+      "https://www.allaboutvision.com/eye-care/eye-anatomy/eye-structure/vitreous-body/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0048",
+    "question": "What thick band of nerve fibres links the left and right halves of the brain?",
+    "answer": "Corpus callosum",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Medulla oblongata",
+      "Spinal cord",
+      "Fornix"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "It is the largest bundle of white matter in the brain, carrying roughly 200 million nerve fibres.",
+    "sources": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK448209/",
+      "https://en.wikipedia.org/wiki/Corpus_callosum"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0049",
+    "question": "Which muscle in the middle ear, about a millimetre long, is the smallest skeletal muscle in the human body?",
+    "answer": "Stapedius",
+    "acceptedAnswers": [
+      "Stapedius muscle"
+    ],
+    "wrongOptions": [
+      "Platysma",
+      "Procerus",
+      "Masseter"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "It tightens in response to loud noises, damping the vibration of the stapes to help protect the inner ear.",
+    "sources": [
+      "https://guinnessworldrecords.com/world-records/smallest-muscle",
+      "https://www.kenhub.com/en/library/anatomy/stapedius-muscle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0050",
+    "question": "What is the name of the small pit in the centre of the retina, packed with cones, that gives our sharpest vision?",
+    "answer": "Fovea",
+    "acceptedAnswers": [
+      "Fovea centralis"
+    ],
+    "wrongOptions": [
+      "Optic disc",
+      "Blind spot",
+      "Pupil"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "When you look straight at a word to read it, your eyes are aiming its image onto this spot, which is only about 1.5 mm wide.",
+    "sources": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK482301/",
+      "https://www.allaboutvision.com/eye-care/eye-anatomy/eye-structure/fovea/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0051",
+    "question": "Who discovered penicillin in 1928?",
+    "answer": "Alexander Fleming",
+    "acceptedAnswers": [
+      "Fleming",
+      "Sir Alexander Fleming"
+    ],
+    "wrongOptions": [
+      "Louis Pasteur",
+      "Joseph Lister",
+      "Robert Koch"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "He came back from a holiday on 3 September 1928 to find mould had contaminated one of his bacteria dishes and stopped the germs growing nearby.",
+    "sources": [
+      "https://www.worldhistory.org/article/2490/discovery-of-penicillin/",
+      "https://www.sciencehistory.org/historical-profile/alexander-fleming",
+      "https://www.livescience.com/health/science-history-alexander-fleming-wakes-up-to-funny-mold-in-his-petri-dish-and-accidentally-discovers-the-first-antibiotic-sept-28-1928"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0052",
+    "question": "Edward Jenner created the world's first vaccine in 1796 to protect people against which disease?",
+    "answer": "Smallpox",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Polio",
+      "Measles",
+      "Rabies"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The word 'vaccine' comes from 'vacca', Latin for cow, because Jenner used material from the milder disease cowpox.",
+    "sources": [
+      "https://www.pbs.org/newshour/health/the-day-doctors-began-to-conquer-smallpox",
+      "https://www.sciencefriday.com/articles/the-origin-of-the-word-vaccine/",
+      "https://www.merriam-webster.com/wordplay/vaccine-the-words-history-aint-pretty"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0053",
+    "question": "Which vitamin does your skin make when it is exposed to sunlight?",
+    "answer": "Vitamin D",
+    "acceptedAnswers": [
+      "D"
+    ],
+    "wrongOptions": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin K"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Invisible ultraviolet B (UVB) rays start the process, and the liver and kidneys then turn it into a form the body can use.",
+    "sources": [
+      "https://www.health.harvard.edu/staying-healthy/6-things-you-should-know-about-vitamin-d",
+      "https://health.clevelandclinic.org/vitamin-d-from-the-sun",
+      "https://pubmed.ncbi.nlm.nih.gov/29124697/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0054",
+    "question": "A lack of which vitamin causes scurvy, the illness that once plagued sailors on long voyages?",
+    "answer": "Vitamin C",
+    "acceptedAnswers": [
+      "C",
+      "Ascorbic acid"
+    ],
+    "wrongOptions": [
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin B12"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "From 1795 the Royal Navy began giving its sailors a daily ration of lemon juice to keep the disease away.",
+    "sources": [
+      "https://usni.org/magazines/naval-history-magazine/2021/february/finding-cure-scurvy",
+      "https://daily.jstor.org/clinical-trial-scurvy",
+      "https://en.wikipedia.org/wiki/James_Lind"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0055",
+    "question": "Which United Nations agency, founded in 1948, leads international work on public health?",
+    "answer": "World Health Organization",
+    "acceptedAnswers": [
+      "WHO",
+      "World Health Organisation"
+    ],
+    "wrongOptions": [
+      "UNICEF",
+      "UNESCO",
+      "International Red Cross"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Its constitution came into force on 7 April 1948, a date now celebrated every year as World Health Day.",
+    "sources": [
+      "https://www.who.int/about/history",
+      "https://gavi.org/vaccineswork/75-years-later-birth-world-health-organization",
+      "https://en.wikipedia.org/wiki/Establishment_of_the_World_Health_Organization"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0056",
+    "question": "Which British nurse, nicknamed 'the Lady with the Lamp', cared for soldiers during the Crimean War?",
+    "answer": "Florence Nightingale",
+    "acceptedAnswers": [
+      "Nightingale"
+    ],
+    "wrongOptions": [
+      "Edith Cavell",
+      "Clara Barton",
+      "Elizabeth Fry"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "She was also a gifted statistician who used colourful charts to show that more soldiers were dying of disease than of battle wounds.",
+    "sources": [
+      "https://www.scientificamerican.com/article/how-florence-nightingale-changed-data-visualization-forever/",
+      "https://mathshistory.st-andrews.ac.uk/SH/nightingale_sh.pdf",
+      "https://www.gresham.ac.uk/node/12867"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0057",
+    "question": "In sleep science, what does the abbreviation REM stand for?",
+    "answer": "Rapid eye movement",
+    "acceptedAnswers": [
+      "Rapid eye movements",
+      "Rapid-eye-movement"
+    ],
+    "wrongOptions": [
+      "Restful energy mode",
+      "Rhythmic eyelid motion",
+      "Relaxed early memory"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Scientists first described this sleep stage in 1953, in a paper published in the journal Science by researchers at the University of Chicago.",
+    "sources": [
+      "https://www.smithsonianmag.com/science-nature/the-stubborn-scientist-who-unraveled-a-mystery-of-the-night-91514538/",
+      "https://ebsco.com/research-starters/history/aserinsky-discovers-rem-sleep",
+      "https://psychnews.psychiatryonline.org/doi/10.1176/pn.39.1.0022"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0058",
+    "question": "What is the name for a doctor who specialises in the care of babies and children?",
+    "answer": "Pediatrician",
+    "acceptedAnswers": [
+      "Paediatrician",
+      "Pediatrist"
+    ],
+    "wrongOptions": [
+      "Geriatrician",
+      "Dermatologist",
+      "Podiatrist"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The word comes from the Greek 'pais', meaning child, and 'iatros', meaning healer.",
+    "sources": [
+      "https://www.vocabulary.com/dictionary/pediatrician",
+      "https://www.news-medical.net/health/A-Brief-History-of-Pediatrics.aspx",
+      "https://en.wikipedia.org/wiki/Pediatrics"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0059",
+    "question": "What instrument, invented in 1816, do doctors use to listen to the heart and lungs?",
+    "answer": "Stethoscope",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Otoscope",
+      "Sphygmomanometer",
+      "Thermometer"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Its inventor first rolled sheets of paper into a tube; his later version was a hollow wooden cylinder about a foot long.",
+    "sources": [
+      "https://lemelson.mit.edu/resources/rene-laennec",
+      "https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope",
+      "https://en.wikipedia.org/wiki/Ren%C3%A9_Laennec"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0060",
+    "question": "Which ancient Greek physician is traditionally called the father of medicine?",
+    "answer": "Hippocrates",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Galen",
+      "Aristotle",
+      "Archimedes"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The famous Hippocratic Oath carries his name, but historians suspect he did not actually write it.",
+    "sources": [
+      "https://www.britannica.com/biography/Hippocrates",
+      "https://www.worldhistory.org/hippocrates/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0061",
+    "question": "Who developed the first widely used polio vaccine, declared safe and effective in 1955?",
+    "answer": "Jonas Salk",
+    "acceptedAnswers": [
+      "Salk"
+    ],
+    "wrongOptions": [
+      "Edward Jenner",
+      "Louis Pasteur",
+      "Alexander Fleming"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Asked in a TV interview who owned the patent, he replied: 'Could you patent the sun?'",
+    "sources": [
+      "https://www.history.com/articles/8-things-you-may-not-know-about-jonas-salk-and-the-polio-vaccine",
+      "https://www.historyofvaccines.org/blog/vaccine-patents-and-public-health",
+      "https://www.salk.edu/news-release/the-day-polio-met-its-match-celebrating-70-years-of-the-salk-vaccine/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0062",
+    "question": "Antibiotics are medicines that fight infections caused by which kind of germ?",
+    "answer": "Bacteria",
+    "acceptedAnswers": [
+      "Bacterium",
+      "Bacterial infections"
+    ],
+    "wrongOptions": [
+      "Viruses",
+      "Prions",
+      "Viroids"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The microbiologist Selman Waksman coined the word 'antibiotic' in 1941.",
+    "sources": [
+      "https://www.cdc.gov/antibiotic-use/about/index.html",
+      "https://www.britannica.com/biography/Selman-Waksman"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0063",
+    "question": "Carrots are rich in beta-carotene, which the body turns into which vitamin?",
+    "answer": "Vitamin A",
+    "acceptedAnswers": [
+      "A"
+    ],
+    "wrongOptions": [
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin E"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The idea that carrots give you night vision was spread by British WWII propaganda to hide the fact that pilots were using radar.",
+    "sources": [
+      "https://www.smithsonianmag.com/history/a-wwii-propaganda-campaign-popularized-the-myth-that-carrots-help-you-see-in-the-dark-28812484/",
+      "https://www.livescience.com/38861-carrots-eyesight-myth-origins.html",
+      "https://www.mcgill.ca/oss/node/8013"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0064",
+    "question": "What did the German physicist Wilhelm Röntgen discover in 1895?",
+    "answer": "X-rays",
+    "acceptedAnswers": [
+      "X-ray",
+      "Roentgen rays",
+      "Röntgen rays",
+      "X-radiation"
+    ],
+    "wrongOptions": [
+      "Radio waves",
+      "Ultrasound",
+      "Infrared light"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "He won the very first Nobel Prize in Physics in 1901, and one of his earliest images showed the bones of his wife's hand.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/1901/speedread/",
+      "https://www.aps.org/apsnews/2001/11/1895-roentgens-discovery-xrays",
+      "https://britannica.com/biography/Wilhelm-Rontgen"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0065",
+    "question": "The MMR vaccine protects against measles, mumps and which other disease?",
+    "answer": "Rubella",
+    "acceptedAnswers": [
+      "German measles"
+    ],
+    "wrongOptions": [
+      "Rabies",
+      "Rotavirus",
+      "Tetanus"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "Its mumps part uses the 'Jeryl Lynn' strain, named after the vaccine scientist's daughter, who supplied the original virus sample.",
+    "sources": [
+      "https://mag.uchicago.edu/science-medicine/man-who-developed-40-vaccines",
+      "https://historyofvaccines.org/history/maurice-hilleman-phd/timeline/",
+      "https://si.edu/spotlight/antibody-initiative/mmr"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0066",
+    "question": "On which Greek island was the physician Hippocrates born, around 460 BCE?",
+    "answer": "Kos",
+    "acceptedAnswers": [
+      "Cos"
+    ],
+    "wrongOptions": [
+      "Crete",
+      "Rhodes",
+      "Lesbos"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "He explained illness through natural causes such as diet, rather than as a punishment sent by the gods.",
+    "sources": [
+      "https://www.britannica.com/biography/Hippocrates",
+      "https://www.worldhistory.org/hippocrates/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0067",
+    "question": "Streptomycin, discovered in Selman Waksman's lab in the 1940s, was the first specific treatment for which disease?",
+    "answer": "Tuberculosis",
+    "acceptedAnswers": [
+      "TB"
+    ],
+    "wrongOptions": [
+      "Malaria",
+      "Cholera",
+      "Smallpox"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "It was extracted from soil microbes, and Waksman won the 1952 Nobel Prize in Physiology or Medicine for the work.",
+    "sources": [
+      "https://www.britannica.com/biography/Selman-Waksman",
+      "https://www.nobelprize.org/laureate/353",
+      "https://ebsco.com/research-starters/history/waksman-discovers-antibiotic-streptomycin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0068",
+    "question": "Which Scottish naval surgeon ran a famous 1747 experiment showing that citrus fruit could cure scurvy?",
+    "answer": "James Lind",
+    "acceptedAnswers": [
+      "Lind"
+    ],
+    "wrongOptions": [
+      "Joseph Lister",
+      "John Snow",
+      "William Harvey"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "He tested six remedies on 12 sick sailors, and only the pair given two oranges and a lemon a day recovered quickly.",
+    "sources": [
+      "https://usni.org/magazines/naval-history-magazine/2021/february/finding-cure-scurvy",
+      "https://daily.jstor.org/clinical-trial-scurvy",
+      "https://en.wikipedia.org/wiki/James_Lind"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0069",
+    "question": "In what year was smallpox officially declared eradicated worldwide?",
+    "answer": "1980",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1965",
+      "1972",
+      "1995"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Smallpox is still the only human disease ever wiped out completely.",
+    "sources": [
+      "https://gavi.org/vaccineswork/75-years-later-birth-world-health-organization",
+      "https://en.wikipedia.org/wiki/Smallpox"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0070",
+    "question": "In which city is the World Health Organization headquartered?",
+    "answer": "Geneva",
+    "acceptedAnswers": [
+      "Genève",
+      "Geneva, Switzerland"
+    ],
+    "wrongOptions": [
+      "New York",
+      "Vienna",
+      "Paris"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "The very first World Health Assembly opened in the city on 24 June 1948.",
+    "sources": [
+      "https://www.who.int/about/history",
+      "https://gavi.org/vaccineswork/75-years-later-birth-world-health-organization"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0071",
+    "question": "René Laennec, the inventor of the stethoscope, was a doctor from which country?",
+    "answer": "France",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Germany",
+      "Italy",
+      "Belgium"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "He died in 1826 of tuberculosis, a lung disease he had studied closely with his own invention.",
+    "sources": [
+      "https://lemelson.mit.edu/resources/rene-laennec",
+      "https://collection.sciencemuseumgroup.org.uk/people/cp37490/rene-theophile-hyacinthe-laennec",
+      "https://en.wikipedia.org/wiki/Ren%C3%A9_Laennec"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0072",
+    "question": "Which American microbiologist created the combined MMR vaccine, licensed in 1971?",
+    "answer": "Maurice Hilleman",
+    "acceptedAnswers": [
+      "Hilleman"
+    ],
+    "wrongOptions": [
+      "Albert Sabin",
+      "Jonas Salk",
+      "Thomas Francis Jr."
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "He is credited with developing more than 40 vaccines during his career.",
+    "sources": [
+      "https://mag.uchicago.edu/science-medicine/man-who-developed-40-vaccines",
+      "https://historyofvaccines.org/history/maurice-hilleman-phd/timeline/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0073",
+    "question": "What was the name of the 8-year-old boy Edward Jenner vaccinated in 1796?",
+    "answer": "James Phipps",
+    "acceptedAnswers": [
+      "Phipps"
+    ],
+    "wrongOptions": [
+      "Joseph Meister",
+      "Thomas Parr",
+      "Henry Wellcome"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "The cowpox came from milkmaid Sarah Nelmes, who legend says caught it from a cow named Blossom.",
+    "sources": [
+      "https://www.pbs.org/newshour/health/the-day-doctors-began-to-conquer-smallpox",
+      "https://en.wikipedia.org/wiki/Edward_Jenner"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0074",
+    "question": "Which University of Chicago graduate student discovered REM sleep, first spotting it while recording his own 8-year-old son?",
+    "answer": "Eugene Aserinsky",
+    "acceptedAnswers": [
+      "Aserinsky"
+    ],
+    "wrongOptions": [
+      "Nathaniel Kleitman",
+      "William Dement",
+      "Michel Jouvet"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "His adviser and co-author, Nathaniel Kleitman, set up the world's first sleep lab and is often called the father of modern sleep research.",
+    "sources": [
+      "https://www.smithsonianmag.com/science-nature/the-stubborn-scientist-who-unraveled-a-mystery-of-the-night-91514538/",
+      "https://en.wikipedia.org/wiki/Eugene_Aserinsky",
+      "https://ebsco.com/research-starters/history/aserinsky-discovers-rem-sleep"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0075",
+    "question": "Alexander Fleming shared the 1945 Nobel Prize for penicillin with Howard Florey and which biochemist?",
+    "answer": "Ernst Chain",
+    "acceptedAnswers": [
+      "Chain",
+      "Sir Ernst Chain",
+      "Ernst Boris Chain"
+    ],
+    "wrongOptions": [
+      "Selman Waksman",
+      "Paul Ehrlich",
+      "Gerhard Domagk"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "Fleming found penicillin, but it was Florey and Chain's Oxford team that turned it into a usable medicine in the early 1940s.",
+    "sources": [
+      "https://www.worldhistory.org/article/2490/discovery-of-penicillin/",
+      "https://www.sciencehistory.org/historical-profile/alexander-fleming"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0076",
+    "question": "Which humanitarian organisation did Swiss businessman Henri Dunant inspire after witnessing the aftermath of the Battle of Solferino in 1859?",
+    "answer": "Red Cross",
+    "acceptedAnswers": [
+      "International Committee of the Red Cross",
+      "ICRC",
+      "The Red Cross"
+    ],
+    "wrongOptions": [
+      "Doctors Without Borders",
+      "Salvation Army",
+      "Amnesty International"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "In 1901 Dunant shared the very first Nobel Peace Prize, together with the French peace campaigner Frédéric Passy.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/peace/1901/dunant/facts/",
+      "https://www.britannica.com/biography/Henri-Dunant",
+      "https://www.icrc.org/en/document/henry-dunant-1828-1910"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0077",
+    "question": "Shingles is caused by the reawakening of the virus behind which common childhood illness?",
+    "answer": "Chickenpox",
+    "acceptedAnswers": [
+      "Varicella"
+    ],
+    "wrongOptions": [
+      "Measles",
+      "Mumps",
+      "Rubella"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "After chickenpox clears up, the varicella-zoster virus can lie dormant in nerve tissue for decades before returning as shingles.",
+    "sources": [
+      "https://www.cdc.gov/shingles/hcp/clinical-overview",
+      "https://www.who.int/news-room/fact-sheets/detail/shingles-%28herpes-zoster%29",
+      "https://www.health.harvard.edu/a_to_z/shingles-herpes-zoster-a-to-z"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0078",
+    "question": "What name is given to a dummy treatment, such as a sugar pill, that contains no active medicine?",
+    "answer": "Placebo",
+    "acceptedAnswers": [
+      "Placebo pill"
+    ],
+    "wrongOptions": [
+      "Antidote",
+      "Vaccine",
+      "Tonic"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "The word is Latin for 'I shall please'. It was first used in a church chant before doctors borrowed it for harmless pills given to please patients.",
+    "sources": [
+      "https://www.merriam-webster.com/wordplay/placebo-word-origin",
+      "https://www.etymonline.com/index.php?term=placebo",
+      "https://www.bmj.com/content/318/7185/716"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0079",
+    "question": "The body's circadian rhythm is an internal clock that runs on a cycle of roughly how many hours?",
+    "answer": "24",
+    "acceptedAnswers": [
+      "24 hours",
+      "Twenty-four"
+    ],
+    "wrongOptions": [
+      "8",
+      "12",
+      "48"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "'Circadian' comes from the Latin 'circa diem', meaning 'about a day'.",
+    "sources": [
+      "https://www.britannica.com/science/human-nervous-system/Circadian-rhythms",
+      "https://en.wikipedia.org/wiki/Circadian_rhythm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0080",
+    "question": "What is the everyday name for pertussis, the infection known for its violent coughing fits?",
+    "answer": "Whooping cough",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Croup",
+      "Hay fever",
+      "Strep throat"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "easy",
+    "funFact": "It is caused by the bacterium Bordetella pertussis, and in China it is nicknamed the '100-day cough' because it can linger so long.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/diseases/15661-whooping-cough-pertussis",
+      "https://en.wikipedia.org/wiki/Pertussis",
+      "https://www.amboss.com/us/snippet/Pertussis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0081",
+    "question": "In which country did Frederick Banting and Charles Best discover insulin in 1921?",
+    "answer": "Canada",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "United States",
+      "United Kingdom",
+      "Sweden"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "The first person treated with insulin was 14-year-old Leonard Thompson, at Toronto General Hospital in January 1922.",
+    "sources": [
+      "https://www.thecanadianencyclopedia.ca/en/article/the-discovery-of-insulin",
+      "https://insulin100.utoronto.ca",
+      "https://www.nobelprize.org/the-miracle-discovery-that-reversed-the-diabetes-death-sentence/?gallery_style=page"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0082",
+    "question": "Chinese scientist Tu Youyou won a 2015 Nobel Prize for discovering artemisinin, a drug that treats which disease?",
+    "answer": "Malaria",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Tuberculosis",
+      "Cholera",
+      "Leprosy"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "She found the idea in a 4th-century Chinese herbal text that described soaking sweet wormwood in cold water.",
+    "sources": [
+      "https://www.nobelprize.org/stories/women-who-changed-science/tu-youyou/",
+      "https://www.pbs.org/newshour/science/chinese-herbal-therapy-malaria-wins-part-nobel-prize-medicine",
+      "https://www.nobelprize.org/prizes/medicine/2015/tu/biographical/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0083",
+    "question": "In which country did surgeon Christiaan Barnard perform the world's first human-to-human heart transplant in 1967?",
+    "answer": "South Africa",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "United States",
+      "United Kingdom",
+      "Australia"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "The operation took place at Groote Schuur Hospital in Cape Town, and the patient, Louis Washkansky, lived for 18 days afterwards.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/December-3/first-human-heart-transplant",
+      "https://britannica.com/print/article/53606",
+      "https://www.guinnessworldrecords.com/world-records/first-heart-transplant-operation"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0084",
+    "question": "Which Persian scholar, known in the West as Avicenna, wrote the 11th-century medical encyclopedia 'The Canon of Medicine'?",
+    "answer": "Ibn Sina",
+    "acceptedAnswers": [
+      "Avicenna",
+      "Abu Ali Sina"
+    ],
+    "wrongOptions": [
+      "Al-Razi",
+      "Ibn al-Haytham",
+      "Al-Khwarizmi"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "His Canon was so respected that European universities used it as a medical textbook for hundreds of years, into the 1600s.",
+    "sources": [
+      "https://www.britannica.com/biography/Avicenna",
+      "https://www.britannica.com/question/Why-is-Avicenna-famous",
+      "https://muslimheritage.com/ibn-sinas-the-canon-of-medicine/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0085",
+    "question": "In 1854 John Snow traced an outbreak in London's Soho to a single water pump. Which disease was it?",
+    "answer": "Cholera",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Typhoid",
+      "Plague",
+      "Smallpox"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Snow convinced local officials to remove the pump's handle, and he is now often called the father of modern epidemiology.",
+    "sources": [
+      "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/",
+      "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5334a1.htm",
+      "https://en.wikipedia.org/wiki/Broad_Street_Pump"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0086",
+    "question": "Which German doctor announced in 1882 that he had identified the bacterium that causes tuberculosis?",
+    "answer": "Robert Koch",
+    "acceptedAnswers": [
+      "Koch"
+    ],
+    "wrongOptions": [
+      "Paul Ehrlich",
+      "Rudolf Virchow",
+      "Emil von Behring"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "He announced it on 24 March, which is why World Tuberculosis Day is held on that date every year.",
+    "sources": [
+      "https://www.cdc.gov/world-tb-day/history/index.html",
+      "https://www.pbs.org/newshour/health/march-24-1882-robert-koch-announces-his-discovery-of-the-cause-of-tuberculosis",
+      "https://www.who.int/southeastasia/news/events/world-tb-day"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0087",
+    "question": "Which Hungarian doctor, later hailed as the 'saviour of mothers', made doctors in a Vienna maternity clinic wash their hands in the 1840s?",
+    "answer": "Ignaz Semmelweis",
+    "acceptedAnswers": [
+      "Semmelweis",
+      "Ignác Semmelweis"
+    ],
+    "wrongOptions": [
+      "Joseph Lister",
+      "Louis Pasteur",
+      "Rudolf Virchow"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "He had them scrub with a chlorinated lime solution, and deaths on the ward fell sharply. A medical university in Budapest now bears his name.",
+    "sources": [
+      "https://www.britannica.com/biography/Ignaz-Semmelweis",
+      "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/",
+      "https://www.npr.org/sections/health-shots/2015/01/12/375663920/the-doctor-who-championed-hand-washing-and-saved-women-s-lives"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0088",
+    "question": "About how many kilocalories (food calories) does one gram of fat provide?",
+    "answer": "9",
+    "acceptedAnswers": [
+      "9 kcal",
+      "Nine"
+    ],
+    "wrongOptions": [
+      "2",
+      "4",
+      "15"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Carbohydrate and protein each give about 4 kcal per gram, so fat packs more than twice the energy by weight.",
+    "sources": [
+      "https://www.healthlinkbc.ca/healthwise/major-nutrients-food",
+      "https://courses.lumenlearning.com/suny-contemporaryhealthissues/?p=385",
+      "https://courses.ems.psu.edu/geog3/node/1196"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0089",
+    "question": "Which hormone, released by the pineal gland as it gets dark, helps signal to the body that it is time to sleep?",
+    "answer": "Melatonin",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Adrenaline",
+      "Insulin",
+      "Cortisol"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Bright light, including light from screens, slows the release of melatonin, which is why levels are highest at night.",
+    "sources": [
+      "https://my.clevelandclinic.org/health/articles/23411-melatonin",
+      "https://www.britannica.com/science/melatonin",
+      "https://www.yourhormones.info/hormones/melatonin/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0090",
+    "question": "Which pigment, made by cells called melanocytes, gives human skin its colour?",
+    "answer": "Melanin",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Keratin",
+      "Collagen",
+      "Hemoglobin"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Melanin also acts as natural sun protection by absorbing ultraviolet radiation, which is why skin darkens when tanning.",
+    "sources": [
+      "https://www.britannica.com/science/melanin",
+      "https://www.britannica.com/science/human-skin/Pigmentation"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0091",
+    "question": "What everyday bodily annoyance has the medical name 'singultus'?",
+    "answer": "Hiccups",
+    "acceptedAnswers": [
+      "Hiccup",
+      "Hiccoughs"
+    ],
+    "wrongOptions": [
+      "Sneezing",
+      "Yawning",
+      "Burping"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "A hiccup is a sudden spasm of the diaphragm. The 'hic' sound comes from the vocal cords snapping shut a split second later.",
+    "sources": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK538225/",
+      "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/hiccups"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0092",
+    "question": "Which vitamin, vital for blood clotting, takes its letter from the German word 'Koagulation'?",
+    "answer": "Vitamin K",
+    "acceptedAnswers": [
+      "K"
+    ],
+    "wrongOptions": [
+      "Vitamin E",
+      "Vitamin B6",
+      "Vitamin A"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Danish scientist Henrik Dam discovered it while studying chickens fed a fat-free diet, and won a Nobel Prize for it in 1943.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/medicine/1943/dam/facts/",
+      "https://en.wikipedia.org/wiki/Henrik_Dam",
+      "https://nobelprize.org/prizes/medicine/1943/ceremony-speech"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0093",
+    "question": "Which Jamaican-born nurse and businesswoman set up the 'British Hotel' to care for soldiers during the Crimean War?",
+    "answer": "Mary Seacole",
+    "acceptedAnswers": [
+      "Seacole"
+    ],
+    "wrongOptions": [
+      "Florence Nightingale",
+      "Edith Cavell",
+      "Clara Barton"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "In 2004 she was voted the greatest Black Briton in an online poll, and a statue of her now stands at St Thomas' Hospital in London.",
+    "sources": [
+      "https://www.britannica.com/biography/Mary-Seacole",
+      "https://www.londonmuseum.org.uk/collections/london-stories/mary-seacole-doctress-crimean-war/",
+      "https://en.wikipedia.org/wiki/Mary_Seacole"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0094",
+    "question": "Declared wiped out in 2011, which deadly cattle disease was only the second disease ever eradicated, after smallpox?",
+    "answer": "Rinderpest",
+    "acceptedAnswers": [
+      "Cattle plague"
+    ],
+    "wrongOptions": [
+      "Foot-and-mouth disease",
+      "Anthrax",
+      "Mad cow disease"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "medium",
+    "funFact": "Its name is German for 'cattle plague'. It was the first animal disease ever eradicated by humans.",
+    "sources": [
+      "https://www.woah.org/en/disease/rinderpest/",
+      "https://news.un.org/en/story/2011/06/379902",
+      "https://www.avma.org/News/JAVMANews/Pages/110701a.aspx"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0095",
+    "question": "What was the name of the 9-year-old boy who, in 1885, became the first person to receive Louis Pasteur's rabies vaccine?",
+    "answer": "Joseph Meister",
+    "acceptedAnswers": [
+      "Meister"
+    ],
+    "wrongOptions": [
+      "James Phipps",
+      "Jean-Baptiste Jupille",
+      "Pierre Roux"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "Bitten by a rabid dog in Alsace, he was given injections daily for about 10 days and survived. In 1935 he appeared in a newsreel for the cure's 50th anniversary.",
+    "sources": [
+      "https://www.pasteur.fr/en/research-journal/news/history-first-rabies-vaccination-1885",
+      "https://www.pbs.org/newshour/health/louis-pasteurs-risky-move-to-save-a-boy-from-almost",
+      "https://en.wikipedia.org/wiki/Joseph_Meister"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0096",
+    "question": "Which Cuban doctor first proposed, in 1881, that mosquitoes spread yellow fever?",
+    "answer": "Carlos Finlay",
+    "acceptedAnswers": [
+      "Carlos Juan Finlay",
+      "Finlay"
+    ],
+    "wrongOptions": [
+      "Walter Reed",
+      "José Rizal",
+      "Oswaldo Cruz"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "He was ignored for nearly 20 years until Walter Reed's US Army team confirmed his mosquito theory in Cuba in 1900.",
+    "sources": [
+      "https://www.britannica.com/biography/Carlos-J-Finlay",
+      "https://www.pbs.org/wgbh/americanexperience/features/fever-carlos-finlay",
+      "https://www.lindahall.org/about/news/scientist-of-the-day/carlos-juan-finlay/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0097",
+    "question": "The plague bacterium Yersinia pestis is named after which Swiss-French scientist, who identified it in Hong Kong in 1894?",
+    "answer": "Alexandre Yersin",
+    "acceptedAnswers": [
+      "Yersin"
+    ],
+    "wrongOptions": [
+      "Robert Koch",
+      "Kitasato Shibasaburō",
+      "Paul-Louis Simond"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "Yersin later settled in Nha Trang, Vietnam, where he is still honoured and where streets and schools bear his name.",
+    "sources": [
+      "https://www.pasteur.fr/en/research-journal/news/alexandre-yersin-man-who-discovered-bacterium-responsible-plague",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3322047/",
+      "https://en.wikipedia.org/wiki/Alexandre_Yersin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0098",
+    "question": "Which Polish-born biochemist coined the word 'vitamine' in 1912?",
+    "answer": "Casimir Funk",
+    "acceptedAnswers": [
+      "Kazimierz Funk",
+      "Funk"
+    ],
+    "wrongOptions": [
+      "Frederick Gowland Hopkins",
+      "Christiaan Eijkman",
+      "Elmer McCollum"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "He combined 'vital' and 'amine'; the final 'e' was dropped once scientists learned that not all vitamins are amines.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casimir_Funk",
+      "https://pubmed.ncbi.nlm.nih.gov/20805686/",
+      "https://www.mcgill.ca/oss/node/10233"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0099",
+    "question": "Which Japanese surgeon carried out the first documented operation under general anaesthesia in 1804, decades before ether was used in the West?",
+    "answer": "Hanaoka Seishū",
+    "acceptedAnswers": [
+      "Seishu Hanaoka",
+      "Hanaoka Seishu",
+      "Hanaoka"
+    ],
+    "wrongOptions": [
+      "Kitasato Shibasaburō",
+      "Sugita Genpaku",
+      "Noguchi Hideyo"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "His herbal anaesthetic, tsūsensan, was made from plants including angel's trumpet and monkshood.",
+    "sources": [
+      "https://www.aljazeera.com/program/the-cure/2014/11/19/seishu-hanaoka-the-father-of-anaesthesia",
+      "https://en.wikipedia.org/wiki/Hanaoka_Seish%C5%AB",
+      "https://link.springer.com/article/10.1007/BF02968037"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "bod-0100",
+    "question": "Which British chemist used X-ray crystallography to work out the structure of vitamin B12, helping her win the 1964 Nobel Prize in Chemistry?",
+    "answer": "Dorothy Hodgkin",
+    "acceptedAnswers": [
+      "Dorothy Crowfoot Hodgkin",
+      "Hodgkin"
+    ],
+    "wrongOptions": [
+      "Rosalind Franklin",
+      "Kathleen Lonsdale",
+      "Marie Curie"
+    ],
+    "category": "Human Body & Health",
+    "difficulty": "hard",
+    "funFact": "She was only the third woman to win the Chemistry prize. She also mapped the structures of penicillin and insulin.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/chemistry/1964/hodgkin/facts/",
+      "https://www.nobelprize.org/stories/women-who-changed-science/dorothy-hodgkin/",
+      "https://en.wikipedia.org/wiki/Dorothy_Hodgkin"
+    ],
+    "timeSensitive": false
+  }
+]

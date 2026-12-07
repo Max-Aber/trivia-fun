@@ -1,0 +1,2073 @@
+[
+  {
+    "id": "foo-0001",
+    "question": "Which country is the home of paella, the rice dish traditionally cooked in a wide, shallow pan?",
+    "answer": "Spain",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Portugal",
+      "Italy",
+      "Mexico"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "The original Valencian recipe uses rabbit, chicken and beans rather than seafood, and the dish is named after the pan itself.",
+    "sources": [
+      "https://www.britannica.com/topic/paella",
+      "https://en.wikipedia.org/wiki/Paella"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0002",
+    "question": "French fries topped with cheese curds and gravy make up which country's most famous comfort food, poutine?",
+    "answer": "Canada",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "France",
+      "Belgium",
+      "Ireland"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Poutine appeared in rural Quebec in the late 1950s, and several restaurants still dispute who invented it.",
+    "sources": [
+      "https://www.britannica.com/topic/poutine",
+      "https://thecanadianencyclopedia.ca/en/article/history-of-poutine"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0003",
+    "question": "Haggis, a savoury pudding of minced offal, oats and spices, is the national dish of which country?",
+    "answer": "Scotland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ireland",
+      "Wales",
+      "Norway"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Robert Burns wrote an 'Address to a Haggis', and the dish is still ceremonially piped in at Burns Night suppers each January.",
+    "sources": [
+      "https://www.britannica.com/topic/haggis",
+      "https://en.wikipedia.org/wiki/Haggis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0004",
+    "question": "Stir-fried rice noodles with tamarind, peanuts and bean sprouts describe pad thai, the signature dish of which country?",
+    "answer": "Thailand",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Vietnam",
+      "Laos",
+      "Indonesia"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "A 1930s-40s government campaign under Prime Minister Plaek Phibunsongkhram helped turn pad thai into a symbol of Thai national identity.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pad_thai",
+      "https://www.smithsonianmag.com/travel/the-surprising-history-of-pad-thai-180984625"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0005",
+    "question": "Fermented, chilli-spiced napa cabbage called kimchi is the signature side dish of which country?",
+    "answer": "South Korea",
+    "acceptedAnswers": [
+      "Korea",
+      "Republic of Korea"
+    ],
+    "wrongOptions": [
+      "Japan",
+      "China",
+      "Mongolia"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "UNESCO listed kimjang, the communal making and sharing of kimchi in autumn, as intangible cultural heritage in 2013.",
+    "sources": [
+      "https://ich.unesco.org/en/RL/kimjang-making-and-sharing-kimchi-00881",
+      "https://www.mcst.go.kr/english/policy/kocis/newsView.jsp?pSeq=291"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0006",
+    "question": "Goulash, a paprika-rich stew of meat and onions, is a national dish of which country?",
+    "answer": "Hungary",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Finland",
+      "Portugal",
+      "Netherlands"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Its name comes from 'gulyás', the Hungarian word for a cattle herdsman, who originally cooked it outdoors in a cauldron.",
+    "sources": [
+      "https://www.britannica.com/topic/goulash",
+      "https://en.wikipedia.org/wiki/Goulash"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0007",
+    "question": "The noodle soup pho, flavoured with star anise and served with fresh herbs, is the best-known dish of which country?",
+    "answer": "Vietnam",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cambodia",
+      "Thailand",
+      "Philippines"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Pho is thought to have emerged in northern Vietnam in the early 20th century, and Hanoi and southern styles differ in herbs and sauces.",
+    "sources": [
+      "https://www.britannica.com/topic/pho",
+      "https://en.wikipedia.org/wiki/Pho"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0008",
+    "question": "Layers of aubergine, spiced minced meat and a thick béchamel topping make up moussaka, the classic dish of which country?",
+    "answer": "Greece",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Portugal",
+      "Poland",
+      "Germany"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "The now-familiar Greek version with a tall béchamel crust is credited to the chef Nikolaos Tselementes in the early 20th century.",
+    "sources": [
+      "https://www.nationalgeographic.com/travel/article/everything-you-need-to-know-about-moussaka-classic-greek-dish",
+      "https://www.americastestkitchen.com/articles/5744-moussaka-greeces-iconic-casserole"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0009",
+    "question": "Feijoada, a stew of black beans and pork, is considered the national dish of which South American country?",
+    "answer": "Brazil",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Argentina",
+      "Colombia",
+      "Chile"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "In Brazil feijoada is traditionally eaten on Saturdays, served with rice, collard greens and orange slices.",
+    "sources": [
+      "https://www.britannica.com/topic/feijoada-completa",
+      "https://en.wikipedia.org/wiki/Feijoada_(Brazilian_dish)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0010",
+    "question": "Which North African country is most closely associated with the slow-cooked stew called tagine?",
+    "answer": "Morocco",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Egypt",
+      "Libya",
+      "Sudan"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "The word names both the stew and the cone-lidded earthenware pot, whose shape lets steam condense and drip back into the food.",
+    "sources": [
+      "https://www.britannica.com/topic/tagine",
+      "https://en.wikipedia.org/wiki/Tagine"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0011",
+    "question": "Saffron, among the costliest spices by weight, is made from the dried stigmas of which flower?",
+    "answer": "Crocus",
+    "acceptedAnswers": [
+      "Saffron crocus",
+      "Crocus sativus"
+    ],
+    "wrongOptions": [
+      "Tulip",
+      "Marigold",
+      "Poppy"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Each crocus bears only three stigmas, so well over 100,000 flowers are needed to make a single kilogram of saffron.",
+    "sources": [
+      "https://www.britannica.com/topic/saffron",
+      "https://www.britannica.com/story/why-is-saffron-so-expensive"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0012",
+    "question": "The spice cinnamon is harvested from which part of the tree?",
+    "answer": "Inner bark",
+    "acceptedAnswers": [
+      "Bark",
+      "The bark"
+    ],
+    "wrongOptions": [
+      "Seeds",
+      "Dried flower buds",
+      "Roots"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Strips of inner bark curl as they dry into the rolled 'quills' sold as cinnamon sticks.",
+    "sources": [
+      "https://www.britannica.com/plant/cinnamon",
+      "https://en.wikipedia.org/wiki/Cinnamon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0013",
+    "question": "Which herb is the main ingredient of traditional Genoese pesto?",
+    "answer": "Basil",
+    "acceptedAnswers": [
+      "Sweet basil"
+    ],
+    "wrongOptions": [
+      "Parsley",
+      "Oregano",
+      "Rosemary"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "The name comes from the Italian 'pestare', meaning to pound, because pesto was made in a marble mortar with a wooden pestle.",
+    "sources": [
+      "https://www.italia.it/en/liguria/things-to-do/pesto-genovese",
+      "https://en.wikipedia.org/wiki/Pesto"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0014",
+    "question": "In Italian cooking, pasta cooked 'al dente' has which texture?",
+    "answer": "Firm to the bite",
+    "acceptedAnswers": [
+      "Slightly firm",
+      "Firm",
+      "Firm when bitten"
+    ],
+    "wrongOptions": [
+      "Soft and mushy",
+      "Crisp and brittle",
+      "Sticky and creamy"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Al dente literally means 'to the tooth' in Italian, and the term is also used for rice and vegetables with slight resistance.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/al%20dente",
+      "https://en.wikipedia.org/wiki/Al_dente"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0015",
+    "question": "Which staple crop was first domesticated thousands of years ago by farmers in the Andes of South America?",
+    "answer": "Potato",
+    "acceptedAnswers": [
+      "Potatoes"
+    ],
+    "wrongOptions": [
+      "Rice",
+      "Wheat",
+      "Sugar cane"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Andean farmers still grow thousands of varieties, and the Inca preserved potatoes by freeze-drying them into 'chuño'.",
+    "sources": [
+      "https://cipotato.org/wp-content/uploads/2017/04/Facts-and-Figures-Potato-Eng-2017.pdf",
+      "https://en.wikipedia.org/wiki/History_of_the_potato"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0016",
+    "question": "Which golden-yellow spice, ground from a root in the ginger family, gives most curry powders their colour?",
+    "answer": "Turmeric",
+    "acceptedAnswers": [
+      "Haldi"
+    ],
+    "wrongOptions": [
+      "Cumin",
+      "Paprika",
+      "Fenugreek"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Its pigment is curcumin, and for centuries turmeric has been used in South Asia as a dye as well as a spice.",
+    "sources": [
+      "https://www.britannica.com/plant/turmeric",
+      "https://en.wikipedia.org/wiki/Turmeric"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0017",
+    "question": "Which chemical compound is responsible for the burning heat of chilli peppers?",
+    "answer": "Capsaicin",
+    "acceptedAnswers": [
+      "Capsaicinoids"
+    ],
+    "wrongOptions": [
+      "Piperine",
+      "Allicin",
+      "Curcumin"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Birds don't feel capsaicin's burn, so they eat chillies and spread the seeds while mammals tend to avoid them.",
+    "sources": [
+      "https://www.britannica.com/science/capsaicin",
+      "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-heat-pepper"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0018",
+    "question": "Which popular red fruit carries its true seeds, tiny fruits called achenes, on the outside of its flesh?",
+    "answer": "Strawberry",
+    "acceptedAnswers": [
+      "Strawberries"
+    ],
+    "wrongOptions": [
+      "Raspberry",
+      "Blackberry",
+      "Cherry"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "A strawberry has roughly 200 achenes, and its juicy red part is actually swollen tissue from the base of the flower.",
+    "sources": [
+      "https://news.ncsu.edu/2016/05/strawberry-seeds-2016",
+      "https://www.livescience.com/planet-earth/plants/why-do-strawberries-have-seeds-on-the-outside"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0019",
+    "question": "Pierogi, half-moon dumplings often filled with potato and cheese, are most associated with which country?",
+    "answer": "Poland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Portugal",
+      "Greece",
+      "Egypt"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Meatless pierogi, often filled with sauerkraut and mushrooms, are a classic part of the Polish Christmas Eve supper.",
+    "sources": [
+      "https://www.britannica.com/topic/pierogi",
+      "https://en.wikipedia.org/wiki/Pierogi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0020",
+    "question": "In Britain and much of the world, what is the leafy herb called that Americans know as cilantro?",
+    "answer": "Coriander",
+    "acceptedAnswers": [
+      "Fresh coriander",
+      "Coriander leaves"
+    ],
+    "wrongOptions": [
+      "Parsley",
+      "Chervil",
+      "Dill"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "One plant gives both: the leaves are cilantro, the dried seeds are the spice coriander. A gene variant makes some people taste soap.",
+    "sources": [
+      "https://hgic.clemson.edu/the-cilantro-coriander-connection/",
+      "https://www.britannica.com/plant/coriander"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0021",
+    "question": "Raw fish 'cooked' in citrus juice, ceviche was added to UNESCO's intangible heritage list in 2023 as an expression of which country's cuisine?",
+    "answer": "Peru",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Brazil",
+      "Argentina",
+      "Bolivia"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Peru celebrates a national Ceviche Day every 28 June, and the dish is traditionally marinated in lime juice for just minutes.",
+    "sources": [
+      "https://ich.unesco.org/en/RL/ceviche-an-expression-of-traditional-peruvian-cuisine-01952",
+      "https://en.wikipedia.org/wiki/Peruvian_ceviche"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0022",
+    "question": "In 2022, the cooking culture of borscht from which country was placed on UNESCO's list of heritage in need of urgent safeguarding?",
+    "answer": "Ukraine",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Russia",
+      "Poland",
+      "Lithuania"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Beetroot gives most versions their ruby colour, but a green borscht made with sorrel is also traditional.",
+    "sources": [
+      "https://ich.unesco.org/en/RL/culture-of-ukrainian-borscht-cooking-01852",
+      "https://www.npr.org/2022/07/01/1109319174/unesco-declares-ukraine-borsch-ukrainian-heritage"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0023",
+    "question": "Jerk cooking, built on allspice and Scotch bonnet peppers, comes from which Caribbean island?",
+    "answer": "Jamaica",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cuba",
+      "Haiti",
+      "Barbados"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Traditional jerk meat is smoked slowly over pimento (allspice) wood, a method linked to Jamaica's Maroon communities.",
+    "sources": [
+      "https://www.britannica.com/topic/jerk-chicken",
+      "https://www.smithsonianmag.com/arts-culture/brief-history-jamaican-jerk-180976597/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0024",
+    "question": "Rendang, beef slowly simmered in coconut milk and spices until the liquid cooks away, originates with the Minangkabau people of which country?",
+    "answer": "Indonesia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Philippines",
+      "Thailand",
+      "India"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Because it is cooked until nearly dry, rendang can keep for weeks without refrigeration.",
+    "sources": [
+      "https://britannica.com/topic/rendang",
+      "https://en.wikipedia.org/wiki/Rendang"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0025",
+    "question": "Injera, the spongy sourdough flatbread of Ethiopia, is traditionally made from which grain?",
+    "answer": "Teff",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Rice",
+      "Rye",
+      "Oats"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Teff is among the world's tiniest grains, and in Ethiopia stews are served on a large injera and scooped up with pieces of it.",
+    "sources": [
+      "https://www.britannica.com/topic/injera",
+      "https://www.britannica.com/plant/teff"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0026",
+    "question": "Which French port city is the home of the fish stew bouillabaisse?",
+    "answer": "Marseille",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Bordeaux",
+      "Strasbourg",
+      "Lyon"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "It began as a fishermen's stew made from bony rockfish, and is traditionally served with toasted bread and rouille.",
+    "sources": [
+      "https://www.britannica.com/topic/bouillabaisse",
+      "https://www.npr.org/sections/thesalt/2012/09/29/161968359/bouillabaisse-from-humble-beginnings-to-high-class-tourist-meal"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0027",
+    "question": "Which three vegetables make up the classic French flavour base called mirepoix?",
+    "answer": "Onion, carrot and celery",
+    "acceptedAnswers": [
+      "Onions, carrots and celery",
+      "Onion, celery and carrot"
+    ],
+    "wrongOptions": [
+      "Onion, leek and parsnip",
+      "Garlic, tomato and pepper",
+      "Shallot, fennel and turnip"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "The traditional ratio is two parts onion to one part carrot and one part celery; Italy's soffritto is a close cousin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mirepoix",
+      "https://www.cooksinfo.com/mirepoix"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0028",
+    "question": "Which two ingredients are cooked together to make a roux, used to thicken sauces and gumbo?",
+    "answer": "Flour and fat",
+    "acceptedAnswers": [
+      "Flour and butter",
+      "Butter and flour"
+    ],
+    "wrongOptions": [
+      "Cornstarch and water",
+      "Eggs and cream",
+      "Sugar and gelatin"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "The longer a roux cooks, the darker and nuttier it gets but the less it thickens; Louisiana gumbo often starts with a dark one.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roux",
+      "https://www.cooksinfo.com/roux"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0029",
+    "question": "The chemist Kikunae Ikeda, who identified the savoury taste umami in kombu seaweed broth in 1908, came from which country?",
+    "answer": "Japan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "China",
+      "South Korea",
+      "Germany"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Ikeda isolated glutamate from kombu, which led to the commercial seasoning MSG.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/19640953/",
+      "https://en.wikipedia.org/wiki/Kikunae_Ikeda"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0030",
+    "question": "Vanilla pods come from a climbing plant belonging to which plant family?",
+    "answer": "Orchids",
+    "acceptedAnswers": [
+      "Orchid",
+      "Orchidaceae"
+    ],
+    "wrongOptions": [
+      "Grasses",
+      "Palms",
+      "Lilies"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "In 1841, a 12-year-old enslaved boy named Edmond Albius on Réunion devised the hand-pollination method still used today.",
+    "sources": [
+      "https://www.linnean.org/news/2019/10/16/edmond-albius",
+      "https://en.wikipedia.org/wiki/Vanilla"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0031",
+    "question": "In an 1893 US Supreme Court case over import tariffs, Nix v. Hedden, how was the tomato legally classified?",
+    "answer": "As a vegetable",
+    "acceptedAnswers": [
+      "Vegetable",
+      "A vegetable"
+    ],
+    "wrongOptions": [
+      "As a fruit",
+      "As a berry",
+      "As an herb"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Botanically a fruit, the tomato was ruled a vegetable under the tariff law because people serve it with dinner, not dessert.",
+    "sources": [
+      "https://supreme.justia.com/us/149/304/case.html",
+      "https://www.smithsonianmag.com/smart-news/even-supreme-court-maintains-tomato-vegetable-180963133/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0032",
+    "question": "Which fruit, native to South Asia, is the largest tree-borne fruit in the world, sometimes weighing over 30 kilograms?",
+    "answer": "Jackfruit",
+    "acceptedAnswers": [
+      "Jack fruit",
+      "Jak"
+    ],
+    "wrongOptions": [
+      "Durian",
+      "Breadfruit",
+      "Pomelo"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Unripe jackfruit is used as a meat substitute because its stringy flesh shreds like pulled pork.",
+    "sources": [
+      "https://www.britannica.com/plant/jackfruit",
+      "https://www.npr.org/sections/thesalt/2014/05/01/308708000/heres-the-scoop-on-jackfruit-a-ginormous-fruit-to-feed-the-world"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0033",
+    "question": "Which Southeast Asian fruit, nicknamed the 'king of fruits', is banned from many hotels and public transport because of its powerful smell?",
+    "answer": "Durian",
+    "acceptedAnswers": [
+      "Durians"
+    ],
+    "wrongOptions": [
+      "Jackfruit",
+      "Rambutan",
+      "Papaya"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Its odour is described as anything from sweet custard to rotten onions, and Singapore's trains famously prohibit it.",
+    "sources": [
+      "https://eresources.nlb.gov.sg/infopedia/articles/SIP_871_2005-01-11.html",
+      "https://mothership.sg/2025/05/singapore-ban-durians-hotels-public-transport/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0034",
+    "question": "The green paste served with sushi outside Japan is often made mainly from which root, rather than true wasabi?",
+    "answer": "Horseradish",
+    "acceptedAnswers": [
+      "Western horseradish"
+    ],
+    "wrongOptions": [
+      "Ginger",
+      "Daikon",
+      "Turmeric"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Real wasabi, Wasabia japonica, is hard to grow in cool running water and is grated fresh on a fine grater, traditionally sharkskin.",
+    "sources": [
+      "https://www.britannica.com/video/191202/truth-wasabi",
+      "https://en.wikipedia.org/wiki/Wasabi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0035",
+    "question": "Which knife cut produces thin, matchstick-like strips of vegetables?",
+    "answer": "Julienne",
+    "acceptedAnswers": [
+      "Julienned"
+    ],
+    "wrongOptions": [
+      "Brunoise",
+      "Macédoine",
+      "Paysanne"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Cut julienne strips crosswise into tiny cubes of about 3 mm and you get a brunoise.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Julienning",
+      "https://www.cooksinfo.com/julienne"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0036",
+    "question": "Georgia's famous khachapuri is a bread filled or topped with what?",
+    "answer": "Cheese",
+    "acceptedAnswers": [
+      "Cheese and egg"
+    ],
+    "wrongOptions": [
+      "Lamb",
+      "Walnuts",
+      "Spinach"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "The Adjarian version is shaped like a boat and topped with an egg and butter that diners stir into the molten cheese.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Khachapuri",
+      "https://www.splendidtable.org/story/2017/12/04/adjarian-khachapuri"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0037",
+    "question": "What does the Scoville scale measure?",
+    "answer": "The heat of chilli peppers",
+    "acceptedAnswers": [
+      "Pungency",
+      "Spiciness",
+      "Chilli heat",
+      "Hotness of peppers"
+    ],
+    "wrongOptions": [
+      "The sweetness of fruit",
+      "The acidity of vinegar",
+      "The saltiness of broth"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Pharmacist Wilbur Scoville devised it in 1912; pure capsaicin rates around 16 million Scoville heat units.",
+    "sources": [
+      "https://www.britannica.com/topic/Wilbur-Scoville",
+      "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-heat-pepper"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0038",
+    "question": "Which toxic compound in rhubarb leaves makes them unsafe to eat?",
+    "answer": "Oxalic acid",
+    "acceptedAnswers": [
+      "Oxalates",
+      "Oxalate"
+    ],
+    "wrongOptions": [
+      "Cyanide",
+      "Solanine",
+      "Capsaicin"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Only the tart stalks are eaten, cooked with sugar in pies and crumbles, and rhubarb is botanically a vegetable.",
+    "sources": [
+      "https://medlineplus.gov/ency/article/002876.htm",
+      "https://www.nationalgeographic.com/culture/article/does-rhubarb-deserve-its-killer-reputation"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0039",
+    "question": "Tapioca is made from the starchy root of which tropical plant?",
+    "answer": "Cassava",
+    "acceptedAnswers": [
+      "Manioc",
+      "Yuca",
+      "Mandioca"
+    ],
+    "wrongOptions": [
+      "Taro",
+      "Sweet potato",
+      "Beetroot"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Raw bitter cassava contains cyanide-releasing compounds and must be soaked or cooked, yet it feeds hundreds of millions of people.",
+    "sources": [
+      "https://www.britannica.com/plant/cassava",
+      "https://www.ebsco.com/research-starters/nutrition-and-dietetics/cassava"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0040",
+    "question": "Which toxin in unripe ackee fruit causes 'Jamaican vomiting sickness'?",
+    "answer": "Hypoglycin A",
+    "acceptedAnswers": [
+      "Hypoglycin"
+    ],
+    "wrongOptions": [
+      "Solanine",
+      "Ricin",
+      "Capsaicin"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Only the arils of fully ripe, naturally opened pods are eaten; the fruit reached Jamaica from West Africa in the 18th century.",
+    "sources": [
+      "https://www.fda.gov/food/natural-toxins-food/hypoglycin-and-ackee-fruit",
+      "https://en.wikipedia.org/wiki/Ackee"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0041",
+    "question": "Which South African city is the birthplace of 'bunny chow', curry served in a hollowed-out loaf of bread?",
+    "answer": "Durban",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cape Town",
+      "Johannesburg",
+      "Pretoria"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "The dish grew out of Durban's Indian community, and the loaf doubles as a portable bowl, so no plate is needed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bunny_chow",
+      "https://www.npr.org/sections/thesalt/2017/02/01/511834972/bunny-chow-south-africas-sweet-sounding-dish-has-a-not-so-sweet-past"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0042",
+    "question": "Which spice blend gives the Ethiopian chicken stew doro wat its fiery red colour?",
+    "answer": "Berbere",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ras el hanout",
+      "Garam masala",
+      "Za'atar"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Doro wat is a festive dish traditionally served with hard-boiled eggs and scooped up with injera.",
+    "sources": [
+      "https://www.npr.org/2012/01/24/145732113/doro-wat-chicken",
+      "https://www.masterclass.com/articles/doro-wat-recipe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0043",
+    "question": "Which strong-smelling dried resin, nicknamed 'devil's dung', is used in Indian cooking as a stand-in for onion and garlic?",
+    "answer": "Asafoetida",
+    "acceptedAnswers": [
+      "Asafetida",
+      "Hing",
+      "Heeng"
+    ],
+    "wrongOptions": [
+      "Mastic",
+      "Sumac",
+      "Fenugreek"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Sulfurous when raw, it mellows into a savoury onion-like flavour in hot oil, and is widely used in Jain cooking, which avoids alliums.",
+    "sources": [
+      "https://www.britannica.com/topic/asafetida",
+      "https://en.wikipedia.org/wiki/Ingua"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0044",
+    "question": "Which compound in Sichuan pepper creates its famous tingling, numbing sensation on the lips and tongue?",
+    "answer": "Hydroxy-alpha-sanshool",
+    "acceptedAnswers": [
+      "Sanshool",
+      "Hydroxy alpha sanshool"
+    ],
+    "wrongOptions": [
+      "Capsaicin",
+      "Menthol",
+      "Allyl isothiocyanate"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "A study found the sensation feels like a vibration of about 50 hertz, a bit like a mild electric buzz.",
+    "sources": [
+      "https://www.smithsonianmag.com/science-nature/why-szechuan-peppers-make-your-lips-go-numb-5668606/",
+      "https://en.wikipedia.org/wiki/Sanshool"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0045",
+    "question": "Which French term describes slicing stacked leafy herbs, such as basil, into fine ribbons?",
+    "answer": "Chiffonade",
+    "acceptedAnswers": [
+      "Chiffonnade"
+    ],
+    "wrongOptions": [
+      "Brunoise",
+      "Paysanne",
+      "Tourné"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "The name comes from 'chiffon', meaning rag, and cooks usually stack and roll the leaves tightly before slicing crosswise.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chiffonade",
+      "https://masterclass.com/articles/how-to-chiffonade"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0046",
+    "question": "Ful medames, a dish of slow-cooked fava beans, is regarded as the national dish of which North African country?",
+    "answer": "Egypt",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Morocco",
+      "Libya",
+      "Tunisia"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Often eaten at breakfast from street carts, it is dressed with olive oil, lemon and cumin.",
+    "sources": [
+      "https://csmonitor.com/The-Culture/Food/Stir-It-Up/2011/0216/Egyptian-national-dish-ful-medames",
+      "https://en.wikipedia.org/wiki/Ful_medames"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0047",
+    "question": "Which Southeast Asian fruit, with a thick purple rind and sweet white segments, is nicknamed the 'queen of fruits'?",
+    "answer": "Mangosteen",
+    "acceptedAnswers": [
+      "Mangostan"
+    ],
+    "wrongOptions": [
+      "Rambutan",
+      "Lychee",
+      "Longan"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "The number of white segments inside matches the number of lobes on the fruit's underside.",
+    "sources": [
+      "https://www.britannica.com/plant/mangosteen",
+      "https://www.nationalgeographic.com/culture/article/meet-the-mangosteen"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0048",
+    "question": "Which Italian cousin of cauliflower is famed for pointed florets arranged in a natural fractal spiral?",
+    "answer": "Romanesco",
+    "acceptedAnswers": [
+      "Romanesco broccoli",
+      "Romanesco cauliflower"
+    ],
+    "wrongOptions": [
+      "Kohlrabi",
+      "Brussels sprout",
+      "Kale"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Each floret is a mini copy of the whole, and its spirals follow Fibonacci numbers, which makes it popular with mathematicians.",
+    "sources": [
+      "https://www.scientificamerican.com/article/fractals-in-broccoli/",
+      "https://en.wikipedia.org/wiki/Romanesco_broccoli"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0049",
+    "question": "What does the name of the Moroccan spice blend ras el hanout literally mean in Arabic?",
+    "answer": "Head of the shop",
+    "acceptedAnswers": [
+      "Top of the shop"
+    ],
+    "wrongOptions": [
+      "Heart of the home",
+      "Fire of the desert",
+      "King of spices"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "The name suggests a spice seller's very best mix, and recipes can contain a dozen or more ingredients.",
+    "sources": [
+      "https://www.britannica.com/topic/ras-el-hanout",
+      "https://en.wikipedia.org/wiki/Ras_el_hanout"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0050",
+    "question": "Which French chef is credited with pioneering modern sous vide cooking in the mid-1970s while working to keep foie gras from shrinking?",
+    "answer": "Georges Pralus",
+    "acceptedAnswers": [
+      "Pralus"
+    ],
+    "wrongOptions": [
+      "Paul Bocuse",
+      "Auguste Escoffier",
+      "Alain Ducasse"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Chef Bruno Goussault later refined the cooking times and temperatures that made sous vide reliable.",
+    "sources": [
+      "https://www.npr.org/sections/thesalt/2018/05/09/608308624/the-colonel-in-the-kitchen-a-surprising-history-of-sous-vide",
+      "https://www.greatbritishchefs.com/features/sous-vide-history"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0051",
+    "question": "Which plant is the only one used to make tequila?",
+    "answer": "Blue agave",
+    "acceptedAnswers": [
+      "Weber blue agave",
+      "Agave",
+      "Agave tequilana"
+    ],
+    "wrongOptions": [
+      "Sugarcane",
+      "Prickly pear cactus",
+      "Aloe vera"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Blue agave plants take roughly six to ten years to mature before harvesters (jimadores) trim the leaves and cut out the heart, or piña.",
+    "sources": [
+      "https://www.britannica.com/plant/blue-agave",
+      "https://en.wikipedia.org/wiki/Blue_agave"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0052",
+    "question": "In which Italian city did modern pizza originate?",
+    "answer": "Naples",
+    "acceptedAnswers": [
+      "Napoli"
+    ],
+    "wrongOptions": [
+      "Rome",
+      "Florence",
+      "Palermo"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Pizza Margherita, with red tomato, white mozzarella and green basil, is said to echo the colours of the Italian flag.",
+    "sources": [
+      "https://www.britannica.com/topic/pizza",
+      "https://en.wikipedia.org/wiki/Pizza_Margherita"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0053",
+    "question": "Which grain is the main ingredient of Japanese sake?",
+    "answer": "Rice",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Wheat",
+      "Barley",
+      "Millet"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Although often called rice wine, sake is brewed more like beer, with mould called koji turning rice starch into fermentable sugar.",
+    "sources": [
+      "https://www.britannica.com/topic/sake",
+      "https://en.wikipedia.org/wiki/Sake"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0054",
+    "question": "Which nut is the signature ingredient, alongside cocoa, in Nutella?",
+    "answer": "Hazelnut",
+    "acceptedAnswers": [
+      "Hazelnuts"
+    ],
+    "wrongOptions": [
+      "Almond",
+      "Pistachio",
+      "Walnut"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Ferrero's hazelnut-and-chocolate paste grew out of postwar cocoa shortages in Piedmont, and the name Nutella arrived in 1964.",
+    "sources": [
+      "https://www.nutella.com/en/us/history",
+      "https://en.wikipedia.org/wiki/Nutella"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0055",
+    "question": "The flowers of which climbing plant give beer its bitterness and aroma?",
+    "answer": "Hops",
+    "acceptedAnswers": [
+      "Hop",
+      "Humulus lupulus"
+    ],
+    "wrongOptions": [
+      "Barley",
+      "Juniper",
+      "Chicory"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Hops belong to the same plant family as cannabis, and their acids also help keep beer from spoiling.",
+    "sources": [
+      "https://www.britannica.com/plant/hop",
+      "https://en.wikipedia.org/wiki/Hops"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0056",
+    "question": "Which gas, released by yeast, makes bread dough rise?",
+    "answer": "Carbon dioxide",
+    "acceptedAnswers": [
+      "CO2"
+    ],
+    "wrongOptions": [
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Yeast also makes a little alcohol as it ferments the dough, but most of it evaporates in the oven.",
+    "sources": [
+      "https://kids.britannica.com/students/article/bread/273343",
+      "https://www.britannica.com/science/How-does-yeast-make-bread-dough-rise"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0057",
+    "question": "What substance inside a popcorn kernel turns to steam and makes it burst open?",
+    "answer": "Water",
+    "acceptedAnswers": [
+      "Moisture"
+    ],
+    "wrongOptions": [
+      "Oil",
+      "Air",
+      "Sugar"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Popcorn comes from a special type of corn whose tough hull seals in moisture and holds pressure until the kernel suddenly bursts.",
+    "sources": [
+      "https://britannica.com/question/Why-do-corn-kernels-pop",
+      "https://www.nal.usda.gov/exhibits/speccoll/exhibits/show/popcorn/how-does-popcorn-pop-?"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0058",
+    "question": "Which French scientist gave his name to the process of heating drinks like milk to kill harmful microbes?",
+    "answer": "Louis Pasteur",
+    "acceptedAnswers": [
+      "Pasteur"
+    ],
+    "wrongOptions": [
+      "Antoine Lavoisier",
+      "Claude Bernard",
+      "Jean-Baptiste Lamarck"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Pasteur developed the method in the 1860s while studying why wine and beer spoiled, long before it was applied to milk.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/446003/pasteurization",
+      "https://www.smithsonianmag.com/arts-culture/when-food-changed-history-louis-pasteur-58855064/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0059",
+    "question": "In which country did coffee originate, according to the legend of the goatherd Kaldi?",
+    "answer": "Ethiopia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Colombia",
+      "Brazil",
+      "Vietnam"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "In the legend, Kaldi noticed his goats dancing with energy after nibbling red coffee berries and told a local monastery.",
+    "sources": [
+      "https://www.britannica.com/topic/history-of-coffee",
+      "https://www.nationalgeographic.com/travel/article/take-a-trip-to-the-crucible-of-coffee-in-ethiopia-kaffa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0060",
+    "question": "Which country is credited with the earliest cultivation and drinking of tea?",
+    "answer": "China",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "India",
+      "Japan",
+      "Sri Lanka"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Legend says Emperor Shennong discovered tea around 2737 BC when leaves drifted into his pot of boiling water.",
+    "sources": [
+      "https://www.britannica.com/topic/tea-beverage",
+      "https://en.wikipedia.org/wiki/History_of_tea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0061",
+    "question": "Seeds of which tree are fermented, dried and ground to make chocolate?",
+    "answer": "Cacao tree",
+    "acceptedAnswers": [
+      "Cacao",
+      "Cocoa tree",
+      "Theobroma cacao"
+    ],
+    "wrongOptions": [
+      "Coffee bush",
+      "Cashew tree",
+      "Kola tree"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Its scientific name, Theobroma, is Greek for 'food of the gods'.",
+    "sources": [
+      "https://www.britannica.com/plant/cacao",
+      "https://botanicalgarden.berkeley.edu/learn/garden-stories/does-chocolate-grow-on-trees/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0062",
+    "question": "In which city is the Guinness brewery at St James's Gate?",
+    "answer": "Dublin",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Belfast",
+      "Cork",
+      "Galway"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Arthur Guinness famously signed a 9,000-year lease on the site in 1759 for 45 pounds a year.",
+    "sources": [
+      "https://www.britannica.com:443/print/article/2241299",
+      "https://www.guinness-storehouse.com/en/discover/story-of-guinness"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0063",
+    "question": "Emmental, the cheese known for its large holes, comes from which country?",
+    "answer": "Switzerland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Netherlands",
+      "France",
+      "Austria"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Its holes, called eyes, are made by carbon dioxide released by propionic acid bacteria during ripening.",
+    "sources": [
+      "https://www.britannica.com/topic/Emmentaler",
+      "https://www.livescience.com/33690-swiss-cheese-holes.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0064",
+    "question": "In which US city was Coca-Cola invented in 1886?",
+    "answer": "Atlanta",
+    "acceptedAnswers": [
+      "Atlanta, Georgia"
+    ],
+    "wrongOptions": [
+      "New Orleans",
+      "Nashville",
+      "Charleston"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Pharmacist John Pemberton's new drink sold at Jacobs' Pharmacy, averaging just nine glasses a day in its first year.",
+    "sources": [
+      "https://www.coca-colacompany.com/about-us/history/the-birth-of-a-refreshing-idea",
+      "https://lemelson.mit.edu/resources/john-pemberton"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0065",
+    "question": "Which spirit forms the base of a classic daiquiri?",
+    "answer": "Rum",
+    "acceptedAnswers": [
+      "White rum"
+    ],
+    "wrongOptions": [
+      "Vodka",
+      "Gin",
+      "Tequila"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "The cocktail is named after Daiquirí, a beach near Santiago de Cuba, and was a favourite of writer Ernest Hemingway.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daiquiri",
+      "https://www.diffordsguide.com/g/1083/daiquiri-cocktail/story"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0066",
+    "question": "Which berry gives gin its main flavour?",
+    "answer": "Juniper",
+    "acceptedAnswers": [
+      "Juniper berries",
+      "Juniper berry"
+    ],
+    "wrongOptions": [
+      "Cranberry",
+      "Elderberry",
+      "Blackcurrant"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Gin descends from Dutch genever, a juniper-flavoured spirit first made as a medicine.",
+    "sources": [
+      "https://www.Britannica.Com/topic/gin-liquor",
+      "https://www.decanter.com/spirits/learn-about-gin-402162/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0067",
+    "question": "What protein in wheat gives bread dough its stretchy elasticity?",
+    "answer": "Gluten",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Casein",
+      "Collagen",
+      "Keratin"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Gluten forms when two wheat proteins, glutenin and gliadin, absorb water and are worked together by kneading.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/11911770/",
+      "https://pubmed.ncbi.nlm.nih.gov/17008153/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0068",
+    "question": "The oil of which citrus fruit gives Earl Grey tea its distinctive aroma?",
+    "answer": "Bergamot",
+    "acceptedAnswers": [
+      "Bergamot orange"
+    ],
+    "wrongOptions": [
+      "Lemon",
+      "Grapefruit",
+      "Yuzu"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "The blend is said to be named after Charles Grey, the 2nd Earl Grey, who was British prime minister in the 1830s.",
+    "sources": [
+      "https://www.britannica.com/topic/Earl-Grey-tea",
+      "https://en.wikipedia.org/wiki/Earl_Grey_tea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0069",
+    "question": "In which Swiss city was Toblerone first produced in 1908?",
+    "answer": "Bern",
+    "acceptedAnswers": [
+      "Berne"
+    ],
+    "wrongOptions": [
+      "Zurich",
+      "Geneva",
+      "Lucerne"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "The name blends the founder's surname, Tobler, with torrone, the Italian word for nougat.",
+    "sources": [
+      "https://www.swissinfo.ch/eng/a-triangle-turns-100/6385704",
+      "https://en.wikipedia.org/wiki/Toblerone"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0070",
+    "question": "Cognac is a famous type of brandy from which country?",
+    "answer": "France",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Spain",
+      "Italy",
+      "Portugal"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "easy",
+    "funFact": "Cognac must be distilled twice in copper pot stills, and its wine comes mostly from the Ugni Blanc grape.",
+    "sources": [
+      "https://www.britannica.com/topic/Cognac",
+      "https://www.decanter.com/spirits-1/decanters-complete-guide-to-cognac-441636/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0071",
+    "question": "Traditional mozzarella di bufala campana is made from the milk of which animal?",
+    "answer": "Water buffalo",
+    "acceptedAnswers": [
+      "Buffalo",
+      "Italian water buffalo"
+    ],
+    "wrongOptions": [
+      "Sheep",
+      "Goat",
+      "Yak"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "The cheese has EU protected status, so only product made in designated areas of southern Italy can use the name.",
+    "sources": [
+      "https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-food-and-drink/mozzarella-di-bufala-campana-pdo_en",
+      "https://en.wikipedia.org/wiki/Mozzarella"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0072",
+    "question": "Which coffee species supplies the majority of the world's coffee beans?",
+    "answer": "Arabica",
+    "acceptedAnswers": [
+      "Coffea arabica"
+    ],
+    "wrongOptions": [
+      "Robusta",
+      "Liberica",
+      "Excelsa"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Robusta beans carry roughly twice the caffeine of arabica, which helps the plant resist insects.",
+    "sources": [
+      "https://www.fao.org/coffee/en/",
+      "https://www.Britannica.com/topic/coffee-production"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0073",
+    "question": "In which year did Bavaria issue its Reinheitsgebot, the famous beer purity law?",
+    "answer": "1516",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1348",
+      "1648",
+      "1871"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "The original law allowed only water, barley and hops, because the role of yeast was not understood until much later.",
+    "sources": [
+      "https://blogs.loc.gov/law/2016/04/500-year-anniversary-of-the-bavarian-beer-purity-law-of-1516-reinheitsgebot/",
+      "https://www.historisches-lexikon-bayerns.de/Lexikon/EN:Purity_Law,_1516"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0074",
+    "question": "By law, what is the minimum time Scotch whisky must mature in oak casks?",
+    "answer": "Three years",
+    "acceptedAnswers": [
+      "3 years",
+      "3"
+    ],
+    "wrongOptions": [
+      "One year",
+      "Five years",
+      "Twelve years"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "The maturation must take place in Scotland, and the oak casks may not hold more than 700 litres.",
+    "sources": [
+      "https://www.legislation.gov.uk/uksi/2009/2890/regulation/3/made",
+      "https://scotch-whisky.org.uk/industry-insights/protecting-scotch-whisky/legal-protection-in-the-uk"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0075",
+    "question": "The word ketchup is traced to a Hokkien Chinese word for a sauce made from what?",
+    "answer": "Fermented fish",
+    "acceptedAnswers": [
+      "Fish brine",
+      "Fish sauce",
+      "Pickled fish"
+    ],
+    "wrongOptions": [
+      "Tomatoes",
+      "Chilli peppers",
+      "Rice vinegar"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Tomato ketchup was first recorded in 1812; earlier English ketchups were made from ingredients such as mushrooms or walnuts.",
+    "sources": [
+      "https://www.npr.org/sections/codeswitch/2013/12/02/248195661/ketchup-the-all-american-condiment-that-comes-from-asia",
+      "https://www.smithsonianmag.com/smart-news/ketchup-fishy-origins-180963511/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0076",
+    "question": "In which country was the soft drink Fanta first created, in 1940?",
+    "answer": "Germany",
+    "acceptedAnswers": [
+      "Nazi Germany"
+    ],
+    "wrongOptions": [
+      "Italy",
+      "United States",
+      "Brazil"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Wartime trade limits cut off Coca-Cola syrup, so the German branch built Fanta from leftovers such as whey and apple pomace.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fanta",
+      "https://science.howstuffworks.com/innovation/edible-innovations/who-made-fanta.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0077",
+    "question": "What was the profession of William Morrison, co-inventor of a machine-spun cotton candy process in 1897?",
+    "answer": "Dentist",
+    "acceptedAnswers": [
+      "Dental surgeon"
+    ],
+    "wrongOptions": [
+      "Pharmacist",
+      "Baker",
+      "Circus performer"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Morrison and confectioner John Wharton sold their 'fairy floss' at the 1904 St. Louis World's Fair, where it was a huge hit.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/16092607/",
+      "https://www.nationalgeographic.com/culture/article/the-sticky-sweet-history-of-cotton-candy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0078",
+    "question": "Which inn-keeper is credited with inventing the chocolate chip cookie in the 1930s?",
+    "answer": "Ruth Wakefield",
+    "acceptedAnswers": [
+      "Ruth Graves Wakefield"
+    ],
+    "wrongOptions": [
+      "Margaret Rudkin",
+      "Fannie Farmer",
+      "Irma Rombauer"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Her Toll House Inn in Massachusetts gave the cookie its name, and her recipe later appeared on Nestle chocolate packaging.",
+    "sources": [
+      "https://www.thehenryford.org/collections/explore/articles/inventing-america-s-favorite-cookie",
+      "https://lemelson.mit.edu/resources/ruth-wakefield"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0079",
+    "question": "Which bitter compound gives tonic water its distinctive taste?",
+    "answer": "Quinine",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Caffeine",
+      "Capsaicin",
+      "Menthol"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "British colonists in India mixed bitter quinine, a malaria preventive, with sugar and soda, and often gin.",
+    "sources": [
+      "https://www.scientificamerican.com/blog/food-matters/quinine-and-empire/",
+      "https://en.wikipedia.org/wiki/Tonic_water"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0080",
+    "question": "The name of absinthe comes from the Latin name of which bitter herb?",
+    "answer": "Wormwood",
+    "acceptedAnswers": [
+      "Artemisia absinthium"
+    ],
+    "wrongOptions": [
+      "Lavender",
+      "Basil",
+      "Parsley"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Absinthe was banned in Switzerland in 1910 and in France by 1915 amid fears about its supposed dangers.",
+    "sources": [
+      "https://www.britannica.com/topic/absinthe",
+      "https://en.wikipedia.org/wiki/Absinthe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0081",
+    "question": "Cheddar cheese takes its name from a village in which English county?",
+    "answer": "Somerset",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Devon",
+      "Cheshire",
+      "Yorkshire"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Cheese was once matured in the nearby caves of Cheddar Gorge, which keep a steady cool temperature.",
+    "sources": [
+      "https://www.britannica.com:443/place/Cheddar-England",
+      "https://en.wikipedia.org/wiki/Cheddar,_Somerset"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0082",
+    "question": "Which Portuguese river valley is the home of port wine?",
+    "answer": "Douro Valley",
+    "acceptedAnswers": [
+      "Douro",
+      "Douro River"
+    ],
+    "wrongOptions": [
+      "Tagus",
+      "Minho",
+      "Mondego"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Port is fortified with grape spirit partway through fermentation, which stops the yeast and leaves natural sweetness.",
+    "sources": [
+      "https://www.britannica.com/topic/port-wine",
+      "https://www.ricksteves.com/watch-read-listen/read/articles/the-history-of-port"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0083",
+    "question": "What is the name of the reaction between amino acids and sugars that browns seared steak and toasted bread?",
+    "answer": "Maillard reaction",
+    "acceptedAnswers": [
+      "Maillard"
+    ],
+    "wrongOptions": [
+      "Caramelization",
+      "Saponification",
+      "Fermentation"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "It is named after French chemist Louis-Camille Maillard, who described it in 1912.",
+    "sources": [
+      "https://www.britannica.com/topic/Maillard-reaction",
+      "https://www.alimentarium.org/en/fact-sheet/maillard-reaction"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0084",
+    "question": "Marshmallows were originally made using sap from the root of which plant?",
+    "answer": "Marsh mallow",
+    "acceptedAnswers": [
+      "Althaea officinalis"
+    ],
+    "wrongOptions": [
+      "Aloe vera",
+      "Sugar maple",
+      "Licorice"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Modern marshmallows use gelatin or similar thickeners rather than the plant itself.",
+    "sources": [
+      "https://www.britannica.com/topic/marshmallow",
+      "https://www.smithsonianmag.com/arts-culture/its-a-marshmallow-world-27466036/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0085",
+    "question": "In 2022 UNESCO added the artisanal know-how of making which French bread to its intangible heritage list?",
+    "answer": "Baguette",
+    "acceptedAnswers": [
+      "The baguette"
+    ],
+    "wrongOptions": [
+      "Croissant",
+      "Brioche",
+      "Pain de campagne"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "A 1993 French decree says a traditional baguette may contain only flour, water, salt and yeast, and must never be frozen.",
+    "sources": [
+      "https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883?RL=01883",
+      "https://www.pbs.org/newshour/world/french-baguette-added-to-u-n-intangible-cultural-heritage-list"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0086",
+    "question": "Which Czech city gave its name to the pale lager style known as pilsner?",
+    "answer": "Plzen",
+    "acceptedAnswers": [
+      "Pilsen",
+      "Plzeň"
+    ],
+    "wrongOptions": [
+      "Prague",
+      "Brno",
+      "Cesky Krumlov"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "The first golden lager was brewed there in 1842 by Bavarian brewer Josef Groll.",
+    "sources": [
+      "https://www.prazdroj.cz/en/our-story",
+      "https://en.wikipedia.org/wiki/Pilsner"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0087",
+    "question": "In which Texas city was Dr Pepper created in the 1880s?",
+    "answer": "Waco",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Houston",
+      "Dallas",
+      "Austin"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Created by pharmacist Charles Alderton and first sold as Dr Pepper in 1885, it predates Coca-Cola by a year.",
+    "sources": [
+      "https://drpeppermuseum.com/history/",
+      "https://en.wikipedia.org/wiki/Charles_Alderton"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0088",
+    "question": "Which brothers created corn flakes at the Battle Creek Sanitarium in Michigan?",
+    "answer": "The Kellogg brothers",
+    "acceptedAnswers": [
+      "Kellogg",
+      "John Harvey and Will Keith Kellogg",
+      "John and Will Kellogg"
+    ],
+    "wrongOptions": [
+      "The Hershey brothers",
+      "The Dodge brothers",
+      "The Wright brothers"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Will Kellogg later added sugar and founded his own company, which split him from his health-minded brother John.",
+    "sources": [
+      "https://www.history.com/articles/cereal-breakfast-origins-kellogg",
+      "https://lemelson.mit.edu/resources/will-kellogg"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0089",
+    "question": "Kopi luwak coffee beans are collected after passing through the digestive system of which animal?",
+    "answer": "Asian palm civet",
+    "acceptedAnswers": [
+      "Civet",
+      "Palm civet",
+      "Luwak"
+    ],
+    "wrongOptions": [
+      "Wild boar",
+      "Fruit bat",
+      "Slow loris"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Caged civets are widely used for production today, which has raised serious animal welfare concerns.",
+    "sources": [
+      "https://www.britannica.com/topic/Kopi-Luwak",
+      "https://www.nationalgeographic.com/animals/article/160429-kopi-luwak-captive-civet-coffee-Indonesia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0090",
+    "question": "The name of the sweet maker Haribo combines the founder's initials with which German city?",
+    "answer": "Bonn",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cologne",
+      "Berlin",
+      "Munich"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "medium",
+    "funFact": "Hans Riegel started the company in 1920, and its first gummy bear, the 'Dancing Bear', arrived in 1922.",
+    "sources": [
+      "https://www.haribo.com/en/about-us/history",
+      "https://www.smithsonianmag.com/history/the-colorful-history-of-haribo-goldbears-the-worlds-first-gummy-bears-180980094/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0091",
+    "question": "In which country is the Areni-1 cave, site of the oldest known winery, dating to about 4100 BC?",
+    "answer": "Armenia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Egypt",
+      "Greece",
+      "Lebanon"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "The same cave yielded a leather shoe about 5,500 years old, preserved by cool, dry conditions.",
+    "sources": [
+      "https://www.nationalgeographic.com/culture/article/110111-oldest-wine-press-making-winery-armenia-science-ucla",
+      "https://en.wikipedia.org/wiki/Areni-1_winery"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0092",
+    "question": "Which Belgian beer style is fermented spontaneously by wild yeasts and bacteria in the air?",
+    "answer": "Lambic",
+    "acceptedAnswers": [
+      "Lambiek"
+    ],
+    "wrongOptions": [
+      "Dubbel",
+      "Tripel",
+      "Witbier"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Gueuze is made by blending young and old lambics, and kriek is lambic aged with sour cherries.",
+    "sources": [
+      "https://www.britannica.com/topic/lambic-beer",
+      "https://en.wikipedia.org/wiki/Lambic"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0093",
+    "question": "Which chemist discovered aspartame in 1965 after licking his finger while working on an ulcer drug?",
+    "answer": "James Schlatter",
+    "acceptedAnswers": [
+      "James M. Schlatter",
+      "Jim Schlatter"
+    ],
+    "wrongOptions": [
+      "Wallace Carothers",
+      "Hermann Staudinger",
+      "Percy Spencer"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Aspartame is roughly 200 times sweeter than sugar, so very small amounts are used.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/James_M._Schlatter",
+      "https://www.chm.bris.ac.uk/motm/aspartame/aspartameh.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0094",
+    "question": "In which year did Arnaldo Cavallari create ciabatta in Italy's Veneto region?",
+    "answer": "1982",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1925",
+      "1953",
+      "1968"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "It was designed to compete with the French baguette, and its name means 'slipper' in Italian.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ciabatta",
+      "https://www.fodors.com/world/europe/italy/experiences/news/italys-ciabatta-bread-was-invented-in-1982"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0095",
+    "question": "Orecchiette, whose name means 'little ears', is the signature pasta of which Italian region?",
+    "answer": "Puglia",
+    "acceptedAnswers": [
+      "Apulia"
+    ],
+    "wrongOptions": [
+      "Liguria",
+      "Emilia-Romagna",
+      "Sicily"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Women in Bari's old town have long made orecchiette by hand at doorway tables, selling it to passers-by.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Orecchiette",
+      "https://www.italymagazine.com/dual-language/orecchiette-signature-pasta-puglia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0096",
+    "question": "Which Viennese chocolate cake was created in 1832 by apprentice chef Franz Sacher for Prince Metternich?",
+    "answer": "Sachertorte",
+    "acceptedAnswers": [
+      "Sacher torte",
+      "Sacher cake"
+    ],
+    "wrongOptions": [
+      "Linzer torte",
+      "Dobos torte",
+      "Esterhazy torte"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Hotel Sacher and the Demel bakery fought a long legal battle over the right to call their cake the original, ending in 1963.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sachertorte",
+      "https://sacher.com/en/world-of-sacher/sacher-history"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0097",
+    "question": "Prosecco is made mainly from which grape variety?",
+    "answer": "Glera",
+    "acceptedAnswers": [
+      "Prosecco grape"
+    ],
+    "wrongOptions": [
+      "Garganega",
+      "Trebbiano",
+      "Vermentino"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "The grape was renamed Glera in 2009 so that the name Prosecco could be protected as a place of origin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glera_(grape)",
+      "https://decanter.com/prosecco"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0098",
+    "question": "Roquefort cheese must be aged in natural caves beneath which mountain in southern France?",
+    "answer": "Mont Combalou",
+    "acceptedAnswers": [
+      "Combalou"
+    ],
+    "wrongOptions": [
+      "Mont Ventoux",
+      "Puy de Dome",
+      "Mont Blanc"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "It is made from raw milk of Lacaune sheep and gets its blue veins from the mould Penicillium roqueforti.",
+    "sources": [
+      "https://britannica.com/topic/Roquefort",
+      "https://en.wikipedia.org/wiki/Roquefort"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0099",
+    "question": "Which Johns Hopkins chemist ran the lab where Constantin Fahlberg discovered saccharin in 1879?",
+    "answer": "Ira Remsen",
+    "acceptedAnswers": [
+      "Remsen"
+    ],
+    "wrongOptions": [
+      "Justus von Liebig",
+      "Friedrich Wohler",
+      "Marcellin Berthelot"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "Fahlberg noticed a sweet taste on his hand, patented the compound, and made a fortune without crediting Remsen.",
+    "sources": [
+      "https://www.britannica.com/biography/Constantin-Fahlberg",
+      "https://gazette.jhu.edu/2000/09/11/ira-remsen-the-chemistry-was-right"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "foo-0100",
+    "question": "Which French chef created the dessert Peach Melba, named after an Australian soprano?",
+    "answer": "Auguste Escoffier",
+    "acceptedAnswers": [
+      "Escoffier"
+    ],
+    "wrongOptions": [
+      "Marie-Antoine Careme",
+      "Paul Bocuse",
+      "Fernand Point"
+    ],
+    "category": "Food & Drink",
+    "difficulty": "hard",
+    "funFact": "The dessert was reportedly first served on an ice sculpture of a swan, inspired by the opera Lohengrin.",
+    "sources": [
+      "https://www.britannica.com/print/article/192394",
+      "https://dipsy.pbs.org/food/stories/opera-escoffier-and-peaches-the-story-behind-the-peach-melba"
+    ],
+    "timeSensitive": false
+  }
+]

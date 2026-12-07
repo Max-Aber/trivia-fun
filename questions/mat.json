@@ -1,0 +1,2228 @@
+[
+  {
+    "id": "mat-0001",
+    "question": "What is the smallest prime number?",
+    "answer": "2",
+    "acceptedAnswers": [
+      "two"
+    ],
+    "wrongOptions": [
+      "1",
+      "3",
+      "5"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "It is also the only even prime, since every other even number can be divided by 2.",
+    "sources": [
+      "https://mathworld.wolfram.com/EvenPrime.html",
+      "https://en.wikipedia.org/wiki/2",
+      "https://oeis.org/wiki/2"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0002",
+    "question": "Which letter stands for the number 50 in Roman numerals?",
+    "answer": "L",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "C",
+      "D",
+      "X"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The Roman system has no zero, and numbers are built by adding or subtracting symbols such as L, X and V.",
+    "sources": [
+      "https://britannica.com/science/Roman-numeral",
+      "https://www.nationalarchives.gov.uk/help-with-your-research/reading-old-documents/roman-numerals/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0003",
+    "question": "How many sides does a stop sign have?",
+    "answer": "8",
+    "acceptedAnswers": [
+      "eight"
+    ],
+    "wrongOptions": [
+      "6",
+      "7",
+      "10"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Early US stop signs were not red: yellow-and-black ones were used before red became standard in 1954.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stop_sign",
+      "https://99percentinvisible.org/article/red-white-sometimes-blue-how-safety-shaped-the-octagonal-stop-sign/",
+      "https://www.mentalfloss.com/article/56877/why-do-stop-signs-have-eight-sides"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0004",
+    "question": "On which calendar date do fans celebrate Pi Day?",
+    "answer": "March 14",
+    "acceptedAnswers": [
+      "14 March",
+      "3/14",
+      "14th March",
+      "March 14th"
+    ],
+    "wrongOptions": [
+      "April 1",
+      "June 28",
+      "December 3"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "It began at San Francisco's Exploratorium in 1988, and March 14 is also Albert Einstein's birthday.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pi_Day",
+      "https://www.idm314.org/about",
+      "https://www.mic.ul.ie/mic-insights/march-14th-is-pi-day"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0005",
+    "question": "What do the three interior angles of any flat triangle add up to, in degrees?",
+    "answer": "180",
+    "acceptedAnswers": [
+      "180 degrees",
+      "180°"
+    ],
+    "wrongOptions": [
+      "90",
+      "270",
+      "360"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "On a curved surface such as a sphere, a triangle's angles add up to more than 180 degrees.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Triangle_postulate",
+      "https://www.cut-the-knot.org/triangle/pythpar/AnglesInTriangle.shtml",
+      "https://www.scientificamerican.com/blog/roots-of-unity/chasing-the-parallel-postulate/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0006",
+    "question": "Which ancient Greek thinker's name is attached to the a-squared plus b-squared equals c-squared rule for right triangles?",
+    "answer": "Pythagoras",
+    "acceptedAnswers": [
+      "Pythagoras of Samos"
+    ],
+    "wrongOptions": [
+      "Euclid",
+      "Archimedes",
+      "Thales"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Babylonian clay tablets such as Plimpton 322 show the relationship in use more than 1,000 years before Pythagoras.",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/",
+      "https://en.wikipedia.org/wiki/Plimpton_322",
+      "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0007",
+    "question": "Which Greek mathematician wrote the Elements, the geometry textbook studied for over two thousand years?",
+    "answer": "Euclid",
+    "acceptedAnswers": [
+      "Euclid of Alexandria"
+    ],
+    "wrongOptions": [
+      "Pythagoras",
+      "Ptolemy",
+      "Apollonius"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "In the Elements he also proved that there are infinitely many prime numbers.",
+    "sources": [
+      "https://www.britannica.com/topic/Elements-by-Euclid",
+      "https://en.wikipedia.org/wiki/Euclid's_Elements",
+      "https://kids.britannica.com/students/article/Euclid/274223"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0008",
+    "question": "According to legend, which ancient Greek scholar shouted 'Eureka!' after a bath gave him an idea for testing a king's crown?",
+    "answer": "Archimedes",
+    "acceptedAnswers": [
+      "Archimedes of Syracuse"
+    ],
+    "wrongOptions": [
+      "Euclid",
+      "Pythagoras",
+      "Aristotle"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The tale comes from the Roman writer Vitruvius, who wrote it down long after Archimedes lived.",
+    "sources": [
+      "https://math.nyu.edu/Archimedes/Crown/Vitruvius.html",
+      "https://www.scientificamerican.com/article/fact-or-fiction-archimede",
+      "https://exhibits.museogalileo.it/archimedes/section/VitruviusArchimedes.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0009",
+    "question": "Which German thinker developed calculus independently of Isaac Newton and gave us the integral sign?",
+    "answer": "Gottfried Wilhelm Leibniz",
+    "acceptedAnswers": [
+      "Leibniz",
+      "Gottfried Leibniz"
+    ],
+    "wrongOptions": [
+      "Carl Friedrich Gauss",
+      "Leonhard Euler",
+      "Johannes Kepler"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The dispute over who invented calculus first divided British and continental mathematicians for generations.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leibniz–Newton_calculus_controversy",
+      "https://www.math.ucdavis.edu/~temple/MAT21B/SUPPLEMENTARY-ARTICLES/4NewtonLiebnizDispute.html",
+      "https://www.britannica.com:443/science/analysis-mathematics/Discovery-of-the-theorem"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0010",
+    "question": "What is the name for a triangle whose three sides are all the same length?",
+    "answer": "Equilateral triangle",
+    "acceptedAnswers": [
+      "equilateral"
+    ],
+    "wrongOptions": [
+      "Isosceles triangle",
+      "Scalene triangle",
+      "Right triangle"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "All three angles of such a triangle measure exactly 60 degrees.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Equilateral_triangle",
+      "https://mathworld.wolfram.com/EquilateralTriangle.html",
+      "https://simple.wikipedia.org/wiki/Equilateral_triangle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0011",
+    "question": "What is the technical name for an irrational fear of the number 13?",
+    "answer": "Triskaidekaphobia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Arachnophobia",
+      "Hexakosioihexekontahexaphobia",
+      "Numerophobia"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Some buildings skip the label 13 for their thirteenth floor because of this superstition.",
+    "sources": [
+      "https://www.britannica.com/science/the-number-thirteen",
+      "https://mathworld.wolfram.com/Triskaidekaphobia.html",
+      "https://www.worldwidewords.org/ww-tri1.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0012",
+    "question": "Which British mathematician played a leading role at Bletchley Park in breaking the German naval Enigma cipher in World War II?",
+    "answer": "Alan Turing",
+    "acceptedAnswers": [
+      "Turing"
+    ],
+    "wrongOptions": [
+      "Charles Babbage",
+      "G. H. Hardy",
+      "Bertrand Russell"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "He worked in Hut 8, which tackled the German naval Enigma messages.",
+    "sources": [
+      "https://www.iwm.org.uk/history/how-alan-turing-cracked-the-enigma-code",
+      "https://en.wikipedia.org/wiki/Hut_8",
+      "https://www.britannica.com/place/Bletchley-Park"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0013",
+    "question": "How many square faces does a cube have?",
+    "answer": "6",
+    "acceptedAnswers": [
+      "six"
+    ],
+    "wrongOptions": [
+      "4",
+      "8",
+      "12"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "A cube also has 12 edges and 8 vertices.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cube",
+      "https://mathworld.wolfram.com/Cube.html",
+      "https://britannica.com/print/article/145695"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0014",
+    "question": "Honeycomb cells built by bees have which polygon shape?",
+    "answer": "Hexagon",
+    "acceptedAnswers": [
+      "hexagonal",
+      "regular hexagon"
+    ],
+    "wrongOptions": [
+      "Pentagon",
+      "Octagon",
+      "Square"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Hexagons tile a flat surface with no gaps and need the least wall material for a given cell area.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Honeycomb_conjecture",
+      "https://www.npr.org/sections/krulwich/2013/05/13/183704091/what-is-it-about-bees-and-hexagons",
+      "https://www.pbs.org/wgbh/nova/article/honeycombs-hexagons-a-product-of-simple-physics"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0015",
+    "question": "What number does the Roman numeral M stand for?",
+    "answer": "1000",
+    "acceptedAnswers": [
+      "one thousand",
+      "1,000"
+    ],
+    "wrongOptions": [
+      "100",
+      "500",
+      "10000"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The symbol comes from the Latin word mille, meaning thousand.",
+    "sources": [
+      "https://britannica.com/science/Roman-numeral",
+      "https://kids.britannica.com/students/article/Roman-numeral/276780",
+      "https://encyclopediaofmath.org/wiki/Roman_numerals"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0016",
+    "question": "What name is given to the constant equal to a circle's circumference divided by its diameter?",
+    "answer": "Pi",
+    "acceptedAnswers": [
+      "π"
+    ],
+    "wrongOptions": [
+      "Phi",
+      "Euler's number",
+      "Sigma"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Its decimal digits never end and never fall into a repeating pattern.",
+    "sources": [
+      "https://www.britannica.com/topic/pi-mathematics",
+      "https://en.wikipedia.org/wiki/Pi",
+      "https://mathworld.wolfram.com/Pi.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0017",
+    "question": "How many degrees is a right angle?",
+    "answer": "90",
+    "acceptedAnswers": [
+      "90 degrees",
+      "90°"
+    ],
+    "wrongOptions": [
+      "45",
+      "60",
+      "180"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "A right angle is a quarter of a full turn, and diagrams mark it with a small square in the corner.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Right_angle",
+      "https://www.britannica.com:443/dictionary/right-angle",
+      "https://www.mathwords.com/r/right-angle.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0018",
+    "question": "What is the name of the polygon with five sides?",
+    "answer": "Pentagon",
+    "acceptedAnswers": [
+      "a pentagon"
+    ],
+    "wrongOptions": [
+      "Hexagon",
+      "Octagon",
+      "Trapezoid"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The US military headquarters in Virginia is named for it, and its shape came from its first planned site.",
+    "sources": [
+      "https://www.britannica.com/topic/Pentagon",
+      "https://www.smithsonianmag.com/smithsonian-institution/why-pentagon-pentagon-180962719/",
+      "https://en.wikipedia.org/wiki/The_Pentagon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0019",
+    "question": "Into how many degrees is a full circle divided?",
+    "answer": "360",
+    "acceptedAnswers": [
+      "360 degrees",
+      "360°"
+    ],
+    "wrongOptions": [
+      "100",
+      "240",
+      "400"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Babylonians counted in base 60, and 360 is divisible by many numbers, which makes it handy for dividing a circle.",
+    "sources": [
+      "https://www.physics.unlv.edu/~jeffery/astro/babylon/babylonian_360_degrees.html",
+      "https://www.historytoday.com/archive/history-matters/why-circle-has-360-degrees",
+      "https://time.com/5813871/history-360-degrees-circle/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0020",
+    "question": "What is the longest side of a right-angled triangle called?",
+    "answer": "Hypotenuse",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Altitude",
+      "Median",
+      "Radius"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The word comes from Greek and literally means stretching under, as the side stretches under the right angle.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hypotenuse",
+      "https://www.merriam-webster.com/dictionary/Hypotenuse",
+      "https://www.dictionary.com/browse/hypotenuse"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0021",
+    "question": "India's first satellite, launched in 1975, was named after which ancient Indian mathematician and astronomer?",
+    "answer": "Aryabhata",
+    "acceptedAnswers": [
+      "Aryabhatta",
+      "Aryabhata I"
+    ],
+    "wrongOptions": [
+      "Brahmagupta",
+      "Bhaskara II",
+      "Varahamihira"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Launched on a Soviet rocket on April 19, 1975, the satellite's name was chosen by Prime Minister Indira Gandhi from a shortlist.",
+    "sources": [
+      "https://www.isro.gov.in/ISRO_EN/aryabhata_1.html",
+      "https://en.wikipedia.org/wiki/Aryabhata_(satellite)",
+      "https://www.britannica.com/topic/Aryabhata"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0022",
+    "question": "Which number was on the taxi Hardy took to visit Ramanujan, who called it the smallest number that is a sum of two cubes in two different ways?",
+    "answer": "1729",
+    "acceptedAnswers": [
+      "1,729"
+    ],
+    "wrongOptions": [
+      "1427",
+      "1792",
+      "2197"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "It equals 1 cubed plus 12 cubed and also 9 cubed plus 10 cubed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1729_(number)",
+      "https://mathworld.wolfram.com/Hardy-RamanujanNumber.html",
+      "https://en.wikipedia.org/wiki/Taxicab_number"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0023",
+    "question": "Which fifth-century Chinese mathematician gave the fraction 355/113 as an approximation of pi?",
+    "answer": "Zu Chongzhi",
+    "acceptedAnswers": [
+      "Zu Chong-zhi",
+      "Zu Chongzhi (Tsu Ch'ung-chih)"
+    ],
+    "wrongOptions": [
+      "Liu Hui",
+      "Qin Jiushao",
+      "Yang Hui"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "His fraction stayed the most accurate known approximation of pi for almost 900 years.",
+    "sources": [
+      "https://www.britannica.com/biography/Zu-Chongzhi",
+      "https://en.wikipedia.org/wiki/Zu_Chongzhi",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Chongzhi/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0024",
+    "question": "Which Persian polymath, famous in the West for his Rubaiyat poems, also worked on cubic equations and calendar reform?",
+    "answer": "Omar Khayyam",
+    "acceptedAnswers": [
+      "Omar Khayyám",
+      "Umar Khayyam"
+    ],
+    "wrongOptions": [
+      "Rumi",
+      "Avicenna",
+      "Hafez"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "He helped build the Jalali calendar, which is considered more accurate than the Gregorian one.",
+    "sources": [
+      "https://www.britannica.com/eb/article-9057079/Omar-Khayyam",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Khayyam/",
+      "https://en.wikipedia.org/wiki/Omar_Khayyam"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0025",
+    "question": "In which city did the mathematician and philosopher Hypatia teach around the year 400?",
+    "answer": "Alexandria",
+    "acceptedAnswers": [
+      "Alexandria, Egypt"
+    ],
+    "wrongOptions": [
+      "Athens",
+      "Rome",
+      "Constantinople"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "She is often described as the first well-documented woman mathematician in history.",
+    "sources": [
+      "https://www.britannica.com/biography/Hypatia",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/",
+      "https://en.wikipedia.org/wiki/Hypatia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0026",
+    "question": "Which French mathematician wrote to Gauss under the male name Monsieur Le Blanc?",
+    "answer": "Sophie Germain",
+    "acceptedAnswers": [
+      "Marie-Sophie Germain"
+    ],
+    "wrongOptions": [
+      "Emilie du Chatelet",
+      "Hypatia",
+      "Emmy Noether"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "She taught herself mathematics from her father's library and later made progress on Fermat's Last Theorem.",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Germain/",
+      "https://www.pbs.org/wgbh/nova/article/sophie-germain/",
+      "https://en.wikipedia.org/wiki/Sophie_Germain"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0027",
+    "question": "How many sides does the regular polygon have that Gauss showed in 1796, as a teenager, could be built with compass and straightedge?",
+    "answer": "17",
+    "acceptedAnswers": [
+      "seventeen",
+      "17-gon",
+      "heptadecagon"
+    ],
+    "wrongOptions": [
+      "13",
+      "15",
+      "19"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Gauss was so proud of this result that he reportedly wanted a 17-sided figure on his gravestone.",
+    "sources": [
+      "https://www.scientificamerican.com/article/why-this-great-mathematician-wanted-a-heptadecagon-on-his-tombstone/",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/",
+      "https://mathworld.wolfram.com/Heptadecagon.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0028",
+    "question": "Which British mathematician proved Fermat's Last Theorem, a problem that had stood open since the 1600s?",
+    "answer": "Andrew Wiles",
+    "acceptedAnswers": [
+      "Wiles",
+      "Sir Andrew Wiles"
+    ],
+    "wrongOptions": [
+      "John Conway",
+      "Roger Penrose",
+      "Michael Atiyah"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "His first 1993 proof had a gap, which he repaired with Richard Taylor in 1994.",
+    "sources": [
+      "https://www.britannica.com/biography/Andrew-Wiles",
+      "https://en.wikipedia.org/wiki/Andrew_Wiles",
+      "https://britannica.com/science/Fermats-last-theorem"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0029",
+    "question": "Which Swiss mathematician showed in 1736 that the seven bridges of Königsberg could not all be crossed once in a single walk?",
+    "answer": "Leonhard Euler",
+    "acceptedAnswers": [
+      "Euler"
+    ],
+    "wrongOptions": [
+      "Carl Gauss",
+      "Blaise Pascal",
+      "Johann Bernoulli"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "His solution is regarded as the birth of graph theory.",
+    "sources": [
+      "https://britannica.com/science/Konigsberg-bridge-problem",
+      "https://en.wikipedia.org/wiki/Seven_Bridges_of_K%C3%B6nigsberg",
+      "https://www.britannica.com/science/graph-theory"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0030",
+    "question": "Which Greek scholar estimated the Earth's circumference by comparing shadows at Syene and Alexandria?",
+    "answer": "Eratosthenes",
+    "acceptedAnswers": [
+      "Eratosthenes of Cyrene"
+    ],
+    "wrongOptions": [
+      "Hipparchus",
+      "Ptolemy",
+      "Anaximander"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "His estimate was within a few percent of the true value, depending on which length of stade he used.",
+    "sources": [
+      "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth",
+      "https://WWW.Britannica.com/question/What-is-Eratosthenes-famous-for",
+      "https://www.sfu.ca/phys/100/lectures/lecture3/Eratosthenes.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0031",
+    "question": "How many Platonic solids, the convex polyhedra whose faces are identical regular polygons, exist?",
+    "answer": "5",
+    "acceptedAnswers": [
+      "five"
+    ],
+    "wrongOptions": [
+      "3",
+      "6",
+      "8"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The five are the tetrahedron, cube, octahedron, dodecahedron and icosahedron.",
+    "sources": [
+      "https://www.britannica.com/topic/Platonic-solid",
+      "https://en.wikipedia.org/wiki/Platonic_solid",
+      "https://mathshistory.st-andrews.ac.uk/Extras/Platonic_solids/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0032",
+    "question": "Primes of the form 2 to the power p minus 1 are named after which French friar?",
+    "answer": "Marin Mersenne",
+    "acceptedAnswers": [
+      "Mersenne"
+    ],
+    "wrongOptions": [
+      "Pierre de Fermat",
+      "Blaise Pascal",
+      "René Descartes"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Each even perfect number is built from a Mersenne prime, as Euclid and Euler showed.",
+    "sources": [
+      "https://www.britannica.com/science/Mersenne-prime",
+      "https://en.wikipedia.org/wiki/Mersenne_prime",
+      "https://t5k.org/mersenne/index.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0033",
+    "question": "How many sides does a Möbius strip have?",
+    "answer": "One",
+    "acceptedAnswers": [
+      "1",
+      "a single side"
+    ],
+    "wrongOptions": [
+      "Two",
+      "Three",
+      "Zero"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "It also has just one edge, and cutting it along its middle gives one longer loop, not two.",
+    "sources": [
+      "https://www.britannica.com/science/Mobius-strip",
+      "https://en.wikipedia.org/wiki/M%C3%B6bius_strip",
+      "https://www.britannica.com/biography/August-Ferdinand-Mobius"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0034",
+    "question": "What is the smallest perfect number, equal to the sum of its smaller divisors?",
+    "answer": "6",
+    "acceptedAnswers": [
+      "six"
+    ],
+    "wrongOptions": [
+      "4",
+      "8",
+      "10"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Its divisors 1, 2 and 3 add up to 6, and the next perfect number is 28.",
+    "sources": [
+      "https://www.britannica.com/topic/perfect-number",
+      "https://en.wikipedia.org/wiki/Perfect_number",
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Perfect_numbers/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0035",
+    "question": "What year is written as MCMXCIV in Roman numerals?",
+    "answer": "1994",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1984",
+      "1996",
+      "2004"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Roman numerals were once common for copyright dates in film and television credits.",
+    "sources": [
+      "https://britannica.com/science/Roman-numeral",
+      "https://www.nationalarchives.gov.uk/help-with-your-research/reading-old-documents/roman-numerals/",
+      "https://en.wikipedia.org/wiki/Roman_numerals"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0036",
+    "question": "A classic black-and-white football is built from how many pentagon-shaped panels?",
+    "answer": "12",
+    "acceptedAnswers": [
+      "twelve"
+    ],
+    "wrongOptions": [
+      "8",
+      "16",
+      "20"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The pattern is a truncated icosahedron, with 12 pentagons and 20 hexagons.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Truncated_icosahedron",
+      "https://www.math.upenn.edu/~mlazar/math170/soccerballs.pdf",
+      "https://mathworld.wolfram.com/TruncatedIcosahedron.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0037",
+    "question": "Cartesian coordinates are named after which French philosopher and mathematician?",
+    "answer": "René Descartes",
+    "acceptedAnswers": [
+      "Descartes",
+      "Rene Descartes"
+    ],
+    "wrongOptions": [
+      "Blaise Pascal",
+      "Pierre de Fermat",
+      "Joseph Fourier"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The idea of locating points with x and y axes linked geometry and algebra.",
+    "sources": [
+      "https://britannica.com/topic/Cartesian-coordinates",
+      "https://en.wikipedia.org/wiki/La_G%C3%A9om%C3%A9trie",
+      "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/descartes-and-his-coordinate-system"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0038",
+    "question": "Which German mathematician proved a theorem linking symmetries in physics to conservation laws such as energy conservation?",
+    "answer": "Emmy Noether",
+    "acceptedAnswers": [
+      "Noether",
+      "Amalie Emmy Noether"
+    ],
+    "wrongOptions": [
+      "Sofya Kovalevskaya",
+      "Maria Agnesi",
+      "Ada Lovelace"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Albert Einstein praised her as a creative mathematical genius.",
+    "sources": [
+      "https://www.sciencenews.org/article/emmy-noether-theorem-legacy-physics-math",
+      "https://plus.maths.org/noether",
+      "https://www.quantamagazine.org/how-noethers-theorem-revolutionized-physics-20250207/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0039",
+    "question": "Which mathematician coined the word fractal in 1975 to describe endlessly detailed shapes like coastlines?",
+    "answer": "Benoit Mandelbrot",
+    "acceptedAnswers": [
+      "Benoît Mandelbrot",
+      "Mandelbrot"
+    ],
+    "wrongOptions": [
+      "Henri Poincare",
+      "John von Neumann",
+      "Georg Cantor"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "A famous question of his asked how long Britain's coastline is, since the answer depends on the ruler's size.",
+    "sources": [
+      "https://www.britannica.com/topic/fractal",
+      "https://en.wikipedia.org/wiki/Benoit_Mandelbrot",
+      "https://www.ibm.com/history/benoit-mandelbrot"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0040",
+    "question": "The golden ratio, which Greek mathematicians described as dividing a line in extreme and mean ratio, is about what value?",
+    "answer": "1.618",
+    "acceptedAnswers": [
+      "1.62",
+      "1.6180339"
+    ],
+    "wrongOptions": [
+      "1.414",
+      "1.732",
+      "2.718"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Its inverse is exactly 1 less than itself, an unusual property.",
+    "sources": [
+      "https://www.britannica.com/topic/golden-ratio",
+      "https://en.wikipedia.org/wiki/Golden_ratio",
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Golden_ratio/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0041",
+    "question": "What is the largest number that standard Roman numerals can write without any overline or bar notation?",
+    "answer": "3999",
+    "acceptedAnswers": [
+      "3,999",
+      "MMMCMXCIX"
+    ],
+    "wrongOptions": [
+      "1999",
+      "4999",
+      "9999"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Reaching 4,000 would need either a fifth M or a bar over a symbol to multiply it by 1,000.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roman_numerals",
+      "https://britannica.com/science/Roman-numeral",
+      "https://encyclopediaofmath.org/wiki/Roman_numerals"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0042",
+    "question": "Which 14th-century scholar of the Kerala school of mathematics found infinite series for pi and trigonometric functions centuries before Europeans?",
+    "answer": "Madhava of Sangamagrama",
+    "acceptedAnswers": [
+      "Madhava",
+      "Madhavan"
+    ],
+    "wrongOptions": [
+      "Nilakantha Somayaji",
+      "Bhaskara II",
+      "Brahmagupta"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "His series for pi is now often called the Madhava-Leibniz series.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Madhava_of_Sangamagrama",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/",
+      "https://en.wikipedia.org/wiki/Kerala_school_of_astronomy_and_mathematics"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0043",
+    "question": "In China, Pascal's triangle is traditionally named after which 13th-century Song dynasty mathematician?",
+    "answer": "Yang Hui",
+    "acceptedAnswers": [
+      "Yang Hui's triangle"
+    ],
+    "wrongOptions": [
+      "Zu Chongzhi",
+      "Liu Hui",
+      "Qin Jiushao"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Yang Hui credited the triangle to an earlier mathematician, Jia Xian, who lived in the 11th century.",
+    "sources": [
+      "https://www.britannica.com/biography/Yang-Hui",
+      "https://en.wikipedia.org/wiki/Yang_Hui",
+      "https://www.britannica.com/science/Pascals-triangle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0044",
+    "question": "Which Russian mathematician proved the Poincaré conjecture and then turned down a one-million-dollar Millennium Prize?",
+    "answer": "Grigori Perelman",
+    "acceptedAnswers": [
+      "Grigory Perelman",
+      "Perelman"
+    ],
+    "wrongOptions": [
+      "Andrei Kolmogorov",
+      "Sergei Novikov",
+      "Yuri Matiyasevich"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "He also declined the Fields Medal and has largely withdrawn from public life.",
+    "sources": [
+      "https://www.britannica.com/print/article/1272681",
+      "https://en.wikipedia.org/wiki/Grigori_Perelman",
+      "https://physicstoday.aip.org/news/mathematician-turns-down-1-million-prize-for-proving-the-poincare-conjecture"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0045",
+    "question": "Appel and Haken's controversial 1976 proof, which relied heavily on computer checking, settled which famous problem about maps?",
+    "answer": "Four color theorem",
+    "acceptedAnswers": [
+      "Four colour theorem",
+      "four-colour theorem",
+      "four-color theorem",
+      "four color problem"
+    ],
+    "wrongOptions": [
+      "Seven bridges problem",
+      "Kepler conjecture",
+      "Traveling salesman problem"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "It was the first major theorem to be proved with substantial help from a computer.",
+    "sources": [
+      "https://www.britannica.com/topic/four-color-map-problem",
+      "https://en.wikipedia.org/wiki/Four_color_theorem",
+      "https://www.scientificamerican.com/article/how-a-doodlers-problem-sparked-a-controversy-in-math/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0046",
+    "question": "According to Cicero, which pair of solids was carved on the tomb of Archimedes to honour his favorite discovery?",
+    "answer": "A sphere inside a cylinder",
+    "acceptedAnswers": [
+      "sphere and cylinder",
+      "a sphere and a cylinder"
+    ],
+    "wrongOptions": [
+      "A cone inside a pyramid",
+      "A cube inside a sphere",
+      "Two intersecting circles"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Cicero found the overgrown tomb in Syracuse in 75 BC while serving as a Roman official.",
+    "sources": [
+      "https://math.nyu.edu/Archimedes/Tomb/Cicero.html",
+      "https://en.wikipedia.org/wiki/Archimedes",
+      "https://physics.weber.edu/carroll/archimedes/cicero.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0047",
+    "question": "Which German mathematician proved in 1882 that pi is transcendental, ending the ancient hope of squaring the circle?",
+    "answer": "Ferdinand von Lindemann",
+    "acceptedAnswers": [
+      "Lindemann",
+      "Carl Louis Ferdinand von Lindemann"
+    ],
+    "wrongOptions": [
+      "Georg Cantor",
+      "David Hilbert",
+      "Charles Hermite"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Squaring the circle means building a square with the same area as a circle using only compass and straightedge.",
+    "sources": [
+      "https://www.britannica.com/biography/Ferdinand-von-Lindemann",
+      "https://en.wikipedia.org/wiki/Squaring_the_circle",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Lindemann/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0048",
+    "question": "Which Hungarian mathematician, famous for living out of a suitcase and co-writing with hundreds of colleagues, gave his name to a collaboration-distance number?",
+    "answer": "Paul Erdős",
+    "acceptedAnswers": [
+      "Paul Erdos",
+      "Erdos",
+      "Erdős"
+    ],
+    "wrongOptions": [
+      "John von Neumann",
+      "George Pólya",
+      "Alfréd Rényi"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Erdos number 1 means you co-authored a paper directly with him.",
+    "sources": [
+      "https://www.britannica.com/topic/Paul-Erdos",
+      "https://en.wikipedia.org/wiki/Erd%C5%91s_number",
+      "https://www.scientificamerican.com/article/this-nomadic-eccentric-was-the-most-prolific-mathematician-in-history/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0049",
+    "question": "Which Persian mathematician working in Samarkand computed 2 pi to sixteen decimal places in the early 1400s?",
+    "answer": "Jamshid al-Kashi",
+    "acceptedAnswers": [
+      "al-Kashi",
+      "Ghiyath al-Din Jamshid Kashani",
+      "Jamshid Kashani"
+    ],
+    "wrongOptions": [
+      "Omar Khayyam",
+      "Nasir al-Din al-Tusi",
+      "Al-Biruni"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "He worked at Ulugh Beg's observatory, and his pi value stood as the record for about 180 years.",
+    "sources": [
+      "https://www.britannica.com/biography/al-Kashi",
+      "https://en.wikipedia.org/wiki/Jamshid_al-Kashi",
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0050",
+    "question": "Which Russian mathematician became Sweden's first female professor, at Stockholm University?",
+    "answer": "Sofya Kovalevskaya",
+    "acceptedAnswers": [
+      "Sonya Kovalevsky",
+      "Sofia Kovalevskaya",
+      "Sonia Kovalevsky",
+      "Kovalevskaya"
+    ],
+    "wrongOptions": [
+      "Emmy Noether",
+      "Sophie Germain",
+      "Maria Gaetana Agnesi"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "She also wrote novels and won the Paris Academy's Prix Bordin in 1888 for work on a spinning top.",
+    "sources": [
+      "https://www.su.se/english/about-the-university/cultural-heritage-and-history/the-history-of-stockholm-university/sonya-kovalevsky---swedens-first-female-professor",
+      "https://britannica.com/print/article/323006",
+      "https://en.wikipedia.org/wiki/Sofya_Kovalevskaya"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0051",
+    "question": "How many zeros follow the 1 when a googol is written out in full?",
+    "answer": "100",
+    "acceptedAnswers": [
+      "one hundred"
+    ],
+    "wrongOptions": [
+      "10",
+      "1,000",
+      "1,000,000"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The search engine name Google began as a misspelling of googol.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/Googol",
+      "https://www.wordorigins.org/big-list-entries/googol-google"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0052",
+    "question": "What is the name for the straight-line distance from the centre of a circle to its edge?",
+    "answer": "Radius",
+    "acceptedAnswers": [
+      "the radius"
+    ],
+    "wrongOptions": [
+      "Diameter",
+      "Chord",
+      "Circumference"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The word comes from Latin for a ray, beam or spoke of a wheel, and the diameter is exactly twice the radius.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/radius",
+      "https://en.wikipedia.org/wiki/Radius"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0053",
+    "question": "If you flip a fair coin twice, what is the probability of getting heads both times?",
+    "answer": "1/4",
+    "acceptedAnswers": [
+      "one quarter",
+      "25%",
+      "0.25",
+      "one in four"
+    ],
+    "wrongOptions": [
+      "1/2",
+      "1/3",
+      "1/8"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Flip it three times and the chance of all heads drops to 1/8.",
+    "sources": [
+      "https://www.open.edu/openlearn/science-maths-technology/engineering-technology/assessing-risk-engineering-work-and-life/content-section-3.2.3",
+      "https://cuemath.com/questions/if-i-flip-a-coin-twice-what-is-the-probability-of-getting-both-heads"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0054",
+    "question": "When two fair six-sided dice are rolled, which total is the most likely?",
+    "answer": "7",
+    "acceptedAnswers": [
+      "seven"
+    ],
+    "wrongOptions": [
+      "6",
+      "8",
+      "12"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "A total of 7 can happen six ways out of 36, while 2 and 12 can each happen only one way.",
+    "sources": [
+      "https://nrich.maths.org/node/62726",
+      "https://mathsisfun.com/activity/dice-experiment-2.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0055",
+    "question": "What is the median of the numbers 3, 7, 9, 15 and 21?",
+    "answer": "9",
+    "acceptedAnswers": [
+      "nine"
+    ],
+    "wrongOptions": [
+      "11",
+      "15",
+      "7"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Statisticians often quote the median income because a few huge earners cannot drag it upward.",
+    "sources": [
+      "https://www.britannica.com/topic/median",
+      "https://www.open.edu/openlearn/science-maths-technology/mathematics-statistics/exploring-data-graphs-and-numerical-summaries/content-section-5.2"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0056",
+    "question": "What concept does the sideways-eight symbol ∞ stand for in mathematics?",
+    "answer": "Infinity",
+    "acceptedAnswers": [
+      "endlessness",
+      "infinite"
+    ],
+    "wrongOptions": [
+      "Zero",
+      "Pi",
+      "Eternity of primes"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The shape is also called a lemniscate, from a Latin word for a decorative ribbon.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Infinity_symbol",
+      "https://www.cbsnews.com/news/almanac-the-infinity-symbol"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0057",
+    "question": "How many items make up a gross?",
+    "answer": "144",
+    "acceptedAnswers": [
+      "one hundred forty-four",
+      "one hundred and forty-four"
+    ],
+    "wrongOptions": [
+      "100",
+      "120",
+      "288"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "A great gross is twelve gross, or 1,728 items.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gross_(unit)",
+      "https://mathworld.wolfram.com/Gross.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0058",
+    "question": "Which decimal number is written 1010 in binary?",
+    "answer": "10",
+    "acceptedAnswers": [
+      "ten"
+    ],
+    "wrongOptions": [
+      "5",
+      "12",
+      "8"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Gottfried Leibniz published a full account of binary arithmetic in 1703.",
+    "sources": [
+      "https://britannica.com/print/article/65540",
+      "https://www.uvm.edu/~cbcafier/cs1210/book/02_programming_and_the_python_shell/intro_to_binary.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0059",
+    "question": "How many zeros does a trillion have in the modern American and British system?",
+    "answer": "12",
+    "acceptedAnswers": [
+      "twelve"
+    ],
+    "wrongOptions": [
+      "9",
+      "15",
+      "18"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "A trillion seconds is about 31,700 years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trillion",
+      "https://mathworld.wolfram.com/Trillion.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0060",
+    "question": "Using the standard order of operations, what is 6 + 4 × 2?",
+    "answer": "14",
+    "acceptedAnswers": [
+      "fourteen"
+    ],
+    "wrongOptions": [
+      "20",
+      "12",
+      "16"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "BODMAS, taught in the UK and Commonwealth, is the same rule as the American PEMDAS.",
+    "sources": [
+      "https://mathsisfun.com/operation-order-pemdas.html",
+      "https://brilliant.org/wiki/order-of-operations/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0061",
+    "question": "If you draw one card at random from a well-shuffled standard 52-card deck, what is the chance it is an ace?",
+    "answer": "1/13",
+    "acceptedAnswers": [
+      "one in thirteen",
+      "4/52",
+      "about 7.7%"
+    ],
+    "wrongOptions": [
+      "1/4",
+      "1/52",
+      "1/26"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Drawing two aces in a row without replacing the first has odds of 1 in 221.",
+    "sources": [
+      "https://byjus.com/question-answer/the-probability-of-getting-an-ace-from-a-well-shuffled-deck-of-52-cards-is-4",
+      "https://www.teachoo.com/1992/564/Example-4---One-card-is-drawn-from-a-well-shuffled-deck/category/Examples/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0062",
+    "question": "What number comes next in the sequence 1, 1, 2, 3, 5, 8, 13?",
+    "answer": "21",
+    "acceptedAnswers": [
+      "twenty-one"
+    ],
+    "wrongOptions": [
+      "18",
+      "20",
+      "26"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Ratios of neighbouring terms in this sequence get closer and closer to the golden ratio, about 1.618.",
+    "sources": [
+      "https://www.britannica.com/biography/Fibonacci",
+      "https://en.wikipedia.org/wiki/Fibonacci"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0063",
+    "question": "The metric prefix giga, as in gigabyte, stands for which multiplier?",
+    "answer": "One billion",
+    "acceptedAnswers": [
+      "10^9",
+      "a billion",
+      "1,000,000,000",
+      "billion"
+    ],
+    "wrongOptions": [
+      "One thousand",
+      "One million",
+      "One trillion"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Giga comes from the Greek gigas, meaning giant.",
+    "sources": [
+      "https://nist.gov/pml/weights-and-measures/metric-si-prefixes",
+      "https://www.bipm.org/en/measurement-units/si-prefixes"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0064",
+    "question": "In statistics, what is the name for the value that appears most often in a data set?",
+    "answer": "Mode",
+    "acceptedAnswers": [
+      "the mode"
+    ],
+    "wrongOptions": [
+      "Mean",
+      "Median",
+      "Range"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "A data set can have two modes, many modes, or none at all.",
+    "sources": [
+      "https://www.britannica.com/topic/mean-median-and-mode",
+      "https://library.soton.ac.uk/mathsandstats/mean-median-and-mode"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0065",
+    "question": "The word 'percent' literally means 'per' which number?",
+    "answer": "100",
+    "acceptedAnswers": [
+      "one hundred",
+      "hundred"
+    ],
+    "wrongOptions": [
+      "10",
+      "1,000",
+      "50"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The % sign evolved from medieval scribes' shorthand for the Italian 'per cento'.",
+    "sources": [
+      "https://www.etymonline.com/index.php?term=percent",
+      "https://www.merriam-webster.com/dictionary/percent"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0066",
+    "question": "How many cells are in a standard Sudoku grid?",
+    "answer": "81",
+    "acceptedAnswers": [
+      "eighty-one",
+      "9x9",
+      "9 by 9"
+    ],
+    "wrongOptions": [
+      "64",
+      "72",
+      "100"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "There are about 6.67 sextillion valid completed Sudoku grids, a count worked out by computer in 2005-2006.",
+    "sources": [
+      "https://pi.math.cornell.edu/~mec/Summer2009/Mahmood/Count.html",
+      "https://en.wikipedia.org/wiki/Mathematics_of_sudoku"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0067",
+    "question": "What is the mathematical term for the result of a division?",
+    "answer": "Quotient",
+    "acceptedAnswers": [
+      "the quotient"
+    ],
+    "wrongOptions": [
+      "Product",
+      "Remainder",
+      "Divisor"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Quotient comes from the Latin quotiens, meaning 'how many times'.",
+    "sources": [
+      "https://mathworld.wolfram.com/Division.html",
+      "https://encyclopedia.com/science-and-technology/mathematics/mathematics/division"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0068",
+    "question": "In statistics, which average is found by adding all the values together and dividing by how many values there are?",
+    "answer": "Mean",
+    "acceptedAnswers": [
+      "arithmetic mean",
+      "the mean"
+    ],
+    "wrongOptions": [
+      "Median",
+      "Mode",
+      "Range"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Unlike the median, the mean gets pulled toward extreme outliers.",
+    "sources": [
+      "https://www.britannica.com/topic/mean-median-and-mode",
+      "https://jmp.com/en/statistics-knowledge-portal/measures-of-central-tendency-and-variability/mean-median-and-mode"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0069",
+    "question": "On the standard probability scale from 0 to 1, what value represents an event that is certain to happen?",
+    "answer": "1",
+    "acceptedAnswers": [
+      "one",
+      "100%"
+    ],
+    "wrongOptions": [
+      "0",
+      "0.5",
+      "10"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "Probabilities are often written as percentages, so a certain event is 100 percent likely.",
+    "sources": [
+      "https://www.britannica.com/science/statistics/Probability",
+      "https://online.stat.psu.edu/stat200/lesson/2/2.1/2.1.3/2.1.3.1"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0070",
+    "question": "Before pocket calculators, engineers multiplied quickly using which handheld tool built on logarithmic scales?",
+    "answer": "Slide rule",
+    "acceptedAnswers": [
+      "slide rule",
+      "slipstick"
+    ],
+    "wrongOptions": [
+      "Abacus",
+      "Protractor",
+      "Compass"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "easy",
+    "funFact": "The Smithsonian notes that the Pickett 600-ES slide rule was carried on the first five Apollo flights.",
+    "sources": [
+      "https://www.si.edu/object/nmah_694174",
+      "https://en.wikipedia.org/wiki/Slipstick"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0071",
+    "question": "Which 1202 book by Leonardo of Pisa helped spread Hindu-Arabic numerals across Europe?",
+    "answer": "Liber Abaci",
+    "acceptedAnswers": [
+      "The Book of Calculation",
+      "Book of Calculation"
+    ],
+    "wrongOptions": [
+      "Arithmetica",
+      "Principia Mathematica",
+      "Elements"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "It contains a rabbit-breeding puzzle whose answers form the Fibonacci sequence.",
+    "sources": [
+      "https://www.britannica.com/topic/Liber-abaci",
+      "https://en.wikipedia.org/wiki/Liber_Abaci"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0072",
+    "question": "Who is said to have invented the word 'googol' at about age nine, at the request of his uncle, mathematician Edward Kasner?",
+    "answer": "Milton Sirotta",
+    "acceptedAnswers": [
+      "Sirotta"
+    ],
+    "wrongOptions": [
+      "Milton Friedman",
+      "Edward Teller",
+      "Martin Gardner"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The same boy also suggested googolplex, which Kasner defined as 10 raised to the power of a googol.",
+    "sources": [
+      "https://mathworld.wolfram.com/Googol.html",
+      "https://www.merriam-webster.com/word-of-the-day/googol-2015-10-23"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0073",
+    "question": "Roughly how many people must be in a room for the chance of two sharing a birthday to pass 50 percent?",
+    "answer": "23",
+    "acceptedAnswers": [
+      "twenty-three"
+    ],
+    "wrongOptions": [
+      "50",
+      "100",
+      "183"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "With 70 people the chance of a shared birthday is above 99.9 percent.",
+    "sources": [
+      "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/",
+      "https://math.hmc.edu/funfacts/?p=206"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0074",
+    "question": "In the Monty Hall game-show problem, what is the probability of winning the car if you switch doors after the host reveals a goat?",
+    "answer": "2/3",
+    "acceptedAnswers": [
+      "two thirds",
+      "two-thirds",
+      "66.7%",
+      "about 67%"
+    ],
+    "wrongOptions": [
+      "1/2",
+      "1/3",
+      "3/4"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The puzzle caused a storm of mail in 1990 after Marilyn vos Savant explained it in her magazine column.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+      "https://www.stat.berkeley.edu/~stark/SticiGui/Text/montyHall.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0075",
+    "question": "What is the expected value of a single roll of a fair six-sided die?",
+    "answer": "3.5",
+    "acceptedAnswers": [
+      "three and a half",
+      "7/2",
+      "3.50"
+    ],
+    "wrongOptions": [
+      "3",
+      "4",
+      "6"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The expected value is a number you can never actually roll.",
+    "sources": [
+      "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Contemporary_Mathematics_(OpenStax)/07:_Probability/7.12:_Expected_Value",
+      "https://brilliant.org/wiki/expected-value/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0076",
+    "question": "In how many different orders can five distinct books be lined up on a shelf?",
+    "answer": "120",
+    "acceptedAnswers": [
+      "one hundred twenty",
+      "5!"
+    ],
+    "wrongOptions": [
+      "25",
+      "60",
+      "720"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "A shuffled deck of 52 cards can be ordered in about 8 x 10^67 ways.",
+    "sources": [
+      "https://www.britannica.com/science/factorial",
+      "https://www.mathsisfun.com/numbers/factorial.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0077",
+    "question": "What is the value of 0 factorial, written 0!?",
+    "answer": "1",
+    "acceptedAnswers": [
+      "one"
+    ],
+    "wrongOptions": [
+      "0",
+      "Undefined",
+      "Infinity"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Setting 0! equal to 1 keeps the formulas for combinations working.",
+    "sources": [
+      "https://www.britannica.com/science/factorial",
+      "https://www.mathsisfun.com/numbers/factorial.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0078",
+    "question": "Which Greek letter is the standard symbol for standard deviation?",
+    "answer": "Sigma",
+    "acceptedAnswers": [
+      "σ",
+      "lowercase sigma"
+    ],
+    "wrongOptions": [
+      "Delta",
+      "Omega",
+      "Mu"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Capital sigma, Σ, is reserved for summing a series of values.",
+    "sources": [
+      "https://online.stat.psu.edu/stat500/lesson/3/3.3/3.3.4",
+      "https://mathworld.wolfram.com/68-95-997Rule.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0079",
+    "question": "Which Welsh mathematician introduced the equals sign in print in 1557?",
+    "answer": "Robert Recorde",
+    "acceptedAnswers": [
+      "Recorde"
+    ],
+    "wrongOptions": [
+      "Isaac Newton",
+      "John Napier",
+      "William Oughtred"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "He chose two parallel lines because 'no two things can be more equal', and his original sign was far longer than ours.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Recorde",
+      "https://www.caltech.edu/about/news/question-week-who-invented-equal-sign-and-why-171"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0080",
+    "question": "In the traditional British long scale, a billion equals 10 to which power?",
+    "answer": "12",
+    "acceptedAnswers": [
+      "10^12",
+      "twelfth power",
+      "a million million"
+    ],
+    "wrongOptions": [
+      "9",
+      "15",
+      "18"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The UK government began using the American meaning of billion in official statistics in 1974.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_and_short_scales",
+      "https://commonslibrary.parliament.uk/research-briefings/sn04440"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0081",
+    "question": "Which English mathematician introduced the ∞ symbol for infinity in 1655?",
+    "answer": "John Wallis",
+    "acceptedAnswers": [
+      "Wallis"
+    ],
+    "wrongOptions": [
+      "Isaac Newton",
+      "Robert Hooke",
+      "Edmond Halley"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Wallis also deciphered enemy messages for Parliament during the English Civil War.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Wallis",
+      "https://www.britannica.com/print/article/634927"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0082",
+    "question": "The ancient Babylonians counted using a place-value system with which base?",
+    "answer": "60",
+    "acceptedAnswers": [
+      "base 60",
+      "sixty",
+      "sexagesimal"
+    ],
+    "wrongOptions": [
+      "10",
+      "12",
+      "20"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Their base-60 legacy survives in 60-minute hours and 360-degree circles.",
+    "sources": [
+      "https://www.britannica.com/science/sexagesimal-number-system",
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_numerals/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0083",
+    "question": "The Maya counted using a place-value system based on which number?",
+    "answer": "20",
+    "acceptedAnswers": [
+      "base 20",
+      "twenty",
+      "vigesimal"
+    ],
+    "wrongOptions": [
+      "10",
+      "12",
+      "60"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The Maya used a shell-shaped symbol as a zero in their positional numbers.",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/HistTopics/Mayan_mathematics",
+      "https://old.maa.org/press/periodicals/convergence/maya-cycles-of-time-maya-number-system"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0084",
+    "question": "In a normal distribution, about what percentage of values lie within one standard deviation of the mean?",
+    "answer": "68%",
+    "acceptedAnswers": [
+      "68",
+      "68 percent",
+      "about two thirds"
+    ],
+    "wrongOptions": [
+      "50%",
+      "85%",
+      "95%"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "About 95 percent lie within two standard deviations and 99.7 percent within three.",
+    "sources": [
+      "https://online.stat.psu.edu/stat500/lesson/3/3.3/3.3.4",
+      "https://mathworld.wolfram.com/68-95-997Rule.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0085",
+    "question": "Which two French mathematicians exchanged letters in 1654 about a gambling problem, helping to launch probability theory?",
+    "answer": "Pascal and Fermat",
+    "acceptedAnswers": [
+      "Blaise Pascal and Pierre de Fermat",
+      "Fermat and Pascal"
+    ],
+    "wrongOptions": [
+      "Descartes and Mersenne",
+      "Laplace and Lagrange",
+      "Fourier and Poisson"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The question came from a gambler, the Chevalier de Méré, who asked how to fairly split the stakes of an unfinished game.",
+    "sources": [
+      "https://www.aps.org/apsnews/2009/07/pascal-letters-fermat-points",
+      "https://www.ebsco.com/research-starters/history/pascal-and-fermat-devise-theory-probability"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0086",
+    "question": "If ten people at a party each shake hands exactly once with every other person, how many handshakes occur in total?",
+    "answer": "45",
+    "acceptedAnswers": [
+      "forty-five"
+    ],
+    "wrongOptions": [
+      "20",
+      "90",
+      "100"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The count for n people is n(n-1)/2, so a crowd of 100 produces 4,950 handshakes.",
+    "sources": [
+      "https://nrich.maths.org/6708/clue",
+      "https://www2.math.upenn.edu/~deturck/probsolv/SV4ans.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0087",
+    "question": "What is the fewest number of moves needed to solve the Tower of Hanoi puzzle with five discs?",
+    "answer": "31",
+    "acceptedAnswers": [
+      "thirty-one"
+    ],
+    "wrongOptions": [
+      "15",
+      "25",
+      "32"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Édouard Lucas invented the puzzle in 1883, along with a legend about priests moving 64 golden discs.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tower_of_Hanoi",
+      "https://www.scientificamerican.com/article/math-puzzle-move-the-tower/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0088",
+    "question": "According to legend, a young Carl Friedrich Gauss quickly found the sum of all whole numbers from 1 to 100. What is it?",
+    "answer": "5050",
+    "acceptedAnswers": [
+      "5,050"
+    ],
+    "wrongOptions": [
+      "4950",
+      "5100",
+      "10100"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The legend says he paired numbers from opposite ends, and each pair totalled 101.",
+    "sources": [
+      "https://www.sciencenews.org/article/young-gauss",
+      "https://www.americanscientist.org/node/4372"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0089",
+    "question": "A bat and a ball cost $1.10 together, and the bat costs $1.00 more than the ball. How much does the ball cost?",
+    "answer": "5 cents",
+    "acceptedAnswers": [
+      "$0.05",
+      "five cents",
+      "0.05",
+      "5c"
+    ],
+    "wrongOptions": [
+      "10 cents",
+      "1 cent",
+      "15 cents"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "The puzzle opens the Cognitive Reflection Test, and many people instinctively blurt out 10 cents.",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5669478",
+      "https://www.cnbc.com/2023/07/03/people-almost-always-get-this-simple-math-problem-wrong.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0090",
+    "question": "Which string of Roman numerals names the year just before 2000?",
+    "answer": "MCMXCIX",
+    "acceptedAnswers": [
+      "mcmxcix"
+    ],
+    "wrongOptions": [
+      "MCMXCVIII",
+      "MMXCIX",
+      "MCMCIX"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "medium",
+    "funFact": "Writing 1999 takes seven letters, while the year 2000 needs only two: MM.",
+    "sources": [
+      "https://britannica.com/science/Roman-numeral",
+      "https://cuemath.com/numbers/mcmxcix-roman-numerals"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0091",
+    "question": "Which Indian mathematician wrote the first known rules for arithmetic with zero in the year 628 CE?",
+    "answer": "Brahmagupta",
+    "acceptedAnswers": [
+      "Brahmagupta of Bhinmal"
+    ],
+    "wrongOptions": [
+      "Aryabhata",
+      "Bhaskara II",
+      "Varahamihira"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "He also treated positive numbers as fortunes and negative numbers as debts.",
+    "sources": [
+      "https://www.britannica.com/biography/Brahmagupta",
+      "https://en.wikipedia.org/wiki/Brahmagupta"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0092",
+    "question": "A dot used as a zero placeholder appears in which ancient Indian birch-bark manuscript, found in 1881 near Peshawar?",
+    "answer": "Bakhshali manuscript",
+    "acceptedAnswers": [
+      "Bakhshali",
+      "The Bakhshali manuscript"
+    ],
+    "wrongOptions": [
+      "Aryabhatiya",
+      "Lilavati",
+      "Surya Siddhanta"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Oxford radiocarbon tests in 2017 dated its oldest pages to between 224 and 383 CE.",
+    "sources": [
+      "https://www.ox.ac.uk/node/1418850",
+      "https://en.wikipedia.org/wiki/Bakhshali_manuscript"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0093",
+    "question": "At which company did William Sealy Gosset work when he published statistics under the pen name 'Student'?",
+    "answer": "Guinness",
+    "acceptedAnswers": [
+      "Guinness Brewery",
+      "Arthur Guinness Son & Co",
+      "Guinness brewery in Dublin"
+    ],
+    "wrongOptions": [
+      "Cadbury",
+      "Rowntree",
+      "Bass"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "He devised the t-test to judge small samples of barley for brewing.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Sealy_Gosset",
+      "https://mathshistory.st-andrews.ac.uk/DNB/Gosset.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0094",
+    "question": "Who edited Thomas Bayes's essay on probability after his death and had it read to the Royal Society, leading to its 1763 publication?",
+    "answer": "Richard Price",
+    "acceptedAnswers": [
+      "Price"
+    ],
+    "wrongOptions": [
+      "Pierre-Simon Laplace",
+      "Abraham de Moivre",
+      "Thomas Simpson"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Price, a Welsh minister, was also an outspoken supporter of the American Revolution.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/An_Essay_Towards_Solving_a_Problem_in_the_Doctrine_of_Chances",
+      "https://www.ebsco.com/research-starters/history/thomas-bayes-advances-probability-theory"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0095",
+    "question": "Which 12th-century Indian Jain scholar described the number sequence now named for Fibonacci while analysing Sanskrit poetic metres?",
+    "answer": "Hemachandra",
+    "acceptedAnswers": [
+      "Acharya Hemachandra",
+      "Hemchandra"
+    ],
+    "wrongOptions": [
+      "Aryabhata",
+      "Bhaskara II",
+      "Madhava"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Earlier Indian scholars, such as Virahanka, had already studied the same pattern.",
+    "sources": [
+      "https://mathshistory.st-andrews.ac.uk/Biographies/Hemchandra/",
+      "https://en.wikipedia.org/wiki/Virahanka"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0096",
+    "question": "In 2022 the SI added the prefixes ronna and quetta. Quetta stands for 10 to which power?",
+    "answer": "30",
+    "acceptedAnswers": [
+      "10^30",
+      "thirty"
+    ],
+    "wrongOptions": [
+      "27",
+      "33",
+      "36"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Earth's mass is roughly six ronnagrams, a unit that was unnameable before 2022.",
+    "sources": [
+      "https://www.bipm.org/en/-/2022-12-19-si-prefixes",
+      "https://www.nist.gov/node/1729326"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0097",
+    "question": "In which present-day country was the Ishango bone, a tally-marked bone about 20,000 years old, discovered?",
+    "answer": "Democratic Republic of the Congo",
+    "acceptedAnswers": [
+      "DR Congo",
+      "DRC",
+      "Congo",
+      "DR of Congo"
+    ],
+    "wrongOptions": [
+      "Uganda",
+      "Tanzania",
+      "Zambia"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "It was found in 1950 near Lake Edward by Belgian geologist Jean de Heinzelin de Braucourt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ishango_bone",
+      "https://mathworld.wolfram.com/IshangoBone.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0098",
+    "question": "Which Swiss mathematician first proved the law of large numbers, published after his death in the 1713 book Ars Conjectandi?",
+    "answer": "Jacob Bernoulli",
+    "acceptedAnswers": [
+      "Jakob Bernoulli",
+      "James Bernoulli"
+    ],
+    "wrongOptions": [
+      "Leonhard Euler",
+      "Daniel Bernoulli",
+      "Gottfried Leibniz"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "His nephew Nicolaus edited the book eight years after Jacob's death in 1705.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ars_Conjectandi",
+      "https://www.britannica.com/EBchecked/topic/62599/Jakob-Bernoulli"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0099",
+    "question": "How many digits does the number googolplex have when written out in ordinary decimal form?",
+    "answer": "A googol plus one",
+    "acceptedAnswers": [
+      "10^100 + 1",
+      "googol + 1",
+      "10^100+1",
+      "googol plus 1"
+    ],
+    "wrongOptions": [
+      "Exactly 100",
+      "A googol minus one",
+      "Googol squared"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "The observable universe holds only about 10^80 atoms, far too few to write those digits.",
+    "sources": [
+      "https://mathworld.wolfram.com/Googolplex.html",
+      "https://www.techtarget.com/whatis/definition/googol-and-googolplex"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mat-0100",
+    "question": "Simpson's paradox is famously illustrated by 1973 graduate admissions data from which university?",
+    "answer": "University of California, Berkeley",
+    "acceptedAnswers": [
+      "UC Berkeley",
+      "Berkeley",
+      "UCB"
+    ],
+    "wrongOptions": [
+      "Harvard",
+      "Stanford",
+      "Yale"
+    ],
+    "category": "Math & Logic",
+    "difficulty": "hard",
+    "funFact": "Overall figures hinted at bias against women, yet department by department women were admitted at similar or slightly higher rates.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Simpson%27s_paradox",
+      "https://www.scientificamerican.com/article/how-a-statistical-paradox-can-make-research-findings-fall-apart/"
+    ],
+    "timeSensitive": false
+  }
+]

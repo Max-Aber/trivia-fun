@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "lan-0001",
+    "question": "The word 'algebra' comes from 'al-jabr', a term in which language?",
+    "answer": "Arabic",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Greek",
+      "Sanskrit",
+      "Latin"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "'Al-jabr' comes from the title of a 9th-century book by al-Khwarizmi, whose own name also gave us 'algorithm'.",
+    "sources": [
+      "https://www.merriam-webster.com/words-at-play/words-from-arabic",
+      "https://www.etymonline.com/fr/word/algebra",
+      "https://www.dictionary.com/browse/algebra?r=66"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0002",
+    "question": "Which British noble's title gave the sandwich its name?",
+    "answer": "The Earl of Sandwich",
+    "acceptedAnswers": [
+      "Earl of Sandwich",
+      "John Montagu",
+      "4th Earl of Sandwich"
+    ],
+    "wrongOptions": [
+      "The Duke of Wellington",
+      "Earl Grey",
+      "The Duke of Bedford"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "His title comes from the town of Sandwich in Kent; Captain Cook later named the Sandwich Islands (Hawaii) after him.",
+    "sources": [
+      "https://www.britannica.com/biography/John-Montagu-4th-Earl-of-Sandwich",
+      "https://www.history.com/articles/sandwich-inventor-john-montagu-earl-of-sandwich"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0003",
+    "question": "'Karaoke' is a Japanese word that combines 'empty' with which other word?",
+    "answer": "Orchestra",
+    "acceptedAnswers": [
+      "Orchestra (oke)",
+      "Okesutora"
+    ],
+    "wrongOptions": [
+      "Voice",
+      "Stage",
+      "Microphone"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "'Oke' is a clipped form of the Japanese loanword 'okesutora', borrowed from the English 'orchestra'.",
+    "sources": [
+      "https://www.britannica.com/art/karaoke",
+      "https://blog.oup.com/2009/10/karaoke/",
+      "https://www.dictionary.com/browse/karaoke"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0004",
+    "question": "English 'shampoo' comes from a Hindi word, 'champo', which originally meant doing what?",
+    "answer": "Massaging",
+    "acceptedAnswers": [
+      "Kneading",
+      "To massage",
+      "Pressing"
+    ],
+    "wrongOptions": [
+      "Washing",
+      "Combing",
+      "Perfuming"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "British visitors to India in the 1700s first used 'shampoo' for a head and body massage; the hair-washing sense came later.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shampoo_(massage)",
+      "https://www.dictionary.com/browse/shampoo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0005",
+    "question": "Refusing to deal with someone as a protest is called a boycott, after which Irish land agent shunned in 1880?",
+    "answer": "Charles Boycott",
+    "acceptedAnswers": [
+      "Captain Boycott",
+      "Captain Charles Boycott",
+      "Charles Cunningham Boycott"
+    ],
+    "wrongOptions": [
+      "Charles Stewart Parnell",
+      "William Gladstone",
+      "Michael Davitt"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Tenants, workers, shopkeepers and even postmen in County Mayo refused to serve him, and the word entered newspapers within months.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Boycott",
+      "https://www.britannica.com/biography/Charles-Cunningham-Boycott"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0006",
+    "question": "The Japanese word 'tsunami' literally means what?",
+    "answer": "Harbor wave",
+    "acceptedAnswers": [
+      "Harbour wave",
+      "Wave in the harbor",
+      "Harbour wave (tsu-nami)"
+    ],
+    "wrongOptions": [
+      "Angry sea",
+      "Rising tide",
+      "Storm surge"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The name arose because fishermen found their harbors devastated after returning from the open sea, where they had felt nothing.",
+    "sources": [
+      "https://www.npr.org/2011/03/18/134600508/history-of-tsunami-the-word-and-the-wave",
+      "https://earthweb.ess.washington.edu/tsunami/general/physics/meaning.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0007",
+    "question": "English borrowed 'safari' from which East African language?",
+    "answer": "Swahili",
+    "acceptedAnswers": [
+      "Kiswahili"
+    ],
+    "wrongOptions": [
+      "Zulu",
+      "Hausa",
+      "Amharic"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The Swahili word itself comes from Arabic 'safar', meaning a journey, and first meant any trip, not just wildlife viewing.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/safari",
+      "https://www.dictionary.com/browse/safari",
+      "https://grammarphobia.com/blog/2013/01/safari.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0008",
+    "question": "'Robot' entered English from a play by Karel Čapek; in which language is it a word for forced labor?",
+    "answer": "Czech",
+    "acceptedAnswers": [
+      "Czech language",
+      "Čeština"
+    ],
+    "wrongOptions": [
+      "Polish",
+      "German",
+      "Russian"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Karel Čapek credited his brother Josef with inventing the word for his 1920 play R.U.R.",
+    "sources": [
+      "https://npr.org/2025/09/11/nx-s1-5532095/where-word-robot-came-from-rur",
+      "https://www.sciencefriday.com/segments/the-origin-of-the-word-robot/",
+      "https://thereader.mitpress.mit.edu/origin-word-robot-rur"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0009",
+    "question": "The word 'quarantine' comes from the Italian for a period of how many days?",
+    "answer": "40",
+    "acceptedAnswers": [
+      "Forty",
+      "Forty days"
+    ],
+    "wrongOptions": [
+      "14",
+      "30",
+      "90"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Dubrovnik introduced a 30-day isolation for ships in 1377; the period later grew to 40 days.",
+    "sources": [
+      "https://www.sciencefriday.com/articles/the-origin-of-the-word-quarantine/",
+      "https://www.mcgill.ca/oss/node/8102",
+      "https://www.vocabulary.com/articles/wordroutes/40-days-of-solitude-the-origin-story-of-quarantine/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0010",
+    "question": "The 'teddy bear' was named after which US president?",
+    "answer": "Theodore Roosevelt",
+    "acceptedAnswers": [
+      "Teddy Roosevelt",
+      "Roosevelt",
+      "Theodore Roosevelt Jr."
+    ],
+    "wrongOptions": [
+      "William Howard Taft",
+      "Abraham Lincoln",
+      "Ulysses S. Grant"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "A 1902 cartoon showed him refusing to shoot a captive bear on a Mississippi hunt, and a toy maker soon sold stuffed 'Teddy's bears'.",
+    "sources": [
+      "https://www.nps.gov/thrb/learn/historyculture/storyofteddybear.htm",
+      "https://www.pbs.org/wgbh/roadshow/articles/how-teddy-bear-got-his-name"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0011",
+    "question": "What does the idiom 'once in a blue moon' mean?",
+    "answer": "Very rarely",
+    "acceptedAnswers": [
+      "Rarely",
+      "Almost never",
+      "Hardly ever"
+    ],
+    "wrongOptions": [
+      "Every month",
+      "Late at night",
+      "Without warning"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "A calendar blue moon, the second full moon in one month, occurs roughly every two to three years.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/once%20in%20a%20blue%20moon",
+      "https://www.dictionary.com/browse/once-in-a-blue-moon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0012",
+    "question": "What does the idiom 'kick the bucket' mean?",
+    "answer": "To die",
+    "acceptedAnswers": [
+      "Die",
+      "Die (informal)",
+      "To pass away"
+    ],
+    "wrongOptions": [
+      "To lose a game",
+      "To get angry",
+      "To start over"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Where the phrase came from is still debated, with theories about slaughtering beams, pails and suicide stands.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kick_the_bucket",
+      "https://www.worldwidewords.org/qa-kic1.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0013",
+    "question": "What does it mean to 'spill the beans'?",
+    "answer": "To reveal a secret",
+    "acceptedAnswers": [
+      "Reveal a secret",
+      "Let a secret out",
+      "Tell a secret"
+    ],
+    "wrongOptions": [
+      "To waste food",
+      "To make a mess",
+      "To cheat at cards"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Its exact origin is debated, and one popular theory about ancient Greek bean voting has little firm evidence.",
+    "sources": [
+      "https://www.mentalfloss.com/article/627078/why-we-say-spill-the-beans",
+      "https://rd.com/article/spill-the-beans-meaning/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0014",
+    "question": "According to Greek myth, which river did Thetis dip baby Achilles in to make him invulnerable (except for one spot)?",
+    "answer": "The Styx",
+    "acceptedAnswers": [
+      "Styx",
+      "River Styx"
+    ],
+    "wrongOptions": [
+      "The Lethe",
+      "The Acheron",
+      "The Cocytus"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The heel story is absent from Homer's Iliad; it appears in Statius's Latin poem the Achilleid in the first century CE.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Achilles%27_heel",
+      "https://interestingliterature.com/2021/05/achilles-heel-phrase-origin-meaning/",
+      "https://www.thecollector.com/origins-achilles-heel-statius-achilleid/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0015",
+    "question": "Which Belgian instrument maker's surname gave the saxophone its name?",
+    "answer": "Adolphe Sax",
+    "acceptedAnswers": [
+      "Sax",
+      "Antoine-Joseph Sax",
+      "Antoine Joseph Sax"
+    ],
+    "wrongOptions": [
+      "Theobald Boehm",
+      "Bartolomeo Cristofori",
+      "Adolphe Adam"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Sax patented the instrument in Paris in 1846, designing it to bridge woodwind and brass sounds.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/525956/Adolphe-Sax",
+      "https://encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/sax-adolphe-actually-antoine-joseph"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0016",
+    "question": "Which Frenchman, blind since childhood, gave his name to a raised-dot reading system for blind people?",
+    "answer": "Louis Braille",
+    "acceptedAnswers": [
+      "Braille"
+    ],
+    "wrongOptions": [
+      "Valentin Haüy",
+      "Charles Barbier",
+      "Jean-Baptiste Lamarck"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "He began developing the dot code at about age 15, adapting an army night-writing system.",
+    "sources": [
+      "https://kids.britannica.com/students/article/Braille/273326",
+      "https://www.history.com/articles/louis-braille-reading-writing-system-blind"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0017",
+    "question": "English 'zero' and 'cipher' both trace back to the Arabic word 'sifr'. What did 'sifr' literally mean?",
+    "answer": "Empty",
+    "acceptedAnswers": [
+      "Empty or vacant",
+      "Vacant",
+      "Void"
+    ],
+    "wrongOptions": [
+      "Nothing to count",
+      "Circle",
+      "Number"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "'Sifr' was itself a translation of the Sanskrit 'shunya', also meaning empty.",
+    "sources": [
+      "https://www.etymonline.com/index.php?term=zero",
+      "https://www.sciencefriday.com/articles/the-origin-of-the-word-zero/",
+      "https://en.wikipedia.org/wiki/0"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0018",
+    "question": "The word 'emoji' comes from which language?",
+    "answer": "Japanese",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Korean",
+      "Chinese",
+      "Thai"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "It is not related to 'emotion': 'e' means picture and 'moji' means character.",
+    "sources": [
+      "https://www.sciencefriday.com/articles/the-origin-of-the-word-emoji/",
+      "https://soranews24.com/2017/06/25/japan-would-like-to-remind-you-that-emoji-has-nothing-to-do-with-emotion/",
+      "https://www.wordorigins.org/big-list-entries/emoji"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0019",
+    "question": "English 'ketchup' ultimately comes from a word in which language, where it named a fermented fish sauce?",
+    "answer": "Chinese",
+    "acceptedAnswers": [
+      "Hokkien",
+      "Hokkien Chinese",
+      "Amoy Chinese"
+    ],
+    "wrongOptions": [
+      "Japanese",
+      "Hindi",
+      "Turkish"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The tomato version only arrived in the early 1800s; earlier ketchups were made from mushrooms and walnuts.",
+    "sources": [
+      "https://www.npr.org/sections/codeswitch/2013/12/02/248195661/ketchup-the-all-american-condiment-that-comes-from-asia",
+      "https://www.smithsonianmag.com/smart-news/ketchup-fishy-origins-180963511/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0020",
+    "question": "Which German engineer's name is on the engine that ignites fuel by compressing air?",
+    "answer": "Rudolf Diesel",
+    "acceptedAnswers": [
+      "Diesel"
+    ],
+    "wrongOptions": [
+      "Nikolaus Otto",
+      "Karl Benz",
+      "Gottlieb Daimler"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Diesel vanished from a steamer crossing the English Channel in 1913 and was never seen again.",
+    "sources": [
+      "https://www.britannica.com/biography/Rudolf-Diesel",
+      "https://lemelson.mit.edu/resources/rudolf-diesel"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0021",
+    "question": "English 'bungalow' comes from a Hindi word meaning what?",
+    "answer": "Of Bengal",
+    "acceptedAnswers": [
+      "Bengali",
+      "Bengal style",
+      "In the style of Bengal"
+    ],
+    "wrongOptions": [
+      "Of the hills",
+      "Single story",
+      "Thatched roof"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "British colonial officials adopted the low, verandaed Bengali-style cottage as a rest house and the name spread worldwide.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/bungalow",
+      "https://www.historytoday.com/archive/bungalow-indian-contribution-west",
+      "https://www.britannica.com/print/article/84690"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0022",
+    "question": "In which sport did the term 'hat trick' originate?",
+    "answer": "Cricket",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Football",
+      "Ice hockey",
+      "Baseball"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "In 1858, bowler H. H. Stephenson took three wickets in three balls and was reportedly presented with a hat.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hat-trick",
+      "https://www.icc-cricket.com/news/tracing-the-origins-of-the-hat-trick"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0023",
+    "question": "The guillotine is named after which French physician, who opposed the death penalty?",
+    "answer": "Joseph-Ignace Guillotin",
+    "acceptedAnswers": [
+      "Guillotin",
+      "Dr. Guillotin",
+      "Joseph Guillotin"
+    ],
+    "wrongOptions": [
+      "Jean-Paul Marat",
+      "Charles-Henri Sanson",
+      "Georges Danton"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "He only urged a quicker, more humane method; the device itself was designed by surgeon Antoine Louis.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joseph-Ignace_Guillotin",
+      "https://www.smithsonianmag.com/smart-news/joseph-guillotin-opposed-capital-punishment-180962630/",
+      "https://bookshelf.mml.ox.ac.uk/?p=605"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0024",
+    "question": "A 'spoonerism' swaps sounds between words. It is named for which Oxford academic?",
+    "answer": "William Archibald Spooner",
+    "acceptedAnswers": [
+      "Spooner",
+      "Reverend Spooner",
+      "Rev. W. A. Spooner",
+      "William Spooner"
+    ],
+    "wrongOptions": [
+      "Benjamin Jowett",
+      "Walter Pater",
+      "Lewis Carroll"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "He was Warden of New College, and many of the famous slips credited to him are probably apocryphal.",
+    "sources": [
+      "https://www.britannica.com/biography/William-Archibald-Spooner",
+      "https://en.wikipedia.org/wiki/Spoonerism",
+      "https://www.new.ox.ac.uk/sites/default/files/2018-07/8NCN8%20(2017)%20Anderson-Talbi%20on%20Spooner.pdf"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0025",
+    "question": "English 'tycoon' was borrowed from a title in which language?",
+    "answer": "Japanese",
+    "acceptedAnswers": [
+      "Taikun"
+    ],
+    "wrongOptions": [
+      "Chinese",
+      "Korean",
+      "Malay"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Taikun, 'great lord', was a title used for the shogun in dealings with foreigners; Lincoln's aides jokingly called him 'the Tycoon'.",
+    "sources": [
+      "https://www.npr.org/sections/codeswitch/2013/10/14/232119964/the-history-of-how-a-shoguns-boast-made-lincoln-a-tycoon",
+      "https://www.wordsmith.org/words/tycoon.html",
+      "https://en.wikipedia.org/wiki/Taikun"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0026",
+    "question": "The English word 'tomato' came, via Spanish, from a word in which Indigenous Mexican language?",
+    "answer": "Nahuatl",
+    "acceptedAnswers": [
+      "Aztec",
+      "Classical Nahuatl"
+    ],
+    "wrongOptions": [
+      "Quechua",
+      "Taíno",
+      "Yucatec Maya"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Chocolate, avocado and chili are also English words that came from Nahuatl.",
+    "sources": [
+      "https://merriam-webster.com/wordplay/words-from-nahuatl-the-language-of-the-aztecs",
+      "https://www.etymonline.com/es/word/tomato"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0027",
+    "question": "English 'yogurt' was borrowed from which language?",
+    "answer": "Turkish",
+    "acceptedAnswers": [
+      "Turkish (yoğurt)"
+    ],
+    "wrongOptions": [
+      "Greek",
+      "Persian",
+      "Bulgarian"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "The Turkish word is related to a verb meaning to thicken or knead.",
+    "sources": [
+      "https://www.dictionary.com/browse/yogurt",
+      "https://en.wikipedia.org/wiki/Yogurt"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0028",
+    "question": "Bluetooth wireless technology is named after a medieval king of which country?",
+    "answer": "Denmark",
+    "acceptedAnswers": [
+      "Danish"
+    ],
+    "wrongOptions": [
+      "Norway",
+      "Sweden",
+      "Finland"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "The logo merges the Nordic runes for H and B, the initials of Harald Bluetooth.",
+    "sources": [
+      "https://www.bluetooth.com/about-us/bluetooth-origin/",
+      "https://www.nationalgeographic.com/premium/article/bluetooth-technology-viking-king-harald"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0029",
+    "question": "Which Scottish engineer gave his name to the 'macadam' road surface?",
+    "answer": "John Loudon McAdam",
+    "acceptedAnswers": [
+      "McAdam",
+      "John McAdam",
+      "MacAdam"
+    ],
+    "wrongOptions": [
+      "Thomas Telford",
+      "John Rennie",
+      "Isambard Kingdom Brunel"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Adding tar to his crushed-stone surface later produced 'tarmacadam', shortened to 'tarmac'.",
+    "sources": [
+      "https://www.britannica.com/biography/John-Loudon-McAdam",
+      "https://nrscotland.gov.uk/research/learning/hall-of-fame/hall-of-fame-a-z/mcadam-john",
+      "https://en.wikipedia.org/wiki/Macadam"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0030",
+    "question": "The word 'mausoleum' comes from the tomb of which ancient ruler at Halicarnassus?",
+    "answer": "Mausolus",
+    "acceptedAnswers": [
+      "Mausolos",
+      "King Mausolus"
+    ],
+    "wrongOptions": [
+      "Darius",
+      "Croesus",
+      "Xerxes"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "His tomb, built around 350 BCE, became one of the Seven Wonders of the Ancient World.",
+    "sources": [
+      "https://www.britannica.com/topic/mausoleum",
+      "https://www.merriam-webster.com/dictionary/Mausoleum"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0031",
+    "question": "The leotard is named after which 19th-century French acrobat?",
+    "answer": "Jules Léotard",
+    "acceptedAnswers": [
+      "Leotard",
+      "Jules Leotard"
+    ],
+    "wrongOptions": [
+      "Charles Blondin",
+      "Jules Verne",
+      "Émile Zola"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "He performed the first flying trapeze routine in 1859 at Paris's Cirque Napoléon, wearing the close-fitting garment that took his name.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leotard",
+      "https://en.wikipedia.org/wiki/Jules_L%C3%A9otard",
+      "https://guinnessworldrecords.com/world-records/107240-first-flying-trapeze-artist"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0032",
+    "question": "'Bloomers', loose trousers worn by women in the 1850s, are named after which American newspaper editor?",
+    "answer": "Amelia Bloomer",
+    "acceptedAnswers": [
+      "Bloomer",
+      "Mrs. Bloomer"
+    ],
+    "wrongOptions": [
+      "Susan B. Anthony",
+      "Elizabeth Cady Stanton",
+      "Lucretia Mott"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "She did not design them but championed them in her paper The Lily after seeing Elizabeth Smith Miller wear them.",
+    "sources": [
+      "https://www.smithsonianmag.com/history/amelia-bloomer-didnt-mean-start-fashion-revolution-but-her-name-became-synonymous-with-trousers-180969164/",
+      "https://www.britannica.com/biography/Amelia-Bloomer"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0033",
+    "question": "'Gerrymander' combines 'salamander' with the name of which Massachusetts governor?",
+    "answer": "Elbridge Gerry",
+    "acceptedAnswers": [
+      "Gerry"
+    ],
+    "wrongOptions": [
+      "Samuel Adams",
+      "John Hancock",
+      "Paul Revere"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "A district drawn under his administration in 1812 looked like a salamander in a cartoon; he later became US vice president.",
+    "sources": [
+      "https://www.britannica.com/topic/gerrymandering",
+      "https://www.smithsonianmag.com/history/where-did-term-gerrymander-come-from-180964118/",
+      "https://blogs.loc.gov/law/2017/02/elbridge-gerry-and-the-monstrous-gerrymander/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0034",
+    "question": "The phrase 'Catch-22' for a no-win paradox comes from a 1961 novel by which author?",
+    "answer": "Joseph Heller",
+    "acceptedAnswers": [
+      "Heller"
+    ],
+    "wrongOptions": [
+      "Kurt Vonnegut",
+      "Norman Mailer",
+      "Thomas Pynchon"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Heller first called it Catch-18, but changed the number to avoid confusion with Leon Uris's novel Mila 18.",
+    "sources": [
+      "https://www.britannica.com/topic/Catch-22-novel-by-Heller",
+      "https://www.npr.org/2011/10/13/141280833/catch-22-a-paradox-turns-50-and-still-rings-true"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0035",
+    "question": "A 'Pyrrhic victory' is named after which ancient king?",
+    "answer": "Pyrrhus of Epirus",
+    "acceptedAnswers": [
+      "Pyrrhus",
+      "King Pyrrhus"
+    ],
+    "wrongOptions": [
+      "Philip II of Macedon",
+      "Leonidas",
+      "Hannibal"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "After a costly win at Asculum in 279 BCE, he reportedly said another such victory would ruin him.",
+    "sources": [
+      "https://www.britannica.com/topic/Pyrrhic-victory",
+      "https://www.britannica.com/biography/Pyrrhus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0036",
+    "question": "In the tale behind the 'sword of Damocles', the tyrant Dionysius ruled which ancient city?",
+    "answer": "Syracuse",
+    "acceptedAnswers": [
+      "Siracusa"
+    ],
+    "wrongOptions": [
+      "Athens",
+      "Sparta",
+      "Corinth"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Cicero told the story: Dionysius seated the flattering Damocles under a sword hung by a single horsehair.",
+    "sources": [
+      "https://www.britannica.com/topic/Damocles",
+      "https://www.history.com/articles/what-was-the-sword-of-damocles",
+      "https://en.wikipedia.org/wiki/Sword_of_Damocles"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0037",
+    "question": "According to legend, which famous conqueror solved the Gordian knot by slicing it with his sword?",
+    "answer": "Alexander the Great",
+    "acceptedAnswers": [
+      "Alexander III of Macedon",
+      "Alexander"
+    ],
+    "wrongOptions": [
+      "Julius Caesar",
+      "Darius III",
+      "Philip II"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "The knot was in Gordium, and whoever undid it was said to be destined to rule Asia.",
+    "sources": [
+      "https://www.britannica.com/topic/Gordian-knot",
+      "https://penn.museum/sites/gordion/?p=326"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0038",
+    "question": "The imperial titles 'kaiser' and 'tsar' both derive from which Roman name?",
+    "answer": "Caesar",
+    "acceptedAnswers": [
+      "Julius Caesar",
+      "Gaius Julius Caesar"
+    ],
+    "wrongOptions": [
+      "Augustus",
+      "Constantine",
+      "Hadrian"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Julius Caesar's name became a title for later emperors, in German as 'Kaiser' and in Slavic languages as 'tsar'.",
+    "sources": [
+      "https://www.etymonline.com/word/Kaiser",
+      "https://www.etymonline.com/index.php?term=tsar",
+      "https://en.wikipedia.org/wiki/Kaiser"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0039",
+    "question": "The word 'disaster' comes from Italian roots meaning what?",
+    "answer": "Bad star",
+    "acceptedAnswers": [
+      "Ill-starred",
+      "Ill-starred event",
+      "Unfavorable star"
+    ],
+    "wrongOptions": [
+      "Great storm",
+      "Broken ship",
+      "Sudden fire"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "The Greek root 'astro' is the same one found in 'astronaut' and 'asterisk'.",
+    "sources": [
+      "https://www.etymonline.com/word/disaster",
+      "https://www.merriam-webster.com/dictionary/disaster"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0040",
+    "question": "The word 'aardvark' comes from Afrikaans. What does it literally mean?",
+    "answer": "Earth pig",
+    "acceptedAnswers": [
+      "Ground pig",
+      "Earth-pig"
+    ],
+    "wrongOptions": [
+      "Night digger",
+      "Termite hunter",
+      "Long nose"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Its name starts with 'aa', so it often appears first in alphabetical lists of animals.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/aardvark",
+      "https://www.dictionary.com/browse/aardvark"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0041",
+    "question": "English 'kangaroo' was taken from which Aboriginal Australian language, recorded near the Endeavour River in 1770?",
+    "answer": "Guugu Yimithirr",
+    "acceptedAnswers": [
+      "Guugu Yimidhirr",
+      "Gugu Yimithirr"
+    ],
+    "wrongOptions": [
+      "Dharug",
+      "Noongar",
+      "Yolngu Matha"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "The word gangurru named a type of grey kangaroo; the popular tale of 'I don't understand' is a myth.",
+    "sources": [
+      "https://www.etymonline.com/index.php?term=kangaroo",
+      "https://www.nma.gov.au/exhibitions/defining-symbols-australia/kangaroo",
+      "https://slll.cass.anu.edu.au/centres/andc/borrowings-aboriginal-languages"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0042",
+    "question": "In which city's newspaper did 'OK' first appear in print, in 1839?",
+    "answer": "Boston",
+    "acceptedAnswers": [
+      "Boston, Massachusetts"
+    ],
+    "wrongOptions": [
+      "New York",
+      "Philadelphia",
+      "Baltimore"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "It began as a joke abbreviation for 'oll korrect', in a fad for comic misspelled initials.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/march-23/ok-enters-national-vernacular",
+      "https://www.merriam-webster.com/wordplay/the-hilarious-history-of-ok-okay",
+      "https://www.smithsonianmag.com/smart-news/how-one-man-discovered-the-obscure-origins-of-the-word-ok-180953258/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0043",
+    "question": "Which English Bible translator coined the word 'scapegoat' in 1530?",
+    "answer": "William Tyndale",
+    "acceptedAnswers": [
+      "Tyndale"
+    ],
+    "wrongOptions": [
+      "John Wycliffe",
+      "Miles Coverdale",
+      "Thomas More"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "He used it for the goat in Leviticus 16 that is sent into the wilderness bearing a community's sins.",
+    "sources": [
+      "https://www.etymonline.com/tw/word/scapegoat",
+      "https://www.wordorigins.org/big-list-entries/scapegoat",
+      "https://en.wikipedia.org/wiki/Scapegoat"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0044",
+    "question": "Which children's author is credited with the earliest known print use of 'nerd', in a 1950 book?",
+    "answer": "Dr. Seuss",
+    "acceptedAnswers": [
+      "Theodor Geisel",
+      "Theodor Seuss Geisel",
+      "Seuss"
+    ],
+    "wrongOptions": [
+      "Roald Dahl",
+      "Maurice Sendak",
+      "A. A. Milne"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "It appeared in 'If I Ran the Zoo' as the name of a scowling imaginary creature.",
+    "sources": [
+      "https://merriam-webster.com/wordplay/word-history-nerd",
+      "https://www.britannica.com/story/where-do-the-terms-nerd-and-geek-come-from",
+      "https://www.npr.org/2025/08/20/nx-s1-5507053/nerd-dr-seuss-word-of-week"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0045",
+    "question": "Horace Walpole coined 'serendipity' from a fairy tale about the princes of Serendip, an old name for which country?",
+    "answer": "Sri Lanka",
+    "acceptedAnswers": [
+      "Ceylon"
+    ],
+    "wrongOptions": [
+      "Myanmar",
+      "Madagascar",
+      "Maldives"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "He coined it in a 1754 letter to Horace Mann, describing finding things not sought by accident and sagacity.",
+    "sources": [
+      "https://merriam-webster.com/wordplay/happy-birthday-serendipity",
+      "https://www.worldwidewords.org/ww-ser1.htm",
+      "https://en.wikipedia.org/wiki/Serendipity"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0046",
+    "question": "'Checkmate' traces back to a phrase meaning 'the king is helpless' in which language?",
+    "answer": "Persian",
+    "acceptedAnswers": [
+      "Farsi",
+      "Persian (via Arabic)"
+    ],
+    "wrongOptions": [
+      "Sanskrit",
+      "Turkish",
+      "Hebrew"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "'Check' also comes from Persian 'shah', meaning king, and came into English through Arabic and Old French.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Checkmate",
+      "https://www.merriam-webster.com/dictionary/checkmated",
+      "https://blog.oup.com/?p=127290"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0047",
+    "question": "Which author's 'Finnegans Wake' gave particle physics the word 'quark'?",
+    "answer": "James Joyce",
+    "acceptedAnswers": [
+      "Joyce"
+    ],
+    "wrongOptions": [
+      "Lewis Carroll",
+      "T. S. Eliot",
+      "Samuel Beckett"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "Murray Gell-Mann found 'Three quarks for Muster Mark!' and liked that it matched three quarks per particle.",
+    "sources": [
+      "https://www.merriam-webster.com/wordplay/quark",
+      "https://www.sciencefriday.com/articles/the-origin-of-the-word-quark/",
+      "https://www.pma.caltech.edu/news/50-years-quarks-43351"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0048",
+    "question": "The word 'dollar' derives from 'thaler', named for silver coins from the valley of Joachimsthal. In which modern country is it?",
+    "answer": "Czech Republic",
+    "acceptedAnswers": [
+      "Czechia",
+      "Bohemia"
+    ],
+    "wrongOptions": [
+      "Austria",
+      "Poland",
+      "Hungary"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "Joachimsthal is now Jáchymov, and its silver mines struck coins from about 1519.",
+    "sources": [
+      "https://www.merriam-webster.com/wordplay/why-do-we-call-it-a-dollar",
+      "https://www.britannica.com/topic/thaler",
+      "https://en.wikipedia.org/wiki/Thaler"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0049",
+    "question": "'Pedigree' comes from Old French 'pied de grue', literally the foot of which bird?",
+    "answer": "Crane",
+    "acceptedAnswers": [
+      "A crane",
+      "The crane",
+      "Crane's foot"
+    ],
+    "wrongOptions": [
+      "Eagle",
+      "Heron",
+      "Goose"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "Branching lines in family-tree diagrams resembled a crane's three-toed footprint.",
+    "sources": [
+      "https://www.etymonline.com/index.php?term=pedigree",
+      "https://blog.oup.com/2014/05/pedigree-etymology-word-origin/",
+      "https://anglo-norman.net/entry/p%C3%A9degrue"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0050",
+    "question": "Who coined the word 'mondegreen' for a misheard phrase, in a 1954 magazine essay?",
+    "answer": "Sylvia Wright",
+    "acceptedAnswers": [
+      "Wright"
+    ],
+    "wrongOptions": [
+      "Dorothy Parker",
+      "Gertrude Stein",
+      "Ogden Nash"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "She had misheard 'laid him on the green' in an old ballad as 'Lady Mondegreen'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mondegreen",
+      "https://www.wordorigins.org/big-list-entries/mondegreen",
+      "https://en.wikipedia.org/wiki/Sylvia_Wright"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0051",
+    "question": "Which writing system is used for Russian, Bulgarian and Serbian (among others)?",
+    "answer": "Cyrillic",
+    "acceptedAnswers": [
+      "Cyrillic alphabet",
+      "Cyrillic script"
+    ],
+    "wrongOptions": [
+      "Glagolitic",
+      "Devanagari",
+      "Hangul"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "It is named after Saint Cyril, though it was probably devised by his students in Bulgaria after his death.",
+    "sources": [
+      "https://www.britannica.com/topic/Cyrillic-alphabet",
+      "https://en.wikipedia.org/wiki/Cyrillic_script"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0052",
+    "question": "What is the official language of Brazil?",
+    "answer": "Portuguese",
+    "acceptedAnswers": [
+      "Brazilian Portuguese"
+    ],
+    "wrongOptions": [
+      "Spanish",
+      "Brazilian",
+      "Italian"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Brazil is the only Portuguese-speaking country in the Americas, a legacy of Portuguese colonisation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Languages_of_Brazil",
+      "https://www.worldatlas.com/articles/what-languages-are-spoken-in-brazil.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0053",
+    "question": "What is the name of the symbol &, which stands for the word 'and'?",
+    "answer": "Ampersand",
+    "acceptedAnswers": [
+      "ampersand sign"
+    ],
+    "wrongOptions": [
+      "Asterisk",
+      "Octothorpe",
+      "Caret"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The name comes from schoolchildren reciting the alphabet and ending with 'and per se and'.",
+    "sources": [
+      "https://www.britannica.com/topic/ampersand",
+      "https://en.wikipedia.org/wiki/Ampersand"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0054",
+    "question": "In grammar, what type of word describes a noun, as 'red' does in 'red car'?",
+    "answer": "Adjective",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Adverb",
+      "Pronoun",
+      "Conjunction"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The word adjective comes from Latin for 'added to', since the word is added to a noun.",
+    "sources": [
+      "https://www.britannica.com/topic/adjective",
+      "https://www.merriam-webster.com/dictionary/adjective"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0055",
+    "question": "In which direction is the Arabic script written?",
+    "answer": "Right to left",
+    "acceptedAnswers": [
+      "From right to left",
+      "RTL"
+    ],
+    "wrongOptions": [
+      "Left to right",
+      "Top to bottom",
+      "Bottom to top"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Numbers in Arabic text are still written left to right, so readers switch direction mid-sentence.",
+    "sources": [
+      "https://www.britannica.com/topic/Arabic-alphabet",
+      "https://en.wikipedia.org/wiki/Right-to-left_script"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0056",
+    "question": "Hangul is the native writing system of which language?",
+    "answer": "Korean",
+    "acceptedAnswers": [
+      "Korean language"
+    ],
+    "wrongOptions": [
+      "Japanese",
+      "Mongolian",
+      "Vietnamese"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Hangul was designed as a deliberately simple alphabet, with consonant shapes mimicking the mouth and tongue.",
+    "sources": [
+      "https://www.worldhistory.org/Sejong_the_Great/",
+      "https://en.wikipedia.org/wiki/Sejong_the_Great"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0057",
+    "question": "What does the internet abbreviation LOL stand for?",
+    "answer": "Laughing out loud",
+    "acceptedAnswers": [
+      "Laugh out loud"
+    ],
+    "wrongOptions": [
+      "Lots of luck",
+      "Living on love",
+      "Look out, listen"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "LOL was added to the Oxford English Dictionary in 2011 alongside OMG.",
+    "sources": [
+      "https://www.dictionary.com/browse/lol",
+      "https://www.britannica.com/dictionary/LOL"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0058",
+    "question": "What does the abbreviation ASAP mean?",
+    "answer": "As soon as possible",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "All services are provided",
+      "After sunset at present",
+      "Always stay and pray"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "ASAP can be said as a word (AY-sap) or spelled out letter by letter.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/ASAP",
+      "https://www.britannica.com/dictionary/ASAP"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0059",
+    "question": "Spanish, French and Italian all belong to which language family?",
+    "answer": "Romance languages",
+    "acceptedAnswers": [
+      "Romance",
+      "Romance family",
+      "Latin-based languages"
+    ],
+    "wrongOptions": [
+      "Germanic languages",
+      "Slavic languages",
+      "Celtic languages"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "They are called Romance languages because they descend from the Latin spoken in the Roman Empire.",
+    "sources": [
+      "https://www.britannica.com/topic/Romance-languages",
+      "https://en.wikipedia.org/wiki/Romance_languages"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0060",
+    "question": "Which ancient artefact, found in 1799, helped scholars decipher Egyptian hieroglyphs?",
+    "answer": "Rosetta Stone",
+    "acceptedAnswers": [
+      "The Rosetta Stone"
+    ],
+    "wrongOptions": [
+      "Moabite Stone",
+      "Behistun Inscription",
+      "Phaistos Disc"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The same decree is written in hieroglyphs, Demotic and Greek, which let Champollion crack the code in 1822.",
+    "sources": [
+      "https://www.britannica.com/print/article/509988",
+      "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0061",
+    "question": "Which letter is the most common in written English?",
+    "answer": "E",
+    "acceptedAnswers": [
+      "The letter E",
+      "Letter E"
+    ],
+    "wrongOptions": [
+      "A",
+      "T",
+      "S"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Morse code gave E the shortest symbol, a single dot, because it is so common; old Linotype keyboards began 'etaoin shrdlu'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Letter_frequency",
+      "https://www3.nd.edu/~busiforc/handouts/cryptography/letterfrequencies.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0062",
+    "question": "What does the slang acronym YOLO stand for?",
+    "answer": "You only live once",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "You often laugh out",
+      "Your own life's over",
+      "You owe, I owe"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The phrase was popularised by Drake's 2011 song 'The Motto', which helped it spread widely online.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/YOLO",
+      "https://en.wikipedia.org/wiki/YOLO_(motto)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0063",
+    "question": "What does the term FOMO stand for?",
+    "answer": "Fear of missing out",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Fear of moving on",
+      "Faith over money only",
+      "Fun on my own"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The acronym was popularised in the early 2000s, and a 2004 magazine article by Patrick McGinnis helped spread it.",
+    "sources": [
+      "https://www.mentalfloss.com/language/slang/what-fomo-means-where-term-came-from",
+      "https://en.wikipedia.org/wiki/Fear_of_missing_out"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0064",
+    "question": "What is the official language of Egypt?",
+    "answer": "Arabic",
+    "acceptedAnswers": [
+      "Modern Standard Arabic",
+      "Standard Arabic"
+    ],
+    "wrongOptions": [
+      "Coptic",
+      "Turkish",
+      "Persian"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Most Egyptians speak Egyptian Arabic, which is a spoken dialect, while written media use Modern Standard Arabic.",
+    "sources": [
+      "https://www.britannica.com/place/Egypt/Languages",
+      "https://en.wikipedia.org/wiki/Languages_of_Egypt"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0065",
+    "question": "What do you call a word that has the opposite meaning of another word, such as 'hot' and 'cold'?",
+    "answer": "Antonym",
+    "acceptedAnswers": [
+      "Antonyms"
+    ],
+    "wrongOptions": [
+      "Synonym",
+      "Homonym",
+      "Acronym"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The word comes from Greek anti ('against') and onyma ('name').",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/antonym",
+      "https://www.dictionary.com/browse/antonym"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0066",
+    "question": "What name is given to words that sound the same but have different spellings and meanings, like 'flour' and 'flower'?",
+    "answer": "Homophones",
+    "acceptedAnswers": [
+      "Homophone"
+    ],
+    "wrongOptions": [
+      "Antonyms",
+      "Palindromes",
+      "Portmanteaus"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "'Homophone' comes from Greek for 'same sound'.",
+    "sources": [
+      "https://www.britannica.com/dictionary/homophone",
+      "https://www.merriam-webster.com/dictionary/homophone"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0067",
+    "question": "Which two Greek letters combine to give the word 'alphabet' its name?",
+    "answer": "Alpha and beta",
+    "acceptedAnswers": [
+      "Alpha, beta",
+      "Alpha-beta"
+    ],
+    "wrongOptions": [
+      "Gamma and delta",
+      "Omega and sigma",
+      "Beta and gamma"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Alpha and beta are the first two letters of the Greek alphabet, with names borrowed from Phoenician aleph and bet.",
+    "sources": [
+      "https://britannica.com/question/Where-does-the-word-alphabet-come-from",
+      "https://merriam-webster.com:443/dictionary/alphabet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0068",
+    "question": "What is the name for a word or phrase that reads the same backwards as forwards, such as 'level'?",
+    "answer": "Palindrome",
+    "acceptedAnswers": [
+      "Palindromes"
+    ],
+    "wrongOptions": [
+      "Anagram",
+      "Homophone",
+      "Acronym"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Palindrome comes from Greek words meaning 'running back again'.",
+    "sources": [
+      "https://www.britannica.com/topic/palindrome",
+      "https://www.merriam-webster.com/dictionary/Palindrome"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0069",
+    "question": "In 'She ran quickly', what part of speech is the word 'quickly'?",
+    "answer": "Adverb",
+    "acceptedAnswers": [
+      "An adverb"
+    ],
+    "wrongOptions": [
+      "Adjective",
+      "Preposition",
+      "Noun"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "Many English adverbs end in -ly, but not all: 'fast', 'well' and 'very' are adverbs too.",
+    "sources": [
+      "https://www.merriam-webster.com/grammar/what-is-an-adverb",
+      "https://www.dictionary.com/browse/adverb"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0070",
+    "question": "Which punctuation mark shows possession, as in 'the dog's bone'?",
+    "answer": "Apostrophe",
+    "acceptedAnswers": [
+      "The apostrophe"
+    ],
+    "wrongOptions": [
+      "Colon",
+      "Hyphen",
+      "Ellipsis"
+    ],
+    "category": "Language & Words",
+    "difficulty": "easy",
+    "funFact": "The apostrophe also marks missing letters in contractions like 'don't'.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/apostrophe",
+      "https://en.wikipedia.org/wiki/Apostrophe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0071",
+    "question": "Which 45-letter word for a lung disease caused by fine silica dust is the longest word in major English dictionaries?",
+    "answer": "Pneumonoultramicroscopicsilicovolcanoconiosis",
+    "acceptedAnswers": [
+      "Pneumonoultramicroscopicsilicovolcanoconioses"
+    ],
+    "wrongOptions": [
+      "Supercalifragilisticexpialidocious",
+      "Floccinaucinihilipilification",
+      "Antidisestablishmentarianism"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "It is widely thought to have been coined to be the longest word, appearing in dictionaries from the 1930s onward.",
+    "sources": [
+      "https://www.merriam-webster.com/wordplay/longest-words-ever",
+      "https://www.britannica.com/dictionary/eb/qa/The-Longest-Word-in-the-Dictionary"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0072",
+    "question": "The Rotokas language of Papua New Guinea is often cited as having one of the smallest alphabets. How many letters does it have?",
+    "answer": "12",
+    "acceptedAnswers": [
+      "Twelve"
+    ],
+    "wrongOptions": [
+      "8",
+      "16",
+      "20"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Its twelve letters are seven consonants (g, k, p, r, s, t, v) and the five vowels a, e, i, o, u.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotokas_alphabet",
+      "https://generalist.academy/2020/04/08/smallest-alphabet/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0073",
+    "question": "Which of Switzerland's four national languages is spoken by the smallest share of the population?",
+    "answer": "Romansh",
+    "acceptedAnswers": [
+      "Rumantsch",
+      "Romansch"
+    ],
+    "wrongOptions": [
+      "Italian",
+      "French",
+      "German"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Romansh is a Romance language descended from Latin, spoken mainly in the canton of Graubünden.",
+    "sources": [
+      "https://www.aboutswitzerland.eda.admin.ch/en/language",
+      "https://en.wikipedia.org/wiki/Languages_of_Switzerland"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0074",
+    "question": "Tok Pisin, one of Papua New Guinea's official languages, is a creole that draws most of its vocabulary from which language?",
+    "answer": "English",
+    "acceptedAnswers": [
+      "English language"
+    ],
+    "wrongOptions": [
+      "Dutch",
+      "Malay",
+      "Portuguese"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "'Pisin' comes from the English word 'pidgin'.",
+    "sources": [
+      "https://www.britannica.com/topic/Tok-Pisin",
+      "https://en.wikipedia.org/wiki/Tok_Pisin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0075",
+    "question": "Hungarian belongs to which language family, making it a distant relative of Finnish rather than of its Slavic or Germanic neighbours?",
+    "answer": "Uralic",
+    "acceptedAnswers": [
+      "Uralic languages",
+      "Finno-Ugric",
+      "Finno-Ugric languages",
+      "Finno-Ugrian"
+    ],
+    "wrongOptions": [
+      "Indo-European",
+      "Turkic",
+      "Altaic"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Hungarian-speaking Magyar tribes arrived in the Carpathian Basin around the 9th century.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/276672/Hungarian-language",
+      "https://en.wikipedia.org/wiki/Hungarian_language"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0076",
+    "question": "Basque, spoken in parts of Spain and France, is an example of what kind of language, having no demonstrated relatives?",
+    "answer": "Language isolate",
+    "acceptedAnswers": [
+      "Isolate",
+      "An isolate",
+      "Isolated language"
+    ],
+    "wrongOptions": [
+      "Creole",
+      "Pidgin",
+      "Dead language"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Basque survived thousands of years of contact with Latin and Romance languages without joining either family.",
+    "sources": [
+      "https://www.britannica.com/topic/Basque-language",
+      "https://en.wikipedia.org/wiki/Basque_language"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0077",
+    "question": "Which South American country, formerly a Dutch colony, has Dutch as its sole official language?",
+    "answer": "Suriname",
+    "acceptedAnswers": [
+      "Surinam",
+      "Republic of Suriname"
+    ],
+    "wrongOptions": [
+      "Guyana",
+      "Venezuela",
+      "Chile"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Suriname is the only country in South America where Dutch is the official language.",
+    "sources": [
+      "https://www.britannica.com/place/Suriname/People",
+      "https://en.wikipedia.org/wiki/Suriname"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0078",
+    "question": "The Hindi language is written in which script?",
+    "answer": "Devanagari",
+    "acceptedAnswers": [
+      "Devanagri",
+      "Devnagari"
+    ],
+    "wrongOptions": [
+      "Gurmukhi",
+      "Bengali",
+      "Tamil"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Devanagari is also used for Sanskrit, Marathi and Nepali.",
+    "sources": [
+      "https://www.britannica.com/topic/Devanagari",
+      "https://en.wikipedia.org/wiki/Devanagari"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0079",
+    "question": "What is the name for the comma placed before 'and' in a list, as in 'apples, pears, and plums'?",
+    "answer": "Oxford comma",
+    "acceptedAnswers": [
+      "Serial comma",
+      "Harvard comma"
+    ],
+    "wrongOptions": [
+      "Dependent comma",
+      "Comma splice",
+      "Appositive comma"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "The name comes from its long use by Oxford University Press style guides.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/serial comma",
+      "https://en.wikipedia.org/wiki/Serial_comma"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0080",
+    "question": "Which punctuation mark, invented in the 1960s by an advertising executive, combines a question mark and an exclamation mark?",
+    "answer": "Interrobang",
+    "acceptedAnswers": [
+      "Interrobang ‽",
+      "Interabang"
+    ],
+    "wrongOptions": [
+      "Ampersand",
+      "Pilcrow",
+      "Guillemet"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "It was proposed in 1962 by ad man Martin K. Speckter and briefly appeared on a typewriter keyboard.",
+    "sources": [
+      "https://www.worldwidewords.org/ww-int1.html",
+      "https://en.wikipedia.org/wiki/Interrobang"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0081",
+    "question": "What is a sentence called that contains every letter of the alphabet at least once, like 'The quick brown fox jumps over the lazy dog'?",
+    "answer": "Pangram",
+    "acceptedAnswers": [
+      "Holoalphabetic sentence",
+      "Perfect pangram"
+    ],
+    "wrongOptions": [
+      "Palindrome",
+      "Anagram",
+      "Lipogram"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Pangrams have long been used to test typewriters, fonts and keyboards.",
+    "sources": [
+      "https://www.dictionary.com/browse/pangram",
+      "https://en.wikipedia.org/wiki/Pangram"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0082",
+    "question": "What term describes a word created by blending two others, such as 'brunch' from 'breakfast' and 'lunch'?",
+    "answer": "Portmanteau",
+    "acceptedAnswers": [
+      "Blend",
+      "Portmanteau word"
+    ],
+    "wrongOptions": [
+      "Acronym",
+      "Palindrome",
+      "Contronym"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Lewis Carroll popularised the term in Through the Looking-Glass, using it for words like 'slithy'.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/portmanteau",
+      "https://www.britannica.com/print/article/471231"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0083",
+    "question": "What is the term for an abbreviation formed from initial letters that is pronounced as a word, such as NATO?",
+    "answer": "Acronym",
+    "acceptedAnswers": [
+      "Acronyms"
+    ],
+    "wrongOptions": [
+      "Initialism",
+      "Contraction",
+      "Abbreviation"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Initialisms like FBI, by contrast, are spoken letter by letter.",
+    "sources": [
+      "https://www.merriam-webster.com/grammar/whats-an-acronym",
+      "https://en.wikipedia.org/wiki/Acronym"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0084",
+    "question": "Which South African language, spoken by Nelson Mandela, is well known for its click consonants?",
+    "answer": "Xhosa",
+    "acceptedAnswers": [
+      "isiXhosa"
+    ],
+    "wrongOptions": [
+      "Afrikaans",
+      "Swahili",
+      "Hausa"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "The 'X' in Xhosa represents a lateral click, made by pulling the tongue away from the side of the mouth.",
+    "sources": [
+      "https://www.britannica.com/topic/Xhosa-language",
+      "https://en.wikipedia.org/wiki/Xhosa_language"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0085",
+    "question": "What is the name of the runic-derived letter þ, used in Icelandic to represent a 'th' sound?",
+    "answer": "Thorn",
+    "acceptedAnswers": [
+      "Þorn",
+      "Thorn letter"
+    ],
+    "wrongOptions": [
+      "Eth",
+      "Wynn",
+      "Yogh"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Medieval scribes' þ looked like a 'y', which gave us the mock-old 'Ye Olde Shoppe'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thorn_(letter)",
+      "https://cefns.nau.edu/~schulz/thorn.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0086",
+    "question": "In what year did Turkey officially replace the Arabic-based Ottoman script with a Latin alphabet?",
+    "answer": "1928",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1908",
+      "1938",
+      "1946"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "Atatürk personally toured the country teaching the new letters, earning the title 'Head Teacher'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turkish_alphabet_reform",
+      "https://www.ktb.gov.tr/EN-117846/language.htmlLanguage"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0087",
+    "question": "In which country is the hilltop with an 85-letter Māori name, recognised as the world's longest place name?",
+    "answer": "New Zealand",
+    "acceptedAnswers": [
+      "Aotearoa",
+      "NZ"
+    ],
+    "wrongOptions": [
+      "Wales",
+      "Australia",
+      "Canada"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "The hill, near Porangahau in Hawke's Bay, has a name that begins 'Taumata' and is usually shortened locally.",
+    "sources": [
+      "https://www.britannica.com/one-good-fact/what-is-the-longest-place-name",
+      "https://www.newzealand.com/au/feature/the-longest-place-name-in-new-zealand/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0088",
+    "question": "How many official languages does the United Nations have?",
+    "answer": "Six",
+    "acceptedAnswers": [
+      "6"
+    ],
+    "wrongOptions": [
+      "Four",
+      "Eight",
+      "Ten"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "They are Arabic, Chinese, English, French, Russian and Spanish.",
+    "sources": [
+      "https://www.un.org/our-work/official-languages",
+      "https://en.wikipedia.org/wiki/United_Nations_languages"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0089",
+    "question": "Which Japanese script, with angular strokes, is mainly used for foreign loanwords and for emphasis?",
+    "answer": "Katakana",
+    "acceptedAnswers": [
+      "Katakana script"
+    ],
+    "wrongOptions": [
+      "Hiragana",
+      "Kanji",
+      "Hangul"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "A word like 'koohii' (coffee) is written in katakana, even though it is not a Japanese-origin word.",
+    "sources": [
+      "https://www.britannica.com/topic/katakana",
+      "https://en.wikipedia.org/wiki/Katakana"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0090",
+    "question": "How many letters does the Hawaiian alphabet have, counting the ʻokina?",
+    "answer": "13",
+    "acceptedAnswers": [
+      "Thirteen"
+    ],
+    "wrongOptions": [
+      "10",
+      "19",
+      "26"
+    ],
+    "category": "Language & Words",
+    "difficulty": "medium",
+    "funFact": "It has five vowels and eight consonant letters including the glottal stop.",
+    "sources": [
+      "https://www.iflscience.com/just-13-letters-how-the-hawaiian-language-works-with-a-tiny-alphabet-82112",
+      "https://en.wikipedia.org/wiki/Hawaiian_alphabet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0091",
+    "question": "Linear B, deciphered in 1952 by Michael Ventris, was used to write which language?",
+    "answer": "Mycenaean Greek",
+    "acceptedAnswers": [
+      "Greek",
+      "Ancient Greek",
+      "Early Greek"
+    ],
+    "wrongOptions": [
+      "Minoan",
+      "Etruscan",
+      "Hittite"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "Ventris was an architect, not a classics scholar, and he doubted at first that the language was Greek.",
+    "sources": [
+      "https://www.britannica.com/biography/Michael-Ventris",
+      "https://en.wikipedia.org/wiki/Linear_B"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0092",
+    "question": "Who invented the Cherokee syllabary in the early 1820s?",
+    "answer": "Sequoyah",
+    "acceptedAnswers": [
+      "Sequoya",
+      "George Guess",
+      "George Gist"
+    ],
+    "wrongOptions": [
+      "Tecumseh",
+      "Black Hawk",
+      "John Ross"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "Sequoyah could not read English, yet within a few years thousands of Cherokees were literate in his script.",
+    "sources": [
+      "https://www.nlm.nih.gov/nativevoices/timeline/270.html",
+      "https://en.wikipedia.org/wiki/Sequoyah"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0093",
+    "question": "The Ogham alphabet, with notches along a stone edge, was mainly used to write which early language?",
+    "answer": "Old Irish",
+    "acceptedAnswers": [
+      "Primitive Irish",
+      "Irish",
+      "Early Irish"
+    ],
+    "wrongOptions": [
+      "Old Norse",
+      "Pictish",
+      "Latin"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "Over 400 ogham stones survive, about 360 of them in Ireland, mostly in the south-west.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/425827/ogham-writing",
+      "https://maynoothuniversity.ie/node/498882"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0094",
+    "question": "Which Slavic script, traditionally credited to Saint Cyril, is older than the Cyrillic alphabet that bears his name?",
+    "answer": "Glagolitic",
+    "acceptedAnswers": [
+      "Glagolitic alphabet",
+      "Glagolitic script"
+    ],
+    "wrongOptions": [
+      "Runic",
+      "Latin",
+      "Greek uncial"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "Glagolitic was devised in the 9th century for missions to Great Moravia, and survived in Croatian church use for centuries.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/234767/Glagolitic-alphabet",
+      "https://en.wikipedia.org/wiki/Glagolitic_script"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0095",
+    "question": "Amharic, the working language of Ethiopia's federal government, is written in which script?",
+    "answer": "Ge'ez script",
+    "acceptedAnswers": [
+      "Ge'ez",
+      "Geez",
+      "Ethiopic",
+      "Fidel"
+    ],
+    "wrongOptions": [
+      "Coptic",
+      "Tifinagh",
+      "Nastaliq"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "The script is an abugida, with each symbol representing a consonant plus vowel.",
+    "sources": [
+      "https://www.britannica.com/print/article/194226",
+      "https://en.wikipedia.org/wiki/Ge%CA%BDez_script"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0096",
+    "question": "What do linguists call a word that can mean its own opposite, such as 'cleave' (to split or to stick together)?",
+    "answer": "Contronym",
+    "acceptedAnswers": [
+      "Auto-antonym",
+      "Autoantonym",
+      "Antagonym",
+      "Janus word"
+    ],
+    "wrongOptions": [
+      "Heteronym",
+      "Eponym",
+      "Homograph"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "Other examples include 'sanction' and 'dust', which can mean both to add and to remove.",
+    "sources": [
+      "https://www.merriam-webster.com/wordplay/words-own-opposites",
+      "https://en.wikipedia.org/wiki/Contronym"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0097",
+    "question": "What is the Hawaiian name for the letter that represents the glottal stop?",
+    "answer": "ʻOkina",
+    "acceptedAnswers": [
+      "Okina",
+      "'Okina"
+    ],
+    "wrongOptions": [
+      "Kahakō",
+      "Piko",
+      "Naʻau"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "The ʻokina is treated as a full consonant in the Hawaiian alphabet, unlike the kahakō, which marks long vowels.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/%CA%BBOkina",
+      "https://www.hawaii.edu/offices/communications/standards/hawaiian-language-considerations/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0098",
+    "question": "Which linguist created the Klingon language for the Star Trek films?",
+    "answer": "Marc Okrand",
+    "acceptedAnswers": [
+      "Okrand"
+    ],
+    "wrongOptions": [
+      "Noam Chomsky",
+      "David J. Peterson",
+      "J. R. R. Tolkien"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "Okrand also invented Vulcan dialogue for Star Trek III, and published The Klingon Dictionary in 1985.",
+    "sources": [
+      "https://www.smithsonianmag.com/as-interview/say-what-linguist-elaborates-180960198/",
+      "https://en.wikipedia.org/wiki/Marc_Okrand"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0099",
+    "question": "Which monk and scholar is credited with creating the Armenian alphabet around 405 AD?",
+    "answer": "Mesrop Mashtots",
+    "acceptedAnswers": [
+      "Saint Mesrop Mashtots",
+      "Mesrop",
+      "Mashtots"
+    ],
+    "wrongOptions": [
+      "Saint Cyril",
+      "Gregory the Illuminator",
+      "Ulfilas"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "His original alphabet had 36 letters; two more were added in the 13th century, and the script is still used for Armenian today.",
+    "sources": [
+      "https://www.britannica.com/biography/Saint-Mesrop-Mashtots",
+      "https://en.wikipedia.org/wiki/Mesrop_Mashtots"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lan-0100",
+    "question": "How many official languages does Zimbabwe's 2013 constitution recognise?",
+    "answer": "16",
+    "acceptedAnswers": [
+      "Sixteen"
+    ],
+    "wrongOptions": [
+      "3",
+      "11",
+      "24"
+    ],
+    "category": "Language & Words",
+    "difficulty": "hard",
+    "funFact": "The list includes Shona, Ndebele, English and sign language.",
+    "sources": [
+      "https://www.newsday.co.zw/news/article/204209/16-official-languages-for-zimbabwe",
+      "https://en.wikipedia.org/wiki/Languages_of_Zimbabwe"
+    ],
+    "timeSensitive": false
+  }
+]

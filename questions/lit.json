@@ -1,0 +1,2169 @@
+[
+  {
+    "id": "lit-0001",
+    "question": "In which Italian city is Shakespeare's Romeo and Juliet mainly set?",
+    "answer": "Verona",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Venice",
+      "Florence",
+      "Rome"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Shakespeare adapted the tale from Arthur Brooke's 1562 poem, which itself drew on earlier Italian stories.",
+    "sources": [
+      "https://www.britannica.com/topic/Romeo-and-Juliet",
+      "https://en.wikipedia.org/wiki/Romeo_and_Juliet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0002",
+    "question": "Which English novelist created Elizabeth Bennet and Mr Darcy?",
+    "answer": "Jane Austen",
+    "acceptedAnswers": [
+      "Austen"
+    ],
+    "wrongOptions": [
+      "Charlotte Brontë",
+      "George Eliot",
+      "Fanny Burney"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The novel was first drafted in the 1790s under the title First Impressions and published in 1813.",
+    "sources": [
+      "https://www.britannica.com/topic/Pride-and-Prejudice",
+      "https://www.smithsonianmag.com/history/jane-austens-pride-and-prejudice-was-initially-rejected-by-a-publisher-it-later-became-one-of-the-worlds-most-beloved-novels-180987807/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0003",
+    "question": "What is the name of the obsessed whaling captain who hunts the white whale in Moby-Dick?",
+    "answer": "Captain Ahab",
+    "acceptedAnswers": [
+      "Ahab"
+    ],
+    "wrongOptions": [
+      "Captain Nemo",
+      "Captain Hook",
+      "Captain Queequeg"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Moby-Dick sold poorly in Melville's lifetime and was only widely praised as a masterpiece in the 20th century.",
+    "sources": [
+      "https://www.britannica.com/topic/Captain-Ahab",
+      "https://en.wikipedia.org/wiki/Moby-Dick"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0004",
+    "question": "Which miserly character is visited by the ghost of his old partner Jacob Marley in a Charles Dickens story?",
+    "answer": "Ebenezer Scrooge",
+    "acceptedAnswers": [
+      "Scrooge"
+    ],
+    "wrongOptions": [
+      "Bob Cratchit",
+      "Fagin",
+      "Uriah Heep"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The first print run of 6,000 copies went on sale on 19 December 1843 and sold out by Christmas Eve.",
+    "sources": [
+      "https://www.britannica.com/topic/A-Christmas-Carol-novel",
+      "https://blogs.loc.gov/loc/2015/12/highlighting-the-holidays-a-tale-of-two-publishings/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0005",
+    "question": "Which French writer published the 1862 novel Les Misérables?",
+    "answer": "Victor Hugo",
+    "acceptedAnswers": [
+      "Hugo"
+    ],
+    "wrongOptions": [
+      "Alexandre Dumas",
+      "Émile Zola",
+      "Gustave Flaubert"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Hugo completed much of the huge novel while living in exile on the Channel Island of Guernsey.",
+    "sources": [
+      "https://www.britannica.com/topic/Les-Miserables-novel-by-Hugo",
+      "https://www.encyclopedia.com/arts/educational-magazines/les-miserables"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0006",
+    "question": "Of which country is Hamlet the prince?",
+    "answer": "Denmark",
+    "acceptedAnswers": [
+      "Kingdom of Denmark"
+    ],
+    "wrongOptions": [
+      "Norway",
+      "Sweden",
+      "England"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "At around 30,000 words, Hamlet is Shakespeare's longest play.",
+    "sources": [
+      "https://www.britannica.com/topic/Hamlet-by-Shakespeare",
+      "https://en.wikipedia.org/wiki/Hamlet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0007",
+    "question": "Who wrote the 1818 novel Frankenstein?",
+    "answer": "Mary Shelley",
+    "acceptedAnswers": [
+      "Mary Wollstonecraft Shelley"
+    ],
+    "wrongOptions": [
+      "Emily Brontë",
+      "Ann Radcliffe",
+      "Jane Austen"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "She began the story at 18, during a ghost-story contest with friends near Lake Geneva in 1816.",
+    "sources": [
+      "https://www.britannica.com/print/article/539744",
+      "https://www.nlm.nih.gov/exhibition/frankenstein/exhibition1.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0008",
+    "question": "In Homer's epic, which Greek hero spends ten years trying to get home to Ithaca after the Trojan War?",
+    "answer": "Odysseus",
+    "acceptedAnswers": [
+      "Ulysses"
+    ],
+    "wrongOptions": [
+      "Achilles",
+      "Agamemnon",
+      "Hector"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The Romans called him Ulysses, and he is credited in myth with devising the Trojan Horse.",
+    "sources": [
+      "https://www.britannica.com/topic/Odysseus",
+      "https://www.britannica.com/topic/Odyssey-epic-by-Homer"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0009",
+    "question": "Which British author created the detective Sherlock Holmes?",
+    "answer": "Arthur Conan Doyle",
+    "acceptedAnswers": [
+      "Conan Doyle",
+      "Sir Arthur Conan Doyle"
+    ],
+    "wrongOptions": [
+      "Agatha Christie",
+      "Wilkie Collins",
+      "G. K. Chesterton"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Doyle killed off Holmes in 1893 at the Reichenbach Falls, but public outcry led him to revive the detective.",
+    "sources": [
+      "https://www.britannica.com/biography/Arthur-Conan-Doyle",
+      "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0010",
+    "question": "Who wrote the dystopian novel Nineteen Eighty-Four, published in 1949?",
+    "answer": "George Orwell",
+    "acceptedAnswers": [
+      "Orwell",
+      "Eric Blair"
+    ],
+    "wrongOptions": [
+      "Aldous Huxley",
+      "H. G. Wells",
+      "Evelyn Waugh"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "George Orwell was the pen name of Eric Arthur Blair.",
+    "sources": [
+      "https://www.britannica.com/topic/Nineteen-Eighty-four",
+      "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0011",
+    "question": "What was the real name of the author who wrote as Lewis Carroll?",
+    "answer": "Charles Dodgson",
+    "acceptedAnswers": [
+      "Charles Lutwidge Dodgson",
+      "Dodgson"
+    ],
+    "wrongOptions": [
+      "Charles Darwin",
+      "Charles Kingsley",
+      "Charles Lamb"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Dodgson was a mathematics lecturer at Christ Church, Oxford, who made up Alice's story for a real girl, Alice Liddell.",
+    "sources": [
+      "https://www.britannica.com/biography/Lewis-Carroll",
+      "https://en.wikipedia.org/wiki/Lewis_Carroll"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0012",
+    "question": "Which American writer penned the 1845 poem The Raven, with its refrain of 'Nevermore'?",
+    "answer": "Edgar Allan Poe",
+    "acceptedAnswers": [
+      "Poe"
+    ],
+    "wrongOptions": [
+      "Walt Whitman",
+      "Henry Wadsworth Longfellow",
+      "Nathaniel Hawthorne"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The poem made Poe famous almost overnight, though estimates say he earned only about $9 from it.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Raven-poem-by-Poe",
+      "https://en.wikipedia.org/wiki/The_Raven",
+      "https://eapoe.org/geninfo/poemoney.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0013",
+    "question": "Who wrote Don Quixote, often called the first modern novel?",
+    "answer": "Miguel de Cervantes",
+    "acceptedAnswers": [
+      "Cervantes"
+    ],
+    "wrongOptions": [
+      "Lope de Vega",
+      "Federico García Lorca",
+      "Luis de Góngora"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Part One appeared in 1605 and Part Two in 1615, a year before Cervantes died.",
+    "sources": [
+      "https://www.britannica.com/topic/Don-Quixote-novel",
+      "https://en.wikipedia.org/wiki/Don_Quixote"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0014",
+    "question": "Which Russian author wrote Crime and Punishment?",
+    "answer": "Fyodor Dostoevsky",
+    "acceptedAnswers": [
+      "Dostoevsky",
+      "Dostoyevsky",
+      "Fyodor Dostoyevsky"
+    ],
+    "wrongOptions": [
+      "Leo Tolstoy",
+      "Ivan Turgenev",
+      "Anton Chekhov"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The novel was first serialized in 1866 in the magazine The Russian Messenger.",
+    "sources": [
+      "https://www.britannica.com/topic/Crime-and-Punishment-novel",
+      "https://en.wikipedia.org/wiki/Crime_and_Punishment"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0015",
+    "question": "Which Irish author wrote the 1897 gothic novel Dracula?",
+    "answer": "Bram Stoker",
+    "acceptedAnswers": [
+      "Stoker",
+      "Abraham Stoker"
+    ],
+    "wrongOptions": [
+      "Oscar Wilde",
+      "Sheridan Le Fanu",
+      "Mary Shelley"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Stoker earned his living as business manager of London's Lyceum Theatre.",
+    "sources": [
+      "https://www.britannica.com/biography/Bram-Stoker",
+      "https://en.wikipedia.org/wiki/Bram_Stoker"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0016",
+    "question": "Who wrote The Great Gatsby, published in 1925?",
+    "answer": "F. Scott Fitzgerald",
+    "acceptedAnswers": [
+      "Fitzgerald",
+      "Francis Scott Fitzgerald"
+    ],
+    "wrongOptions": [
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "William Faulkner"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "It sold modestly at first and only became a classic after World War II.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Great-Gatsby",
+      "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0017",
+    "question": "What was the name of the London theatre where Shakespeare's company staged many of his plays from 1599?",
+    "answer": "The Globe",
+    "acceptedAnswers": [
+      "Globe Theatre",
+      "Shakespeare's Globe"
+    ],
+    "wrongOptions": [
+      "The Rose",
+      "The Old Vic",
+      "The Swan"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The first Globe burned down in 1613 when a cannon shot during Henry VIII set its thatched roof alight.",
+    "sources": [
+      "https://www.britannica.com/topic/Globe-Theatre",
+      "https://en.wikipedia.org/wiki/Globe_Theatre"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0018",
+    "question": "Who wrote Strange Case of Dr Jekyll and Mr Hyde?",
+    "answer": "Robert Louis Stevenson",
+    "acceptedAnswers": [
+      "Stevenson",
+      "R. L. Stevenson"
+    ],
+    "wrongOptions": [
+      "Arthur Conan Doyle",
+      "Oscar Wilde",
+      "Thomas Hardy"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Stevenson said the idea came to him in a dream; the novella was published in 1886.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Strange-Case-of-Dr-Jekyll-and-Mr-Hyde",
+      "https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0019",
+    "question": "In which English market town was William Shakespeare born?",
+    "answer": "Stratford-upon-Avon",
+    "acceptedAnswers": [
+      "Stratford"
+    ],
+    "wrongOptions": [
+      "Oxford",
+      "Canterbury",
+      "Warwick"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "His birth date is traditionally given as 23 April 1564, but only his baptism, on 26 April, is recorded.",
+    "sources": [
+      "https://www.britannica.com/place/Stratford-upon-Avon",
+      "https://www.britannica.com/biography/William-Shakespeare"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0020",
+    "question": "How many lines does a traditional sonnet have?",
+    "answer": "14",
+    "acceptedAnswers": [
+      "fourteen"
+    ],
+    "wrongOptions": [
+      "10",
+      "12",
+      "16"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Shakespeare wrote a sequence of 154 sonnets, first published in 1609.",
+    "sources": [
+      "https://www.britannica.com/art/sonnet",
+      "https://www.poetryfoundation.org/learn/glossary-terms/sonnet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0021",
+    "question": "Which writer produced the only novel Wuthering Heights, published in 1847?",
+    "answer": "Emily Brontë",
+    "acceptedAnswers": [
+      "Emily Bronte"
+    ],
+    "wrongOptions": [
+      "Charlotte Brontë",
+      "Anne Brontë",
+      "Elizabeth Gaskell"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Emily died in December 1848, barely a year after her only novel appeared.",
+    "sources": [
+      "https://www.britannica.com/biography/Emily-Bronte",
+      "https://en.wikipedia.org/wiki/Wuthering_Heights"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0022",
+    "question": "What was the birth name of the Victorian novelist who wrote under the pen name George Eliot?",
+    "answer": "Mary Ann Evans",
+    "acceptedAnswers": [
+      "Marian Evans",
+      "Mary Anne Evans"
+    ],
+    "wrongOptions": [
+      "Mary Ann Lewes",
+      "Mary Elizabeth Braddon",
+      "Mary Ann Cross Wilson"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "She chose a male pen name so that her serious fiction, such as Middlemarch, would not be dismissed as women's romance.",
+    "sources": [
+      "https://www.britannica.com/biography/George-Eliot",
+      "https://en.wikipedia.org/wiki/George_Eliot"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0023",
+    "question": "Which noblewoman at the Japanese imperial court wrote The Tale of Genji in the early 11th century?",
+    "answer": "Murasaki Shikibu",
+    "acceptedAnswers": [
+      "Lady Murasaki"
+    ],
+    "wrongOptions": [
+      "Sei Shōnagon",
+      "Ono no Komachi",
+      "Izumi Shikibu"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The Tale of Genji is often described as the world's first novel.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Tale-of-Genji",
+      "https://en.wikipedia.org/wiki/The_Tale_of_Genji"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0024",
+    "question": "Which American poet wrote the collection Leaves of Grass, which he kept revising for decades?",
+    "answer": "Walt Whitman",
+    "acceptedAnswers": [
+      "Whitman"
+    ],
+    "wrongOptions": [
+      "Robert Frost",
+      "Carl Sandburg",
+      "Henry Wadsworth Longfellow"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "He self-published the first edition in 1855 and kept expanding it until the 'deathbed edition' of 1891-92.",
+    "sources": [
+      "https://www.britannica.com/topic/Leaves-of-Grass-by-Whitman",
+      "https://en.wikipedia.org/wiki/Walt_Whitman"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0025",
+    "question": "In which Shakespeare play does the exiled magician Prospero appear?",
+    "answer": "The Tempest",
+    "acceptedAnswers": [
+      "Tempest"
+    ],
+    "wrongOptions": [
+      "Macbeth",
+      "Othello",
+      "Twelfth Night"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "It is believed to have been written around 1610 to 1611, among the last plays Shakespeare wrote alone.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Tempest",
+      "https://en.wikipedia.org/wiki/The_Tempest"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0026",
+    "question": "Which Bengali poet became the first non-European to win the Nobel Prize in Literature, in 1913?",
+    "answer": "Rabindranath Tagore",
+    "acceptedAnswers": [
+      "Tagore"
+    ],
+    "wrongOptions": [
+      "Muhammad Iqbal",
+      "Sarojini Naidu",
+      "Kazi Nazrul Islam"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "He wrote the words of the national anthems of both India and Bangladesh.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/literature/1913/tagore/",
+      "https://www.britannica.com/print/article/580333"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0027",
+    "question": "In Kafka's novella The Metamorphosis, what does Gregor Samsa find himself turned into?",
+    "answer": "A giant insect",
+    "acceptedAnswers": [
+      "An insect",
+      "Giant bug",
+      "Monstrous vermin",
+      "A bug",
+      "Vermin"
+    ],
+    "wrongOptions": [
+      "A giant rat",
+      "A wolf",
+      "A bat"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Kafka asked that the cover illustration never show the creature, leaving its exact form to the imagination.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Metamorphosis",
+      "https://en.wikipedia.org/wiki/The_Metamorphosis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0028",
+    "question": "Which English poet dictated his epic Paradise Lost after going blind?",
+    "answer": "John Milton",
+    "acceptedAnswers": [
+      "Milton"
+    ],
+    "wrongOptions": [
+      "John Donne",
+      "Alexander Pope",
+      "William Blake"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Milton was paid an initial £5 for Paradise Lost, with a further £5 due once the first print run sold out.",
+    "sources": [
+      "https://www.britannica.com/topic/Paradise-Lost-epic-poem-by-Milton",
+      "https://en.wikipedia.org/wiki/John_Milton",
+      "https://www.christs.cam.ac.uk/node/421"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0029",
+    "question": "In which city is James Joyce's novel Ulysses set?",
+    "answer": "Dublin",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Paris",
+      "London",
+      "Trieste"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The whole story takes place on 16 June 1904, a date now celebrated as Bloomsday.",
+    "sources": [
+      "https://www.britannica.com/topic/Bloomsday",
+      "https://www.britannica.com/topic/Ulysses-novel-by-Joyce"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0030",
+    "question": "Which Russian dramatist wrote the play Three Sisters?",
+    "answer": "Anton Chekhov",
+    "acceptedAnswers": [
+      "Chekhov"
+    ],
+    "wrongOptions": [
+      "Maxim Gorky",
+      "Ivan Turgenev",
+      "Nikolai Gogol"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The sisters long to return to Moscow throughout the play but never make it there.",
+    "sources": [
+      "https://www.britannica.com/topic/Three-Sisters-play-by-Chekhov",
+      "https://en.wikipedia.org/wiki/Three_Sisters_(play)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0031",
+    "question": "Which Ibsen heroine famously walks out on her husband and children at the end of A Doll's House?",
+    "answer": "Nora",
+    "acceptedAnswers": [
+      "Nora Helmer"
+    ],
+    "wrongOptions": [
+      "Hedda Gabler",
+      "Ellida Wangel",
+      "Rebecca West"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The shocking slam of the door in 1879 was so controversial that Ibsen wrote a softer alternate ending for a German production.",
+    "sources": [
+      "https://www.britannica.com/topic/A-Dolls-House",
+      "https://en.wikipedia.org/wiki/A_Doll%27s_House"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0032",
+    "question": "Which reclusive Amherst, Massachusetts poet wrote nearly 1,800 poems but saw only a handful published in her lifetime?",
+    "answer": "Emily Dickinson",
+    "acceptedAnswers": [
+      "Dickinson"
+    ],
+    "wrongOptions": [
+      "Sylvia Plath",
+      "Elizabeth Bishop",
+      "Christina Rossetti"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Her sister Lavinia discovered the hoard of poems after Emily's death in 1886.",
+    "sources": [
+      "https://www.britannica.com/biography/Emily-Dickinson",
+      "https://en.wikipedia.org/wiki/Emily_Dickinson"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0033",
+    "question": "Which French poet wrote the 1857 collection Les Fleurs du mal ('The Flowers of Evil')?",
+    "answer": "Charles Baudelaire",
+    "acceptedAnswers": [
+      "Baudelaire"
+    ],
+    "wrongOptions": [
+      "Arthur Rimbaud",
+      "Paul Verlaine",
+      "Stéphane Mallarmé"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Baudelaire was fined and six poems were banned for obscenity; the ban was lifted only in 1949.",
+    "sources": [
+      "https://www.britannica.com/topic/Les-Fleurs-du-mal",
+      "https://en.wikipedia.org/wiki/Charles_Baudelaire"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0034",
+    "question": "In what language was the epic poem Beowulf originally composed?",
+    "answer": "Old English",
+    "acceptedAnswers": [
+      "Anglo-Saxon"
+    ],
+    "wrongOptions": [
+      "Old Norse",
+      "Latin",
+      "Middle English"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The only surviving manuscript was damaged by a fire in 1731 in a library in Westminster.",
+    "sources": [
+      "https://www.britannica.com/topic/Beowulf",
+      "https://en.wikipedia.org/wiki/Beowulf"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0035",
+    "question": "Whom did William Shakespeare marry in 1582?",
+    "answer": "Anne Hathaway",
+    "acceptedAnswers": [
+      "Anne Shakespeare"
+    ],
+    "wrongOptions": [
+      "Mary Arden",
+      "Anne Boleyn",
+      "Elizabeth Woodville"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "In his will he famously left her his 'second-best bed'.",
+    "sources": [
+      "https://www.britannica.com/biography/Anne-Hathaway-wife-of-Shakespeare",
+      "https://en.wikipedia.org/wiki/Anne_Hathaway_(wife_of_Shakespeare)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0036",
+    "question": "Which clever storyteller in One Thousand and One Nights tells tales to a king to postpone her own execution?",
+    "answer": "Scheherazade",
+    "acceptedAnswers": [
+      "Shahrazad",
+      "Sheherazade",
+      "Shahrzad"
+    ],
+    "wrongOptions": [
+      "Morgiana",
+      "Zubaydah",
+      "Badoura"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The tales of Aladdin and Ali Baba were most likely added to the collection later by a European translator.",
+    "sources": [
+      "https://www.britannica.com/topic/Shahrazad",
+      "https://en.wikipedia.org/wiki/Scheherazade"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0037",
+    "question": "Who wrote the adventure novel The Count of Monte Cristo?",
+    "answer": "Alexandre Dumas",
+    "acceptedAnswers": [
+      "Dumas",
+      "Alexandre Dumas père"
+    ],
+    "wrongOptions": [
+      "Victor Hugo",
+      "Honoré de Balzac",
+      "Jules Verne"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Dumas wrote it with collaborator Auguste Maquet, and it was serialized in the mid-1840s.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Count-of-Monte-Cristo",
+      "https://en.wikipedia.org/wiki/The_Count_of_Monte_Cristo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0038",
+    "question": "Which Brontë sister published Jane Eyre under the pen name Currer Bell?",
+    "answer": "Charlotte Brontë",
+    "acceptedAnswers": [
+      "Charlotte Bronte",
+      "Charlotte"
+    ],
+    "wrongOptions": [
+      "Emily Brontë",
+      "Anne Brontë",
+      "Branwell Brontë"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "All three sisters kept the initials C, E and A: Currer, Ellis and Acton Bell.",
+    "sources": [
+      "https://www.britannica.com/biography/Charlotte-Bronte",
+      "https://en.wikipedia.org/wiki/Bront%C3%AB_family"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0039",
+    "question": "Which ancient Roman poet guides Dante through Hell in the Divine Comedy?",
+    "answer": "Virgil",
+    "acceptedAnswers": [
+      "Vergil",
+      "Publius Vergilius Maro"
+    ],
+    "wrongOptions": [
+      "Ovid",
+      "Horace",
+      "Homer"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Virgil, author of the Aeneid, was Dante's literary hero, and Dante calls him his master and author.",
+    "sources": [
+      "https://www.britannica.com/biography/Dante-Alighieri/The-Divine-Comedy",
+      "https://en.wikipedia.org/wiki/Divine_Comedy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0040",
+    "question": "Who narrates Herman Melville's Moby-Dick, opening with the words 'Call me ...'?",
+    "answer": "Ishmael",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Queequeg",
+      "Starbuck",
+      "Pip"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Ishmael is the only crew member of the Pequod to survive the voyage.",
+    "sources": [
+      "https://www.britannica.com/topic/Moby-Dick-novel",
+      "https://kids.britannica.com/students/article/Moby-Dick/330281"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0041",
+    "question": "In what year was Shakespeare's First Folio published?",
+    "answer": "1623",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1609",
+      "1616",
+      "1640"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "It collected 36 plays, including 18 such as Macbeth and The Tempest that had never been printed before.",
+    "sources": [
+      "https://www.folger.edu/first-folio",
+      "https://en.wikipedia.org/wiki/First_Folio"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0042",
+    "question": "Which ancient Greek comic playwright wrote Lysistrata, in which women strike from sex to end a war?",
+    "answer": "Aristophanes",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Euripides",
+      "Menander",
+      "Sophocles"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "It was first staged in 411 BC, during the Peloponnesian War between Athens and Sparta.",
+    "sources": [
+      "https://www.britannica.com/topic/Lysistrata-by-Aristophanes",
+      "https://en.wikipedia.org/wiki/Lysistrata"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0043",
+    "question": "In which Shakespeare play does the famous stage direction 'Exit, pursued by a bear' appear?",
+    "answer": "The Winter's Tale",
+    "acceptedAnswers": [
+      "Winter's Tale"
+    ],
+    "wrongOptions": [
+      "Cymbeline",
+      "Pericles",
+      "Macbeth"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "It occurs when Antigonus abandons the infant Perdita on the coast of Bohemia.",
+    "sources": [
+      "https://www.folger.edu/blogs/shakespeare-and-beyond/five-things-winters-tale-shakespeare/",
+      "https://en.wikipedia.org/wiki/Exit,_pursued_by_a_bear"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0044",
+    "question": "To which fellow poet did T. S. Eliot dedicate The Waste Land as 'il miglior fabbro' ('the better craftsman')?",
+    "answer": "Ezra Pound",
+    "acceptedAnswers": [
+      "Pound"
+    ],
+    "wrongOptions": [
+      "W. B. Yeats",
+      "Wallace Stevens",
+      "Robert Frost"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "Pound's heavy edits cut the original draft sharply, and the phrase echoes a tribute in Dante's Purgatorio.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Waste-Land",
+      "https://www.nybooks.com/articles/1971/11/18/the-first-waste-landi/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0045",
+    "question": "Which Victorian Englishman's loose 1859 translation made the Persian Rubaiyat of Omar Khayyam famous in English?",
+    "answer": "Edward FitzGerald",
+    "acceptedAnswers": [
+      "FitzGerald",
+      "Fitzgerald"
+    ],
+    "wrongOptions": [
+      "Robert Browning",
+      "Alfred Tennyson",
+      "Matthew Arnold"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "Omar Khayyam was also a notable mathematician and astronomer.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Rubaiyat-of-Omar-Khayyam-by-Khayyam",
+      "https://en.wikipedia.org/wiki/Rubaiyat_of_Omar_Khayyam"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0046",
+    "question": "In Gogol's novel Dead Souls, what does the swindler Chichikov travel around Russia trying to buy?",
+    "answer": "Dead serfs",
+    "acceptedAnswers": [
+      "Dead souls",
+      "Deceased serfs",
+      "Dead peasants"
+    ],
+    "wrongOptions": [
+      "Forged banknotes",
+      "Abandoned estates",
+      "Racehorses"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "Gogol burned the manuscript of the novel's sequel shortly before his death in 1852.",
+    "sources": [
+      "https://www.britannica.com/topic/Dead-Souls",
+      "https://en.wikipedia.org/wiki/Dead_Souls"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0047",
+    "question": "On which Greek island was the ancient poet Sappho born and active?",
+    "answer": "Lesbos",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Crete",
+      "Rhodes",
+      "Naxos"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "Only one of her poems survives complete; the rest of her work exists in fragments.",
+    "sources": [
+      "https://www.britannica.com/summary/Sappho-Greek-poet",
+      "https://en.wikipedia.org/wiki/Sappho",
+      "https://www.ebsco.com/research-starters/literature-and-writing/ode-aphrodite-sappho"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0048",
+    "question": "In which ancient city's royal library were the best-known tablets of the Epic of Gilgamesh discovered?",
+    "answer": "Nineveh",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Babylon",
+      "Persepolis",
+      "Thebes"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "In 1872 George Smith of the British Museum stunned audiences by reading a flood story from the Nineveh tablets.",
+    "sources": [
+      "https://www.britannica.com/topic/Epic-of-Gilgamesh",
+      "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0049",
+    "question": "Which Soviet author wrote The Master and Margarita, in which the devil visits Moscow?",
+    "answer": "Mikhail Bulgakov",
+    "acceptedAnswers": [
+      "Bulgakov"
+    ],
+    "wrongOptions": [
+      "Boris Pasternak",
+      "Yevgeny Zamyatin",
+      "Alexander Solzhenitsyn"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "He wrote it from 1928 to 1940, and it first appeared in censored form in a magazine in 1966-67.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Master-and-Margarita",
+      "https://en.wikipedia.org/wiki/Mikhail_Bulgakov"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0050",
+    "question": "Which Japanese novelist wrote I Am a Cat, narrated by a nameless feline?",
+    "answer": "Natsume Sōseki",
+    "acceptedAnswers": [
+      "Natsume Soseki",
+      "Soseki",
+      "Sōseki"
+    ],
+    "wrongOptions": [
+      "Yukio Mishima",
+      "Yasunari Kawabata",
+      "Ryūnosuke Akutagawa"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "Sōseki's portrait appeared on the Japanese 1,000-yen note from 1984 to 2004.",
+    "sources": [
+      "https://www.britannica.com/print/article/406069",
+      "https://en.wikipedia.org/wiki/I_Am_a_Cat"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0051",
+    "question": "Which Colombian author wrote the novel One Hundred Years of Solitude?",
+    "answer": "Gabriel García Márquez",
+    "acceptedAnswers": [
+      "Gabriel Garcia Marquez",
+      "García Márquez",
+      "Garcia Marquez",
+      "Gabo"
+    ],
+    "wrongOptions": [
+      "Mario Vargas Llosa",
+      "Jorge Luis Borges",
+      "Julio Cortázar"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The story follows the Buendía family in Macondo, a fictional town. Márquez reportedly wrote the book in about 18 months.",
+    "sources": [
+      "https://www.mentalfloss.com/article/74166/9-magical-facts-about-100-years-solitude",
+      "https://www.encyclopedia.com/arts/culture-magazines/one-hundred-years-solitude",
+      "https://www.biography.com/authors-writers/how-gabriel-garcía-márquez-wrote-100-years-of-solitude"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0052",
+    "question": "In the United States, the first Harry Potter book was retitled using which word in place of 'Philosopher's'?",
+    "answer": "Sorcerer's",
+    "acceptedAnswers": [
+      "Sorcerers",
+      "Sorcerer's Stone"
+    ],
+    "wrongOptions": [
+      "Wizard's",
+      "Magician's",
+      "Warlock's"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The US publisher Scholastic thought 'philosopher' sounded too archaic for American readers; Rowling herself later said she regretted the change.",
+    "sources": [
+      "https://www.mentalfloss.com/article/90924/why-did-first-harry-potter-book-get-title-change-us",
+      "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher%27s_Stone"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0053",
+    "question": "Who wrote The Lord of the Rings?",
+    "answer": "J. R. R. Tolkien",
+    "acceptedAnswers": [
+      "Tolkien",
+      "JRR Tolkien",
+      "John Ronald Reuel Tolkien",
+      "J.R.R. Tolkien"
+    ],
+    "wrongOptions": [
+      "C. S. Lewis",
+      "Terry Pratchett",
+      "Roald Dahl"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Tolkien wrote it as one long story, but it was published in three volumes between 1954 and 1955.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Lord-of-the-Rings",
+      "https://en.wikipedia.org/wiki/LotR"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0054",
+    "question": "At the start of Ray Bradbury's Fahrenheit 451, what is the job of main character Guy Montag?",
+    "answer": "Fireman",
+    "acceptedAnswers": [
+      "Firefighter",
+      "He is a fireman",
+      "Book burner"
+    ],
+    "wrongOptions": [
+      "Librarian",
+      "Police officer",
+      "Schoolteacher"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Bradbury wrote the first draft in nine days on a coin-operated rental typewriter in the basement of UCLA's Powell Library, spending $9.80.",
+    "sources": [
+      "https://newsroom.ucla.edu/magazine/fahrenheit-451-revisited-ray-bradbury",
+      "https://www.arts.gov/initiatives/nea-big-read/fahrenheit-451",
+      "https://www.britannica.com/print/article/675551"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0055",
+    "question": "What is the name of the nation in which The Hunger Games trilogy is set?",
+    "answer": "Panem",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Gilead",
+      "Oceania",
+      "Airstrip One"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The name comes from the Latin phrase 'panem et circenses', meaning 'bread and circuses'.",
+    "sources": [
+      "https://mentalfloss.com/meaning-behind-panem-name-the-hunger-games",
+      "https://slate.com/culture/2012/03/the-hunger-games-names-explained.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0056",
+    "question": "Which author wrote the children's novel Matilda, about a bookish girl with telekinetic powers?",
+    "answer": "Roald Dahl",
+    "acceptedAnswers": [
+      "Dahl"
+    ],
+    "wrongOptions": [
+      "Enid Blyton",
+      "Dr. Seuss",
+      "Judy Blume"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Quentin Blake drew the illustrations. Dahl died in 1990, only two years after the book came out in 1988.",
+    "sources": [
+      "https://www.mentalfloss.com/article/62948/7-things-you-may-not-know-about-matilda",
+      "https://www.kirkusreviews.com/book-reviews/roald-dahl/matilda-4/",
+      "https://anulib.anu.edu.au/news-events/news/30-years-roald-dahls-matilda"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0057",
+    "question": "What is the name of the great lion who rules Narnia in C. S. Lewis's novels?",
+    "answer": "Aslan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Simba",
+      "Bagheera",
+      "Mufasa"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Lewis took the name from the Turkish word for 'lion', arslan.",
+    "sources": [
+      "https://www.britannica.com/print/article/116232",
+      "https://cslewiswordsandworlds.magd.ox.ac.uk/narnia/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0058",
+    "question": "In Douglas Adams's The Hitchhiker's Guide to the Galaxy, what number is the answer to the ultimate question of life, the universe and everything?",
+    "answer": "42",
+    "acceptedAnswers": [
+      "Forty-two",
+      "Forty two"
+    ],
+    "wrongOptions": [
+      "24",
+      "7",
+      "101"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Adams said he picked an ordinary number as a joke; he typed it at his desk and decided it was funny.",
+    "sources": [
+      "https://www.penguin.co.uk/discover/articles/hitchhikers-guide-galaxy-douglas-adams-42-facts",
+      "https://csmonitor.com/Technology/2013/0311/42-facts-about-Douglas-Adams",
+      "https://en.wikipedia.org/wiki/Phrases_from_The_Hitchhiker%27s_Guide_to_the_Galaxy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0059",
+    "question": "Which Dr. Seuss book was written to win a bet that he could not write a book using only 50 different words?",
+    "answer": "Green Eggs and Ham",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "The Cat in the Hat",
+      "Horton Hears a Who!",
+      "How the Grinch Stole Christmas!"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The bet was with publisher Bennett Cerf, after Seuss wrote The Cat in the Hat with a beginner's list of about 236 words.",
+    "sources": [
+      "https://www.snopes.com/fact-check/green-eggs-and-ham/",
+      "https://www.pbs.org/newshour/arts/8-things-didnt-know-dr-seuss",
+      "https://en.wikipedia.org/wiki/Green_Eggs_and_Ham"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0060",
+    "question": "What is the name of the desert planet at the center of Frank Herbert's novel Dune?",
+    "answer": "Arrakis",
+    "acceptedAnswers": [
+      "Dune"
+    ],
+    "wrongOptions": [
+      "Caladan",
+      "Giedi Prime",
+      "Salusa Secundus"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Herbert researched sand dunes on the Oregon coast while developing the setting. Arrakis is the only source of the precious spice.",
+    "sources": [
+      "https://www.britannica.com/topic/Dune-by-Herbert",
+      "https://en.wikipedia.org/wiki/Arrakis",
+      "https://www.ebsco.com/research-starters/literature-and-writing/dune-series-frank-herbert"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0061",
+    "question": "Which singer-songwriter won the Nobel Prize in Literature in 2016?",
+    "answer": "Bob Dylan",
+    "acceptedAnswers": [
+      "Dylan"
+    ],
+    "wrongOptions": [
+      "Leonard Cohen",
+      "Paul Simon",
+      "Bruce Springsteen"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The Swedish Academy cited him for creating new poetic expressions within the great American song tradition.",
+    "sources": [
+      "https://nobelprize.org/prizes/literature/2016/summary",
+      "https://www.npr.org/sections/thetwo-way/2016/10/13/497780610/bob-dylan-titan-of-american-music-wins-the-2016-nobel-prize-in-literature"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0062",
+    "question": "Which Japanese novelist wrote Norwegian Wood and Kafka on the Shore?",
+    "answer": "Haruki Murakami",
+    "acceptedAnswers": [
+      "Murakami"
+    ],
+    "wrongOptions": [
+      "Banana Yoshimoto",
+      "Yukio Mishima",
+      "Ryu Murakami"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "He ran a jazz bar in Tokyo before writing fiction, and decided to become a novelist while watching a baseball game.",
+    "sources": [
+      "https://www.britannica.com/biography/Haruki-Murakami",
+      "https://www.penguin.co.uk/articles/2018/where-to-start-with-haruki-murakami-a-beginners-guide/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0063",
+    "question": "Who wrote and illustrated the picture book The Very Hungry Caterpillar?",
+    "answer": "Eric Carle",
+    "acceptedAnswers": [
+      "Carle"
+    ],
+    "wrongOptions": [
+      "Maurice Sendak",
+      "Dr. Seuss",
+      "Leo Lionni"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The pages have small holes punched through them for the caterpillar's snacking. Carle first imagined a bookworm, in a book titled A Week with Willi Worm.",
+    "sources": [
+      "https://www.carlemuseum.org/about/about-eric-carle/picture-book-career",
+      "https://www.britannica.com/biography/Eric-Carle",
+      "https://www.penguin.co.uk/articles/2021/05/making-eric-carle-very-hungry-caterpillar-story-behind"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0064",
+    "question": "Which Canadian author wrote the dystopian novel The Handmaid's Tale?",
+    "answer": "Margaret Atwood",
+    "acceptedAnswers": [
+      "Atwood"
+    ],
+    "wrongOptions": [
+      "Alice Munro",
+      "Ursula K. Le Guin",
+      "Anne Michaels"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Atwood wrote much of the book in 1984 while living in West Berlin; it was published the following year.",
+    "sources": [
+      "https://www.britannica.com//topic/The-Handmaids-Tale-by-Atwood",
+      "https://thecanadianencyclopedia.ca/en/article/the-handmaids-tale"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0065",
+    "question": "What is the title of the fantasy book series by George R. R. Martin on which the TV show Game of Thrones is based?",
+    "answer": "A Song of Ice and Fire",
+    "acceptedAnswers": [
+      "Song of Ice and Fire",
+      "ASOIAF"
+    ],
+    "wrongOptions": [
+      "The Wheel of Time",
+      "The Stormlight Archive",
+      "The Kingkiller Chronicle"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The first volume, A Game of Thrones, appeared in 1996, fifteen years before the TV adaptation began.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/george-r-r-martins-game-of-thrones-debuts",
+      "https://en.wikipedia.org/wiki/A_Game_of_Thrones"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0066",
+    "question": "Which author wrote Life of Pi, the story of a boy adrift on a lifeboat with a tiger?",
+    "answer": "Yann Martel",
+    "acceptedAnswers": [
+      "Martel"
+    ],
+    "wrongOptions": [
+      "Michael Ondaatje",
+      "Salman Rushdie",
+      "Rohinton Mistry"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "In the novel, a paperwork mix-up swaps the names of the cub, 'Thirsty', and the hunter who caught him, Richard Parker, and the family keeps the tiger's wrong name.",
+    "sources": [
+      "https://www.britannica.com/topic/Life-of-Pi-by-Martel",
+      "https://thebookerprizes.com/the-booker-library/books/life-of-pi",
+      "https://en.wikipedia.org/wiki/Life_of_Pi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0067",
+    "question": "Which Nigerian author wrote the 1958 novel Things Fall Apart?",
+    "answer": "Chinua Achebe",
+    "acceptedAnswers": [
+      "Achebe"
+    ],
+    "wrongOptions": [
+      "Wole Soyinka",
+      "Ben Okri",
+      "Chimamanda Ngozi Adichie"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "The novel has been translated into more than 50 languages and is among the most widely read books in African literature.",
+    "sources": [
+      "https://www.britannica.com/topic/Things-Fall-Apart",
+      "https://www.ebsco.com/research-starters/literature-and-writing/things-fall-apart-chinua-achebe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0068",
+    "question": "In Dan Brown's The Da Vinci Code, what is the name of the Harvard professor who is the hero?",
+    "answer": "Robert Langdon",
+    "acceptedAnswers": [
+      "Langdon"
+    ],
+    "wrongOptions": [
+      "Indiana Jones",
+      "Jack Ryan",
+      "Harry Bosch"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Langdon first appeared in Angels & Demons (2000), three years before The Da Vinci Code.",
+    "sources": [
+      "https://www.britannica.com/biography/Dan-Brown",
+      "https://en.wikipedia.org/wiki/Robert_Langdon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0069",
+    "question": "Which British author wrote Lord of the Flies, about schoolboys stranded on a deserted island?",
+    "answer": "William Golding",
+    "acceptedAnswers": [
+      "Golding"
+    ],
+    "wrongOptions": [
+      "George Orwell",
+      "Aldous Huxley",
+      "Graham Greene"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Golding won the Nobel Prize in Literature in 1983, nearly three decades after the novel appeared in 1954.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/literature/1983/golding/facts/",
+      "https://www.britannica.com/biography/William-Golding"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0070",
+    "question": "In the picture book The Gruffalo, which small animal outwits the monster?",
+    "answer": "A mouse",
+    "acceptedAnswers": [
+      "Mouse",
+      "The mouse"
+    ],
+    "wrongOptions": [
+      "A rabbit",
+      "A hedgehog",
+      "A squirrel"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "easy",
+    "funFact": "Julia Donaldson wrote the rhyming story and Axel Scheffler illustrated it; it was published in 1999.",
+    "sources": [
+      "https://www.penguinrandomhouse.com/books/288946/the-gruffalo-by-julia-donaldson-illustrated-by-axel-scheffler/",
+      "https://www.booktrust.org.uk/book/t/the-gruffalo/",
+      "https://www.juliadonaldson.co.uk/books/the-gruffalo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0071",
+    "question": "Which Argentine writer produced the story collection Ficciones, which includes 'The Library of Babel'?",
+    "answer": "Jorge Luis Borges",
+    "acceptedAnswers": [
+      "Borges"
+    ],
+    "wrongOptions": [
+      "Julio Cortázar",
+      "Ernesto Sabato",
+      "Adolfo Bioy Casares"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Borges never won the Nobel Prize despite being a long-running favorite; he also served as director of Argentina's National Library.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/74100",
+      "https://britannica.com/summary/Jorge-Luis-Borges",
+      "https://en.wikipedia.org/wiki/Jorge_Luis_Borges"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0072",
+    "question": "Which Chilean author wrote the 1982 novel The House of the Spirits?",
+    "answer": "Isabel Allende",
+    "acceptedAnswers": [
+      "Allende"
+    ],
+    "wrongOptions": [
+      "Laura Esquivel",
+      "Gioconda Belli",
+      "Clarice Lispector"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "It began as a letter to her dying grandfather. She still starts every new book on January 8, the day she began that letter.",
+    "sources": [
+      "https://www.historytoday.com/archive/portrait-author-historian/isabel-allendes-chilean-exorcism",
+      "https://www.marcachile.cl/en/somos-chile/isabel-allende/",
+      "https://en.wikipedia.org/wiki/Isabel_Allende"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0073",
+    "question": "Which Peruvian novelist, author of The Time of the Hero, won the 2010 Nobel Prize in Literature?",
+    "answer": "Mario Vargas Llosa",
+    "acceptedAnswers": [
+      "Vargas Llosa"
+    ],
+    "wrongOptions": [
+      "Octavio Paz",
+      "Carlos Fuentes",
+      "Ricardo Palma"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "He also ran for president of Peru in 1990 and lost to Alberto Fujimori.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/facts/",
+      "https://WWW.Britannica.com/biography/Mario-Vargas-Llosa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0074",
+    "question": "Who became the first Japanese writer to win the Nobel Prize in Literature, in 1968?",
+    "answer": "Yasunari Kawabata",
+    "acceptedAnswers": [
+      "Kawabata"
+    ],
+    "wrongOptions": [
+      "Yukio Mishima",
+      "Junichiro Tanizaki",
+      "Natsume Soseki"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "His novel Snow Country famously opens with a train leaving a long tunnel and entering a snowy landscape.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/literature/1968/kawabata/facts/",
+      "https://en.wikipedia.org/wiki/1968_Nobel_Prize_in_Literature",
+      "https://gov-online.go.jp/eng/publicity/book/hlj/html/201902/201902_04_en.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0075",
+    "question": "Which Nigerian playwright became the first African to win the Nobel Prize in Literature, in 1986?",
+    "answer": "Wole Soyinka",
+    "acceptedAnswers": [
+      "Soyinka"
+    ],
+    "wrongOptions": [
+      "Chinua Achebe",
+      "Ngũgĩ wa Thiong'o",
+      "Ben Okri"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "He was jailed for about two years during Nigeria's civil war, much of it in solitary confinement, after calling for a ceasefire.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/literature/1986/soyinka/facts/",
+      "https://WWW.Britannica.com/biography/Wole-Soyinka",
+      "https://en.wikipedia.org/wiki/1986_Nobel_Prize_in_Literature"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0076",
+    "question": "Which Egyptian novelist won the 1988 Nobel Prize in Literature, becoming the first writer in Arabic to do so?",
+    "answer": "Naguib Mahfouz",
+    "acceptedAnswers": [
+      "Mahfouz",
+      "Najib Mahfuz"
+    ],
+    "wrongOptions": [
+      "Tayeb Salih",
+      "Taha Hussein",
+      "Alaa Al Aswany"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The three novels of his Cairo Trilogy take their titles from Cairo places: Palace Walk, Palace of Desire and Sugar Street.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/literature/1988/press-release/",
+      "https://www.britannica.com/print/article/358178",
+      "https://en.wikipedia.org/wiki/Naguib_Mahfouz"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0077",
+    "question": "Which Russian author's 1962 novella One Day in the Life of Ivan Denisovich depicted life in a Soviet labor camp?",
+    "answer": "Aleksandr Solzhenitsyn",
+    "acceptedAnswers": [
+      "Solzhenitsyn",
+      "Alexander Solzhenitsyn"
+    ],
+    "wrongOptions": [
+      "Boris Pasternak",
+      "Vasily Grossman",
+      "Mikhail Sholokhov"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The magazine Novy Mir ran it with Khrushchev's blessing. Solzhenitsyn won the Nobel Prize in Literature in 1970.",
+    "sources": [
+      "https://www.britannica.com/topic/One-Day-in-the-Life-of-Ivan-Denisovich",
+      "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/one-day-life-ivan-denisovich-odin-den-ivana-denisovicha-aleksandr-solzhenitsyn-1962",
+      "https://www.dawn.com/news/764504"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0078",
+    "question": "In Mikhail Bulgakov's The Master and Margarita, what kind of animal is Behemoth, a member of the devil Woland's entourage?",
+    "answer": "A cat",
+    "acceptedAnswers": [
+      "Cat",
+      "A giant black cat",
+      "Black cat"
+    ],
+    "wrongOptions": [
+      "A raven",
+      "A dog",
+      "A goat"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Behemoth walks on two hind legs, loves vodka, chess and pistols, and can briefly take human form.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Master-and-Margarita",
+      "https://www.npr.org/sections/parallels/2015/01/21/378633734/author-is-as-subversive-as-he-was-in-stalins-time",
+      "https://daily.jstor.org/the-symbolic-survival-of-the-master-and-margarita",
+      "https://en.wikipedia.org/wiki/Behemoth_(Master_and_Margarita)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0079",
+    "question": "Which British author won the Booker Prize for both Wolf Hall and its sequel Bring Up the Bodies?",
+    "answer": "Hilary Mantel",
+    "acceptedAnswers": [
+      "Mantel"
+    ],
+    "wrongOptions": [
+      "Zadie Smith",
+      "A. S. Byatt",
+      "Penelope Fitzgerald"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "With her second win in 2012 she became the first woman to win the Booker Prize twice.",
+    "sources": [
+      "https://www.npr.org/2012/10/16/163038934/hilary-mantel-first-woman-to-win-booker-prize-twice",
+      "https://www.irishtimes.com/news/mantel-wins-second-booker-prize-1.742939",
+      "https://thebookerprizes.com/fiction/backlist/2012"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0080",
+    "question": "Which author's 1968 fantasy novel A Wizard of Earthsea features a school for wizards on the island of Roke?",
+    "answer": "Ursula K. Le Guin",
+    "acceptedAnswers": [
+      "Le Guin",
+      "Ursula Le Guin"
+    ],
+    "wrongOptions": [
+      "Terry Pratchett",
+      "Diana Wynne Jones",
+      "Madeleine L'Engle"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Her wizard school appeared roughly three decades before Hogwarts did.",
+    "sources": [
+      "https://arts.gov/initiatives/nea-big-read/wizard-earthsea",
+      "https://en.wikipedia.org/wiki/A_Wizard_of_Earthsea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0081",
+    "question": "Which science fiction author coined the word 'cyberspace' in a short story before his debut novel Neuromancer?",
+    "answer": "William Gibson",
+    "acceptedAnswers": [
+      "Gibson"
+    ],
+    "wrongOptions": [
+      "Philip K. Dick",
+      "Neal Stephenson",
+      "Bruce Sterling"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "He coined it in the 1982 story 'Burning Chrome' and said it felt evocative yet essentially meaningless.",
+    "sources": [
+      "https://www.themarginalian.org/index.php/2014/08/26/how-william-gibson-coined-cyberspace/",
+      "https://historyofinformation.com/detail.php?entryid=1227",
+      "https://www.britannica.com/print/article/233297"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0082",
+    "question": "Which science fiction writer devised the Three Laws of Robotics, whose first law forbids a robot from harming a human?",
+    "answer": "Isaac Asimov",
+    "acceptedAnswers": [
+      "Asimov"
+    ],
+    "wrongOptions": [
+      "Arthur C. Clarke",
+      "Robert A. Heinlein",
+      "Ray Bradbury"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The laws were first spelled out in his 1942 story 'Runaround' and later featured in the collection I, Robot.",
+    "sources": [
+      "https://www.britannica.com/topic/Three-Laws-of-Robotics",
+      "https://en.wikipedia.org/wiki/Three_Laws_of_Robotics"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0083",
+    "question": "Which British novelist, author of Never Let Me Go, won the 2017 Nobel Prize in Literature?",
+    "answer": "Kazuo Ishiguro",
+    "acceptedAnswers": [
+      "Ishiguro"
+    ],
+    "wrongOptions": [
+      "Julian Barnes",
+      "Ian McEwan",
+      "Salman Rushdie"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Born in Nagasaki, he moved to England aged five. His novel The Remains of the Day won the 1989 Booker Prize.",
+    "sources": [
+      "https://nobelprize.org/prizes/literature/2017/ishiguro/biographical",
+      "https://www.pbs.org/newshour/arts/kazuo-ishiguro-wins-nobel-prize-literature",
+      "https://britannica.com/print/article/295306"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0084",
+    "question": "Which novelist won the Pulitzer Prize for Beloved and, in 1993, became the first Black woman to win the Nobel Prize in Literature?",
+    "answer": "Toni Morrison",
+    "acceptedAnswers": [
+      "Morrison"
+    ],
+    "wrongOptions": [
+      "Alice Walker",
+      "Maya Angelou",
+      "Zora Neale Hurston"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Beloved was inspired by the true story of Margaret Garner, an enslaved woman who escaped to Ohio.",
+    "sources": [
+      "https://britannica.com/biography/Toni-Morrison",
+      "https://www.pbs.org/newshour/arts/toni-morrison-celebrated-author-and-nobel-laureate-dead-at-88",
+      "https://www.loc.gov/programs/poetry-and-literature/prizes/fiction-prize/item/n80131379/toni-morrison/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0085",
+    "question": "Which Chinese novelist won the 2012 Nobel Prize in Literature under a pen name that means 'don't speak'?",
+    "answer": "Mo Yan",
+    "acceptedAnswers": [
+      "Guan Moye"
+    ],
+    "wrongOptions": [
+      "Yu Hua",
+      "Gao Xingjian",
+      "Jin Yong"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "His real name is Guan Moye. His novel Red Sorghum was a major breakthrough in the 1980s.",
+    "sources": [
+      "https://www.britannica.com/biography/Mo-Yan",
+      "https://www.npr.org/2012/10/11/162703689/mo-yans-hallucinatory-realism-wins-lit-nobel",
+      "https://en.wikipedia.org/wiki/Mo_Yan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0086",
+    "question": "What is the name of the boy who sails to the island in Maurice Sendak's Where the Wild Things Are?",
+    "answer": "Max",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Peter",
+      "Jack",
+      "Sam"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Sendak first planned for the creatures to be wild horses, but he could not draw horses well enough.",
+    "sources": [
+      "https://www.britannica.com/topic/Where-the-Wild-Things-Are-by-Sendak",
+      "https://today.uconn.edu/?p=147454",
+      "https://en.wikipedia.org/wiki/Where_the_Wild_Things_Are"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0087",
+    "question": "Which Oklahoma author wrote the teen novel The Outsiders while she was still in high school?",
+    "answer": "S. E. Hinton",
+    "acceptedAnswers": [
+      "Hinton",
+      "Susie Hinton",
+      "Susan Eloise Hinton",
+      "SE Hinton"
+    ],
+    "wrongOptions": [
+      "Judy Blume",
+      "Lois Lowry",
+      "Paula Danziger"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Her publisher used her initials to hide that she was a girl, because they feared boys wouldn't read a book by a woman.",
+    "sources": [
+      "https://britannica.com/biography/S-E-Hinton",
+      "https://www.okhistory.org/publications/enc/entry?entry=HI013",
+      "https://www.smithsonianmag.com/arts-culture/the-enduring-resonance-of-the-outsiders-180981527/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0088",
+    "question": "In Terry Pratchett's Discworld novels, what is the name of the giant turtle that carries the world through space?",
+    "answer": "Great A'Tuin",
+    "acceptedAnswers": [
+      "A'Tuin",
+      "Great Atuin",
+      "Atuin"
+    ],
+    "wrongOptions": [
+      "Great Atlas",
+      "Old Yertle",
+      "Grandfather Morla"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "The disc rests on the backs of four elephants, who in turn stand on the turtle's shell.",
+    "sources": [
+      "https://terrypratchett.com/explore-discworld/great-atuin-and-the-discworld/",
+      "https://en.wikipedia.org/wiki/Discworld_(world)",
+      "https://www.ebsco.com/research-starters/literature-and-writing/discworld-series-terry-pratchett"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0089",
+    "question": "Which pseudonymous Italian author wrote My Brilliant Friend, the first of the Neapolitan Novels?",
+    "answer": "Elena Ferrante",
+    "acceptedAnswers": [
+      "Ferrante"
+    ],
+    "wrongOptions": [
+      "Natalia Ginzburg",
+      "Oriana Fallaci",
+      "Donatella Di Pietrantonio"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Her true identity has never been officially confirmed. Her first novel appeared in 1992.",
+    "sources": [
+      "https://www.britannica.com//biography/Elena-Ferrante",
+      "https://en.wikipedia.org/wiki/Elena_Ferrante"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0090",
+    "question": "Who is the Hugo Award for science fiction and fantasy named after?",
+    "answer": "Hugo Gernsback",
+    "acceptedAnswers": [
+      "Gernsback"
+    ],
+    "wrongOptions": [
+      "Hugo Wolf",
+      "Isaac Asimov",
+      "H. G. Wells"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "medium",
+    "funFact": "Gernsback founded Amazing Stories in 1926, often called the first magazine devoted to science fiction; the trophy is a rocket ship.",
+    "sources": [
+      "https://www.britannica.com/art/Hugo-Award",
+      "https://www.britannica.com//biography/Hugo-Gernsback",
+      "https://sf-encyclopedia.com/entry/hugo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0091",
+    "question": "Which Mexican writer is the author of Pedro Páramo (1955), in which a man travels to the ghost town of Comala?",
+    "answer": "Juan Rulfo",
+    "acceptedAnswers": [
+      "Rulfo"
+    ],
+    "wrongOptions": [
+      "Carlos Fuentes",
+      "Octavio Paz",
+      "Juan Carlos Onetti"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "Rulfo published only one novel and one story collection, yet García Márquez said he could recite Pedro Páramo from memory.",
+    "sources": [
+      "https://www.britannica.com/biography/Juan-Rulfo",
+      "https://en.wikipedia.org/wiki/Juan_Rulfo",
+      "https://www.nybooks.com/daily/2018/02/23/rulfo-immortal-scribe-of-the-dead/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0092",
+    "question": "Which Japanese author completed the four-novel cycle The Sea of Fertility in 1970, the year he died?",
+    "answer": "Yukio Mishima",
+    "acceptedAnswers": [
+      "Mishima"
+    ],
+    "wrongOptions": [
+      "Osamu Dazai",
+      "Ryunosuke Akutagawa",
+      "Junichiro Tanizaki"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "He handed the final instalment to his editor on the morning of 25 November 1970, the day he died.",
+    "sources": [
+      "https://www.britannica.com/print/article/530656",
+      "https://en.wikipedia.org/wiki/The_Sea_of_Fertility"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0093",
+    "question": "Which Kenyan writer drafted his novel Devil on the Cross on prison toilet paper while detained in 1978?",
+    "answer": "Ngũgĩ wa Thiong'o",
+    "acceptedAnswers": [
+      "Ngugi wa Thiong'o",
+      "Ngugi wa Thiongo",
+      "Ngũgĩ"
+    ],
+    "wrongOptions": [
+      "Chinua Achebe",
+      "Binyavanga Wainaina",
+      "Nuruddin Farah"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "He wrote it in Gikuyu rather than English, on the toilet paper available in prison, and later translated it into English himself.",
+    "sources": [
+      "https://www.npr.org/2020/10/10/922393253/ng-g-wa-thiongo-says-prison-formed-him-as-a-writer",
+      "https://www.cbc.ca/1.4490067",
+      "https://en.wikipedia.org/wiki/James_Ngugi",
+      "https://en.wikipedia.org/wiki/Devil_on_the_Cross"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0094",
+    "question": "Which writer shared his 1972 Booker Prize for the novel G. by giving half of the money to the Black Panthers?",
+    "answer": "John Berger",
+    "acceptedAnswers": [
+      "Berger"
+    ],
+    "wrongOptions": [
+      "V. S. Naipaul",
+      "J. G. Farrell",
+      "Nadine Gordimer"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "He said he'd use the other half to research the lives of migrant workers in Europe, which led to A Seventh Man.",
+    "sources": [
+      "https://thebookerprizes.com/the-booker-library/features/i-have-to-turn-the-prize-against-itself-john-bergers-1972-booker-prize",
+      "https://www.versobooks.com/blogs/news/2317-i-have-to-turn-this-prize-against-itself-john-berger-on-accepting-the-booker-prize-for-fiction-23-november-1972",
+      "https://en.wikipedia.org/wiki/John_Berger"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0095",
+    "question": "Which Polish author wrote the 1961 science fiction novel Solaris, about scientists studying a sentient ocean planet?",
+    "answer": "Stanisław Lem",
+    "acceptedAnswers": [
+      "Stanislaw Lem",
+      "Lem"
+    ],
+    "wrongOptions": [
+      "Karel Čapek",
+      "Czesław Miłosz",
+      "Andrzej Sapkowski"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "Lem's books have been translated into more than 40 languages and sold tens of millions of copies.",
+    "sources": [
+      "https://www.britannica.com/topic/Solaris-novel-by-Lem",
+      "https://www.ebsco.com/research-starters/literature-and-writing/solaris-stanislaw-lem"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0096",
+    "question": "Which Argentine author wrote Hopscotch (1963), a novel that can be read straight through or in a different order of hopping chapters?",
+    "answer": "Julio Cortázar",
+    "acceptedAnswers": [
+      "Cortazar"
+    ],
+    "wrongOptions": [
+      "Jorge Luis Borges",
+      "Ernesto Sabato",
+      "Manuel Puig"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "The book includes a 'table of instructions' that sends the reader jumping between chapters, which is why it's called an early hypertext novel.",
+    "sources": [
+      "https://ebsco.com/research-starters/literature-and-writing/hopscotch-julio-cortazar",
+      "https://www.historyofinformation.com/detail.php?id=3914",
+      "https://en.wikipedia.org/wiki/Hopscotch_(Cort%C3%A1zar_novel)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0097",
+    "question": "Which Sudanese author wrote Season of Migration to the North (1966)?",
+    "answer": "Tayeb Salih",
+    "acceptedAnswers": [
+      "Tayeb Saleh",
+      "al-Tayyib Salih"
+    ],
+    "wrongOptions": [
+      "Naguib Mahfouz",
+      "Ben Jelloun",
+      "Nawal El Saadawi"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "In 2001 a panel of Arab writers and critics named it the most important Arab novel of the 20th century.",
+    "sources": [
+      "https://encyclopedia.com/arts/culture-magazines/season-migration-north",
+      "https://www.npr.org/2009/05/18/104205048/after-the-colonizers-depart",
+      "https://en.wikipedia.org/wiki/Season_of_Migration_to_the_North"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0098",
+    "question": "Which Japanese novelist won the Nobel Prize in Literature in 1994, becoming the country's second laureate in the category?",
+    "answer": "Kenzaburō Ōe",
+    "acceptedAnswers": [
+      "Kenzaburo Oe",
+      "Oe Kenzaburo",
+      "Ōe Kenzaburō",
+      "Oe"
+    ],
+    "wrongOptions": [
+      "Haruki Murakami",
+      "Kobo Abe",
+      "Shusaku Endo"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "His novel A Personal Matter drew on his son Hikari's brain disability; Hikari later became a composer.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/literature/1994/oe/facts/",
+      "https://www.britannica.com/biography/Oe-Kenzaburo",
+      "https://en.wikipedia.org/wiki/1994_Nobel_Prize_in_Literature"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0099",
+    "question": "Which Zanzibar-born novelist, author of Paradise, won the 2021 Nobel Prize in Literature?",
+    "answer": "Abdulrazak Gurnah",
+    "acceptedAnswers": [
+      "Gurnah"
+    ],
+    "wrongOptions": [
+      "Ngũgĩ wa Thiong'o",
+      "J. M. Coetzee",
+      "Nuruddin Farah"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "Swahili is his first language, yet he began writing in English after arriving in England as a young refugee student.",
+    "sources": [
+      "https://nobelprize.org/prizes/literature/2021/bio-bibliography",
+      "https://www.npr.org/2021/10/07/1043436576/nobel-prize-literature-2021",
+      "https://www.britannica.com/print/article/2197697"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "lit-0100",
+    "question": "In which city was Vladimir Nabokov's Lolita first published, in 1955, after American publishers turned it down?",
+    "answer": "Paris",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "London",
+      "New York",
+      "Berlin"
+    ],
+    "category": "Books & Literature",
+    "difficulty": "hard",
+    "funFact": "It came out from Olympia Press, which was known for risqué books; a US edition followed in 1958.",
+    "sources": [
+      "https://exhibits.library.cornell.edu/lolita/feature/publishing-lolita",
+      "https://en.wikipedia.org/wiki/Lolita",
+      "https://www.pbs.org/wgbh/cultureshock/flashpoints/literature/lolita.html"
+    ],
+    "timeSensitive": false
+  }
+]

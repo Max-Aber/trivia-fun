@@ -1,0 +1,2233 @@
+[
+  {
+    "id": "art-0001",
+    "question": "Which Renaissance artist painted the Mona Lisa?",
+    "answer": "Leonardo da Vinci",
+    "acceptedAnswers": [
+      "Leonardo",
+      "da Vinci",
+      "Leonardo di ser Piero da Vinci"
+    ],
+    "wrongOptions": [
+      "Michelangelo",
+      "Raphael",
+      "Sandro Botticelli"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The painting was stolen from the Louvre in 1911 by a museum worker and only returned to Paris in 1913, which boosted its worldwide fame.",
+    "sources": [
+      "https://www.history.com/news/the-heist-that-made-the-mona-lisa-famous",
+      "https://en.wikipedia.org/wiki/Vincenzo_Peruggia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0002",
+    "question": "Which Dutch painter created The Starry Night in 1889?",
+    "answer": "Vincent van Gogh",
+    "acceptedAnswers": [
+      "Van Gogh",
+      "Vincent Van Gogh"
+    ],
+    "wrongOptions": [
+      "Claude Monet",
+      "Paul Cézanne",
+      "Rembrandt van Rijn"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "He painted it while staying at an asylum in Saint-Rémy-de-Provence, and the village in the picture is largely imagined.",
+    "sources": [
+      "https://www.moma.org/learn/moma_learning/vincent-van-gogh-the-starry-night-1889/",
+      "https://www.britannica.com/topic/The-Starry-Night"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0003",
+    "question": "Who sculpted the giant marble David that stands in Florence?",
+    "answer": "Michelangelo",
+    "acceptedAnswers": [
+      "Michelangelo Buonarroti"
+    ],
+    "wrongOptions": [
+      "Donatello",
+      "Gian Lorenzo Bernini",
+      "Auguste Rodin"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "He carved it from a huge block of marble that other sculptors had already worked on and abandoned.",
+    "sources": [
+      "https://www.britannica.com/topic/David-sculpture",
+      "https://www.visittuscany.com/en/attractions/michelangelos-david/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0004",
+    "question": "Which Japanese artist made the woodblock print The Great Wave off Kanagawa?",
+    "answer": "Hokusai",
+    "acceptedAnswers": [
+      "Katsushika Hokusai"
+    ],
+    "wrongOptions": [
+      "Hiroshige",
+      "Utamaro",
+      "Yayoi Kusama"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The print belongs to the series Thirty-Six Views of Mount Fuji, and Fuji is the small peak in the background.",
+    "sources": [
+      "https://www.metmuseum.org/articles/great-wave",
+      "https://www.britishmuseum.org/collection/object/A_2008-3008-1"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0005",
+    "question": "Which Spanish artist co-founded Cubism together with Georges Braque?",
+    "answer": "Pablo Picasso",
+    "acceptedAnswers": [
+      "Picasso"
+    ],
+    "wrongOptions": [
+      "Salvador Dalí",
+      "Joan Miró",
+      "Diego Velázquez"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "His 1907 canvas Les Demoiselles d'Avignon is often seen as a forerunner of the movement.",
+    "sources": [
+      "https://www.britannica.com/topic/Les-Demoiselles-dAvignon",
+      "https://www.museepicassoparis.fr/en/cubism"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0006",
+    "question": "Which Dutch Golden Age painter made Girl with a Pearl Earring?",
+    "answer": "Johannes Vermeer",
+    "acceptedAnswers": [
+      "Vermeer",
+      "Jan Vermeer"
+    ],
+    "wrongOptions": [
+      "Rembrandt",
+      "Frans Hals",
+      "Jan Steen"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "It is a tronie, a study of a character type, rather than a portrait of a known sitter. It hangs in the Mauritshuis in The Hague.",
+    "sources": [
+      "https://www.mauritshuis.nl/en/explore/the-collection/artworks/girl-with-a-pearl-earring-670/detailgegevens",
+      "https://www.britannica.com/print/article/2099558"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0007",
+    "question": "Which Surrealist painted The Persistence of Memory, with its melting pocket watches?",
+    "answer": "Salvador Dalí",
+    "acceptedAnswers": [
+      "Dalí",
+      "Dali",
+      "Salvador Dali"
+    ],
+    "wrongOptions": [
+      "René Magritte",
+      "Max Ernst",
+      "Joan Miró"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Dalí reportedly got the idea for the soft watches while watching Camembert cheese melt. The small canvas has been at MoMA since 1934.",
+    "sources": [
+      "https://www.moma.org/collection/works/79018",
+      "https://www.britannica.com/topic/The-Persistence-of-Memory"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0008",
+    "question": "Which Norwegian artist painted The Scream?",
+    "answer": "Edvard Munch",
+    "acceptedAnswers": [
+      "Munch"
+    ],
+    "wrongOptions": [
+      "James Ensor",
+      "Gustav Klimt",
+      "Egon Schiele"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Munch made several versions of it, in paint, pastel and lithograph, between 1893 and the early 1900s.",
+    "sources": [
+      "https://www.munch.no/en/The-Scream/did-you-know...-that-there-are-many-versions-of-the-scream/",
+      "https://en.wikipedia.org/wiki/The_Scream"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0009",
+    "question": "Which art movement took its name from a Monet painting titled Impression, Sunrise?",
+    "answer": "Impressionism",
+    "acceptedAnswers": [
+      "Impressionist"
+    ],
+    "wrongOptions": [
+      "Cubism",
+      "Romanticism",
+      "Realism"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Critic Louis Leroy used the word mockingly in a review of the 1874 exhibition, and the painters then adopted it.",
+    "sources": [
+      "https://www.britannica.com/topic/Impression-Sunrise",
+      "https://en.wikipedia.org/wiki/Louis_Leroy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0010",
+    "question": "Which Italian artist painted The Last Supper on the wall of a dining hall in Milan?",
+    "answer": "Leonardo da Vinci",
+    "acceptedAnswers": [
+      "Leonardo",
+      "da Vinci"
+    ],
+    "wrongOptions": [
+      "Michelangelo",
+      "Raphael",
+      "Caravaggio"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Leonardo used experimental dry-plaster methods rather than true fresco, so the painting began to flake within decades.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Last-Supper-by-Leonardo",
+      "https://whc.unesco.org/en/list/93"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0011",
+    "question": "Which French sculptor created The Thinker?",
+    "answer": "Auguste Rodin",
+    "acceptedAnswers": [
+      "Rodin"
+    ],
+    "wrongOptions": [
+      "Camille Claudel",
+      "Edgar Degas",
+      "Antoine Bourdelle"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The figure began as part of The Gates of Hell, where it was meant to show the poet Dante pondering his poem.",
+    "sources": [
+      "https://www.musee-rodin.fr/en/musee/collections/oeuvres/thinker",
+      "https://www.britannica.com/print/article/450280"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0012",
+    "question": "In which country was the painter Frida Kahlo born and where did she spend most of her life?",
+    "answer": "Mexico",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Spain",
+      "Argentina",
+      "Colombia"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "She was born and died in the Casa Azul, the Blue House in Mexico City's Coyoacán district, now a museum.",
+    "sources": [
+      "https://www.britannica.com/biography/Frida-Kahlo",
+      "https://en.wikipedia.org/wiki/Museo_Frida_Kahlo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0013",
+    "question": "Andy Warhol's Campbell's Soup Cans of 1962 are linked to which art movement?",
+    "answer": "Pop Art",
+    "acceptedAnswers": [
+      "Pop art",
+      "Pop"
+    ],
+    "wrongOptions": [
+      "Art Nouveau",
+      "Fauvism",
+      "Futurism"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The work is made of 32 canvases, one for each soup flavor the company sold at the time.",
+    "sources": [
+      "https://www.moma.org/collection/works/79809",
+      "https://www.moma.org/learn/moma_learning/andy-warhol-campbells-soup-cans-1962/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0014",
+    "question": "Which Chinese emperor was buried with the Terracotta Army to guard him in the afterlife?",
+    "answer": "Qin Shi Huang",
+    "acceptedAnswers": [
+      "Qin Shihuang",
+      "Shi Huangdi",
+      "First Emperor of Qin"
+    ],
+    "wrongOptions": [
+      "Kublai Khan",
+      "Emperor Wu of Han",
+      "Emperor Taizong"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Farmers digging a well near Xi'an found the first fragments in 1974.",
+    "sources": [
+      "https://www.history.com/news/5-things-you-may-not-know-about-the-terra-cotta-army",
+      "https://en.wikipedia.org/wiki/Terracotta_Army"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0015",
+    "question": "Which Paris art museum is housed in a former railway station?",
+    "answer": "Musée d'Orsay",
+    "acceptedAnswers": [
+      "Orsay",
+      "Musee d'Orsay",
+      "Gare d'Orsay"
+    ],
+    "wrongOptions": [
+      "Musée Rodin",
+      "Centre Pompidou",
+      "Musée de l'Orangerie"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The Gare d'Orsay opened in 1900, and the building became a museum of 19th-century art in 1986.",
+    "sources": [
+      "https://www.britannica.com/topic/Musee-dOrsay",
+      "https://www.france.fr/en/paris/article/orsay-train-station-museum"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0016",
+    "question": "Which Italian Renaissance painter made The Birth of Venus?",
+    "answer": "Sandro Botticelli",
+    "acceptedAnswers": [
+      "Botticelli"
+    ],
+    "wrongOptions": [
+      "Titian",
+      "Giotto",
+      "Raphael"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "It is painted in tempera on canvas, which was unusual at the time, when panel painting was the norm. It hangs in the Uffizi.",
+    "sources": [
+      "https://www.uffizi.it/en/artworks/birth-of-venus",
+      "https://www.britannica.com/print/article/66753"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0017",
+    "question": "Which Austrian painter made the gold-covered painting The Kiss?",
+    "answer": "Gustav Klimt",
+    "acceptedAnswers": [
+      "Klimt"
+    ],
+    "wrongOptions": [
+      "Egon Schiele",
+      "Oskar Kokoschka",
+      "Edvard Munch"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Klimt applied real gold leaf to the canvas. The work is displayed at the Belvedere in Vienna.",
+    "sources": [
+      "https://www.belvedere.at/en/stories/why-did-gustav-klimt-use-gold",
+      "https://smarthistory.org/gustav-klimt-the-kiss"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0018",
+    "question": "Which Dutch master painted The Night Watch?",
+    "answer": "Rembrandt van Rijn",
+    "acceptedAnswers": [
+      "Rembrandt",
+      "Rembrandt Harmenszoon van Rijn"
+    ],
+    "wrongOptions": [
+      "Johannes Vermeer",
+      "Frans Hals",
+      "Peter Paul Rubens"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Its real title is Militia Company of District II under Captain Frans Banninck Cocq. The name 'Night Watch' came from darkened varnish.",
+    "sources": [
+      "https://www.rijksmuseum.nl/en/collection/sk-c-5",
+      "https://www.britannica.com/topic/Night-Watch"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0019",
+    "question": "Picasso's huge 1937 painting Guernica responded to an air raid during which war?",
+    "answer": "Spanish Civil War",
+    "acceptedAnswers": [
+      "The Spanish Civil War",
+      "Spain's civil war"
+    ],
+    "wrongOptions": [
+      "First World War",
+      "Franco-Prussian War",
+      "Korean War"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The mural was kept abroad during Franco's rule and only came to Spain in 1981. It now hangs in Madrid's Reina Sofía museum.",
+    "sources": [
+      "https://www.britannica.com/topic/Guernica-by-Picasso",
+      "https://museoreinasofia.es/en/collections/artwork/guernica-0"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0020",
+    "question": "Which London museum has displayed the Rosetta Stone since 1802?",
+    "answer": "British Museum",
+    "acceptedAnswers": [
+      "The British Museum"
+    ],
+    "wrongOptions": [
+      "Victoria and Albert Museum",
+      "National Gallery",
+      "Tate Modern"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Its text in hieroglyphic, Demotic and Greek helped Jean-François Champollion decipher Egyptian hieroglyphs in the 1820s.",
+    "sources": [
+      "https://www.history.com/news/what-is-the-rosetta-stone",
+      "https://artsandculture.google.com/story/OQVRt6m8dEG4rw"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0021",
+    "question": "Jackson Pollock's drip paintings are a hallmark of which postwar American art movement?",
+    "answer": "Abstract Expressionism",
+    "acceptedAnswers": [
+      "Abstract Expressionist",
+      "Action painting"
+    ],
+    "wrongOptions": [
+      "Pop Art",
+      "Minimalism",
+      "Photorealism"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "In 1949 Life magazine asked whether he was the greatest living painter in the United States.",
+    "sources": [
+      "https://www.britannica.com/biography/Jackson-Pollock/Legacy",
+      "https://en.wikipedia.org/wiki/Jackson_Pollock"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0022",
+    "question": "Which museum in Saint Petersburg grew out of Catherine the Great's private art collection?",
+    "answer": "The Hermitage",
+    "acceptedAnswers": [
+      "Hermitage",
+      "State Hermitage Museum",
+      "Hermitage Museum"
+    ],
+    "wrongOptions": [
+      "Pushkin Museum",
+      "Tretyakov Gallery",
+      "Kunstkamera"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Its name comes from the French word for a secluded retreat, which is how Catherine described her private gallery.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/263296/Hermitage",
+      "https://www.smithsonianmag.com/smart-news/the-breathtaking-hermitage-museum-filled-with-treasures-like-the-kolyvan-vase-and-the-peacock-clock-first-opened-to-the-public-on-this-day-in-1852-180985925/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0023",
+    "question": "Which Dutch painter of the De Stijl movement is famous for grid compositions of black lines and red, yellow and blue rectangles?",
+    "answer": "Piet Mondrian",
+    "acceptedAnswers": [
+      "Mondrian"
+    ],
+    "wrongOptions": [
+      "Theo van Doesburg",
+      "Kazimir Malevich",
+      "Wassily Kandinsky"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "He limited his palette to red, yellow and blue, plus black, white and gray.",
+    "sources": [
+      "https://www.moma.org/collection/works/80160",
+      "https://smarthistory.org/de-stijl-part-i-total-purity"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0024",
+    "question": "The Benin Bronzes, looted by British forces in 1897, come from a kingdom in which present-day country?",
+    "answer": "Nigeria",
+    "acceptedAnswers": [
+      "Federal Republic of Nigeria"
+    ],
+    "wrongOptions": [
+      "Ghana",
+      "Senegal",
+      "Cameroon"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Despite the name, the Kingdom of Benin lay in what is now Nigeria, not in the modern Republic of Benin.",
+    "sources": [
+      "https://www.britannica.com/art/Benin-Bronzes",
+      "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/benin-bronzes"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0025",
+    "question": "The Ajanta Caves, known for Buddhist murals, are located in which present-day country?",
+    "answer": "India",
+    "acceptedAnswers": [
+      "Republic of India"
+    ],
+    "wrongOptions": [
+      "Sri Lanka",
+      "Nepal",
+      "Myanmar"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "A British officer on a tiger hunt stumbled on them in 1819, after centuries of being hidden by jungle.",
+    "sources": [
+      "https://www.nationalgeographic.com/history/history-magazine/article/buddhist-treasures-lay-hidden-inside-these-caves-for-centuries",
+      "https://en.wikipedia.org/wiki/Ajanta_Caves"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0026",
+    "question": "Diego Rivera's 1933 mural Man at the Crossroads was destroyed after a dispute over a portrait of Lenin. Which New York complex had hired him?",
+    "answer": "Rockefeller Center",
+    "acceptedAnswers": [
+      "The Rockefeller Center",
+      "RCA Building"
+    ],
+    "wrongOptions": [
+      "Grand Central Terminal",
+      "Empire State Building",
+      "Chrysler Building"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Rivera recreated the mural in Mexico City the following year as Man, Controller of the Universe.",
+    "sources": [
+      "https://www.pbs.org/wgbh/americanexperience/features/rockefellers-rivera",
+      "https://www.britannica.com/topic/Man-at-the-Crossroads"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0027",
+    "question": "Which early 20th-century art movement, with Henri Matisse as a leading figure, was named after the French for 'wild beasts'?",
+    "answer": "Fauvism",
+    "acceptedAnswers": [
+      "Les Fauves",
+      "Fauves",
+      "Fauve"
+    ],
+    "wrongOptions": [
+      "Cubism",
+      "Dadaism",
+      "Futurism"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Critic Louis Vauxcelles coined the label after seeing the bold work at the 1905 Salon d'Automne in Paris.",
+    "sources": [
+      "https://www.metmuseum.org/en/essays/fauvism",
+      "https://www.tate.org.uk/art/art-terms/f/fauvism"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0028",
+    "question": "Which Italian Baroque painter, famed for Judith Slaying Holofernes, became in 1616 the first woman admitted to Florence's Accademia delle Arti del Disegno?",
+    "answer": "Artemisia Gentileschi",
+    "acceptedAnswers": [
+      "Gentileschi"
+    ],
+    "wrongOptions": [
+      "Caravaggio",
+      "Lavinia Fontana",
+      "Sofonisba Anguissola"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "She trained under her father, the painter Orazio Gentileschi, and later worked for Florence's Medici court.",
+    "sources": [
+      "https://www.britannica.com/explore/100women/?p=332",
+      "https://www.nationalgeographic.com/history/history-magazine/article/artist-artemisia-gentileschi-shocked-17th-century-italy",
+      "https://en.wikipedia.org/wiki/Artemisia_Gentileschi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0029",
+    "question": "Which Italian Baroque painter, famed for dramatic light and dark, fled Rome in 1606 after killing a man?",
+    "answer": "Caravaggio",
+    "acceptedAnswers": [
+      "Michelangelo Merisi da Caravaggio",
+      "Michelangelo Merisi"
+    ],
+    "wrongOptions": [
+      "Guido Reni",
+      "Annibale Carracci",
+      "Tintoretto"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "He spent his remaining years on the run, moving between Naples, Malta and Sicily.",
+    "sources": [
+      "https://www.britannica.com/biography/Caravaggio/Continued-successes-and-the-murder-of-Tomassoni",
+      "https://www.britannica.com/biography/Caravaggio/Naples-Malta-Sicily-Naples-Porto-Ercole-1606-10"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0030",
+    "question": "In 1917 Marcel Duchamp submitted which everyday object, titled Fountain, to an exhibition?",
+    "answer": "A urinal",
+    "acceptedAnswers": [
+      "Urinal",
+      "Porcelain urinal"
+    ],
+    "wrongOptions": [
+      "A bicycle wheel",
+      "A bottle rack",
+      "A snow shovel"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "He signed it 'R. Mutt'. The original was lost soon afterward, and the versions in museums are later replicas.",
+    "sources": [
+      "https://www.sfmoma.org/artwork/98.291",
+      "https://en.wikipedia.org/wiki/Fountain_(Duchamp)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0031",
+    "question": "The name of Florence's Uffizi Gallery comes from the Italian word for what?",
+    "answer": "Offices",
+    "acceptedAnswers": [
+      "Office",
+      "Government offices"
+    ],
+    "wrongOptions": [
+      "Treasures",
+      "Workshops",
+      "Galleries"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Giorgio Vasari designed the building in the 1560s for Cosimo I de' Medici, to house the city's magistrates.",
+    "sources": [
+      "https://www.britannica.com/topic/Uffizi-Gallery",
+      "https://www.pbs.org/empires/medici/florence/pup/uffizi.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0032",
+    "question": "The Japanese art style ukiyo-e is usually translated as what?",
+    "answer": "Pictures of the floating world",
+    "acceptedAnswers": [
+      "Floating world",
+      "Images of the floating world"
+    ],
+    "wrongOptions": [
+      "Pictures of the rising sun",
+      "Paintings of the mountain mist",
+      "Images of the red lantern"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Cheap woodblock prints like these reached Europe in the 1800s and strongly influenced Van Gogh and Monet.",
+    "sources": [
+      "https://www.britannica.com/art/ukiyo-e",
+      "https://www.vam.ac.uk/articles/japanese-woodblock-prints-ukiyo-e"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0033",
+    "question": "Kente cloth, woven in bright strips and long linked to the Asante people, is a famous textile of which country?",
+    "answer": "Ghana",
+    "acceptedAnswers": [
+      "Republic of Ghana"
+    ],
+    "wrongOptions": [
+      "Kenya",
+      "Mali",
+      "Ethiopia"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Asante legend says the first weavers learned the craft by watching a spider build its web.",
+    "sources": [
+      "https://fashionhistory.fitnyc.edu/kente/",
+      "https://smarthistory.org/?p=20488"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0034",
+    "question": "The giant Nazca Lines geoglyphs, including a hummingbird and a monkey, are found in which country?",
+    "answer": "Peru",
+    "acceptedAnswers": [
+      "Republic of Peru"
+    ],
+    "wrongOptions": [
+      "Bolivia",
+      "Chile",
+      "Mexico"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "UNESCO listed the lines and the nearby Palpa geoglyphs as a World Heritage Site in 1994.",
+    "sources": [
+      "https://whc.unesco.org/ES/list/700",
+      "https://www.britannica.com/place/Nazca-Lines"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0035",
+    "question": "Which Romanian-born sculptor's Bird in Space led to a 1920s US customs dispute over whether it was art?",
+    "answer": "Constantin Brâncuși",
+    "acceptedAnswers": [
+      "Brancusi",
+      "Constantin Brancusi",
+      "Brâncuși"
+    ],
+    "wrongOptions": [
+      "Henry Moore",
+      "Alberto Giacometti",
+      "Jean Arp"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Customs officers taxed it as a metal object, but a New York court ruled in 1928 that it was art.",
+    "sources": [
+      "https://www.moma.org/explore/inside_out/2014/07/24/but-is-it-art-constantin-brancusi-vs-the-united-states/",
+      "https://en.wikipedia.org/wiki/Bird_in_Space"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0036",
+    "question": "Which American painter is known for magnified flowers and for desert scenes from New Mexico?",
+    "answer": "Georgia O'Keeffe",
+    "acceptedAnswers": [
+      "O'Keeffe",
+      "Georgia OKeeffe"
+    ],
+    "wrongOptions": [
+      "Mary Cassatt",
+      "Grant Wood",
+      "Edward Hopper"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "She moved to New Mexico for good in 1949, a few years after her husband, photographer Alfred Stieglitz, died.",
+    "sources": [
+      "https://www.britannica.com/biography/Georgia-OKeeffe/New-Mexico",
+      "https://www.smithsonianmag.com/arts-culture/georgia-okeeffe-ignored-advice-mimic-great-european-masters-goal-instead-be-great-american-painter-180988804/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0037",
+    "question": "Which Japanese artist is famous for polka dots and her Infinity Mirror Rooms?",
+    "answer": "Yayoi Kusama",
+    "acceptedAnswers": [
+      "Kusama"
+    ],
+    "wrongOptions": [
+      "Takashi Murakami",
+      "Yoko Ono",
+      "Hiroshi Sugimoto"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "She lived in New York from 1957 to 1973 before returning to Japan.",
+    "sources": [
+      "https://www.britannica.com/biography/Yayoi-Kusama",
+      "https://hirshhorn.si.edu/kusama/yayoi-kusama/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0038",
+    "question": "What name is given to the hanging, wind-driven kinetic sculptures pioneered by Alexander Calder?",
+    "answer": "Mobiles",
+    "acceptedAnswers": [
+      "Mobile"
+    ],
+    "wrongOptions": [
+      "Stabiles",
+      "Assemblages",
+      "Totems"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Marcel Duchamp suggested the word 'mobile' after visiting Calder's studio in 1931.",
+    "sources": [
+      "https://www.britannica.com/art/mobile-sculpture",
+      "https://www.tate.org.uk/art/art-terms/m/mobile"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0039",
+    "question": "In which country is the Lascaux cave, with its Paleolithic animal paintings?",
+    "answer": "France",
+    "acceptedAnswers": [
+      "French Republic"
+    ],
+    "wrongOptions": [
+      "Spain",
+      "Italy",
+      "Portugal"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Teenagers found the entrance in September 1940, and the cave closed to visitors in 1963 to protect the paintings.",
+    "sources": [
+      "https://archeologie.culture.gouv.fr/lascaux/en/discovery",
+      "https://www.history.com/this-day-in-history/september-12/lascaux-cave-paintings-discovered"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0040",
+    "question": "Which Flemish painter made Hunters in the Snow, one of a series of paintings on the seasons?",
+    "answer": "Pieter Bruegel the Elder",
+    "acceptedAnswers": [
+      "Bruegel",
+      "Pieter Bruegel",
+      "Brueghel"
+    ],
+    "wrongOptions": [
+      "Hieronymus Bosch",
+      "Jan van Eyck",
+      "Peter Paul Rubens"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "The painting is in the Kunsthistorisches Museum in Vienna and dates from 1565.",
+    "sources": [
+      "https://khm.at/en/object/327",
+      "https://www.britannica.com/topic/Hunters-in-the-Snow"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0041",
+    "question": "The Arnolfini Portrait by Jan van Eyck hangs in which London museum?",
+    "answer": "National Gallery",
+    "acceptedAnswers": [
+      "The National Gallery"
+    ],
+    "wrongOptions": [
+      "British Museum",
+      "Tate Britain",
+      "Wallace Collection"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "A wall inscription reads, in Latin, that Jan van Eyck was there in 1434, and a convex mirror shows the room from behind.",
+    "sources": [
+      "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "https://www.britannica.com/print/article/1584468"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0042",
+    "question": "Remarkably lifelike metal heads of Yoruba rulers were found in which Nigerian city?",
+    "answer": "Ile-Ife",
+    "acceptedAnswers": [
+      "Ife",
+      "Ilé-Ifẹ̀"
+    ],
+    "wrongOptions": [
+      "Benin City",
+      "Kano",
+      "Lagos"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "Their naturalism was so striking that early European scholars doubted they could be African work.",
+    "sources": [
+      "https://www.nationalgeographic.com/history/history-magazine/article/nigerian-treasures-ife-heads-bronze",
+      "https://artsandculture.google.com/story/TQWB2S-ClCrcNw"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0043",
+    "question": "Which Berlin Dada artist made the 1919 photomontage Cut with the Kitchen Knife through the Last Weimar Beer-Belly Cultural Epoch?",
+    "answer": "Hannah Höch",
+    "acceptedAnswers": [
+      "Hoch",
+      "Hannah Hoch"
+    ],
+    "wrongOptions": [
+      "Sophie Taeuber-Arp",
+      "Käthe Kollwitz",
+      "Meret Oppenheim"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "She was one of the few women in the Berlin Dada group and helped pioneer photomontage.",
+    "sources": [
+      "https://www.britannica.com/biography/Hannah-Hoch",
+      "https://smarthistory.org/?p=50607"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0044",
+    "question": "Which Swedish artist painted abstract works from 1906 and asked that they stay unshown until 20 years after her death?",
+    "answer": "Hilma af Klint",
+    "acceptedAnswers": [
+      "af Klint"
+    ],
+    "wrongOptions": [
+      "Anna Boberg",
+      "Vanessa Bell",
+      "Sonia Delaunay"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "She died in 1944, and her paintings only reached wide audiences from the 1980s onward.",
+    "sources": [
+      "https://www.britannica.com/biography/Hilma-af-Klint",
+      "https://www.centrepompidou.fr/en/magazine/article/hilma-af-klint-the-unsung-pioneer-of-abstraction"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0045",
+    "question": "Kazimir Malevich's 1915 Black Square launched which Russian abstract movement?",
+    "answer": "Suprematism",
+    "acceptedAnswers": [
+      "Suprematist"
+    ],
+    "wrongOptions": [
+      "Constructivism",
+      "Rayonism",
+      "Futurism"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "At its first showing it hung high in a corner, the place where Russian homes traditionally displayed icons.",
+    "sources": [
+      "https://www.tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square",
+      "https://www.ebsco.com/research-starters/visual-arts/malevich-introduces-suprematism"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0046",
+    "question": "Which Boston museum lost thirteen artworks, including a Vermeer and Rembrandts, in a 1990 robbery?",
+    "answer": "Isabella Stewart Gardner Museum",
+    "acceptedAnswers": [
+      "Gardner Museum",
+      "Isabella Gardner Museum"
+    ],
+    "wrongOptions": [
+      "Museum of Fine Arts, Boston",
+      "Harvard Art Museums",
+      "Peabody Essex Museum"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "The thieves got in by posing as police officers responding to a disturbance.",
+    "sources": [
+      "https://www.fbi.gov/wanted/seeking-info/stolen-museum-artwork",
+      "https://www.history.com/articles/historys-biggest-art-heist-remains-unsolved"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0047",
+    "question": "Which Netherlandish painter made the triptych The Garden of Earthly Delights, now in Madrid's Prado?",
+    "answer": "Hieronymus Bosch",
+    "acceptedAnswers": [
+      "Bosch",
+      "Jheronimus Bosch"
+    ],
+    "wrongOptions": [
+      "Pieter Bruegel the Elder",
+      "Jan van Eyck",
+      "Hans Memling"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "With its outer panels closed, the triptych shows a grayscale globe of the Earth during creation.",
+    "sources": [
+      "https://www.museodelprado.es/en/the-collection/art-work/the-garden-of-earthly-delights-triptych/02388242-6d6a-4e9e-a992-e1311eab3609",
+      "https://smarthistory.org/bosch-the-garden-of-earthly-delights"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0048",
+    "question": "Which Aboriginal Australian art movement began in 1971 in a Northern Territory settlement, where men painted a school wall mural?",
+    "answer": "Papunya Tula",
+    "acceptedAnswers": [
+      "Western Desert art movement",
+      "Papunya",
+      "Western Desert art"
+    ],
+    "wrongOptions": [
+      "Hermannsburg School",
+      "Utopia batik",
+      "Kimberley Gija art"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "Art teacher Geoffrey Bardon encouraged the men to paint their Dreaming stories, which led to the dot painting style.",
+    "sources": [
+      "https://www.nma.gov.au/defining-moments/resources/papunya-tula",
+      "https://en.wikipedia.org/wiki/Papunya_Tula"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0049",
+    "question": "In which Roman church can Bernini's Ecstasy of Saint Teresa be seen?",
+    "answer": "Santa Maria della Vittoria",
+    "acceptedAnswers": [
+      "Santa Maria della Vittoria, Rome",
+      "Cornaro Chapel"
+    ],
+    "wrongOptions": [
+      "Santa Maria Maggiore",
+      "San Luigi dei Francesi",
+      "Sant'Agnese in Agone"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "The sculpture is the centrepiece of the Cornaro Chapel, where carved members of the Cornaro family watch from theatre-style boxes.",
+    "sources": [
+      "https://www.britannica.com/question/What-was-one-of-Gian-Lorenzo-Berninis-greatest-works",
+      "https://en.wikipedia.org/wiki/Ecstasy_of_Saint_Teresa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0050",
+    "question": "Which Song dynasty painter made the handscroll Along the River During the Qingming Festival?",
+    "answer": "Zhang Zeduan",
+    "acceptedAnswers": [
+      "Zhang Ze-duan"
+    ],
+    "wrongOptions": [
+      "Guo Xi",
+      "Fan Kuan",
+      "Ma Yuan"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "The scroll is about five metres long and shows hundreds of people in a bustling city and its riverside.",
+    "sources": [
+      "https://www.metmuseum.org/art/collection/search/36048",
+      "https://en.wikipedia.org/wiki/Along_the_River_During_the_Qingming_Festival"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0051",
+    "question": "Which Catalan architect designed the basilica of the Sagrada Família in Barcelona?",
+    "answer": "Antoni Gaudí",
+    "acceptedAnswers": [
+      "Gaudí",
+      "Gaudi",
+      "Antoni Gaudi"
+    ],
+    "wrongOptions": [
+      "Lluís Domènech i Montaner",
+      "Josep Puig i Cadafalch",
+      "Santiago Calatrava"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Construction began in 1882, and Gaudí, who took over the project the following year, is buried in the crypt.",
+    "sources": [
+      "https://www.britannica.com/topic/Sagrada-Familia/images-videos",
+      "https://sagradafamilia.org/en/antoni-gaudi",
+      "https://sagradafamilia.org/en/history-of-the-temple"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0052",
+    "question": "Which Renaissance artist painted the ceiling of the Sistine Chapel between 1508 and 1512?",
+    "answer": "Michelangelo",
+    "acceptedAnswers": [
+      "Michelangelo Buonarroti"
+    ],
+    "wrongOptions": [
+      "Raphael",
+      "Leonardo da Vinci",
+      "Sandro Botticelli"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Michelangelo saw himself as a sculptor rather than a painter and reluctantly took the commission from Pope Julius II.",
+    "sources": [
+      "https://www.britannica.com/biography/Michelangelo/The-ceiling-of-the-Sistine-Chapel",
+      "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0053",
+    "question": "The Eiffel Tower was built as the entrance arch for which grand event?",
+    "answer": "1889 World's Fair",
+    "acceptedAnswers": [
+      "Exposition Universelle",
+      "1889 Exposition Universelle",
+      "World's Fair of 1889",
+      "1889 Paris World's Fair"
+    ],
+    "wrongOptions": [
+      "1900 Summer Olympics",
+      "1851 Great Exhibition",
+      "1876 Centennial Exhibition"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "It was meant to be dismantled after 20 years, but its value as a radio transmission mast saved it.",
+    "sources": [
+      "https://www.britannica.com/question/What-was-the-Eiffel-Tower-built-for",
+      "https://www.toureiffel.paris/en/the-monument/universal-exhibition",
+      "https://www.britannica.com/topic/International-Exposition-of-1889"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0054",
+    "question": "Which Danish architect won the competition to design the Sydney Opera House?",
+    "answer": "Jørn Utzon",
+    "acceptedAnswers": [
+      "Utzon",
+      "Jorn Utzon"
+    ],
+    "wrongOptions": [
+      "Arne Jacobsen",
+      "Henning Larsen",
+      "Bjarke Ingels"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Utzon resigned in 1966 amid disputes and never saw the finished building in person; it opened in 1973.",
+    "sources": [
+      "https://www.britannica.com/biography/Jorn-Utzon",
+      "https://www.sydneyoperahouse.com/our-story/jorn-utzon",
+      "https://www.smithsonianmag.com/smart-news/architect-sydney-opera-house-wasnt-invited-opening-180956175/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0055",
+    "question": "For which wife did the Mughal emperor Shah Jahan build the Taj Mahal?",
+    "answer": "Mumtaz Mahal",
+    "acceptedAnswers": [
+      "Mumtaz Mahal Begum",
+      "Arjumand Banu Begum"
+    ],
+    "wrongOptions": [
+      "Nur Jahan",
+      "Jahanara Begum",
+      "Akbari Mahal"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "She died in 1631 giving birth to their 14th child, and Shah Jahan was later entombed beside her.",
+    "sources": [
+      "https://www.britannica.com/topic/Taj-Mahal",
+      "https://www.britannica.com/biography/Mumtaz-Mahal",
+      "https://www.nationalgeographic.com/history/history-magazine/article/a-husbands-love-built-the-taj-mahal-but-cost-him-an-empire"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0056",
+    "question": "The Parthenon on the Acropolis of Athens was built as a temple to which goddess?",
+    "answer": "Athena",
+    "acceptedAnswers": [
+      "Athena Parthenos",
+      "Pallas Athena"
+    ],
+    "wrongOptions": [
+      "Artemis",
+      "Hera",
+      "Aphrodite"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "It later served as a church and a mosque before a Venetian cannon shot in 1687 ignited gunpowder stored inside.",
+    "sources": [
+      "https://www.britannica.com/topic/Parthenon",
+      "https://www.history.com/topics/ancient-greece/parthenon",
+      "https://www.worldhistory.org/parthenon/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0057",
+    "question": "What is the official name of the red-orange color of the Golden Gate Bridge?",
+    "answer": "International Orange",
+    "acceptedAnswers": [
+      "International orange"
+    ],
+    "wrongOptions": [
+      "Cadmium Red",
+      "Safety Yellow",
+      "Burnt Sienna"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Consulting architect Irving Morrow chose it; the US Navy had wanted black-and-yellow stripes for visibility.",
+    "sources": [
+      "https://www.goldengate.org/bridge/history-research/bridge-features/color-art-deco-styling/",
+      "https://www.npr.org/2011/04/26/135150942/the-golden-gate-bridges-accidental-color",
+      "https://www.nps.gov/places/000/why-is-the-golden-gate-bridge-orange.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0058",
+    "question": "Which architect designed the curving, titanium-clad Guggenheim Museum in Bilbao?",
+    "answer": "Frank Gehry",
+    "acceptedAnswers": [
+      "Gehry",
+      "Frank O. Gehry"
+    ],
+    "wrongOptions": [
+      "Zaha Hadid",
+      "Santiago Calatrava",
+      "Rem Koolhaas"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Its 1997 opening was so influential on city regeneration that people coined the term 'Bilbao effect'.",
+    "sources": [
+      "https://www.britannica.com/topic/Guggenheim-Museum-Bilbao",
+      "https://domusweb.it/en/buildings/guggenheim-museum-bilbao.html",
+      "https://www.designingbuildings.co.uk/wiki/Guggenheim_Museum,_Bilbao"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0059",
+    "question": "Which American architect designed Fallingwater, the Pennsylvania house built partly over a waterfall?",
+    "answer": "Frank Lloyd Wright",
+    "acceptedAnswers": [
+      "Wright",
+      "F. L. Wright"
+    ],
+    "wrongOptions": [
+      "Louis Sullivan",
+      "Philip Johnson",
+      "I. M. Pei"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "It was built as a weekend retreat for the Kaufmann family, owners of a Pittsburgh department store.",
+    "sources": [
+      "https://www.britannica.com/place/Fallingwater",
+      "https://fallingwater.org/history/the-kaufmanns-fallingwater/designing-fallingwater",
+      "https://smarthistory.org/frank-lloyd-wright-fallingwater"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0060",
+    "question": "In which Italian city does the famous Leaning Tower stand?",
+    "answer": "Pisa",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Florence",
+      "Venice",
+      "Rome"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The tower began to tilt during construction in the 12th century because it was built on soft ground, and building took about 200 years.",
+    "sources": [
+      "https://www.britannica.com/topic/Leaning-Tower-of-Pisa",
+      "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0061",
+    "question": "The Chrysler Building in New York is an icon of which architectural style?",
+    "answer": "Art Deco",
+    "acceptedAnswers": [
+      "Art Déco"
+    ],
+    "wrongOptions": [
+      "Brutalism",
+      "Gothic Revival",
+      "Bauhaus"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Its steel spire was secretly assembled inside the building and raised through the roof in 1929, helping it briefly overtake the Eiffel Tower as tallest.",
+    "sources": [
+      "https://britannica.com/topic/Chrysler-Building",
+      "https://smarthistory.org/?p=16908",
+      "https://www.britannica.com/biography/William-Van-Alen",
+      "https://en.wikipedia.org/wiki/Chrysler_Building"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0062",
+    "question": "Which architect founded the Bauhaus design school in Weimar in 1919?",
+    "answer": "Walter Gropius",
+    "acceptedAnswers": [
+      "Gropius"
+    ],
+    "wrongOptions": [
+      "Le Corbusier",
+      "Adolf Loos",
+      "Peter Behrens"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The school's motto was to unite art, craft and technology, and Nazi pressure forced it to close in 1933.",
+    "sources": [
+      "https://www.britannica.com/topic/Bauhaus",
+      "https://www.metmuseum.org/essays/the-bauhaus-1919-1933",
+      "https://www.getty.edu/research/exhibitions_events/exhibitions/bauhaus/new_artist/history/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0063",
+    "question": "In London, what does the name 'Big Ben' strictly refer to?",
+    "answer": "The Great Bell",
+    "acceptedAnswers": [
+      "The bell",
+      "Great Bell",
+      "The great bell inside the tower"
+    ],
+    "wrongOptions": [
+      "The clock face",
+      "The clock tower",
+      "The Palace of Westminster"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The tower itself was officially renamed Elizabeth Tower in 2012 for Queen Elizabeth II's Diamond Jubilee.",
+    "sources": [
+      "https://www.britannica.com/topic/Big-Ben-clock-London",
+      "https://artsandculture.google.com/story/ogUR_f3yuSZ_Dw",
+      "https://www.history.com/news/how-did-big-ben-get-its-name"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0064",
+    "question": "Which US national park is most associated with Ansel Adams's black-and-white landscape photographs?",
+    "answer": "Yosemite National Park",
+    "acceptedAnswers": [
+      "Yosemite"
+    ],
+    "wrongOptions": [
+      "Yellowstone National Park",
+      "Grand Canyon National Park",
+      "Zion National Park"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Adams co-founded Group f/64 and helped develop the Zone System for controlling exposure and tone.",
+    "sources": [
+      "https://www.theartstory.org/artist/adams-ansel/",
+      "https://www.whitney.org/artists/7722",
+      "https://art.state.gov/personnel/ansel_adams/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0065",
+    "question": "The Brooklyn Bridge, opened in 1883, spans which New York waterway?",
+    "answer": "East River",
+    "acceptedAnswers": [
+      "The East River"
+    ],
+    "wrongOptions": [
+      "Hudson River",
+      "Harlem River",
+      "Delaware River"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Its designer John Roebling died of tetanus after a ferry accident before construction even began.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/may-24/brooklyn-bridge-opens",
+      "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/brooklyn-bridge",
+      "https://kids.britannica.com/students/article/Brooklyn-Bridge/318119"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0066",
+    "question": "Which Dutch post-Impressionist painted a famous series of Sunflowers in Arles in 1888?",
+    "answer": "Vincent van Gogh",
+    "acceptedAnswers": [
+      "Van Gogh",
+      "Vincent Van Gogh"
+    ],
+    "wrongOptions": [
+      "Claude Monet",
+      "Paul Cézanne",
+      "Johannes Vermeer"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Van Gogh hoped the bright sunflower paintings would decorate the room of his friend Paul Gauguin in the Yellow House.",
+    "sources": [
+      "https://www.britannica.com/topic/Sunflowers-by-Van-Gogh",
+      "https://en.wikipedia.org/wiki/Sunflowers_(Van_Gogh_series)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0067",
+    "question": "Which kind of arch is the signature structural feature of Gothic architecture?",
+    "answer": "Pointed arch",
+    "acceptedAnswers": [
+      "Pointed",
+      "Ogival arch",
+      "Lancet arch"
+    ],
+    "wrongOptions": [
+      "Round arch",
+      "Horseshoe arch",
+      "Elliptical arch"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Gothic building began in the 1140s at the abbey church of Saint-Denis near Paris.",
+    "sources": [
+      "https://www.britannica.com/topic/Gothic-architecture",
+      "https://smarthistory.org/gothic",
+      "https://www.ebsco.com/research-starters/architecture/gothic-architecture"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0068",
+    "question": "Which businessman founded Kodak and, in 1888, launched a simple camera sold with the slogan 'You press the button, we do the rest'?",
+    "answer": "George Eastman",
+    "acceptedAnswers": [
+      "Eastman"
+    ],
+    "wrongOptions": [
+      "Thomas Edison",
+      "Louis Daguerre",
+      "Edwin Land"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "The first Kodak came loaded with film for 100 exposures, and the whole camera was mailed back for processing.",
+    "sources": [
+      "https://www.britannica.com/money/George-Eastman",
+      "https://spectrum.ieee.org/september-1888-george-eastman-patents-his-kodak-camera",
+      "https://en.wikipedia.org/wiki/You_Press_the_Button,_We_Do_the_Rest"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0069",
+    "question": "Brutalist architecture is best known for heavy use of which raw building material?",
+    "answer": "Concrete",
+    "acceptedAnswers": [
+      "Raw concrete",
+      "Béton brut",
+      "Reinforced concrete"
+    ],
+    "wrongOptions": [
+      "Glass",
+      "Timber",
+      "Marble"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "Landmarks of the style include London's Barbican Estate and Boston City Hall.",
+    "sources": [
+      "https://britannica.com/art/Brutalism-architecture",
+      "https://www.tate.org.uk/art/art-terms/b/brutalism",
+      "https://www.riba.org/explore-architecture/Brutalism"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0070",
+    "question": "Which Roman amphitheatre, begun under Emperor Vespasian, was famous for gladiator contests?",
+    "answer": "Colosseum",
+    "acceptedAnswers": [
+      "Coliseum",
+      "Flavian Amphitheatre",
+      "The Colosseum"
+    ],
+    "wrongOptions": [
+      "Pantheon",
+      "Circus Maximus",
+      "Baths of Caracalla"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "easy",
+    "funFact": "It opened in AD 80 with 100 days of games and could hold roughly 50,000 spectators.",
+    "sources": [
+      "https://www.britannica.com/topic/Colosseum",
+      "https://www.history.com/topics/ancient-history/colosseum",
+      "https://www.worldhistory.org/colosseum/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0071",
+    "question": "Which Chinese-American architect designed the glass pyramid at the Louvre's main courtyard, opened in 1989?",
+    "answer": "I. M. Pei",
+    "acceptedAnswers": [
+      "Pei",
+      "Ieoh Ming Pei",
+      "I.M. Pei"
+    ],
+    "wrongOptions": [
+      "Frank Gehry",
+      "Tadao Ando",
+      "Renzo Piano"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Many Parisians disliked the pyramid when it was announced, yet it became the museum's main entrance.",
+    "sources": [
+      "https://www.britannica.com/topic/Louvre-Pyramid",
+      "https://www.louvre.fr/en/explore/the-palace/a-pyramid-for-a-symbol",
+      "https://www.theartnewspaper.com/2019/03/29/thirty-years-on-louvres-pyramid-scheme-pays-off"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0072",
+    "question": "Which architect created Habitat 67, the stacked concrete-box housing complex built for Montreal's Expo 67?",
+    "answer": "Moshe Safdie",
+    "acceptedAnswers": [
+      "Safdie"
+    ],
+    "wrongOptions": [
+      "Arthur Erickson",
+      "Daniel Libeskind",
+      "Louis Kahn"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Safdie developed the concept as his McGill architecture thesis, then built it as a young architect in his twenties.",
+    "sources": [
+      "https://thecanadianencyclopedia.ca/en/article/habitat-67",
+      "https://www.britannica.com/place/Habitat-67",
+      "https://en.wikipedia.org/wiki/Habitat_67"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0073",
+    "question": "In 2004, who became the first woman to win the Pritzker Architecture Prize?",
+    "answer": "Zaha Hadid",
+    "acceptedAnswers": [
+      "Hadid",
+      "Dame Zaha Hadid"
+    ],
+    "wrongOptions": [
+      "Julia Morgan",
+      "Maya Lin",
+      "Eileen Gray"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Born in Baghdad, she later won Britain's Stirling Prize two years running, in 2010 and 2011.",
+    "sources": [
+      "https://www.pritzkerprize.com/laureates/2004",
+      "https://www.britannica.com/biography/Zaha-Hadid",
+      "https://www.npr.org/2004/03/22/1781764/zaha-hadid-wins-pritzker-architectural-prize"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0074",
+    "question": "Which modernist architect, famed for the maxim 'less is more', designed New York's Seagram Building and the Barcelona Pavilion?",
+    "answer": "Ludwig Mies van der Rohe",
+    "acceptedAnswers": [
+      "Mies van der Rohe",
+      "Mies"
+    ],
+    "wrongOptions": [
+      "Le Corbusier",
+      "Walter Gropius",
+      "Eero Saarinen"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "He was the last director of the Bauhaus before moving to the United States in 1937.",
+    "sources": [
+      "https://www.dwell.com/article/mies-van-der-rohe-buildings-662369f1",
+      "https://www.archdaily.com/350573",
+      "https://savingplaces.org/stories/mies-van-der-rohe-architectural-visionary"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0075",
+    "question": "Which anonymous British street artist's Girl with Balloon partly shredded itself right after selling at a 2018 Sotheby's auction?",
+    "answer": "Banksy",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Damien Hirst",
+      "Jeff Koons",
+      "Shepard Fairey"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "The half-shredded work was renamed Love is in the Bin and resold in 2021 for about 18.6 million pounds.",
+    "sources": [
+      "https://www.sothebys.com/en/articles/latest-banksy-artwork-love-is-in-the-bin-created-live-at-auction",
+      "https://www.pbs.org/newshour/arts/shredded-banksy-artwork-sells-for-25-4-million-at-auction"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0076",
+    "question": "Which Wonder of the Ancient World did the arsonist Herostratus burn down, reportedly to make his name famous?",
+    "answer": "Temple of Artemis at Ephesus",
+    "acceptedAnswers": [
+      "Temple of Artemis",
+      "Artemision",
+      "Temple of Diana at Ephesus"
+    ],
+    "wrongOptions": [
+      "Colossus of Rhodes",
+      "Lighthouse of Alexandria",
+      "Hanging Gardens of Babylon"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Ephesians tried to erase his name from memory, which only made 'herostratic fame' a lasting phrase.",
+    "sources": [
+      "https://www.britannica.com/biography/Herostratus",
+      "https://britannica.com/topic/Temple-of-Artemis-temple-Ephesus-Turkey",
+      "https://en.wikipedia.org/wiki/Herostratus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0077",
+    "question": "Which British architect designed the Millau Viaduct in southern France?",
+    "answer": "Norman Foster",
+    "acceptedAnswers": [
+      "Foster",
+      "Lord Foster",
+      "Foster + Partners"
+    ],
+    "wrongOptions": [
+      "Richard Rogers",
+      "Santiago Calatrava",
+      "Renzo Piano"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Its tallest mast reaches about 343 metres, higher than the Eiffel Tower.",
+    "sources": [
+      "https://www.ice.org.uk/what-is-civil-engineering/projects/millau-viaduct/",
+      "https://www.france.fr/en/article/viaduc-millau/",
+      "https://structurae.net/en/structures/millau-viaduct"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0078",
+    "question": "Which Brazilian architect designed Brasília's landmark public buildings, including the National Congress and the cathedral?",
+    "answer": "Oscar Niemeyer",
+    "acceptedAnswers": [
+      "Niemeyer"
+    ],
+    "wrongOptions": [
+      "Paulo Mendes da Rocha",
+      "Lina Bo Bardi",
+      "Luis Barragán"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Urban planner Lúcio Costa laid out the city's plan, often compared to an airplane or a bird, and it was inaugurated in 1960.",
+    "sources": [
+      "https://www.ebsco.com/research-starters/history/brazil-builds-new-capital-city",
+      "https://artsandculture.google.com/story/gQWhbW5dEtjbpw",
+      "https://daily.jstor.org/building-bras"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0079",
+    "question": "In a Gothic cathedral, what is the job of the flying buttress?",
+    "answer": "Brace the walls against the roof's outward thrust",
+    "acceptedAnswers": [
+      "Support the walls",
+      "Resist the thrust of the vault",
+      "Carry the outward push of the roof to outer piers"
+    ],
+    "wrongOptions": [
+      "Carry rainwater away from the roof",
+      "Hold stained glass in place",
+      "Support the bell tower"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "By taking the load outside, it let builders raise thin walls with huge stained-glass windows.",
+    "sources": [
+      "https://www.britannica.com/technology/flying-buttress",
+      "https://projects.mcah.columbia.edu/amiens-arthum/node/3597.html",
+      "https://en.wikipedia.org/wiki/Flying_buttress"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0080",
+    "question": "Which French photographer, a Magnum Photos co-founder, is linked with the idea of 'the decisive moment'?",
+    "answer": "Henri Cartier-Bresson",
+    "acceptedAnswers": [
+      "Cartier-Bresson",
+      "HCB"
+    ],
+    "wrongOptions": [
+      "Robert Doisneau",
+      "Brassaï",
+      "Eugène Atget"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "His 1952 book's French title was 'Images à la sauvette', roughly 'images on the run'.",
+    "sources": [
+      "https://www.britannica.com/facts/Henri-Cartier-Bresson",
+      "https://www.magnumphotos.com/artist/henri-cartier-bresson/",
+      "https://www.metmuseum.org/toah/hd/cabr/hd_cabr.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0081",
+    "question": "Which photographer took the 1936 Great Depression image 'Migrant Mother'?",
+    "answer": "Dorothea Lange",
+    "acceptedAnswers": [
+      "Lange"
+    ],
+    "wrongOptions": [
+      "Walker Evans",
+      "Margaret Bourke-White",
+      "Gordon Parks"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "She shot it for the Resettlement Administration at a pea-pickers' camp in Nipomo, California, taking only six exposures.",
+    "sources": [
+      "https://www.moma.org/collection/works/50989",
+      "https://www.loc.gov/exhibitions/images-from-americas-library/about-this-exhibition/icons/dorothea-lange-migrant-mother/",
+      "https://www.getty.edu/education/teachers/classroom_resources/curricula/dorothea_lange/lange_ib_migrantm.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0082",
+    "question": "Which design duo created the Eames Lounge Chair and Ottoman, introduced in 1956?",
+    "answer": "Charles and Ray Eames",
+    "acceptedAnswers": [
+      "Eames",
+      "Charles Eames and Ray Eames",
+      "Ray and Charles Eames"
+    ],
+    "wrongOptions": [
+      "Eero Saarinen and Florence Knoll",
+      "Arne Jacobsen and Poul Kjærholm",
+      "Alvar and Aino Aalto"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Charles Eames said he wanted it to have the warm, receptive look of a well-used first baseman's mitt, a modern take on the English club chair.",
+    "sources": [
+      "https://www.hermanmiller.com/products/seating/lounge-seating/eames-lounge-chair-and-ottoman/",
+      "https://www.thehenryford.org/collections-and-research/digital-collections/artifact/148518",
+      "https://www.dwell.com/article/the-history-behind-americas-favorite-chair-the-eames-lounge-and-ottoman-2f83e1b8",
+      "https://en.wikipedia.org/wiki/Eames_Lounge_Chair"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0083",
+    "question": "Which architect designed the current St Paul's Cathedral in London after the Great Fire of 1666?",
+    "answer": "Christopher Wren",
+    "acceptedAnswers": [
+      "Sir Christopher Wren",
+      "Wren"
+    ],
+    "wrongOptions": [
+      "Inigo Jones",
+      "Nicholas Hawksmoor",
+      "John Vanbrugh"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "The cathedral was declared complete in 1710, within Wren's lifetime, and he is buried inside it.",
+    "sources": [
+      "https://www.britannica.com/topic/Saint-Pauls-Cathedral-London",
+      "https://londonmuseum.org.uk/collections/london-stories/a-history-of-st-pauls-cathedral",
+      "https://www.stpauls.co.uk/our-timeline"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0084",
+    "question": "Which architect pair designed the Centre Pompidou in Paris, with its pipes and escalators on the outside?",
+    "answer": "Renzo Piano and Richard Rogers",
+    "acceptedAnswers": [
+      "Piano and Rogers",
+      "Richard Rogers and Renzo Piano",
+      "Rogers and Piano"
+    ],
+    "wrongOptions": [
+      "Norman Foster and Jean Nouvel",
+      "Herzog and de Meuron",
+      "Frank Gehry and Rem Koolhaas"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "The exterior pipes are color-coded: blue for air, green for water, yellow for electricity and red for circulation.",
+    "sources": [
+      "https://www.centrepompidou.fr/en/pompidou-plus/magazine/article/architectural-secrets-the-pipes-of-the-centre-pompidou",
+      "https://www.dezeen.com/2019/11/05/centre-pompidou-piano-rogers-high-tech-architecture/",
+      "https://kids.britannica.com/students/assembly/view/319522"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0085",
+    "question": "Which Muslim dynasty built the Alhambra palace complex in Granada?",
+    "answer": "Nasrid dynasty",
+    "acceptedAnswers": [
+      "Nasrids",
+      "Nasrid",
+      "Banu Nasr"
+    ],
+    "wrongOptions": [
+      "Abbasid dynasty",
+      "Almohad dynasty",
+      "Ottoman dynasty"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "The name comes from Arabic 'al-Hamra', meaning 'the red one', probably for the color of its walls.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/15202/Alhambra",
+      "https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-one/nasrid-rule-in-spain",
+      "https://www.history.com/articles/alhambra"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0086",
+    "question": "Which Khmer king built Angkor Wat as a Hindu temple dedicated to Vishnu?",
+    "answer": "Suryavarman II",
+    "acceptedAnswers": [
+      "Suryavarman 2"
+    ],
+    "wrongOptions": [
+      "Jayavarman VII",
+      "Indravarman I",
+      "Yasovarman I"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "It gradually became a Buddhist site, and its towers now appear on Cambodia's national flag.",
+    "sources": [
+      "https://www.britannica.com/topic/Angkor-Wat",
+      "https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths",
+      "https://www.worldhistory.org/Angkor_Wat/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0087",
+    "question": "Which Renaissance architect built the great dome of Florence Cathedral without a full wooden support frame?",
+    "answer": "Filippo Brunelleschi",
+    "acceptedAnswers": [
+      "Brunelleschi"
+    ],
+    "wrongOptions": [
+      "Michelangelo",
+      "Leon Battista Alberti",
+      "Donato Bramante"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Work on the dome ran from 1420 to 1436, and it remains the largest masonry dome ever built.",
+    "sources": [
+      "https://www.worldhistory.org/Filippo_Brunelleschi/",
+      "https://www.nationalgeographic.com/magazine/article/Il-Duomo",
+      "https://science.howstuffworks.com/engineering/architecture/brunelleschis-dome.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0088",
+    "question": "Which ancient people carved the rock-cut city of Petra, including its Treasury, in present-day Jordan?",
+    "answer": "Nabataeans",
+    "acceptedAnswers": [
+      "Nabateans",
+      "Nabataean",
+      "Nabatean"
+    ],
+    "wrongOptions": [
+      "Phoenicians",
+      "Hittites",
+      "Philistines"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Wealthy from the incense and spice trade, they kept Petra hidden from Europe until 1812, when Johann Burckhardt reached it.",
+    "sources": [
+      "https://www.nationalgeographic.com/history/article/lost-city-petra",
+      "https://courses.lumenlearning.com/atd-herkimer-arthistory1/chapter/petra-an-introduction/",
+      "https://www.mentalfloss.com/science/archaeology/12-rosy-red-facts-about-petra"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0089",
+    "question": "Which French engineer designed the iron skeleton hidden inside the Statue of Liberty?",
+    "answer": "Gustave Eiffel",
+    "acceptedAnswers": [
+      "Eiffel",
+      "Alexandre Gustave Eiffel"
+    ],
+    "wrongOptions": [
+      "Ferdinand de Lesseps",
+      "Georges-Eugène Haussmann",
+      "Henri Labrouste"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Eugène Viollet-le-Duc began the engineering but died in 1879, so Eiffel took over the structure.",
+    "sources": [
+      "https://www.nps.gov/stli/historyculture/alexandre-gustave-eiffel.htm",
+      "https://www.nps.gov/museum/exhibits/statue_liberty/constructing_liberty.html",
+      "https://britannica.com/topic/Statue-of-Liberty"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0090",
+    "question": "Which gardener-turned-architect designed the glass-and-iron Crystal Palace for the 1851 Great Exhibition in London?",
+    "answer": "Joseph Paxton",
+    "acceptedAnswers": [
+      "Paxton",
+      "Sir Joseph Paxton"
+    ],
+    "wrongOptions": [
+      "Isambard Kingdom Brunel",
+      "Augustus Pugin",
+      "Charles Barry"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "medium",
+    "funFact": "Paxton drew on his greenhouse work at Chatsworth; the palace was later moved to Sydenham and burned down in 1936.",
+    "sources": [
+      "https://www.britannica.com/print/article/145293",
+      "https://victorianweb.org/history/1851/wenham.html",
+      "https://en.wikipedia.org/wiki/The_Crystal_Palace"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0091",
+    "question": "Which two architects designed the Byzantine church of Hagia Sophia for Emperor Justinian?",
+    "answer": "Anthemius of Tralles and Isidore of Miletus",
+    "acceptedAnswers": [
+      "Isidore of Miletus and Anthemius of Tralles",
+      "Anthemius and Isidore"
+    ],
+    "wrongOptions": [
+      "Apollodorus of Damascus and Rabirius",
+      "Ictinus and Callicrates",
+      "Sinan and Davut Agha"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "Its first dome collapsed after an earthquake in 558 and was rebuilt higher by Isidore the Younger.",
+    "sources": [
+      "https://www.britannica.com/summary/Hagia-Sophia",
+      "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/hagia-sophia",
+      "https://en.wikipedia.org/wiki/Anthemius_of_Tralles"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0092",
+    "question": "Which architect designed Chicago's Home Insurance Building (1885), often called the first skyscraper?",
+    "answer": "William Le Baron Jenney",
+    "acceptedAnswers": [
+      "Jenney",
+      "William Jenney"
+    ],
+    "wrongOptions": [
+      "Daniel Burnham",
+      "Louis Sullivan",
+      "Henry Hobson Richardson"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "Its metal skeleton helped carry the walls' weight, a key step toward modern tall buildings.",
+    "sources": [
+      "https://www.britannica.com/place/Home-Insurance-Company-Building",
+      "https://www.architecture.org/online-resources/buildings-of-chicago/home-insurance-building",
+      "https://en.wikipedia.org/wiki/William_Le_Baron_Jenney"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0093",
+    "question": "Which Bangladeshi-American structural engineer pioneered the 'tube' system used in Chicago's John Hancock Center and Sears (Willis) Tower?",
+    "answer": "Fazlur Rahman Khan",
+    "acceptedAnswers": [
+      "Fazlur Khan",
+      "Fazlur R. Khan"
+    ],
+    "wrongOptions": [
+      "Ove Arup",
+      "Pier Luigi Nervi",
+      "Buckminster Fuller"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "He worked at Skidmore, Owings & Merrill, where his tube designs let towers rise higher using less steel.",
+    "sources": [
+      "https://www.autodesk.com/design-make/articles/fazlur-khan",
+      "https://kids.britannica.com/students/article/Fazlur-R-Khan/634228",
+      "https://arch.iit.edu/life/john-hancock-center-tops-out"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0094",
+    "question": "Which Frenchman made 'View from the Window at Le Gras', the oldest surviving camera photograph, in the 1820s?",
+    "answer": "Nicéphore Niépce",
+    "acceptedAnswers": [
+      "Niépce",
+      "Nicephore Niepce",
+      "Joseph Nicéphore Niépce"
+    ],
+    "wrongOptions": [
+      "Louis Daguerre",
+      "William Henry Fox Talbot",
+      "Hippolyte Bayard"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "Made on a pewter plate, it required an exposure of many hours, and it is now kept at the University of Texas.",
+    "sources": [
+      "https://www.hrc.utexas.edu/niepce-heliograph/",
+      "https://www.worldhistory.org/image/17208",
+      "https://en.wikipedia.org/wiki/View_from_the_Window_at_Le_Gras"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0095",
+    "question": "Who in 2018 became the first Indian architect to win the Pritzker Architecture Prize?",
+    "answer": "Balkrishna Doshi",
+    "acceptedAnswers": [
+      "B. V. Doshi",
+      "Balkrishna Vithaldas Doshi"
+    ],
+    "wrongOptions": [
+      "Charles Correa",
+      "Raj Rewal",
+      "Laurie Baker"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "He worked with Le Corbusier in Paris and designed the low-cost Aranya housing township in Indore.",
+    "sources": [
+      "https://www.dezeen.com/2018/03/07/balkrishna-vithaldas-doshi-pritzker-architecture-prize-2018/",
+      "https://www.npr.org/transcripts/591191738",
+      "https://www.aljazeera.com/amp/features/2018/3/7/balkrishna-doshi-indias-first-pritzker-prize-winner"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0096",
+    "question": "Which Shinto shrine complex in Mie Prefecture, Japan, has its buildings ritually rebuilt every 20 years?",
+    "answer": "Ise Grand Shrine",
+    "acceptedAnswers": [
+      "Ise Jingu",
+      "Ise Shrine",
+      "Jingu",
+      "Ise Jingū"
+    ],
+    "wrongOptions": [
+      "Itsukushima Shrine",
+      "Meiji Shrine",
+      "Izumo Taisha"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "The rebuilding ritual, shikinen sengu, has gone on for about 1,300 years, passing carpentry skills down the generations.",
+    "sources": [
+      "https://www.britannica.com/topic/Ise-Shrine",
+      "https://www.nationalgeographic.com/travel/article/this-japanese-shrine-is-torn-down-every-20-years",
+      "https://www.weforum.org/stories/2019/04/japans-holiest-shrine-is-pulled-down-and-rebuilt-every-20-years-on-purpose/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0097",
+    "question": "In which year did the first Tacoma Narrows Bridge twist apart in a windstorm?",
+    "answer": "1940",
+    "acceptedAnswers": [
+      "Nov 7 1940",
+      "November 1940"
+    ],
+    "wrongOptions": [
+      "1936",
+      "1944",
+      "1951"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "It had opened only months earlier; the one known 'victim' was a dog named Tubby left in a car.",
+    "sources": [
+      "https://www.wsdot.wa.gov/TNBHistory/Collapse.htm",
+      "https://www.britannica.com/EBchecked/topic/580046/Tacoma-Narrows-Bridge",
+      "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0098",
+    "question": "Which Egyptian architect championed mud-brick building and designed the village of New Gourna near Luxor?",
+    "answer": "Hassan Fathy",
+    "acceptedAnswers": [
+      "Fathy"
+    ],
+    "wrongOptions": [
+      "Mohamed Makiya",
+      "Rifat Chadirji",
+      "Geoffrey Bawa"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "The village story first appeared in 1969 as 'Gourna: A Tale of Two Villages', and was retitled 'Architecture for the Poor' for its 1973 University of Chicago edition.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hassan_Fathy",
+      "https://press.uchicago.edu/ucp/books/book/chicago/A/bo3641441.html",
+      "https://www.aljazeera.com/indepth/features/2017/03/hassan-fathy-google-inspired-works-170323084504344.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0099",
+    "question": "Which Japanese architect designed the Church of the Light in Ibaraki, Osaka, where a cross cut into a concrete wall lets in daylight?",
+    "answer": "Tadao Ando",
+    "acceptedAnswers": [
+      "Ando",
+      "Andō Tadao"
+    ],
+    "wrongOptions": [
+      "Kenzo Tange",
+      "Kengo Kuma",
+      "Toyo Ito"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "Ando had no formal architecture degree; he trained by traveling and studying buildings and once worked as a boxer.",
+    "sources": [
+      "https://www.britannica.com/place/Church-of-Light",
+      "https://www.britannica.com/biography/Ando-Tadao",
+      "https://en.wikipedia.org/wiki/Church_of_the_Light"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "art-0100",
+    "question": "Which British critic popularised the term 'Brutalism' in a 1955 essay, linking it to the architecture of Peter and Alison Smithson?",
+    "answer": "Reyner Banham",
+    "acceptedAnswers": [
+      "Banham"
+    ],
+    "wrongOptions": [
+      "Nikolaus Pevsner",
+      "John Summerson",
+      "Kenneth Frampton"
+    ],
+    "category": "Art & Architecture",
+    "difficulty": "hard",
+    "funFact": "The name puns on 'béton brut', raw concrete. Swedish architect Hans Asplund had already used 'nybrutalism' in 1950 for a house in Uppsala.",
+    "sources": [
+      "https://www.tate.org.uk/art/art-terms/b/brutalism",
+      "https://en.wikipedia.org/wiki/Brutalist_architecture",
+      "https://www.architecture.com/explore-architecture/brutalism"
+    ],
+    "timeSensitive": false
+  }
+]

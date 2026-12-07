@@ -1,0 +1,2160 @@
+[
+  {
+    "id": "pol-0001",
+    "question": "Cleopatra VII, the famous queen of Egypt, belonged to which ruling dynasty?",
+    "answer": "Ptolemaic dynasty",
+    "acceptedAnswers": [
+      "Ptolemaic",
+      "Ptolemies",
+      "Ptolemy dynasty"
+    ],
+    "wrongOptions": [
+      "Ramesside dynasty",
+      "Seleucid dynasty",
+      "Thutmosid dynasty"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "She is said to have been the first of her Macedonian-Greek family to bother learning the Egyptian language.",
+    "sources": [
+      "https://britannica.com/facts/Cleopatra-queen-of-Egypt",
+      "https://en.wikipedia.org/wiki/Cleopatra"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0002",
+    "question": "Which extra imperial title did Parliament give Queen Victoria in 1876?",
+    "answer": "Empress of India",
+    "acceptedAnswers": [
+      "Empress of India (Kaisar-i-Hind)",
+      "Kaisar-i-Hind"
+    ],
+    "wrongOptions": [
+      "Empress of Africa",
+      "Empress of the Seas",
+      "Empress of the Commonwealth"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The idea was pushed by Prime Minister Disraeli, and Victoria was proclaimed Empress at a grand durbar in Delhi on 1 January 1877.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Titles_Act_1876",
+      "https://university.open.ac.uk/research-projects/making-britain/content/queen-victoria-becomes-empress-india"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0003",
+    "question": "Who was the first President of the United States?",
+    "answer": "George Washington",
+    "acceptedAnswers": [
+      "Washington",
+      "President Washington"
+    ],
+    "wrongOptions": [
+      "John Adams",
+      "Thomas Jefferson",
+      "Benjamin Franklin"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "He was chosen unanimously by the Electoral College in both 1789 and 1792, and then retired after two terms.",
+    "sources": [
+      "https://www.mountvernon.org/digital-encyclopedia/article/presidential-election-of-1789/",
+      "https://www.britannica.com/biography/George-Washington",
+      "https://en.wikipedia.org/wiki/George_Washington"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0004",
+    "question": "Who was the last Tudor monarch of England?",
+    "answer": "Elizabeth I",
+    "acceptedAnswers": [
+      "Queen Elizabeth I",
+      "Elizabeth Tudor"
+    ],
+    "wrongOptions": [
+      "Mary I",
+      "Edward VI",
+      "Henry VIII"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "She died childless in 1603, and the crown passed to her Scottish cousin James VI, who united the English and Scottish thrones.",
+    "sources": [
+      "https://www.royal.uk/elizabeth-i",
+      "https://www.hrp.org.uk/blog/the-death-and-succession-of-elizabeth-i/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0005",
+    "question": "Which French king, nicknamed the Sun King, turned Versailles into the grand seat of his court?",
+    "answer": "Louis XIV",
+    "acceptedAnswers": [
+      "Louis 14",
+      "Louis the Fourteenth"
+    ],
+    "wrongOptions": [
+      "Louis XVI",
+      "Louis XIII",
+      "Henry IV"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "He came to the throne at age four and reigned for more than 72 years, one of the longest reigns in history.",
+    "sources": [
+      "https://www.history.com/topics/france/louis-xiv",
+      "https://www.worldhistory.org/Louis_XIV_of_France/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0006",
+    "question": "Who proclaimed the founding of the People's Republic of China on 1 October 1949?",
+    "answer": "Mao Zedong",
+    "acceptedAnswers": [
+      "Mao",
+      "Chairman Mao",
+      "Mao Tse-tung"
+    ],
+    "wrongOptions": [
+      "Chiang Kai-shek",
+      "Zhou Enlai",
+      "Deng Xiaoping"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The proclamation ended a civil war against the Nationalist government, which later that year relocated to Taiwan.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/October-1/mao-zedong-proclaims-peoples-republic-of-china",
+      "https://origins.osu.edu/read/establishment-peoples-republic-china"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0007",
+    "question": "Which US president was assassinated in Dallas, Texas, in November 1963?",
+    "answer": "John F. Kennedy",
+    "acceptedAnswers": [
+      "Kennedy",
+      "JFK",
+      "John Kennedy",
+      "John Fitzgerald Kennedy"
+    ],
+    "wrongOptions": [
+      "Lyndon B. Johnson",
+      "Dwight D. Eisenhower",
+      "Richard Nixon"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "At 43 he was the youngest person ever elected president, though Theodore Roosevelt was younger when he first took office.",
+    "sources": [
+      "https://www.whitehouse.gov/presidents/john-f-kennedy/",
+      "https://www.history.com/topics/us-presidents/john-f-kennedy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0008",
+    "question": "What is the name for a system in which a monarch is head of state but their powers are limited by a constitution or laws?",
+    "answer": "Constitutional monarchy",
+    "acceptedAnswers": [
+      "Limited monarchy",
+      "Parliamentary monarchy"
+    ],
+    "wrongOptions": [
+      "Absolute monarchy",
+      "Military junta",
+      "Federal republic"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Countries such as Japan, Spain and Sweden are constitutional monarchies, where elected governments hold the real political power.",
+    "sources": [
+      "https://britannica.com/topic/constitutional-monarchy",
+      "https://www.ucl.ac.uk/social-historical-sciences/constitution-unit/constitution-unit-publications/constitution-unit-briefings/what-constitutional-monarchy-and-what-its-role-uk"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0009",
+    "question": "Who was the last emperor of Russia, forced to abdicate in 1917?",
+    "answer": "Nicholas II",
+    "acceptedAnswers": [
+      "Tsar Nicholas II",
+      "Nikolai II",
+      "Nicholas Romanov"
+    ],
+    "wrongOptions": [
+      "Alexander III",
+      "Alexander II",
+      "Peter III"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "He and his family were executed by Bolsheviks in Yekaterinburg in July 1918.",
+    "sources": [
+      "https://www.britannica.com/biography/Nicholas-II-tsar-of-Russia/Abdication-and-death",
+      "https://en.wikipedia.org/wiki/Abdication_of_Nicholas_II"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0010",
+    "question": "Which title did the Italian dictator Benito Mussolini adopt for himself?",
+    "answer": "Il Duce",
+    "acceptedAnswers": [
+      "Duce",
+      "The Duce"
+    ],
+    "wrongOptions": [
+      "Il Principe",
+      "Il Cesare",
+      "Il Console"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Duce comes from the Latin dux, meaning leader, and was also the root of the word duke.",
+    "sources": [
+      "https://www.britannica.com/biography/Benito-Mussolini",
+      "https://en.wikipedia.org/wiki/Duce"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0011",
+    "question": "What word describes a system of government in which power rests with a small group of people?",
+    "answer": "Oligarchy",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Democracy",
+      "Autocracy",
+      "Theocracy"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The word comes from the Greek oligoi, meaning few, and archein, meaning to rule.",
+    "sources": [
+      "https://britannica.com/topic/oligarchy",
+      "https://education.nationalgeographic.org/resource/oligarchy/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0012",
+    "question": "Which monarch holds the record for the longest reign in British history?",
+    "answer": "Elizabeth II",
+    "acceptedAnswers": [
+      "Queen Elizabeth II"
+    ],
+    "wrongOptions": [
+      "Victoria",
+      "George III",
+      "Edward VII"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "In September 2015 she passed Queen Victoria's reign, and in 2022 she became the first British monarch to hold a Platinum Jubilee.",
+    "sources": [
+      "https://www.royal.uk/queen-elizabeth-iis-life-and-reign",
+      "https://www.guinnessworldrecords.com/world-records/longest-reigning-queen/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0013",
+    "question": "What is the term for a government run by religious leaders who claim to rule in the name of a deity?",
+    "answer": "Theocracy",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Meritocracy",
+      "Plutocracy",
+      "Technocracy"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The word comes from the Greek theos, meaning god, and kratos, meaning rule.",
+    "sources": [
+      "https://www.britannica.com/topic/theocracy",
+      "https://en.wikipedia.org/wiki/Theocracy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0014",
+    "question": "Which Russian ruler founded the city of Saint Petersburg in 1703?",
+    "answer": "Peter the Great",
+    "acceptedAnswers": [
+      "Peter I",
+      "Tsar Peter I"
+    ],
+    "wrongOptions": [
+      "Ivan the Terrible",
+      "Catherine the Great",
+      "Alexander I"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "He built it on marshland as a Baltic port and spent part of an earlier European tour working as a shipbuilder in the Netherlands.",
+    "sources": [
+      "https://www.britannica.com/place/St-Petersburg-Russia/History",
+      "https://www.history.com/this-day-in-history/may-27/st-petersburg-founded-by-peter-the-great"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0015",
+    "question": "Which US president issued the Emancipation Proclamation in 1863?",
+    "answer": "Abraham Lincoln",
+    "acceptedAnswers": [
+      "Lincoln"
+    ],
+    "wrongOptions": [
+      "Andrew Johnson",
+      "Ulysses S. Grant",
+      "James Buchanan"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The proclamation covered Confederate-held areas; slavery was abolished nationwide only with the 13th Amendment in 1865.",
+    "sources": [
+      "https://www.britannica.com/summary/Abraham-Lincoln",
+      "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/civil-war-and-reconstruction-1861-1877/lincoln/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0016",
+    "question": "Who became British prime minister in May 1940 and led the country through most of World War II?",
+    "answer": "Winston Churchill",
+    "acceptedAnswers": [
+      "Churchill"
+    ],
+    "wrongOptions": [
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "David Lloyd George"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Voters ejected his party in the July 1945 general election, before the war against Japan had even ended.",
+    "sources": [
+      "https://www.britannica.com/biography/Winston-Churchill",
+      "https://www.gov.uk/government/history/past-prime-ministers/winston-churchill"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0017",
+    "question": "Which US president was elected to the office four times?",
+    "answer": "Franklin D. Roosevelt",
+    "acceptedAnswers": [
+      "FDR",
+      "Franklin Roosevelt",
+      "Franklin Delano Roosevelt"
+    ],
+    "wrongOptions": [
+      "Theodore Roosevelt",
+      "Woodrow Wilson",
+      "Harry S. Truman"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The 22nd Amendment, ratified in 1951, later limited presidents to two elected terms.",
+    "sources": [
+      "https://www.history.com/articles/fdr-four-term-president-22-amendment",
+      "https://constitutioncenter.org/blog/fdrs-third-term-decision-and-the-22nd-amendment/%26lang%3Den"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0018",
+    "question": "Who became King of the United Kingdom on 8 September 2022?",
+    "answer": "Charles III",
+    "acceptedAnswers": [
+      "King Charles III",
+      "Charles",
+      "King Charles",
+      "Prince Charles"
+    ],
+    "wrongOptions": [
+      "Prince William",
+      "Prince Harry",
+      "Prince Andrew"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "At 73 he was the oldest person ever to accede to the British throne, older than William IV, who was 64 in 1830.",
+    "sources": [
+      "https://www.pbs.org/newshour/world/king-charles-iii-takes-the-throne-after-a-lifetime-of-preparation",
+      "https://www.upi.com/Top_News/World-News/2022/09/08/King-Charles-III-73-ascends-as-oldest-British-monarch-to-take-throne/1581662670622/",
+      "https://en.wikipedia.org/wiki/Charles_III"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0019",
+    "question": "Joan of Arc rose to fame by helping France fight against which country in the Hundred Years' War?",
+    "answer": "England",
+    "acceptedAnswers": [
+      "The English"
+    ],
+    "wrongOptions": [
+      "Spain",
+      "Portugal",
+      "Holy Roman Empire"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "She was about 17 when she helped lift the English siege of Orléans in 1429.",
+    "sources": [
+      "https://www.britannica.com/biography/Saint-Joan-of-Arc",
+      "https://www.history.com/topics/middle-ages/siege-of-orleans"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0020",
+    "question": "Which of Henry VIII's wives was the mother of Elizabeth I?",
+    "answer": "Anne Boleyn",
+    "acceptedAnswers": [
+      "Anne Boleyn (second wife)"
+    ],
+    "wrongOptions": [
+      "Jane Seymour",
+      "Catherine of Aragon",
+      "Catherine Howard"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Anne was beheaded in 1536 after Henry accused her of treason and adultery, when Elizabeth was not yet three.",
+    "sources": [
+      "https://www.britannica.com/topic/The-six-wives-of-Henry-VIII",
+      "https://www.rmg.co.uk/stories/royal-history/who-were-henry-viiis-wives"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0021",
+    "question": "Who became the first chancellor of West Germany in 1949?",
+    "answer": "Konrad Adenauer",
+    "acceptedAnswers": [
+      "Adenauer"
+    ],
+    "wrongOptions": [
+      "Ludwig Erhard",
+      "Kurt Schumacher",
+      "Theodor Heuss"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "He was 73 when elected and was expected to be a caretaker, yet he served until 1963.",
+    "sources": [
+      "https://www.Britannica.Com/biography/Konrad-Adenauer",
+      "https://european-union.europa.eu/principles-countries-history/history-eu/eu-pioneers/konrad-adenauer_uk",
+      "https://en.wikipedia.org/wiki/Konrad_Adenauer"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0022",
+    "question": "Which Egyptian president announced the nationalisation of the Suez Canal in July 1956?",
+    "answer": "Gamal Abdel Nasser",
+    "acceptedAnswers": [
+      "Nasser",
+      "Gamal Nasser"
+    ],
+    "wrongOptions": [
+      "Anwar Sadat",
+      "Hosni Mubarak",
+      "Muhammad Naguib"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Britain, France and Israel invaded in response, but withdrew under pressure from the United States, the Soviet Union and the UN.",
+    "sources": [
+      "https://history.state.gov/milestones/1953-1960/suez",
+      "https://www.britannica.com/biography/Gamal-Abdel-Nasser",
+      "https://en.wikipedia.org/wiki/Suez_Crisis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0023",
+    "question": "Which British prime minister led the government that launched the National Health Service in 1948?",
+    "answer": "Clement Attlee",
+    "acceptedAnswers": [
+      "Attlee",
+      "Clement Richard Attlee"
+    ],
+    "wrongOptions": [
+      "Winston Churchill",
+      "Harold Macmillan",
+      "Anthony Eden"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "His party won a landslide in July 1945 with 393 seats, ousting wartime leader Winston Churchill.",
+    "sources": [
+      "https://www.nationalarchives.gov.uk/education/resources/attlees-britain/nhs/",
+      "https://www.britannica.com/biography/Clement-Attlee",
+      "https://en.wikipedia.org/wiki/Clement_Attlee"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0024",
+    "question": "Who became the first president of independent Kenya in 1964?",
+    "answer": "Jomo Kenyatta",
+    "acceptedAnswers": [
+      "Kenyatta",
+      "Mzee Jomo Kenyatta"
+    ],
+    "wrongOptions": [
+      "Tom Mboya",
+      "Daniel arap Moi",
+      "Oginga Odinga"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "His adopted first name, Jomo, is usually translated as burning spear; he was prime minister in 1963 before becoming president.",
+    "sources": [
+      "https://www.britannica.com/biography/Jomo-Kenyatta",
+      "https://en.wikipedia.org/wiki/Jomo_Kenyatta"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0025",
+    "question": "Who was the first chancellor of the German Empire, proclaimed in 1871?",
+    "answer": "Otto von Bismarck",
+    "acceptedAnswers": [
+      "Bismarck"
+    ],
+    "wrongOptions": [
+      "Helmuth von Moltke",
+      "Klemens von Metternich",
+      "Paul von Hindenburg"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "The empire was proclaimed in the Hall of Mirrors at Versailles after Prussia's victory over France.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/66989",
+      "https://www.ebsco.com/research-starters/history/unification-germany-1871"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0026",
+    "question": "Who was the first president of Indonesia?",
+    "answer": "Sukarno",
+    "acceptedAnswers": [
+      "Soekarno",
+      "Achmed Sukarno"
+    ],
+    "wrongOptions": [
+      "Suharto",
+      "Sutan Sjahrir",
+      "Abdurrahman Wahid"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Like many Javanese he used a single name, which is also spelled Soekarno; he proclaimed independence on 17 August 1945.",
+    "sources": [
+      "https://www.britannica.com/biography/Sukarno",
+      "https://en.wikipedia.org/wiki/Sukarno"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0027",
+    "question": "Which early 19th-century leader forged the Zulu from a small chiefdom into a powerful kingdom in southern Africa?",
+    "answer": "Shaka",
+    "acceptedAnswers": [
+      "Shaka Zulu",
+      "Shaka kaSenzangakhona"
+    ],
+    "wrongOptions": [
+      "Dingane",
+      "Mzilikazi",
+      "Moshoeshoe"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "He is credited with popularising a short stabbing spear, the iklwa, and a flexible battle formation.",
+    "sources": [
+      "https://www.britannica.com/biography/Shaka-Zulu-chief",
+      "https://sahistory.org.za/people/shaka-zulu"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0028",
+    "question": "Catherine the Great, empress of Russia, was born a German princess in which city?",
+    "answer": "Stettin",
+    "acceptedAnswers": [
+      "Szczecin"
+    ],
+    "wrongOptions": [
+      "Saint Petersburg",
+      "Berlin",
+      "Warsaw"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "She was born Sophie of Anhalt-Zerbst and took the name Catherine when she converted to Orthodoxy.",
+    "sources": [
+      "https://www.britannica.com/biography/Catherine-the-Great",
+      "https://www.ebsco.com/research-starters/history/catherine-great"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0029",
+    "question": "What term describes a society governed by its wealthiest citizens?",
+    "answer": "Plutocracy",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Gerontocracy",
+      "Meritocracy",
+      "Kakistocracy"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "The word comes from the Greek ploutos, meaning wealth.",
+    "sources": [
+      "https://www.britannica.com/dictionary/plutocracy",
+      "https://ebsco.com/research-starters/political-science/plutocracy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0030",
+    "question": "In which country is the king chosen from among nine hereditary state rulers for a five-year term?",
+    "answer": "Malaysia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Brunei",
+      "Thailand",
+      "Cambodia"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Four of Malaysia's 13 states have no hereditary ruler, so their leaders do not take part in the selection.",
+    "sources": [
+      "https://www.thestar.com.my/news/nation/2022/06/06/how-is-the-yang-di-pertuan-agong-elected",
+      "https://www.aljazeera.com/news/2019/01/malaysia-royals-select-king-unique-rotational-system-190122032114993.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0031",
+    "question": "Who was the last reigning monarch of the Kingdom of Hawaii, deposed in 1893?",
+    "answer": "Liliuokalani",
+    "acceptedAnswers": [
+      "Lili'uokalani",
+      "Queen Liliuokalani"
+    ],
+    "wrongOptions": [
+      "Kamehameha I",
+      "Queen Emma",
+      "Kaahumanu"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "She was also a gifted songwriter and composed the well-known farewell song Aloha Oe.",
+    "sources": [
+      "https://www.britannica.com/summary/Liliuokalani",
+      "https://www.nps.gov/articles/did-you-know-queen-liliuokalani.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0032",
+    "question": "Which queen of Palmyra broke away from Rome in the third century and seized Egypt before being defeated by Emperor Aurelian?",
+    "answer": "Zenobia",
+    "acceptedAnswers": [
+      "Septimia Zenobia"
+    ],
+    "wrongOptions": [
+      "Boudica",
+      "Dido",
+      "Artemisia"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Tradition holds that she was paraded through Rome in Aurelian's triumph.",
+    "sources": [
+      "https://www.britannica.com/biography/Zenobia",
+      "https://www.getty.edu/news/zenobia-visionary-queen-of-ancient-palmyra/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0033",
+    "question": "Who was sworn in as provisional president of the new Republic of China in January 1912?",
+    "answer": "Sun Yat-sen",
+    "acceptedAnswers": [
+      "Sun Yixian",
+      "Sun Zhongshan"
+    ],
+    "wrongOptions": [
+      "Yuan Shikai",
+      "Chiang Kai-shek",
+      "Mao Zedong"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "He stepped down after only a few weeks, handing the presidency to Yuan Shikai.",
+    "sources": [
+      "https://www.britannica.com/biography/Sun-Yat-sen/The-revolution-of-1911",
+      "https://en.wikipedia.org/wiki/Sun_Yat-sen"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0034",
+    "question": "Which warlord became shogun in 1603 and founded a shogunate that ruled Japan for over 250 years?",
+    "answer": "Tokugawa Ieyasu",
+    "acceptedAnswers": [
+      "Ieyasu Tokugawa",
+      "Ieyasu"
+    ],
+    "wrongOptions": [
+      "Oda Nobunaga",
+      "Toyotomi Hideyoshi",
+      "Minamoto no Yoritomo"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "His base at Edo grew into modern Tokyo, and his family kept power until 1868.",
+    "sources": [
+      "https://www.britannica.com/biography/Tokugawa-Ieyasu",
+      "https://www.britannica.com/topic/Tokugawa-shogunate"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0035",
+    "question": "Who was the first president of the Republic of Turkey, proclaimed in 1923?",
+    "answer": "Mustafa Kemal Atatürk",
+    "acceptedAnswers": [
+      "Atatürk",
+      "Ataturk",
+      "Mustafa Kemal",
+      "Kemal Atatürk"
+    ],
+    "wrongOptions": [
+      "İsmet İnönü",
+      "Enver Pasha",
+      "Abdulhamid II"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "The surname Atatürk, meaning father of the Turks, was given to him by parliament in 1934.",
+    "sources": [
+      "https://www.britannica.com/biography/Kemal-Ataturk",
+      "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atat%C3%BCrk"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0036",
+    "question": "Which ruler founded the Achaemenid Persian Empire in the 6th century BC?",
+    "answer": "Cyrus the Great",
+    "acceptedAnswers": [
+      "Cyrus II",
+      "Cyrus"
+    ],
+    "wrongOptions": [
+      "Darius I",
+      "Xerxes I",
+      "Cambyses II"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "The clay Cyrus Cylinder, found in Babylon in 1879 and now in the British Museum, records his conquest of the city.",
+    "sources": [
+      "https://www.britannica.com/facts/Cyrus-the-Great",
+      "https://www.nationalgeographic.com/culture/article/cyrus-the-great"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0037",
+    "question": "Which Habsburg ruler, mother of Marie Antoinette, had sixteen children?",
+    "answer": "Maria Theresa",
+    "acceptedAnswers": [
+      "Maria Theresia",
+      "Empress Maria Theresa"
+    ],
+    "wrongOptions": [
+      "Catherine the Great",
+      "Isabella I of Castile",
+      "Elizabeth I"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Two of her sons, Joseph II and Leopold II, became Holy Roman Emperors.",
+    "sources": [
+      "https://www.britannica.com/biography/Maria-Theresa",
+      "https://www.habsburger.net/en/chapter/maria-theresas-children"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0038",
+    "question": "Who became the first prime minister of Canada in 1867?",
+    "answer": "John A. Macdonald",
+    "acceptedAnswers": [
+      "Sir John A. Macdonald",
+      "John Macdonald",
+      "Macdonald",
+      "Sir John Macdonald"
+    ],
+    "wrongOptions": [
+      "Wilfrid Laurier",
+      "Alexander Mackenzie",
+      "George-Étienne Cartier"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "He was born in Glasgow, Scotland, and emigrated to Canada at age five.",
+    "sources": [
+      "https://thecanadianencyclopedia.ca/en/article/sir-john-a-macdonald",
+      "https://en.wikipedia.org/wiki/John_A._Macdonald"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0039",
+    "question": "What word names a small group of military officers who jointly govern a country after seizing power?",
+    "answer": "Junta",
+    "acceptedAnswers": [
+      "Military junta"
+    ],
+    "wrongOptions": [
+      "Politburo",
+      "Duma",
+      "Senate"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "In 1808, Spanish local juntas organised resistance to Napoleon's occupation.",
+    "sources": [
+      "https://www.britannica.com/dictionary/Junta",
+      "https://en.wikipedia.org/wiki/Military_junta"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0040",
+    "question": "Which Roman emperor ordered the building of a fortified wall across northern Britain in the AD 120s?",
+    "answer": "Hadrian",
+    "acceptedAnswers": [
+      "Emperor Hadrian"
+    ],
+    "wrongOptions": [
+      "Trajan",
+      "Claudius",
+      "Septimius Severus"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "The wall ran about 73 miles (117 km) from the east coast to the Solway Firth in the west.",
+    "sources": [
+      "https://www.english-heritage.org.uk/visit/places/hadrians-wall/hadrians-wall-history-and-stories/history/",
+      "https://www.britannica.com/topic/Hadrians-Wall"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0041",
+    "question": "Which Kushite king launched the 8th-century BC conquest of Egypt that led to the 25th Dynasty, as told on his Victory Stele?",
+    "answer": "Piye",
+    "acceptedAnswers": [
+      "Piankhi",
+      "Piankhy",
+      "Piankhi (Piye)"
+    ],
+    "wrongOptions": [
+      "Taharqa",
+      "Psamtik I",
+      "Necho II"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "The 25th Dynasty rulers from Nubia are often called the Black Pharaohs.",
+    "sources": [
+      "https://www.britannica.com/biography/Piye",
+      "https://en.wikipedia.org/wiki/Piye"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0042",
+    "question": "Which dynasty did Wu Zetian proclaim in 690 when she became China's only female emperor?",
+    "answer": "Zhou",
+    "acceptedAnswers": [
+      "Wu Zhou",
+      "Second Zhou",
+      "Zhou dynasty"
+    ],
+    "wrongOptions": [
+      "Sui",
+      "Liang",
+      "Song"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Her tomb features a famous blank stele, often called the wordless tablet.",
+    "sources": [
+      "https://www.britannica.com/biography/Wuhou",
+      "https://origins.osu.edu/read/wu-zetian-woman-emperor-china",
+      "https://en.wikipedia.org/wiki/Qianling_Mausoleum"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0043",
+    "question": "What Greek-derived term for degenerate mob rule appears in Polybius's cycle of governments?",
+    "answer": "Ochlocracy",
+    "acceptedAnswers": [
+      "Ochlocracy (mob rule)"
+    ],
+    "wrongOptions": [
+      "Gerontocracy",
+      "Kleptocracy",
+      "Stratocracy"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Polybius saw states cycling from kingship to tyranny, aristocracy, oligarchy, democracy and finally mob rule.",
+    "sources": [
+      "https://www.thelatinlibrary.com/legacy/polybius/government.html",
+      "https://en.wikipedia.org/wiki/Anacyclosis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0044",
+    "question": "Which Polish-Lithuanian king led the relief army that lifted the Ottoman siege of Vienna in 1683?",
+    "answer": "John III Sobieski",
+    "acceptedAnswers": [
+      "Jan III Sobieski",
+      "Jan Sobieski",
+      "Sobieski"
+    ],
+    "wrongOptions": [
+      "Stefan Batory",
+      "Sigismund III Vasa",
+      "Casimir III the Great"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "His cavalry charge at Vienna, including the winged hussars, is counted among the largest in history.",
+    "sources": [
+      "https://www.britannica.com/summary/John-III-Sobieski",
+      "https://www.wilanow-palac.pl/battle_of_vienna.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0045",
+    "question": "What was the birth name of Haakon VII, who became Norway's first king after the union with Sweden ended in 1905?",
+    "answer": "Carl",
+    "acceptedAnswers": [
+      "Prince Carl of Denmark",
+      "Prince Carl"
+    ],
+    "wrongOptions": [
+      "Oscar",
+      "Gustaf",
+      "Valdemar"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Norwegians approved the monarchy in a November 1905 plebiscite, and he chose the medieval Norwegian name Haakon.",
+    "sources": [
+      "https://www.britannica.com/biography/Haakon-VII",
+      "https://www.royalcourt.no/seksjon.html?tid=27680"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0046",
+    "question": "Which queen of a central Indian princely state died fighting British forces in 1858 and became a symbol of the 1857 uprising?",
+    "answer": "Lakshmibai",
+    "acceptedAnswers": [
+      "Rani Lakshmibai",
+      "Lakshmi Bai",
+      "Rani of Jhansi"
+    ],
+    "wrongOptions": [
+      "Razia Sultana",
+      "Chand Bibi",
+      "Ahilyabai Holkar"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "The British refused to recognise her adopted son as heir under the doctrine of lapse, which fuelled her rebellion.",
+    "sources": [
+      "https://www.britannica.com/biography/Lakshmi-Bai",
+      "https://www.nationalgeographic.com/history/history-magazine/article/india-warrior-queen-lakshmi-bai-fought-british-rule"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0047",
+    "question": "Which Swedish queen abdicated in 1654, converted to Catholicism and settled in Rome?",
+    "answer": "Christina",
+    "acceptedAnswers": [
+      "Queen Christina",
+      "Kristina"
+    ],
+    "wrongOptions": [
+      "Margaret I",
+      "Ulrika Eleonora",
+      "Hedvig Eleonora"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "She is buried in St Peter's Basilica, one of very few women given that honour.",
+    "sources": [
+      "https://www.britannica.com/summary/Christina-queen-of-Sweden",
+      "https://www.historytoday.com/archive/months-past/abdication-queen-christina-sweden"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0048",
+    "question": "Which 19th-century chief built the Basotho nation, using the mountain fortress of Thaba Bosiu as his base?",
+    "answer": "Moshoeshoe I",
+    "acceptedAnswers": [
+      "Moshoeshoe",
+      "Moshesh"
+    ],
+    "wrongOptions": [
+      "Shaka",
+      "Sekhukhune",
+      "Lobengula"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Britain took his people under protection in 1868 to shield them from Boer encroachment, and Lesotho became independent in 1966.",
+    "sources": [
+      "https://www.britannica.com/biography/Moshoeshoe",
+      "https://sahistory.org.za/ts/people/king-moshoeshoe-i"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0049",
+    "question": "Who was the last Holy Roman Emperor, who dissolved the empire in 1806?",
+    "answer": "Francis II",
+    "acceptedAnswers": [
+      "Franz II"
+    ],
+    "wrongOptions": [
+      "Joseph II",
+      "Leopold II",
+      "Charles VI"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "He had already taken the title Emperor of Austria in 1804, ruling afterwards as Francis I of Austria.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/216736/Francis-II",
+      "https://en.wikipedia.org/wiki/Dissolution_of_the_Holy_Roman_Empire"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0050",
+    "question": "Which Joseon king oversaw the creation of the Korean alphabet, announced in 1446?",
+    "answer": "Sejong the Great",
+    "acceptedAnswers": [
+      "Sejong",
+      "King Sejong"
+    ],
+    "wrongOptions": [
+      "Taejo",
+      "Gojong",
+      "Sejo"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "The alphabet was designed to be simple enough for ordinary people to learn, and South Korea marks Hangul Day each October.",
+    "sources": [
+      "https://kids.britannica.com/students/article/Sejong/276977",
+      "https://en.wikipedia.org/wiki/Hunminjeongeum"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0051",
+    "question": "In which city is the headquarters of the United Nations located?",
+    "answer": "New York City",
+    "acceptedAnswers": [
+      "New York",
+      "NYC",
+      "New York, NY"
+    ],
+    "wrongOptions": [
+      "Geneva",
+      "Washington, D.C.",
+      "Brussels"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The East River site was bought in 1946 with $8.5 million donated by John D. Rockefeller Jr.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Headquarters_of_the_United_Nations",
+      "https://www.un.org/en/node/247529"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0052",
+    "question": "How many countries hold permanent seats, each with veto power, on the UN Security Council?",
+    "answer": "5",
+    "acceptedAnswers": [
+      "five"
+    ],
+    "wrongOptions": [
+      "3",
+      "7",
+      "10"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The council also has ten non-permanent members, who are elected for two-year terms and have no veto.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/United_Nations_Security_Council",
+      "https://www.un.org/securitycouncil/en/content/voting-system",
+      "https://www.cfr.org/backgrounder/un-security-council"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0053",
+    "question": "In what year was the NATO alliance founded with the signing of the North Atlantic Treaty in Washington?",
+    "answer": "1949",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1945",
+      "1955",
+      "1961"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Twelve countries signed the original treaty, including Iceland, which has never had a standing army.",
+    "sources": [
+      "https://www.britannica.com/topic/North-Atlantic-Treaty-Organization",
+      "https://www.nato.int/cps/en/natohq/126244.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0054",
+    "question": "Who became the first African American president of the United States in January 2009?",
+    "answer": "Barack Obama",
+    "acceptedAnswers": [
+      "Obama",
+      "Barack Hussein Obama"
+    ],
+    "wrongOptions": [
+      "Colin Powell",
+      "Jesse Jackson",
+      "Al Sharpton"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "He won the Nobel Peace Prize in October 2009, less than a year into his first term.",
+    "sources": [
+      "https://www.britannica.com/biography/Barack-Obama",
+      "https://www.whitehouse.gov/1600/presidents/barackobama",
+      "https://nobelprize.org/prizes/peace/2009/obama/speedread"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0055",
+    "question": "Who became the first woman to serve as prime minister of the United Kingdom, taking office in 1979?",
+    "answer": "Margaret Thatcher",
+    "acceptedAnswers": [
+      "Thatcher",
+      "Baroness Thatcher"
+    ],
+    "wrongOptions": [
+      "Theresa May",
+      "Golda Meir",
+      "Indira Gandhi"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "She won three general elections and served over 11 years, making her the longest-serving British prime minister of the 20th century.",
+    "sources": [
+      "https://www.gov.uk/government/history/past-prime-ministers/margaret-thatcher",
+      "https://www.britannica.com/summary/Margaret-Thatcher"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0056",
+    "question": "Who resigned on 25 December 1991 as the last leader of the Soviet Union?",
+    "answer": "Mikhail Gorbachev",
+    "acceptedAnswers": [
+      "Gorbachev"
+    ],
+    "wrongOptions": [
+      "Boris Yeltsin",
+      "Leonid Brezhnev",
+      "Nikita Khrushchev"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "He had received the 1990 Nobel Peace Prize, and the Soviet flag was lowered over the Kremlin the evening he resigned.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/december-25/gorbachev-resigns-as-president-of-the-ussr",
+      "https://www.britannica.com/story/25th-anniversary-of-the-end-of-the-soviet-union"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0057",
+    "question": "Which scientist-turned-politician became Germany's first female chancellor in 2005?",
+    "answer": "Angela Merkel",
+    "acceptedAnswers": [
+      "Merkel"
+    ],
+    "wrongOptions": [
+      "Ursula von der Leyen",
+      "Annegret Kramp-Karrenbauer",
+      "Petra Kelly"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "She trained as a quantum chemist and held office for 16 years, leaving in December 2021.",
+    "sources": [
+      "https://www.britannica.com/biography/Angela-Merkel/Chancellorship",
+      "https://www.ebsco.com/research-starters/womens-studies-and-feminism/angela-merkel"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0058",
+    "question": "How many electors make up the United States Electoral College?",
+    "answer": "538",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "435",
+      "270",
+      "600"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "538 is 435 House seats plus 100 Senate seats plus 3 votes for Washington, D.C.; a candidate needs 270 to win.",
+    "sources": [
+      "https://archives.gov/electoral-college/about",
+      "https://britannica.com/summary/electoral-college"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0059",
+    "question": "Who became India's first female prime minister in 1966?",
+    "answer": "Indira Gandhi",
+    "acceptedAnswers": [
+      "Indira Nehru Gandhi"
+    ],
+    "wrongOptions": [
+      "Sonia Gandhi",
+      "Sarojini Naidu",
+      "Pratibha Patil"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "She was the only child of India's first prime minister, Jawaharlal Nehru.",
+    "sources": [
+      "https://www.britannica.com/biography/Indira-Gandhi",
+      "https://www.ebsco.com/research-starters/history/gandhi-serves-indias-first-female-prime-minister"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0060",
+    "question": "Which country has fined eligible citizens for not voting in federal elections since compulsory voting was introduced in 1924?",
+    "answer": "Australia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Canada",
+      "New Zealand",
+      "Ireland"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Turnout at Australian federal elections is usually around 90 percent or higher.",
+    "sources": [
+      "https://aec.gov.au/About_AEC/Publications/backgrounders/compulsory-voting.htm",
+      "https://lens.monash.edu/2024/07/23/1386877/compulsory-voting-in-australia-is-100-years-old-we-should-celebrate-how-special-it-makes-our-democracy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0061",
+    "question": "Which English king agreed to Magna Carta at Runnymede in 1215?",
+    "answer": "King John",
+    "acceptedAnswers": [
+      "John",
+      "John of England",
+      "King John of England"
+    ],
+    "wrongOptions": [
+      "Richard I",
+      "Henry II",
+      "Edward I"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Pope Innocent III declared the charter void within about ten weeks, and England slid into civil war.",
+    "sources": [
+      "https://www.bl.uk/stories/blogs/posts/shameful-and-demeaning-the-annulment-of-magna-carta",
+      "https://www.nationalarchives.gov.uk/%20education/resources/magna-carta/british-library-magna-carta-1215-runnymede/",
+      "https://en.wikipedia.org/wiki/Magna_Carta"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0062",
+    "question": "What is the upper chamber of the UK Parliament called?",
+    "answer": "House of Lords",
+    "acceptedAnswers": [
+      "Lords",
+      "The Lords"
+    ],
+    "wrongOptions": [
+      "House of Commons",
+      "Senate",
+      "Dáil"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Besides appointed life peers and hereditary peers, 26 senior Church of England bishops sit in it.",
+    "sources": [
+      "https://www.parliament.uk/lords",
+      "https://www.britannica.com/print/article/348064"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0063",
+    "question": "How many members does the United States Senate have?",
+    "answer": "100",
+    "acceptedAnswers": [
+      "one hundred"
+    ],
+    "wrongOptions": [
+      "50",
+      "150",
+      "435"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Each state elects two senators for six-year terms, and the vice president casts the deciding vote in a tie.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/534345/Senate",
+      "https://www.visitthecapitol.gov/node/45"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0064",
+    "question": "Which former US First Lady chaired the committee that drafted the Universal Declaration of Human Rights, adopted in 1948?",
+    "answer": "Eleanor Roosevelt",
+    "acceptedAnswers": [
+      "Eleanor"
+    ],
+    "wrongOptions": [
+      "Mamie Eisenhower",
+      "Jacqueline Kennedy",
+      "Lady Bird Johnson"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The General Assembly adopted the Declaration on 10 December 1948 with 48 votes in favour and 8 abstentions.",
+    "sources": [
+      "https://www.un.org/en/about-us/udhr/history-of-the-declaration",
+      "https://www.nps.gov/elro/learn/historyculture/udhr.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0065",
+    "question": "Kofi Annan, UN Secretary-General from 1997 to 2006, was a citizen of which country?",
+    "answer": "Ghana",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Nigeria",
+      "Kenya",
+      "South Africa"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "He and the United Nations jointly received the 2001 Nobel Peace Prize.",
+    "sources": [
+      "https://www.un.org/sg/en/formersg/koffi.shtml",
+      "https://www.nobelprize.org/prizes/peace/2001/annan/biographical/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0066",
+    "question": "Lee Kuan Yew was the first prime minister of which city-state?",
+    "answer": "Singapore",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Hong Kong",
+      "Brunei",
+      "Macau"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "He led the government from 1959 to 1990, including through the 1965 separation from Malaysia.",
+    "sources": [
+      "https://www.pmo.gov.sg/Past-Prime-Ministers/Mr-LEE-Kuan-Yew",
+      "https://www.britannica.com/print/article/334621"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0067",
+    "question": "In which year did UK voters choose in a referendum to leave the European Union?",
+    "answer": "2016",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "2014",
+      "2018",
+      "2019"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "The UK formally left on 31 January 2020, the first member state ever to do so.",
+    "sources": [
+      "https://www.britannica.com/topic/Brexit",
+      "https://www.cnbc.com/2020/01/31/brexit-day-uk-formally-leaves-the-european-union.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0068",
+    "question": "What is the name of Japan's national parliament?",
+    "answer": "National Diet",
+    "acceptedAnswers": [
+      "Diet",
+      "Kokkai",
+      "The Diet"
+    ],
+    "wrongOptions": [
+      "Knesset",
+      "Duma",
+      "Storting"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "It has two houses, the House of Representatives and the House of Councillors.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/National_Diet",
+      "https://www.shugiin.go.jp/internet/itdb_english.nsf/html/statics/guide/structure.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0069",
+    "question": "Which US founding document begins with the words \"We the People\"?",
+    "answer": "The Constitution",
+    "acceptedAnswers": [
+      "US Constitution",
+      "United States Constitution",
+      "Constitution of the United States"
+    ],
+    "wrongOptions": [
+      "Declaration of Independence",
+      "Bill of Rights",
+      "Articles of Confederation"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "It was signed on 17 September 1787 and originally had just seven articles.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/september-17/u-s-constitution-signed",
+      "https://www.britannica.com/EBchecked/topic/134197"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0070",
+    "question": "What is the name of the directly elected legislature of the European Union that votes on EU laws alongside the Council?",
+    "answer": "European Parliament",
+    "acceptedAnswers": [
+      "EP"
+    ],
+    "wrongOptions": [
+      "European Council",
+      "Council of Europe",
+      "European Commission"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "easy",
+    "funFact": "Its members were first chosen by direct elections in 1979; before that, national parliaments sent delegates.",
+    "sources": [
+      "https://www.europarl.europa.eu/factsheets/en/sheet/11/the-european-parliament-historical-background",
+      "https://en.wikipedia.org/wiki/1979_European_Parliament_election"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0071",
+    "question": "Which woman became the world's first elected female prime minister in 1960, leading Ceylon, now Sri Lanka?",
+    "answer": "Sirimavo Bandaranaike",
+    "acceptedAnswers": [
+      "Sirima Bandaranaike",
+      "Mrs. Bandaranaike"
+    ],
+    "wrongOptions": [
+      "Indira Gandhi",
+      "Golda Meir",
+      "Benazir Bhutto"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "She took office after her husband was assassinated, and her daughter Chandrika Kumaratunga later became president.",
+    "sources": [
+      "https://www.britannica.com/biography/Sirimavo-Bandaranaike",
+      "https://www.guinnessworldrecords.com/world-records/65489-first-female-prime-minister",
+      "https://en.wikipedia.org/wiki/Sirimavo_Bandaranaike"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0072",
+    "question": "On which date is Europe Day celebrated, marking the Schuman Declaration of 1950?",
+    "answer": "9 May",
+    "acceptedAnswers": [
+      "May 9",
+      "9th May"
+    ],
+    "wrongOptions": [
+      "25 March",
+      "1 January",
+      "23 June"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "The declaration proposed pooling French and German coal and steel production, leading to the European Coal and Steel Community.",
+    "sources": [
+      "https://www.consilium.europa.eu/en/schuman-declaration/",
+      "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59/schuman-declaration-may-1950_en",
+      "https://en.wikipedia.org/wiki/Schuman_Plan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0073",
+    "question": "In which year did six European countries sign the Treaty of Rome, creating the European Economic Community?",
+    "answer": "1957",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1951",
+      "1963",
+      "1973"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "The founders were Belgium, France, Italy, Luxembourg, the Netherlands and West Germany.",
+    "sources": [
+      "https://eur-lex.europa.eu/content/news/treaty_rome.html",
+      "https://www.britannica.com/topic/European-Union/Creation-of-the-European-Economic-Community"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0074",
+    "question": "The African Union, launched in 2002, replaced which earlier continental organisation?",
+    "answer": "Organisation of African Unity",
+    "acceptedAnswers": [
+      "OAU",
+      "Organization of African Unity"
+    ],
+    "wrongOptions": [
+      "Arab League",
+      "ECOWAS",
+      "Non-Aligned Movement"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "The OAU was founded in 1963 in Addis Ababa, which remains the seat of the African Union.",
+    "sources": [
+      "https://www.britannica.com/topic/African-Union",
+      "https://en.wikipedia.org/wiki/OAU"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0075",
+    "question": "In which year did women in Switzerland gain the right to vote in federal elections?",
+    "answer": "1971",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1945",
+      "1958",
+      "1984"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "A 1959 all-male national vote had rejected the idea; the 1971 referendum passed with about two thirds in favour.",
+    "sources": [
+      "https://www.ekf.admin.ch/ekf/en/home/thematic-issues/civil-and-political-rights/political-rights.html",
+      "https://blogs.loc.gov/law/2021/04/50-years-of-womens-suffrage-in-switzerland/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0076",
+    "question": "Which US state has the only one-chamber legislature among the 50 states?",
+    "answer": "Nebraska",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Iowa",
+      "Kansas",
+      "Oregon"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Its senators run without party labels, a system voters approved in 1934 that first sat in 1937.",
+    "sources": [
+      "https://nebraskalegislature.gov/about/history_unicameral.php",
+      "https://en.wikipedia.org/wiki/Nebraska_Legislature"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0077",
+    "question": "The Althing, founded around 930 and often called the world's oldest parliament, belongs to which country?",
+    "answer": "Iceland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Norway",
+      "Sweden",
+      "Denmark"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "It first met at Thingvellir, now a UNESCO World Heritage Site.",
+    "sources": [
+      "https://www.britannica.com/topic/Althing",
+      "https://en.wikipedia.org/wiki/Althing"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0078",
+    "question": "Which country's constitution is the longest written constitution of any sovereign state?",
+    "answer": "India",
+    "acceptedAnswers": [
+      "Republic of India"
+    ],
+    "wrongOptions": [
+      "United States",
+      "Canada",
+      "Japan"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "It came into force on 26 January 1950, a date celebrated each year as Republic Day.",
+    "sources": [
+      "https://www.weforum.org/stories/2019/10/india-constitution-over-30-times-long-us/",
+      "https://kids.britannica.com/students/article/Constitution-of-India/623309",
+      "https://pib.gov.in/FactsheetDetails.aspx?Id=148584"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0079",
+    "question": "The Knesset, whose 120 seats are filled by nationwide party-list proportional representation, is the parliament of which country?",
+    "answer": "Israel",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Jordan",
+      "Lebanon",
+      "Egypt"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Because no party has ever won a majority outright, Israel is almost always governed by coalitions.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/320268/Knesset",
+      "https://en.idi.org.il/articles/64066"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0080",
+    "question": "Which woman became the first female head of government of a Muslim-majority country when she took office in Pakistan in 1988?",
+    "answer": "Benazir Bhutto",
+    "acceptedAnswers": [
+      "Bhutto"
+    ],
+    "wrongOptions": [
+      "Tansu Ciller",
+      "Khaleda Zia",
+      "Sheikh Hasina"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "She was 35 when she took office, and her father Zulfikar Ali Bhutto had also been Pakistan's prime minister.",
+    "sources": [
+      "https://www.britannica.com/biography/Benazir-Bhutto",
+      "https://www.ebsco.com/research-starters/womens-studies-and-feminism/bhutto-becomes-first-woman-elected-lead-muslim"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0081",
+    "question": "Which playwright and dissident became president of Czechoslovakia after the 1989 Velvet Revolution?",
+    "answer": "Vaclav Havel",
+    "acceptedAnswers": [
+      "Havel",
+      "Václav Havel"
+    ],
+    "wrongOptions": [
+      "Lech Walesa",
+      "Alexander Dubcek",
+      "Gustav Husak"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "He later became the first president of the independent Czech Republic in 1993.",
+    "sources": [
+      "https://www.ebsco.com/research-starters/politics-and-government/vaclav-havel",
+      "https://en.wikipedia.org/wiki/V%C3%A1clav_Havel"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0082",
+    "question": "Which West German chancellor knelt in silence at the Warsaw Ghetto memorial in December 1970?",
+    "answer": "Willy Brandt",
+    "acceptedAnswers": [
+      "Brandt"
+    ],
+    "wrongOptions": [
+      "Konrad Adenauer",
+      "Helmut Schmidt",
+      "Helmut Kohl"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "He won the 1971 Nobel Peace Prize for his Ostpolitik, the policy of easing ties with Eastern Europe.",
+    "sources": [
+      "https://www.dhm.de/journal/en/post/the-warsaw-genuflection-willy-brandts-historic-gesture",
+      "https://en.wikipedia.org/wiki/Kniefall_von_Warschau"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0083",
+    "question": "NATO has invoked its Article 5 collective-defence clause only once. In response to what?",
+    "answer": "The 11 September 2001 attacks on the United States",
+    "acceptedAnswers": [
+      "9/11",
+      "September 11 attacks",
+      "the 9/11 attacks",
+      "11 September 2001 attacks"
+    ],
+    "wrongOptions": [
+      "The 2003 invasion of Iraq",
+      "The 1999 bombing of Kosovo",
+      "The Cuban Missile Crisis"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "NATO allies then sent surveillance aircraft to help patrol US skies.",
+    "sources": [
+      "https://www.nato.int/cps/en/natohq/topics_110496.htm",
+      "https://www.history.com/articles/nato-article-5-meaning-history-world-war-2"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0084",
+    "question": "In which city does the International Court of Justice, the UN's principal judicial organ, sit?",
+    "answer": "The Hague",
+    "acceptedAnswers": [
+      "Den Haag",
+      "Hague"
+    ],
+    "wrongOptions": [
+      "Geneva",
+      "New York",
+      "Brussels"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "It is the only principal UN organ not based in New York, and meets in the Peace Palace, funded by Andrew Carnegie.",
+    "sources": [
+      "https://www.icj-cij.org/en/court",
+      "https://en.wikipedia.org/wiki/International_Court_of_Justice"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0085",
+    "question": "OPEC was founded in Baghdad in 1960. In which city has it been headquartered since 1965?",
+    "answer": "Vienna",
+    "acceptedAnswers": [
+      "Wien"
+    ],
+    "wrongOptions": [
+      "Riyadh",
+      "Doha",
+      "Abu Dhabi"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Its first headquarters was in Geneva, and the five founders were Iran, Iraq, Kuwait, Saudi Arabia and Venezuela.",
+    "sources": [
+      "https://www.britannica.com/topic/OPEC",
+      "https://www.ebsco.com/research-starters/history/opec-founded"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0086",
+    "question": "Portugal's peaceful 1974 military coup that toppled a decades-old dictatorship is named after which flower?",
+    "answer": "Carnation",
+    "acceptedAnswers": [
+      "Carnations",
+      "Red carnation"
+    ],
+    "wrongOptions": [
+      "Rose",
+      "Tulip",
+      "Poppy"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Citizens handed red carnations to soldiers, who tucked them into their rifle barrels.",
+    "sources": [
+      "https://70.coe.int/1974-portugal-s-peaceful-coup-en.html",
+      "https://en.wikipedia.org/wiki/Carnation_Revolution"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0087",
+    "question": "Before leading the Solidarity movement, what was Lech Walesa's trade at the Gdansk shipyard?",
+    "answer": "Electrician",
+    "acceptedAnswers": [
+      "Electrical fitter"
+    ],
+    "wrongOptions": [
+      "Welder",
+      "Crane operator",
+      "Draughtsman"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "He won the 1983 Nobel Peace Prize and became Poland's president in 1990.",
+    "sources": [
+      "https://nobelprize.org/prizes/peace/1983/walesa/biographical",
+      "https://www.britannica.com/biography/Lech-Walesa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0088",
+    "question": "U Thant, who became UN Secretary-General in 1961 and was the first from Asia, came from which country?",
+    "answer": "Burma",
+    "acceptedAnswers": [
+      "Myanmar",
+      "Burma (Myanmar)"
+    ],
+    "wrongOptions": [
+      "India",
+      "Thailand",
+      "Indonesia"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "He served until 1971, taking over after Dag Hammarskjold died in office.",
+    "sources": [
+      "https://www.un.org/sg/en/formersg/u-thant",
+      "https://en.wikipedia.org/wiki/U_Thant"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0089",
+    "question": "Which small village in Luxembourg gives its name to Europe's passport-free travel area?",
+    "answer": "Schengen",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Maastricht",
+      "Nice",
+      "Amsterdam"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "The 1985 agreement was signed aboard a boat on the Moselle, where Luxembourg, France and Germany meet.",
+    "sources": [
+      "https://luxembourg.public.lu/en/society-and-culture/international-openness/schengen-40-years-european-history-ship.html",
+      "https://en.wikipedia.org/wiki/Schengen_Agreement"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0090",
+    "question": "In which country was the 1955 Bandung Conference of Asian and African nations held?",
+    "answer": "Indonesia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "India",
+      "Egypt",
+      "Philippines"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "medium",
+    "funFact": "Twenty-nine countries attended, laying groundwork for the Non-Aligned Movement.",
+    "sources": [
+      "https://history.state.gov/milestones/1953-1960/bandung-conf",
+      "https://en.wikipedia.org/wiki/Bandung_Conference"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0091",
+    "question": "Which UN Secretary-General was awarded the Nobel Peace Prize posthumously, in 1961?",
+    "answer": "Dag Hammarskjold",
+    "acceptedAnswers": [
+      "Hammarskjold",
+      "Dag Hammarskjöld"
+    ],
+    "wrongOptions": [
+      "Trygve Lie",
+      "U Thant",
+      "Boutros Boutros-Ghali"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "He died in a plane crash in Northern Rhodesia in September 1961, weeks before the prize was announced.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/peace/1961/summary/",
+      "https://www.un.org/en/memorial/hammarskjold50.shtml",
+      "https://www.britannica.com/facts/Dag-Hammarskjold"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0092",
+    "question": "Which was the last European country to give women the vote at the national level, after a men-only referendum in 1984?",
+    "answer": "Liechtenstein",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Switzerland",
+      "Andorra",
+      "San Marino"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Voters had rejected the change in 1971 and 1973, and the first women were elected to parliament in 1986.",
+    "sources": [
+      "https://blogs.loc.gov/law/2021/07/on-this-day-in-1984-womens-suffrage-in-liechtenstein/",
+      "https://en.wikipedia.org/wiki/1984_Liechtenstein_women%27s_suffrage_referendum"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0093",
+    "question": "Who served as the first president of the High Authority of the European Coal and Steel Community, starting in 1952?",
+    "answer": "Jean Monnet",
+    "acceptedAnswers": [
+      "Monnet"
+    ],
+    "wrongOptions": [
+      "Robert Schuman",
+      "Konrad Adenauer",
+      "Paul-Henri Spaak"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "He never held elected office, yet drafted the plan that Robert Schuman announced in 1950.",
+    "sources": [
+      "https://european-union.europa.eu/system/files/2021-06/eu-pioneers-jean-monnet_en.pdf",
+      "https://www.britannica.com/print/article/389660",
+      "https://en.wikipedia.org/wiki/Jean_Monnet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0094",
+    "question": "Whose marriage to Englishwoman Ruth Williams caused a diplomatic crisis in 1948 before he became Botswana's first president?",
+    "answer": "Seretse Khama",
+    "acceptedAnswers": [
+      "Khama",
+      "Sir Seretse Khama"
+    ],
+    "wrongOptions": [
+      "Kenneth Kaunda",
+      "Julius Nyerere",
+      "Hastings Banda"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Britain barred him from his homeland until 1956; he later led Botswana to independence in 1966.",
+    "sources": [
+      "https://www.britannica.com/biography/Seretse-Khama",
+      "https://blog.nationalarchives.gov.uk/a-love-story-that-threatened-the-commonwealth-seretse-khama-and-ruth-williams/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0095",
+    "question": "Which voting system, used for national elections in Ireland and Malta, lets voters rank candidates in multi-seat constituencies?",
+    "answer": "Single transferable vote",
+    "acceptedAnswers": [
+      "STV",
+      "PR-STV",
+      "Proportional representation by single transferable vote"
+    ],
+    "wrongOptions": [
+      "First-past-the-post",
+      "Two-round system",
+      "Mixed-member proportional"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Irish counts can last days, as surplus votes from winners are redistributed to the next preferences.",
+    "sources": [
+      "https://britannica.com/topic/single-transferable-vote",
+      "https://www.irishtimes.com/politics/2024/06/10/totting-up-the-transfers-how-proportional-representation-works",
+      "https://www.um.edu.mt/electionsdata/stvsystem"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0096",
+    "question": "In which city was the first summit of the Non-Aligned Movement held in 1961?",
+    "answer": "Belgrade",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cairo",
+      "New Delhi",
+      "Jakarta"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Its founders included Yugoslavia's Tito, Egypt's Nasser and India's Nehru.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1st_Summit_of_the_Non-Aligned_Movement",
+      "https://www.ebsco.com/research-starters/history/nonaligned-movement-meets"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0097",
+    "question": "Which Swiss canton was the last to grant women the vote on cantonal matters, after a 1990 federal court ruling?",
+    "answer": "Appenzell Innerrhoden",
+    "acceptedAnswers": [
+      "Appenzell Inner Rhodes",
+      "Innerrhoden"
+    ],
+    "wrongOptions": [
+      "Uri",
+      "Glarus",
+      "Appenzell Ausserrhoden"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Its men had voted to deny women the franchise at an open-air assembly, the Landsgemeinde, as late as 1990.",
+    "sources": [
+      "https://www.swissinfo.ch/eng/politics/a-visit-to-appenzell-inner-rhodes-the-last-canton-to-grant-women-the-vote-in-switzerland/46328984",
+      "https://en.wikipedia.org/wiki/Women%27s_suffrage_in_Switzerland"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0098",
+    "question": "Which English philosopher argued for a strong sovereign in his 1651 book Leviathan?",
+    "answer": "Thomas Hobbes",
+    "acceptedAnswers": [
+      "Hobbes"
+    ],
+    "wrongOptions": [
+      "John Locke",
+      "Edmund Burke",
+      "Jeremy Bentham"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "Hobbes described life without government as 'solitary, poor, nasty, brutish, and short'.",
+    "sources": [
+      "https://www.britannica.com/biography/Thomas-Hobbes",
+      "https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0099",
+    "question": "Which proportional-representation seat-allocation formula is named after a 19th-century Belgian law professor?",
+    "answer": "D'Hondt method",
+    "acceptedAnswers": [
+      "D'Hondt",
+      "d'Hondt",
+      "Dhondt",
+      "D'Hondt formula",
+      "Jefferson method"
+    ],
+    "wrongOptions": [
+      "Droop quota",
+      "Sainte-Lague method",
+      "Hare quota"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "In Northern Ireland the same formula is used to share out ministerial posts and committee chairs.",
+    "sources": [
+      "https://www.britannica.com/topic/dHondt-formula",
+      "https://en.wikipedia.org/wiki/D%27Hondt_method",
+      "https://archive.niassembly.gov.uk/io/summary/d'hondt.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pol-0100",
+    "question": "Golda Meir, who became Israel's prime minister in 1969, was born in which city?",
+    "answer": "Kyiv",
+    "acceptedAnswers": [
+      "Kiev"
+    ],
+    "wrongOptions": [
+      "Minsk",
+      "Warsaw",
+      "Vilnius"
+    ],
+    "category": "Politics & World Leaders",
+    "difficulty": "hard",
+    "funFact": "She grew up in Milwaukee, worked as a teacher there, and signed Israel's Declaration of Independence.",
+    "sources": [
+      "https://www.britannica.com/biography/Golda-meir",
+      "https://en.wikipedia.org/wiki/Golda_Meir",
+      "https://uwm.edu/libraries/about/golda/"
+    ],
+    "timeSensitive": false
+  }
+]

@@ -1,0 +1,2109 @@
+[
+  {
+    "id": "gen-0001",
+    "question": "What is the official currency of Japan?",
+    "answer": "Yen",
+    "acceptedAnswers": [
+      "Japanese yen",
+      "JPY"
+    ],
+    "wrongOptions": [
+      "Won",
+      "Yuan",
+      "Baht"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Japan's 1-yen coin is made of pure aluminium and weighs exactly 1 gram.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1_yen_coin",
+      "https://en.numista.com/catalogue/pieces983.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0002",
+    "question": "What type of leaf appears in the centre of Canada's national flag?",
+    "answer": "Maple leaf",
+    "acceptedAnswers": [
+      "Maple",
+      "A maple leaf"
+    ],
+    "wrongOptions": [
+      "Oak leaf",
+      "Birch leaf",
+      "Pine needle"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The maple leaf flag was first raised on 15 February 1965, a date Canada now marks as National Flag of Canada Day.",
+    "sources": [
+      "https://www.canada.ca/en/canadian-heritage/campaigns/national-flag-canada-day.html",
+      "https://thecanadianencyclopedia.ca/index.php/en/article/national-flag-of-canada"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0003",
+    "question": "On which holiday do people traditionally carve faces into pumpkins to make jack-o'-lanterns?",
+    "answer": "Halloween",
+    "acceptedAnswers": [
+      "Hallowe'en",
+      "All Hallows' Eve"
+    ],
+    "wrongOptions": [
+      "Thanksgiving",
+      "Easter",
+      "Bonfire Night"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The first jack-o'-lanterns in Ireland and Scotland were carved from turnips; immigrants in America switched to pumpkins.",
+    "sources": [
+      "https://www.history.com/news/history-of-the-jack-o-lantern-irish-origins",
+      "https://www.smithsonianmag.com/smart-news/when-people-carved-turnips-instead-pumpkins-halloween-180978922/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0004",
+    "question": "What is the name of India's currency?",
+    "answer": "Rupee",
+    "acceptedAnswers": [
+      "Indian rupee",
+      "INR"
+    ],
+    "wrongOptions": [
+      "Taka",
+      "Dinar",
+      "Ringgit"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "India adopted its own rupee symbol, ₹, only in 2010; it was designed by D. Udaya Kumar and blends the Devanagari 'ra' with the Latin 'R'.",
+    "sources": [
+      "https://knowindia.india.gov.in/national-identity-elements/currency-symbol.php",
+      "https://en.wikipedia.org/wiki/Indian_rupee_sign",
+      "https://www.npr.org/sections/thetwo-way/2010/07/15/128535437/currency"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0005",
+    "question": "Which Hindu festival, celebrated with oil lamps and fireworks, is known as the Festival of Lights?",
+    "answer": "Diwali",
+    "acceptedAnswers": [
+      "Deepavali",
+      "Divali"
+    ],
+    "wrongOptions": [
+      "Holi",
+      "Navratri",
+      "Pongal"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The name Diwali comes from the Sanskrit 'dipavali', meaning 'row of lights', after the clay lamps placed in rows.",
+    "sources": [
+      "https://www.britannica.com/topic/Diwali-Hindu-festival",
+      "https://www.nationalgeographic.com/history/article/diwali-history-customs-indian-festival-of-lights"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0006",
+    "question": "Whose portrait appears on the front of the US one-dollar bill?",
+    "answer": "George Washington",
+    "acceptedAnswers": [
+      "Washington"
+    ],
+    "wrongOptions": [
+      "Abraham Lincoln",
+      "Benjamin Franklin",
+      "Thomas Jefferson"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The portrait is based on Gilbert Stuart's 'Athenaeum' painting of Washington, which Stuart never finished.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athenaeum_Portrait",
+      "https://npg.si.edu/object/npg_NPG.80.115",
+      "https://www.smithsonianmag.com/smart-news/one-of-the-george-washington-portraits-that-inspired-the-image-on-the-1-bill-could-sell-for-up-to-1-million-180987909/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0007",
+    "question": "Which kitchen appliance was invented after engineer Percy Spencer noticed radar equipment had melted a candy bar in his pocket?",
+    "answer": "Microwave oven",
+    "acceptedAnswers": [
+      "Microwave"
+    ],
+    "wrongOptions": [
+      "Toaster",
+      "Electric kettle",
+      "Dishwasher"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Raytheon's first commercial microwave, the Radarange, stood nearly 6 feet tall and weighed about 750 pounds.",
+    "sources": [
+      "https://www.history.com/articles/microwave-oven-invention",
+      "https://lemelson.mit.edu/resources/percy-spencer",
+      "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0008",
+    "question": "How many animals are in the Chinese zodiac cycle?",
+    "answer": "12",
+    "acceptedAnswers": [
+      "Twelve"
+    ],
+    "wrongOptions": [
+      "10",
+      "8",
+      "13"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "A popular legend says the rat won first place in the zodiac race by riding on the ox's back and jumping off at the finish.",
+    "sources": [
+      "https://www.britannica.com/topic/Chinese-zodiac",
+      "https://folklore.usc.edu/the-great-race/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0009",
+    "question": "In which country did the Oktoberfest beer festival begin?",
+    "answer": "Germany",
+    "acceptedAnswers": [
+      "Bavaria"
+    ],
+    "wrongOptions": [
+      "Austria",
+      "Belgium",
+      "Czech Republic"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Oktoberfest began in Munich in 1810 as a celebration of the wedding of Crown Prince Ludwig and Princess Therese, with a horse race.",
+    "sources": [
+      "https://www.britannica.com/topic/Oktoberfest",
+      "https://www.muenchen.de/en/events/oktoberfest/history-oktoberfest-munich"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0010",
+    "question": "Which spring festival from India is famous for people throwing coloured powder and water at each other?",
+    "answer": "Holi",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Diwali",
+      "Onam",
+      "Raksha Bandhan"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "On the night before Holi, many communities light bonfires called Holika Dahan to celebrate the victory of good over evil.",
+    "sources": [
+      "https://www.britannica.com/topic/Holi",
+      "https://www.incredibleindia.gov.in/en/festivals-and-events/holi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0011",
+    "question": "Five interlocking coloured rings on a white background are the symbol of which event?",
+    "answer": "The Olympic Games",
+    "acceptedAnswers": [
+      "Olympics",
+      "Olympic Games"
+    ],
+    "wrongOptions": [
+      "The FIFA World Cup",
+      "The Commonwealth Games",
+      "The Paralympic Games"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Pierre de Coubertin designed the rings in 1913, saying the six colours, white included, covered every national flag of his day.",
+    "sources": [
+      "https://olympics.com/ioc/news/in-1913-pierre-de-coubertin-designed-one-of-the-world-s-most-famous-symbols",
+      "https://en.wikipedia.org/wiki/Olympic_symbols"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0012",
+    "question": "How many stars are on the current flag of the United States?",
+    "answer": "50",
+    "acceptedAnswers": [
+      "Fifty"
+    ],
+    "wrongOptions": [
+      "48",
+      "13",
+      "51"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The 50-star design was sketched by Ohio high school student Robert Heft for a class project in 1958; his teacher gave it a B-minus.",
+    "sources": [
+      "https://www.npr.org/2009/07/03/106228362/in-defense-of-the-flag-sewn-for-history-class",
+      "https://nationalflagfoundation.org/the-high-schooler-who-designed-the-50-star-american-flag/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0013",
+    "question": "Which hook-and-loop fastener was inspired by burrs that stuck to an inventor's dog after a walk?",
+    "answer": "Velcro",
+    "acceptedAnswers": [
+      "Hook-and-loop fastener"
+    ],
+    "wrongOptions": [
+      "Zipper",
+      "Snap fastener",
+      "Safety pin"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Swiss engineer George de Mestral studied the burrs under a microscope; the name blends the French 'velours' (velvet) and 'crochet' (hook).",
+    "sources": [
+      "https://lemelson.mit.edu/resources/george-de-mestral",
+      "https://www.history.com/articles/velcro-invention",
+      "https://en.wikipedia.org/wiki/George_de_Mestral"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0014",
+    "question": "In which country did the Day of the Dead (Día de los Muertos) tradition originate?",
+    "answer": "Mexico",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Spain",
+      "Peru",
+      "Cuba"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Bright orange marigolds (cempasúchil) decorate family altars because their colour and scent are said to guide the spirits home.",
+    "sources": [
+      "https://www.nationalgeographic.com/culture/article/day-of-the-dead",
+      "https://ich.unesco.org/en/RL/the-indigenous-festivity-dedicated-to-the-dead-00054"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0015",
+    "question": "Which country's flag is nicknamed the Union Jack?",
+    "answer": "United Kingdom",
+    "acceptedAnswers": [
+      "UK",
+      "Britain",
+      "Great Britain",
+      "The United Kingdom"
+    ],
+    "wrongOptions": [
+      "Australia",
+      "Ireland",
+      "New Zealand"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The flag combines the crosses of St George, St Andrew and St Patrick; Wales is not represented on it.",
+    "sources": [
+      "https://www.royal.uk/union-jack",
+      "https://www.britannica.com/topic/flag-of-the-United-Kingdom",
+      "https://www.historic-uk.com/HistoryUK/HistoryofWales/Vexillology-Wales-Why-Not-On-Union-Flag/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0016",
+    "question": "Which bird is shown eating a snake on the flag of Mexico?",
+    "answer": "Eagle",
+    "acceptedAnswers": [
+      "Golden eagle",
+      "An eagle"
+    ],
+    "wrongOptions": [
+      "Condor",
+      "Hawk",
+      "Quetzal"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "It recalls the Aztec legend that their god told them to build their city where an eagle perched on a cactus: the site of Tenochtitlan.",
+    "sources": [
+      "https://www.britannica.com/topic/flag-of-Mexico",
+      "https://www.cia.gov/the-world-factbook/countries/mexico/flag",
+      "https://en.wikipedia.org/wiki/Coat_of_arms_of_Mexico"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0017",
+    "question": "Under which plant are people traditionally expected to kiss at Christmas?",
+    "answer": "Mistletoe",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Holly",
+      "Ivy",
+      "Poinsettia"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Mistletoe is a parasite that grows on trees, and its name may come from Old English words meaning 'dung on a twig'.",
+    "sources": [
+      "https://www.smithsonianmag.com/history/how-mistletoe-became-christmas-kissing-tradition-180985450/",
+      "https://www.smithsonianmag.com/science-nature/poop-tree-parasite-mistletoe-180967621/",
+      "https://www.dictionary.com/articles/mistletoe",
+      "https://www.etymonline.com/word/mistletoe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0018",
+    "question": "What decorated container filled with sweets do blindfolded children take turns hitting at Mexican celebrations?",
+    "answer": "Piñata",
+    "acceptedAnswers": [
+      "Pinata"
+    ],
+    "wrongOptions": [
+      "Maraca",
+      "Sombrero",
+      "Cascarón"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The classic Christmas piñata has seven cone points, said to represent the seven deadly sins being broken.",
+    "sources": [
+      "https://mexiconewsdaily.com/culture/did-you-know-when-you-hit-a-christmas-pinata-youre-battling-the-7-deadly-sins/",
+      "https://www.npr.org/2021/12/22/1064546215"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0019",
+    "question": "Which Muslim festival marks the end of the month of Ramadan?",
+    "answer": "Eid al-Fitr",
+    "acceptedAnswers": [
+      "Eid ul-Fitr",
+      "Id al-Fitr"
+    ],
+    "wrongOptions": [
+      "Eid al-Adha",
+      "Mawlid",
+      "Ashura"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Its name means 'Festival of Breaking the Fast', and its start depends on sighting the new crescent moon.",
+    "sources": [
+      "https://www.britannica.com/topic/Eid-al-Fitr",
+      "https://www.history.com/articles/eid-al-fitr"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0020",
+    "question": "St Patrick's Day honours the patron saint of which country?",
+    "answer": "Ireland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Scotland",
+      "Wales",
+      "England"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Chicago began dyeing its river green for St Patrick's Day in 1962; the idea came from a dye used to trace sewage leaks.",
+    "sources": [
+      "https://www.npr.org/2022/03/16/1086988193/st-patricks-day-green-chicago-river",
+      "https://abc7chicago.com/why-chicago-dyes-its-river-green-for-st-patricks-day-what-kind-of-dye-is-used-in-the-harmful-dyeing/11659495/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0021",
+    "question": "Which is the only country whose national flag is not a rectangle or square?",
+    "answer": "Nepal",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Bhutan",
+      "Sri Lanka",
+      "Brunei"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Nepal's constitution includes step-by-step geometric instructions for drawing the flag's two stacked pennants.",
+    "sources": [
+      "https://www.britannica.com/topic/flag-of-Nepal",
+      "https://en.wikipedia.org/wiki/Flag_of_Nepal"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0022",
+    "question": "South Africa's currency, the rand, takes its name from which gold-rich ridge?",
+    "answer": "Witwatersrand",
+    "acceptedAnswers": [
+      "The Witwatersrand",
+      "The Rand"
+    ],
+    "wrongOptions": [
+      "Drakensberg",
+      "Magaliesberg",
+      "Table Mountain"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Witwatersrand means 'ridge of white waters' in Afrikaans; the rand replaced the South African pound in 1961.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_African_rand",
+      "https://www.britannica.com/place/Witwatersrand",
+      "https://www.resbank.co.za/en/home/what-we-do/banknotes-and-coin/history-of-banknotes-and-coin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0023",
+    "question": "What was the name of the paper money issued in Song dynasty China, regarded as the world's first government-issued paper currency?",
+    "answer": "Jiaozi",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Tael",
+      "Wen",
+      "Ryo"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "It began with merchants in Sichuan, where the local iron coins were so heavy that carrying them for trade was impractical.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jiaozi_(currency)",
+      "https://www.worldhistory.org/article/3002/paper-money-in-song-china/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0024",
+    "question": "In which London suburb did the world's first cash machine open, outside a Barclays branch, in June 1967?",
+    "answer": "Enfield",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Croydon",
+      "Wimbledon",
+      "Hampstead"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The first withdrawal was made by sitcom actor Reg Varney, and the machine took special paper cheques rather than plastic cards.",
+    "sources": [
+      "https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50",
+      "https://www.guinnessworldrecords.com/world-records/first-cash-dispenser"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0025",
+    "question": "For how many nights is the Jewish festival of Hanukkah celebrated?",
+    "answer": "8",
+    "acceptedAnswers": [
+      "Eight"
+    ],
+    "wrongOptions": [
+      "7",
+      "10",
+      "12"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "A Hanukkah menorah holds nine candles: one for each night plus a helper candle, the shamash, used to light the others.",
+    "sources": [
+      "https://kids.britannica.com/students/article/Hanukkah/311592",
+      "https://www.chabad.org/library/article_cdo/aid/102911"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0026",
+    "question": "In which country is the traditional New Year celebrated each April with the Songkran water-splashing festival?",
+    "answer": "Thailand",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Vietnam",
+      "Japan",
+      "Philippines"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The name comes from the Sanskrit word 'sankranti', meaning the sun's passage into a new sign of the zodiac.",
+    "sources": [
+      "https://www.britannica.com/topic/Songkran",
+      "https://www.nationalgeographic.com/culture/article/songkran-new-year-water-fight"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0027",
+    "question": "Which Japanese festival celebrates two star-crossed lovers, linked to the stars Vega and Altair, who may meet only once a year?",
+    "answer": "Tanabata",
+    "acceptedAnswers": [
+      "Star Festival"
+    ],
+    "wrongOptions": [
+      "Obon",
+      "Hanami",
+      "Setsubun"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "People write wishes on narrow strips of coloured paper called tanzaku and hang them on bamboo branches.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tanabata",
+      "https://www.nippon.com/en/features/jg00097/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0028",
+    "question": "The Swiss franc's code CHF uses the initials of Switzerland's Latin name. What is that name?",
+    "answer": "Confoederatio Helvetica",
+    "acceptedAnswers": [
+      "Helvetic Confederation"
+    ],
+    "wrongOptions": [
+      "Civitas Helvetiorum",
+      "Corona Helvetica",
+      "Commune Helveticum"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The Latin name was chosen to avoid favouring any of Switzerland's four national languages; 'CH' is also its internet domain.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swiss_franc",
+      "https://www.swissinfo.ch/eng/facts-about-switzerland/29050470"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0029",
+    "question": "Which mythical creature appears across the middle of Bhutan's national flag?",
+    "answer": "Dragon",
+    "acceptedAnswers": [
+      "Thunder dragon",
+      "Druk"
+    ],
+    "wrongOptions": [
+      "Phoenix",
+      "Griffin",
+      "Unicorn"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Bhutan calls itself Druk Yul, 'Land of the Thunder Dragon', and the flag's dragon clutches jewels in its claws that stand for wealth.",
+    "sources": [
+      "https://www.britannica.com/topic/flag-of-Bhutan",
+      "https://en.wikipedia.org/wiki/Flag_of_Bhutan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0030",
+    "question": "Which Hungarian-born journalist patented the ballpoint pen in 1938, giving it a nickname still used in Britain?",
+    "answer": "László Bíró",
+    "acceptedAnswers": [
+      "Laszlo Biro",
+      "Biro"
+    ],
+    "wrongOptions": [
+      "Lewis Waterman",
+      "George Parker",
+      "Walter Sheaffer"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Britain's Royal Air Force was an early buyer, because ballpoints did not leak at high altitude the way fountain pens did.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_B%C3%ADr%C3%B3",
+      "https://www.smithsonianmag.com/air-space-magazine/ballpoint-pens-RAF-180955537/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0031",
+    "question": "Which Victorian civil servant commissioned the first commercial Christmas card in 1843?",
+    "answer": "Henry Cole",
+    "acceptedAnswers": [
+      "Sir Henry Cole"
+    ],
+    "wrongOptions": [
+      "Charles Dickens",
+      "Rowland Hill",
+      "Prince Albert"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Its design by John Callcott Horsley caused a stir because it showed a small child sipping wine at a family party.",
+    "sources": [
+      "https://www.vam.ac.uk/articles/the-first-christmas-card",
+      "https://blogs.loc.gov/loc/2019/12/dear-whoever-you-are-heres-the-first-christmas-card/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0032",
+    "question": "Which Illinois socialite patented a commercially successful dishwasher in 1886, reportedly because her fine china kept getting chipped when washed by hand?",
+    "answer": "Josephine Cochrane",
+    "acceptedAnswers": [
+      "Josephine Cochran",
+      "Josephine Garis Cochrane"
+    ],
+    "wrongOptions": [
+      "Margaret Knight",
+      "Mary Anderson",
+      "Madam C. J. Walker"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Her machines were shown at the 1893 Chicago World's Fair, and her company eventually became part of the KitchenAid brand.",
+    "sources": [
+      "https://lemelson.mit.edu/resources/josephine-cochrane",
+      "https://www.uspto.gov/dwcstories/cochran.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0033",
+    "question": "Which modern weapon appears on the national flag of Mozambique?",
+    "answer": "AK-47 rifle",
+    "acceptedAnswers": [
+      "AK-47",
+      "Kalashnikov",
+      "Assault rifle"
+    ],
+    "wrongOptions": [
+      "Cannon",
+      "Spear",
+      "Crossbow"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The rifle is crossed with a hoe and laid over an open book, representing defence, agriculture and education.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+      "https://www.cia.gov/the-world-factbook/countries/mozambique/flag"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0034",
+    "question": "According to legend, which country's flag fell from the sky during a battle in Estonia in 1219?",
+    "answer": "Denmark",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sweden",
+      "Norway",
+      "Finland"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Called the Dannebrog, the white cross on red is widely regarded as the oldest national flag still in continuous use.",
+    "sources": [
+      "https://britannica.com/topic/flag-of-Denmark",
+      "https://um.dk/estland/en/denmark-and-estonia/national-symbols/danish-national-flag/",
+      "https://denmark.dk/people-and-culture/dannebrog-800-years"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0035",
+    "question": "Nowruz, the Persian New Year, begins at which astronomical moment?",
+    "answer": "March equinox",
+    "acceptedAnswers": [
+      "Spring equinox",
+      "Vernal equinox"
+    ],
+    "wrongOptions": [
+      "Winter solstice",
+      "Summer solstice",
+      "First full moon of spring"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Families set a 'haft-sin' table with seven items whose Persian names begin with the letter S, such as apples and garlic.",
+    "sources": [
+      "https://www.un.org/en/observances/international-nowruz-day",
+      "https://www.britannica.com/topic/Noruz"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0036",
+    "question": "Which currency did Germany give up when euro notes and coins arrived in 2002?",
+    "answer": "Deutsche Mark",
+    "acceptedAnswers": [
+      "D-Mark",
+      "Deutschmark",
+      "Mark"
+    ],
+    "wrongOptions": [
+      "Schilling",
+      "Guilder",
+      "Krone"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The Bundesbank still swaps old Deutsche Mark notes and coins for euros, with no deadline.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deutsche_Mark",
+      "https://www.britannica.com/money/mark-German-currency",
+      "https://www.bundesbank.de/en/tasks/cash-management/dm-banknotes-and-coins/-/exchanging-dm-for-euro-616928"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0037",
+    "question": "At Hogmanay in Scotland, what name is given to the first visitor to cross a home's threshold after midnight?",
+    "answer": "First-foot",
+    "acceptedAnswers": [
+      "First footer",
+      "First-footer"
+    ],
+    "wrongOptions": [
+      "Guiser",
+      "Wassailer",
+      "Hogman"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Tradition favours a tall, dark-haired visitor bringing gifts such as coal, shortbread or whisky for good luck.",
+    "sources": [
+      "https://www.britannica.com/topic/Hogmanay",
+      "https://www.historic-uk.com/HistoryUK/HistoryofScotland/The-History-of-Hogmanay"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0038",
+    "question": "Whose portrait appeared on the Penny Black, the world's first adhesive postage stamp, in 1840?",
+    "answer": "Queen Victoria",
+    "acceptedAnswers": [
+      "Victoria"
+    ],
+    "wrongOptions": [
+      "King William IV",
+      "Prince Albert",
+      "Rowland Hill"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Because Britain issued the first stamps, British stamps still show the monarch's head instead of the country's name.",
+    "sources": [
+      "https://www.postalmuseum.org/?p=24603",
+      "https://en.wikipedia.org/wiki/Penny_Black",
+      "https://postalmuseum.si.edu/exhibition/the-queen%E2%80%99s-own-postal-reforms-that-transformed-the-mail/the-worlds-first-postage-stamps"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0039",
+    "question": "Which water bird appears on Canada's one-dollar coin, introduced in 1987?",
+    "answer": "Common loon",
+    "acceptedAnswers": [
+      "Loon"
+    ],
+    "wrongOptions": [
+      "Canada goose",
+      "Mallard",
+      "Great blue heron"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The coin was meant to show voyageurs in a canoe, but the master dies went missing in transit, so a new design was used.",
+    "sources": [
+      "https://mint.ca/en/blog/2022-07-a-tale-of-two-designs-loonie",
+      "https://en.wikipedia.org/wiki/Loonie"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0040",
+    "question": "Which tree appears in the centre of Lebanon's national flag?",
+    "answer": "Cedar",
+    "acceptedAnswers": [
+      "Cedar of Lebanon",
+      "Lebanon cedar"
+    ],
+    "wrongOptions": [
+      "Olive tree",
+      "Date palm",
+      "Oak"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The current design dates from 1943; it replaced a 1920 flag that placed the cedar on the French tricolour.",
+    "sources": [
+      "https://www.britannica.com/topic/flag-of-Lebanon",
+      "https://www.cia.gov/the-world-factbook/countries/lebanon/flag"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0041",
+    "question": "Which ancient kingdom in what is now western Turkey is credited with minting the first coins, made of electrum?",
+    "answer": "Lydia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Phoenicia",
+      "Babylonia",
+      "Assyria"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Lydia's King Croesus, of 'rich as Croesus' fame, is credited with the first coins of pure gold and pure silver.",
+    "sources": [
+      "https://www.worldhistory.org/article/797/the-importance-of-the-lydian-stater-as-the-worlds/",
+      "https://atlantafed.org/about/tours/story-of-money/06-early-coins/electrum-stater"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0042",
+    "question": "Botswana's currency, the pula, is named after the Setswana word for what?",
+    "answer": "Rain",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Gold",
+      "Sun",
+      "Cattle"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Rain is so precious in the dry country that 'Pula!' is also the national motto. One pula is divided into 100 thebe, meaning 'shield'.",
+    "sources": [
+      "https://bankofbotswana.bw/content/history-botswana-currency",
+      "https://en.wikipedia.org/wiki/Botswana_pula",
+      "https://www.worldatlas.com/articles/what-is-the-currency-of-botswana.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0043",
+    "question": "Ohio's state flag has which unusual shape, unlike every other US state flag?",
+    "answer": "Swallowtail",
+    "acceptedAnswers": [
+      "Burgee",
+      "Swallowtail burgee",
+      "Forked pennant"
+    ],
+    "wrongOptions": [
+      "Square",
+      "Circle",
+      "Triangle"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "It was designed by architect John Eisenmann for the 1901 Pan-American Exposition and adopted by Ohio in 1902.",
+    "sources": [
+      "https://www.ohiohistory.org/eisenmanns-flag/",
+      "https://www.britannica.com/topic/flag-of-Ohio"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0044",
+    "question": "Which South American country's national flag shows a different emblem on each side?",
+    "answer": "Paraguay",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Uruguay",
+      "Bolivia",
+      "Argentina"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "The front shows the national coat of arms; the back shows the treasury seal, a lion guarding a liberty cap with the motto 'Paz y Justicia'.",
+    "sources": [
+      "https://www.britannica.com/topic/flag-of-Paraguay",
+      "https://en.wikipedia.org/wiki/Flag_of_Paraguay"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0045",
+    "question": "In which Spanish town do thousands of people pelt each other with tomatoes at La Tomatina each August?",
+    "answer": "Buñol",
+    "acceptedAnswers": [
+      "Bunol"
+    ],
+    "wrongOptions": [
+      "Pamplona",
+      "Cádiz",
+      "Sitges"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "It is said to have begun in 1945, when a scuffle broke out during a parade and young people grabbed tomatoes from a market stall.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/La_Tomatina",
+      "https://www.smithsonianmag.com/travel/la-tomatina-spains-biggest-food-fight-180952489/",
+      "https://www.history.com/articles/tomatina-festival-spain-biggest-food-fight-tomatoes"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0046",
+    "question": "Which Elizabethan courtier and godson of Elizabeth I designed an early flushing toilet that he called the Ajax?",
+    "answer": "Sir John Harington",
+    "acceptedAnswers": [
+      "John Harington"
+    ],
+    "wrongOptions": [
+      "Thomas Crapper",
+      "Sir Walter Raleigh",
+      "Sir Francis Drake"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "The name was a pun on 'a jakes', Elizabethan slang for a privy. He installed one for the Queen at Richmond Palace.",
+    "sources": [
+      "https://britannica.com/print/article/255314",
+      "https://www.historic-uk.com/CultureUK/The-Throne-of-Sir-John-Harrington/",
+      "https://www.history.com/articles/who-invented-the-flush-toilet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0047",
+    "question": "What was the name of the first multipurpose charge card, launched in New York in 1950?",
+    "answer": "Diners Club",
+    "acceptedAnswers": [
+      "Diners Club card"
+    ],
+    "wrongOptions": [
+      "American Express",
+      "BankAmericard",
+      "MasterCharge"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Founder Frank McNamara reportedly had the idea after forgetting his wallet at a New York restaurant. The first cards were made of cardboard.",
+    "sources": [
+      "https://www.history.com/articles/when-were-credit-cards-invented",
+      "https://en.wikipedia.org/wiki/Diners_Club_International"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0048",
+    "question": "Which British engineer built a huge horse-drawn powered vacuum cleaner, nicknamed 'Puffing Billy', around 1901?",
+    "answer": "Hubert Cecil Booth",
+    "acceptedAnswers": [
+      "Cecil Booth",
+      "H. Cecil Booth"
+    ],
+    "wrongOptions": [
+      "James Dyson",
+      "William Hoover",
+      "Isambard Kingdom Brunel"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "The machine was parked in the street with long hoses fed through windows; one notable early job was cleaning the Crystal Palace.",
+    "sources": [
+      "https://www.smithsonianmag.com/smart-news/vacuum-cleaner-was-harder-invent-you-might-think-180964631/",
+      "https://en.wikipedia.org/wiki/Hubert_Cecil_Booth",
+      "https://www.history.com/articles/vacuum-cleaner-invention",
+      "https://gracesguide.co.uk/H._C._Booth"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0049",
+    "question": "Which American inventor patented the safety pin in 1849, reportedly to pay off a 15-dollar debt?",
+    "answer": "Walter Hunt",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Elias Howe",
+      "Whitcomb Judson",
+      "Isaac Singer"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Hunt sold the patent rights for just 400 dollars. He had also built an early lockstitch sewing machine but never patented it.",
+    "sources": [
+      "https://lemelson.mit.edu/resources/walter-hunt",
+      "https://www.history.com/this-day-in-history/april-10/safety-pin-patented-walter-hunt"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0050",
+    "question": "In which Spanish city does the Las Fallas festival end on 19 March with the burning of giant satirical figures?",
+    "answer": "Valencia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Seville",
+      "Pamplona",
+      "Barcelona"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Each year one figure, the 'ninot indultat', is spared by public vote and kept in the city's Fallas museum.",
+    "sources": [
+      "https://www.visitvalencia.com/en/events-valencia/ninot-indultat-only-one-saved-fire-fallas",
+      "https://ich.unesco.org/es/RL/las-fallas-de-valencia-00859"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0051",
+    "question": "In the NATO phonetic alphabet, which code word stands for the letter A?",
+    "answer": "Alfa",
+    "acceptedAnswers": [
+      "Alpha"
+    ],
+    "wrongOptions": [
+      "Able",
+      "Apple",
+      "Adam"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "NATO officially spells it 'Alfa' with an f so speakers of languages where 'ph' isn't read as 'f' still say it correctly.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NATO_phonetic_alphabet",
+      "https://www.nato.int/cps/en/natohq/declassified_136216.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0052",
+    "question": "Which distress signal is sent in Morse code as three dots, three dashes and three dots?",
+    "answer": "SOS",
+    "acceptedAnswers": [
+      "S.O.S."
+    ],
+    "wrongOptions": [
+      "CQD",
+      "HLP",
+      "SAR"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "SOS doesn't stand for anything: the pattern was chosen because it is simple and unmistakable. It was agreed at a 1906 radio conference in Berlin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/SOS",
+      "https://www.snopes.com/history/titanic/sos.asp"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0053",
+    "question": "How many days are there in a leap year?",
+    "answer": "366",
+    "acceptedAnswers": [
+      "366 days"
+    ],
+    "wrongOptions": [
+      "364",
+      "365",
+      "367"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The extra day exists because Earth takes about 365.2422 days to orbit the Sun, so the calendar slowly drifts without it.",
+    "sources": [
+      "https://www.pbs.org/newshour/science/why-do-leap-years-have-366-days",
+      "https://www.rmg.co.uk/discover/explore/which-years-are-leap-years-and-can-you-have-leap-seconds"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0054",
+    "question": "Which month of the year is named after Julius Caesar?",
+    "answer": "July",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "June",
+      "August",
+      "March"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Before it was renamed in 44 BC, July was called Quintilis, meaning 'fifth month', because the early Roman year began in March.",
+    "sources": [
+      "https://www.britannica.com/topic/July",
+      "https://en.wikipedia.org/wiki/Quintilis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0055",
+    "question": "In which country was the furniture retailer IKEA founded?",
+    "answer": "Sweden",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Denmark",
+      "Norway",
+      "Finland"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Ingvar Kamprad founded IKEA in 1943 when he was just 17 years old, first selling small items like pens and wallets.",
+    "sources": [
+      "https://www.ikea.com/us/en/this-is-ikea/about-us/from-humble-origins-to-global-brand-a-brief-history-of-ikea-pubad29a981/",
+      "https://www.britannica.com/money/IKEA"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0056",
+    "question": "In which country was the LEGO toy company founded?",
+    "answer": "Denmark",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sweden",
+      "Germany",
+      "Netherlands"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The name LEGO comes from the Danish words 'leg godt', meaning 'play well'.",
+    "sources": [
+      "https://www.lego.com/en-us/aboutus/lego-history",
+      "https://en.wikipedia.org/wiki/History_of_Lego"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0057",
+    "question": "How many hours are there in one week?",
+    "answer": "168",
+    "acceptedAnswers": [
+      "168 hours"
+    ],
+    "wrongOptions": [
+      "144",
+      "120",
+      "192"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The seven-day week is usually traced back to the ancient Babylonians, who linked the days to the seven visible celestial bodies.",
+    "sources": [
+      "https://www.astronomy.com/science/why-are-there-7-days-in-a-week-thank-the-babylonians/",
+      "https://www.britannica.com/EBchecked/topic/638786/week"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0058",
+    "question": "What colour are New York City's famous medallion taxicabs?",
+    "answer": "Yellow",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Black",
+      "Red",
+      "Blue"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "A city law passed in the late 1960s made yellow compulsory for medallion cabs, so unlicensed cars couldn't pass themselves off as official taxis.",
+    "sources": [
+      "https://time.com/4640097/yellow-taxi-cabs-history/",
+      "https://www.nyc.gov/html/media/totweb/taxioftomorrow_history_themoderntaxi.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0059",
+    "question": "What is the job title of a person who draws and designs maps?",
+    "answer": "Cartographer",
+    "acceptedAnswers": [
+      "Mapmaker"
+    ],
+    "wrongOptions": [
+      "Lexicographer",
+      "Choreographer",
+      "Calligrapher"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Flemish cartographer Gerardus Mercator published his famous projection in 1569, and versions of it are still used by online maps today.",
+    "sources": [
+      "https://www.britannica.com/print/article/375626",
+      "https://education.nationalgeographic.org/resource/gerardus-mercator/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0060",
+    "question": "In which country do Shinkansen bullet trains run?",
+    "answer": "Japan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "China",
+      "South Korea",
+      "France"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The first Shinkansen line, between Tokyo and Osaka, opened in October 1964, just days before the Tokyo Olympic Games.",
+    "sources": [
+      "https://olympics.com/ioc/news/transport-enhancements",
+      "https://en.wikipedia.org/wiki/Shinkansen"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0061",
+    "question": "Which two countries jointly developed the Concorde supersonic airliner?",
+    "answer": "United Kingdom and France",
+    "acceptedAnswers": [
+      "Britain and France",
+      "UK and France",
+      "France and the UK",
+      "England and France"
+    ],
+    "wrongOptions": [
+      "France and Germany",
+      "United States and United Kingdom",
+      "Soviet Union and France"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Concorde flew its last commercial passenger flights on 24 October 2003, ending 27 years of supersonic airline travel.",
+    "sources": [
+      "https://www.britannica.com/technology/Concorde",
+      "https://www.history.com/this-day-in-history/October-24/the-concorde-makes-its-final-flight"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0062",
+    "question": "In which US city did the first Starbucks store open in 1971?",
+    "answer": "Seattle",
+    "acceptedAnswers": [
+      "Seattle, Washington"
+    ],
+    "wrongOptions": [
+      "Portland",
+      "San Francisco",
+      "Chicago"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The brand is named after Starbuck, the first mate of the ship in Herman Melville's novel Moby-Dick.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/March-30/first-starbucks-opens-seattle-pike-place-market",
+      "https://www.britannica.com/money/Starbucks"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0063",
+    "question": "The sportswear brand Nike is named after the Greek goddess of what?",
+    "answer": "Victory",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Wisdom",
+      "The hunt",
+      "The harvest"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Nike's Swoosh logo was designed in 1971 by graphic design student Carolyn Davidson, who was paid just $35.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swoosh",
+      "https://www.retailbrew.com/stories/2022/09/09/logo-big-or-go-home-how-nike-got-its-swoosh-for-just-usd35"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0064",
+    "question": "What does the German brand name Volkswagen mean in English?",
+    "answer": "People's car",
+    "acceptedAnswers": [
+      "The people's car",
+      "Car of the people"
+    ],
+    "wrongOptions": [
+      "Fast car",
+      "Royal carriage",
+      "Strong wagon"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Volkswagen's headquarters city, Wolfsburg, was founded in 1938 specifically to house the factory and its workers.",
+    "sources": [
+      "https://www.britannica.com/topic/Volkswagen-AG",
+      "https://www.britannica.com/technology/Volkswagen",
+      "https://www.britannica.com/place/Wolfsburg"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0065",
+    "question": "What is the name for a trained wine expert who advises diners on wine in a restaurant?",
+    "answer": "Sommelier",
+    "acceptedAnswers": [
+      "Wine steward"
+    ],
+    "wrongOptions": [
+      "Maître d'",
+      "Barista",
+      "Concierge"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The top title, Master Sommelier, requires passing theory, blind-tasting and service exams set by the Court of Master Sommeliers.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sommelier",
+      "https://www.decanter.com/learn/what-is-a-sommelier-ask-decanter-445241/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0066",
+    "question": "How many items are in a baker's dozen?",
+    "answer": "13",
+    "acceptedAnswers": [
+      "Thirteen"
+    ],
+    "wrongOptions": [
+      "12",
+      "14",
+      "15"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The extra item likely comes from medieval English bakers adding a loaf to avoid harsh penalties for selling bread under the legal weight.",
+    "sources": [
+      "https://www.britannica.com/story/why-is-a-bakers-dozen-13",
+      "https://en.wikipedia.org/wiki/Assize_of_Bread_and_Ale"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0067",
+    "question": "The Tony Awards celebrate achievement in which field?",
+    "answer": "Broadway theatre",
+    "acceptedAnswers": [
+      "Theatre",
+      "Theater",
+      "Broadway",
+      "Live theatre"
+    ],
+    "wrongOptions": [
+      "Television",
+      "Country music",
+      "Advertising"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The awards are named after actress and director Antoinette 'Tony' Perry, and were first presented in 1947.",
+    "sources": [
+      "https://www.tonyawards.com/history/antoinette-perry/",
+      "https://www.britannica.com/art/Tony-Awards"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0068",
+    "question": "How many days are there in a fortnight?",
+    "answer": "14",
+    "acceptedAnswers": [
+      "Fourteen",
+      "14 days"
+    ],
+    "wrongOptions": [
+      "10",
+      "12",
+      "15"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The word is a shortened form of the Old English for 'fourteen nights', as early Germanic peoples counted time in nights.",
+    "sources": [
+      "https://www.merriam-webster.com/dictionary/fortnight",
+      "https://www.etymonline.com/word/fortnight"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0069",
+    "question": "How many inches are in one foot?",
+    "answer": "12",
+    "acceptedAnswers": [
+      "Twelve",
+      "12 inches"
+    ],
+    "wrongOptions": [
+      "10",
+      "16",
+      "36"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "Since a 1959 international agreement, one foot has been defined as exactly 0.3048 metres.",
+    "sources": [
+      "https://www.nist.gov/pml/us-surveyfoot",
+      "https://oceanservice.noaa.gov/geodesy/international-foot.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0070",
+    "question": "In which city does the Burj Khalifa stand, which opened in 2010 as the world's tallest building?",
+    "answer": "Dubai",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Abu Dhabi",
+      "Doha",
+      "Riyadh"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "funFact": "The Burj Khalifa reaches 828 metres and has more than 160 storeys.",
+    "sources": [
+      "https://www.britannica.com/topic/Burj-Khalifa",
+      "https://www.guinnessworldrecords.com/world-records/tallest-building"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0071",
+    "question": "In Morse code, which letter is sent as a single dot?",
+    "answer": "E",
+    "acceptedAnswers": [
+      "The letter E"
+    ],
+    "wrongOptions": [
+      "T",
+      "A",
+      "I"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The code's designers gave the shortest signals to the most common English letters, so T, the second most common, is a single dash.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Morse_code",
+      "https://cryptomuseum.com/radio/morse"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0072",
+    "question": "Which code word represents Q in the radio spelling alphabet used by NATO and pilots?",
+    "answer": "Quebec",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Queen",
+      "Quartz",
+      "Quiver"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Several of its code words double as place names, including India, Lima and Quebec.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/NATO_phonetic_alphabet",
+      "https://nato.int/en/about-us/nato-history/history-by-theme/symbols-of-nato/nato-phonetic-alphabet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0073",
+    "question": "January is named after which two-faced Roman god of doorways and beginnings?",
+    "answer": "Janus",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mars",
+      "Saturn",
+      "Jupiter"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The doors of Janus's temple in the Roman Forum were kept open in wartime and closed only when Rome was at peace.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Janus",
+      "https://theconversation.com/who-was-janus-the-roman-god-of-beginnings-and-endings-86853",
+      "https://www.britannica.com/place/Janus-Geminus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0074",
+    "question": "Which month's name comes from the Latin word for 'eight', even though it is now the tenth month?",
+    "answer": "October",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "September",
+      "November",
+      "December"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Emperor Domitian renamed October 'Domitianus' after himself, but the old name returned after his death.",
+    "sources": [
+      "https://www.etymonline.com/word/october",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Domitian*.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0075",
+    "question": "In which year did Pope Gregory XIII introduce the Gregorian calendar?",
+    "answer": "1582",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1492",
+      "1666",
+      "1752"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "To fix the drift, Catholic countries jumped straight from Thursday 4 October to Friday 15 October that year.",
+    "sources": [
+      "https://www.britannica.com/story/ten-days-that-vanished-the-switch-to-the-gregorian-calendar",
+      "https://britannica.com/topic/Gregorian-calendar"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0076",
+    "question": "How many yards are there in one mile?",
+    "answer": "1,760",
+    "acceptedAnswers": [
+      "1760",
+      "1,760 yards"
+    ],
+    "wrongOptions": [
+      "1,000",
+      "1,500",
+      "2,000"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The word 'mile' comes from the Latin 'mille passus', meaning a thousand paces of a Roman legion.",
+    "sources": [
+      "https://www.britannica.com/science/mile",
+      "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/mile-nautical-and-statute"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0077",
+    "question": "Which traditional unit, equal to 4 inches, is used to measure the height of horses?",
+    "answer": "Hand",
+    "acceptedAnswers": [
+      "Hands"
+    ],
+    "wrongOptions": [
+      "Span",
+      "Cubit",
+      "Palm"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "A horse's height is measured from the ground to the top of the withers, the ridge between its shoulder blades.",
+    "sources": [
+      "https://www.amnh.org/explore/ology/zoology/all-about-horses/measuring-horses",
+      "https://www.horseandhound.co.uk/features/horse-measurement-hands-640677"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0078",
+    "question": "Before it made mobile phones, what kind of business did Finland's Nokia start as in 1865?",
+    "answer": "Paper mill",
+    "acceptedAnswers": [
+      "Pulp mill",
+      "Wood pulp mill",
+      "Paper company"
+    ],
+    "wrongOptions": [
+      "Shipyard",
+      "Fishing company",
+      "Brewery"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The company is named after the Finnish town of Nokia, where founder Fredrik Idestam set up his second mill.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Nokia",
+      "https://collection.sciencemuseumgroup.org.uk/people/cp37675/nokia-ab"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0079",
+    "question": "Which soft drink was first sold in 1893 under the name 'Brad's Drink'?",
+    "answer": "Pepsi",
+    "acceptedAnswers": [
+      "Pepsi-Cola"
+    ],
+    "wrongOptions": [
+      "Coca-Cola",
+      "Dr Pepper",
+      "7 Up"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Pharmacist Caleb Bradham created it at his drugstore in New Bern, North Carolina, and renamed it Pepsi-Cola in 1898.",
+    "sources": [
+      "https://www.dncr.nc.gov/blog/2014/08/28/brads-drink-becomes-pepsi-cola-1898",
+      "https://www.pepsico.com/en/newsroom/stories/2026/pepsi-history-brads-drink-iconic-american-brand"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0080",
+    "question": "Before building supercars, Ferruccio Lamborghini made his fortune manufacturing what?",
+    "answer": "Tractors",
+    "acceptedAnswers": [
+      "Farm tractors",
+      "Tractor"
+    ],
+    "wrongOptions": [
+      "Motorcycles",
+      "Aircraft engines",
+      "Washing machines"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "He is said to have started making sports cars in 1963 after a quarrel with Enzo Ferrari over a faulty Ferrari clutch.",
+    "sources": [
+      "https://motor1.com/features/817109/how-ferrari-and-lamborghini-became-rivals/",
+      "https://www.audi-mediacenter.com/en/automobili-lamborghini-spa-5567/history-14565"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0081",
+    "question": "What does the name of the Italian Vespa scooter mean in English?",
+    "answer": "Wasp",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Bee",
+      "Dragonfly",
+      "Swallow"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Piaggio launched it in 1946; Enrico Piaggio is said to have named it after seeing the prototype's wide body and narrow 'waist'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vespa",
+      "https://en.ilsole24ore.com/art/how-the-vespa-came-about-and-how-much-it-cost-80-years-ago-AIFDruaC"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0082",
+    "question": "Which tyre company first published its famous restaurant and travel guide in 1900?",
+    "answer": "Michelin",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Goodyear",
+      "Pirelli",
+      "Bridgestone"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The first guide was given away free to motorists and included maps and tips on how to change a tyre.",
+    "sources": [
+      "https://guide.michelin.com/th/en/history-of-the-michelin-guide-th",
+      "https://www.michelin.co.uk/blog/articles/history-of-the-michelin-guide"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0083",
+    "question": "What colour are an aircraft's 'black box' flight recorders actually painted?",
+    "answer": "Orange",
+    "acceptedAnswers": [
+      "Bright orange",
+      "International orange"
+    ],
+    "wrongOptions": [
+      "Black",
+      "Yellow",
+      "Silver"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Australian scientist David Warren came up with the idea of a cockpit recorder in the 1950s while helping investigate crashes of the Comet jet airliner.",
+    "sources": [
+      "https://www.atsb.gov.au/node/11578",
+      "https://www.nma.gov.au/defining-moments/resources/black-box-invented",
+      "https://www.pbs.org/wgbh/nova/aircrash/blac-01.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0084",
+    "question": "Which American test pilot became the first to fly faster than the speed of sound, in 1947?",
+    "answer": "Chuck Yeager",
+    "acceptedAnswers": [
+      "Charles Yeager",
+      "Yeager"
+    ],
+    "wrongOptions": [
+      "Neil Armstrong",
+      "Charles Lindbergh",
+      "John Glenn"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Yeager named his orange Bell X-1 rocket plane 'Glamorous Glennis' in honour of his wife.",
+    "sources": [
+      "https://airandspace.si.edu/stories/editorial/breaking-sound-barrier",
+      "https://www.history.com/this-day-in-history/yeager-breaks-sound-barrier"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0085",
+    "question": "The Trans-Siberian Railway's main route runs from Moscow to which Pacific port city?",
+    "answer": "Vladivostok",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Murmansk",
+      "Irkutsk",
+      "Novosibirsk"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "At roughly 9,289 km, the Moscow to Vladivostok route is the longest railway line in the world.",
+    "sources": [
+      "https://britannica.com/print/article/602319",
+      "https://www.traveller.com.au/google-marks-centenary-of-the-worlds-longest-railway-line-the-transsiberian-railway-grywsp"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0086",
+    "question": "What is the name of the skilled tradesperson who trims horses' hooves and fits horseshoes?",
+    "answer": "Farrier",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cooper",
+      "Chandler",
+      "Fletcher"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "In Great Britain it has been illegal since the Farriers (Registration) Act 1975 for anyone but a registered farrier to shoe a horse.",
+    "sources": [
+      "https://www.farrier-reg.gov.uk/what-is-a-farrier",
+      "https://en.wikipedia.org/wiki/Farrier",
+      "https://www.legislation.gov.uk/ukpga/1975/35/contents"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0087",
+    "question": "The Fields Medal is one of the highest international honours in which subject?",
+    "answer": "Mathematics",
+    "acceptedAnswers": [
+      "Maths",
+      "Math"
+    ],
+    "wrongOptions": [
+      "Physics",
+      "Chemistry",
+      "Economics"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "It is awarded only every four years, and only to mathematicians under the age of 40. The first medals were given in 1936.",
+    "sources": [
+      "https://www.britannica.com/topic/Fields-Medal",
+      "https://mathshistory.st-andrews.ac.uk/Honours/FieldsMedal/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0088",
+    "question": "In which city is the Nobel Peace Prize presented each year?",
+    "answer": "Oslo",
+    "acceptedAnswers": [
+      "Oslo, Norway"
+    ],
+    "wrongOptions": [
+      "Stockholm",
+      "Geneva",
+      "Copenhagen"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Alfred Nobel's will gave the Peace Prize to a committee chosen by Norway's parliament, while the other prizes are handed out in Stockholm.",
+    "sources": [
+      "https://nobelprize.org/the-norwegian-nobel-committee",
+      "https://www.visitoslo.com/articles/nobel-peace-prize"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0089",
+    "question": "Which US university administers the Pulitzer Prizes?",
+    "answer": "Columbia University",
+    "acceptedAnswers": [
+      "Columbia"
+    ],
+    "wrongOptions": [
+      "Harvard University",
+      "Yale University",
+      "Princeton University"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "The prizes were first awarded in 1917, funded by newspaper publisher Joseph Pulitzer, who also endowed Columbia's journalism school.",
+    "sources": [
+      "https://www.pulitzer.org/page/history-pulitzer-prizes",
+      "https://findingaids.library.columbia.edu/ead/nnc-ua/ldpd_13272080"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0090",
+    "question": "The Guinness Book of Records was dreamed up after an argument over the fastest what?",
+    "answer": "Game bird",
+    "acceptedAnswers": [
+      "Game bird in Europe",
+      "Bird"
+    ],
+    "wrongOptions": [
+      "Racehorse",
+      "Sailing ship",
+      "Steam locomotive"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "funFact": "Guinness boss Sir Hugh Beaver couldn't settle the bet from any reference book, so the first edition was published in 1955.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607.html",
+      "https://www.britannica.com/topic/The-Guinness-Book-of-World-Records"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0091",
+    "question": "When Great Britain and its colonies switched to the Gregorian calendar in 1752, how many days were skipped?",
+    "answer": "11",
+    "acceptedAnswers": [
+      "Eleven",
+      "11 days"
+    ],
+    "wrongOptions": [
+      "10",
+      "12",
+      "13"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Wednesday 2 September 1752 was followed directly by Thursday 14 September across Britain and its American colonies.",
+    "sources": [
+      "https://www.britannica.com/story/did-a-calendar-change-cause-riots-in-england",
+      "https://blog.nationalarchives.gov.uk/260-years-of-double-dating/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0092",
+    "question": "How many leap years occur in each 400-year cycle of the Gregorian calendar?",
+    "answer": "97",
+    "acceptedAnswers": [
+      "Ninety-seven"
+    ],
+    "wrongOptions": [
+      "100",
+      "96",
+      "99"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Century years only count as leap years if divisible by 400, so 2000 had a 29 February but 1900 did not.",
+    "sources": [
+      "https://aa.usno.navy.mil/faq/leap_years",
+      "https://www.rmg.co.uk/discover/explore/which-years-are-leap-years-and-can-you-have-leap-seconds"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0093",
+    "question": "Since 2019, the kilogram has been officially defined by fixing the value of which physical constant?",
+    "answer": "Planck constant",
+    "acceptedAnswers": [
+      "Planck's constant",
+      "h"
+    ],
+    "wrongOptions": [
+      "Gravitational constant",
+      "Boltzmann constant",
+      "Avogadro constant"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Before that, the kilogram was defined by 'Le Grand K', a platinum-iridium cylinder kept in a vault near Paris since 1889.",
+    "sources": [
+      "https://www.nationalgeographic.com/science/article/kilogram-forever-changed-why-mass-matters",
+      "https://phys.org/news/2019-05-adieu-le-grand-kilogram-redefined.pdf"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0094",
+    "question": "How many metres long is one international nautical mile?",
+    "answer": "1,852",
+    "acceptedAnswers": [
+      "1852",
+      "1,852 metres",
+      "1852 m"
+    ],
+    "wrongOptions": [
+      "1,609",
+      "1,760",
+      "2,000"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "It was originally based on one minute of latitude, and a speed of one nautical mile per hour is called a knot.",
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/nautical-mile-knot.html",
+      "https://en.wikipedia.org/wiki/Nautical_mile"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0095",
+    "question": "In the retail name IKEA, the letter E stands for which farm where founder Ingvar Kamprad grew up?",
+    "answer": "Elmtaryd",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Eskilstuna",
+      "Enköping",
+      "Emmaboda"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "The final A stands for Agunnaryd, the village in the Swedish province of Småland where the farm was located.",
+    "sources": [
+      "https://www.ikea.com/us/en/this-is-ikea/about-ikea/our-heritage-pubad29a981",
+      "https://huffingtonpost.co.uk/entry/ikea-name-meaning_uk_678e7434e4b04a2f425268ab"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0096",
+    "question": "In which New York City borough was the Häagen-Dazs ice cream brand founded?",
+    "answer": "The Bronx",
+    "acceptedAnswers": [
+      "Bronx"
+    ],
+    "wrongOptions": [
+      "Brooklyn",
+      "Queens",
+      "Staten Island"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Founder Reuben Mattus invented the Danish-sounding name to give his ice cream a European feel. The words don't mean anything.",
+    "sources": [
+      "https://www.atlasobscura.com/articles/haagen-dazs-fake-foreign-branding",
+      "https://britannica.com/one-good-fact/what-does-hagen-dazs-actually-mean"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0097",
+    "question": "Who is the only person to have won two Nobel Prizes that were not shared with anyone else?",
+    "answer": "Linus Pauling",
+    "acceptedAnswers": [
+      "Pauling"
+    ],
+    "wrongOptions": [
+      "Marie Curie",
+      "Frederick Sanger",
+      "John Bardeen"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Pauling won the 1954 Chemistry Prize for work on chemical bonds and the 1962 Peace Prize for campaigning against nuclear weapons tests.",
+    "sources": [
+      "https://nobelprize.org/prizes/peace/1962/pauling/facts",
+      "https://www.britannica.com/biography/Linus-Pauling"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0098",
+    "question": "Which four-digit transponder code does a pilot set to signal a general emergency to air traffic control?",
+    "answer": "7700",
+    "acceptedAnswers": [
+      "Squawk 7700"
+    ],
+    "wrongOptions": [
+      "7500",
+      "7600",
+      "1200"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Two other codes are reserved for trouble: 7500 signals a hijacking and 7600 means the aircraft has lost radio contact.",
+    "sources": [
+      "https://skybrary.aero/articles/emergency-transponder-codes",
+      "https://www.faa.gov/air_traffic/publications/atpubs/ATC_html/chap5_section_2.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0099",
+    "question": "What Bible phrase did Samuel Morse send as the first official telegraph message from Washington to Baltimore in 1844?",
+    "answer": "What hath God wrought",
+    "acceptedAnswers": [
+      "What hath God wrought?"
+    ],
+    "wrongOptions": [
+      "Let there be light",
+      "Peace on earth",
+      "Thy kingdom come"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "The phrase was picked by Annie Ellsworth, the young daughter of a friend of Morse who was the US Commissioner of Patents.",
+    "sources": [
+      "https://www.loc.gov/item/today-in-history/may-24/",
+      "https://www.history.com/this-day-in-history/may-24/what-hath-god-wrought"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "gen-0100",
+    "question": "Which British locomotive set the world speed record for steam traction, about 126 mph, in July 1938?",
+    "answer": "Mallard",
+    "acceptedAnswers": [
+      "LNER 4468 Mallard"
+    ],
+    "wrongOptions": [
+      "Flying Scotsman",
+      "Rocket",
+      "Evening Star"
+    ],
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "funFact": "Mallard was a streamlined A4-class engine designed by Nigel Gresley, and is now displayed at the National Railway Museum in York.",
+    "sources": [
+      "https://collection.sciencemuseum.org.uk/objects/co205732",
+      "https://guinnessworldrecords.com/world-records/62943-fastest-steam-locomotive"
+    ],
+    "timeSensitive": false
+  }
+]

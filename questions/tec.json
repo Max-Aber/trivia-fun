@@ -1,0 +1,2126 @@
+[
+  {
+    "id": "tec-0001",
+    "question": "Who was granted the US patent for the telephone in 1876?",
+    "answer": "Alexander Graham Bell",
+    "acceptedAnswers": [
+      "Bell",
+      "A. G. Bell"
+    ],
+    "wrongOptions": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Guglielmo Marconi"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Rival inventor Elisha Gray filed a similar patent caveat at the US Patent Office on the very same day, 14 February 1876.",
+    "sources": [
+      "https://www.britannica.com/biography/Alexander-Graham-Bell",
+      "https://www.history.com/this-day-in-history/march-7/alexander-graham-bell-patents-the-telephone"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0002",
+    "question": "Which 19th-century mathematician is often called the first computer programmer for her notes on Charles Babbage's Analytical Engine?",
+    "answer": "Ada Lovelace",
+    "acceptedAnswers": [
+      "Augusta Ada King",
+      "Ada Byron",
+      "Countess of Lovelace"
+    ],
+    "wrongOptions": [
+      "Grace Hopper",
+      "Mary Somerville",
+      "Katherine Johnson"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Her 1843 notes included a step-by-step method for the engine to calculate Bernoulli numbers, though the machine was never built.",
+    "sources": [
+      "https://www.nationalgeographic.com/history/history-magazine/article/this-countess-of-computing-wrote-the-first-computer-program",
+      "https://history.computer.org/king.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0003",
+    "question": "Which programming language is named after a British comedy troupe rather than a snake?",
+    "answer": "Python",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ruby",
+      "Perl",
+      "Swift"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Guido van Rossum began writing it over the Christmas holiday of 1989 and named it for the Monty Python team.",
+    "sources": [
+      "https://www.nist.gov/blogs/taking-measure/programming-language-named-monty-python-evolved-nist",
+      "https://www.britannica.com/technology/Python-computer-language"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0004",
+    "question": "Which German craftsman is credited with introducing movable-type printing to Europe around 1450?",
+    "answer": "Johannes Gutenberg",
+    "acceptedAnswers": [
+      "Gutenberg",
+      "Johann Gutenberg"
+    ],
+    "wrongOptions": [
+      "Martin Luther",
+      "Albrecht Durer",
+      "William Caxton"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "His famous 42-line Bible was printed in Mainz in the 1450s, in a run usually estimated at around 180 copies.",
+    "sources": [
+      "https://www.britannica.com/biography/Johannes-Gutenberg",
+      "https://www.worldhistory.org/Johannes_Gutenberg/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0005",
+    "question": "What tiny semiconductor device, invented at Bell Labs in 1947, replaced bulky vacuum tubes in electronics?",
+    "answer": "Transistor",
+    "acceptedAnswers": [
+      "The transistor"
+    ],
+    "wrongOptions": [
+      "Capacitor",
+      "Resistor",
+      "Laser"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Bell Labs engineer John R. Pierce coined the name as a contraction of 'transresistance'. Modern chips now pack billions of them.",
+    "sources": [
+      "https://www.britannica.com/technology/transistor/Innovation-at-Bell-Labs",
+      "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0006",
+    "question": "Which Finnish student released the first version of the Linux kernel in 1991?",
+    "answer": "Linus Torvalds",
+    "acceptedAnswers": [
+      "Torvalds"
+    ],
+    "wrongOptions": [
+      "Richard Stallman",
+      "Ken Thompson",
+      "Tim Berners-Lee"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "He originally considered calling it Freax; the name Linux was used by the administrator who first hosted the files.",
+    "sources": [
+      "https://www.britannica.com/technology/Linux",
+      "https://en.wikipedia.org/wiki/History_of_Linux"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0007",
+    "question": "Which Scottish engineer gave the first public demonstration of a working television system in London in 1926?",
+    "answer": "John Logie Baird",
+    "acceptedAnswers": [
+      "Baird",
+      "J. L. Baird"
+    ],
+    "wrongOptions": [
+      "James Clerk Maxwell",
+      "Alexander Fleming",
+      "Robert Watson-Watt"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "He showed moving, flickering images to members of the Royal Institution in his rooms in Soho in January 1926.",
+    "sources": [
+      "https://www.english-heritage.org.uk/visit/blue-plaques/john-logie-baird-television/",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co34789"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0008",
+    "question": "Who invented the computer mouse, first shown to the public in a famous 1968 demonstration?",
+    "answer": "Douglas Engelbart",
+    "acceptedAnswers": [
+      "Doug Engelbart",
+      "Engelbart"
+    ],
+    "wrongOptions": [
+      "Steve Wozniak",
+      "Vint Cerf",
+      "Gordon Moore"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "His first mouse had a carved wooden shell, a single button at first, and two wheels under it.",
+    "sources": [
+      "https://www.computerhistory.org/revolution/story/350",
+      "https://sri.com/hoi/computer-mouse-and-interactive-computing/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0009",
+    "question": "Which Swedish chemist invented dynamite and left his fortune to create the Nobel Prizes?",
+    "answer": "Alfred Nobel",
+    "acceptedAnswers": [
+      "Nobel"
+    ],
+    "wrongOptions": [
+      "Anders Celsius",
+      "Svante Arrhenius",
+      "Carl Linnaeus"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Dynamite mixed unstable nitroglycerin with absorbent kieselguhr, making it far safer to handle after its 1867 patent.",
+    "sources": [
+      "https://www.nobelprize.org/alfred_nobel/biographical/articles/life-work/",
+      "https://www.britannica.com/print/article/416842"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0010",
+    "question": "What did Thomas Edison invent in 1877 as the first machine able to record and play back sound?",
+    "answer": "Phonograph",
+    "acceptedAnswers": [
+      "The phonograph",
+      "Tinfoil phonograph"
+    ],
+    "wrongOptions": [
+      "Kinetoscope",
+      "Telegraph",
+      "Megaphone"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Its first recording is said to have been Edison reciting 'Mary Had a Little Lamb' onto tinfoil wrapped around a cylinder.",
+    "sources": [
+      "https://www.nps.gov/edis/learn/historyculture/origins-of-sound-recording-edisons-path-to-the-phonograph.htm",
+      "https://www.loc.gov/item/today-in-history/august-12/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0011",
+    "question": "In which US state did the Wright brothers make the first powered, controlled airplane flights in December 1903?",
+    "answer": "North Carolina",
+    "acceptedAnswers": [
+      "NC"
+    ],
+    "wrongOptions": [
+      "Ohio",
+      "Virginia",
+      "Florida"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "The longest of four flights that day lasted 59 seconds and covered 852 feet.",
+    "sources": [
+      "https://www.nasa.gov/history/120-years-ago-the-first-powered-flight-at-kitty-hawk/",
+      "https://www.britannica.com/topic/Wright-flyer-of-1903"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0012",
+    "question": "In 1901, Guglielmo Marconi received the first transatlantic radio signal in what is now which Canadian province?",
+    "answer": "Newfoundland and Labrador",
+    "acceptedAnswers": [
+      "Newfoundland",
+      "Labrador"
+    ],
+    "wrongOptions": [
+      "Nova Scotia",
+      "Quebec",
+      "Prince Edward Island"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "The signal was just the Morse letter S, three dots, sent from a station in Cornwall, England.",
+    "sources": [
+      "https://ethw.org/Milestones:Reception_of_Transatlantic_Radio_Signals,_1901",
+      "https://www.history.com/this-day-in-history/december-12/marconi-sends-first-atlantic-wireless-transmission"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0013",
+    "question": "At which English country estate did Alan Turing help break German Enigma codes during World War II?",
+    "answer": "Bletchley Park",
+    "acceptedAnswers": [
+      "Station X"
+    ],
+    "wrongOptions": [
+      "Blenheim Palace",
+      "Highclere Castle",
+      "Windsor Castle"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Turing helped design the electromechanical 'bombe' machines that sped up the search for daily Enigma settings.",
+    "sources": [
+      "https://www.britannica.com/biography/Alan-Turing",
+      "https://www.iwm.org.uk/history/how-alan-turing-cracked-the-enigma-code"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0014",
+    "question": "Which Scottish engineer's steam engine improvements in the 1700s gave his name to the unit of power?",
+    "answer": "James Watt",
+    "acceptedAnswers": [
+      "Watt"
+    ],
+    "wrongOptions": [
+      "Thomas Newcomen",
+      "Robert Stephenson",
+      "Richard Trevithick"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Watt's separate condenser made steam engines far more efficient, and he popularised 'horsepower' to market them.",
+    "sources": [
+      "https://www.britannica.com/summary/James-Watt",
+      "https://en.wikipedia.org/wiki/James_Watt"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0015",
+    "question": "Which American Founding Father invented the lightning rod?",
+    "answer": "Benjamin Franklin",
+    "acceptedAnswers": [
+      "Franklin",
+      "Ben Franklin"
+    ],
+    "wrongOptions": [
+      "Thomas Jefferson",
+      "George Washington",
+      "Alexander Hamilton"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Franklin chose not to patent his inventions, saying others should benefit from them freely.",
+    "sources": [
+      "https://www.fi.edu/en/science-and-education/benjamin-franklin/inventions",
+      "https://www.britannica.com/biography/Benjamin-Franklin/Achievements-and-inventions"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0016",
+    "question": "What brand name did George Eastman invent in 1888 for his simple roll-film camera?",
+    "answer": "Kodak",
+    "acceptedAnswers": [
+      "Eastman Kodak"
+    ],
+    "wrongOptions": [
+      "Polaroid",
+      "Leica",
+      "Canon"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Customers mailed the whole camera back to the company, which returned the prints and a freshly loaded camera.",
+    "sources": [
+      "https://www.britannica.com/technology/Kodak-camera",
+      "https://ethw.org/The_Kodak_Camera"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0017",
+    "question": "What name is given to the first electric battery, a stack of metal discs invented by Alessandro Volta around 1800?",
+    "answer": "Voltaic pile",
+    "acceptedAnswers": [
+      "Volta's pile",
+      "Pile",
+      "Voltaic cell"
+    ],
+    "wrongOptions": [
+      "Leyden jar",
+      "Daniell cell",
+      "Tesla coil"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "The unit of electric potential, the volt, is named in his honour.",
+    "sources": [
+      "https://www.britannica.com/biography/Alessandro-Volta",
+      "https://spectrum.ieee.org/voltaic-pile-first-battery"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0018",
+    "question": "Which English mathematician designed the Difference Engine, a mechanical calculator, in the 1820s?",
+    "answer": "Charles Babbage",
+    "acceptedAnswers": [
+      "Babbage"
+    ],
+    "wrongOptions": [
+      "Alan Turing",
+      "George Boole",
+      "John von Neumann"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "The Science Museum built his Difference Engine No. 2 from his plans, and it worked correctly when finished in 1991.",
+    "sources": [
+      "https://collection.sciencemuseumgroup.org.uk/objects/co526657/difference-engine-no-2",
+      "https://www.computerhistory.org/babbage/overview/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0019",
+    "question": "Dennis Ritchie created which one-letter programming language, used to rewrite the Unix kernel in the 1970s?",
+    "answer": "C",
+    "acceptedAnswers": [
+      "C language",
+      "The C programming language"
+    ],
+    "wrongOptions": [
+      "D",
+      "R",
+      "J"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Unix was rewritten mostly in C around 1973, which helped it spread to many different kinds of computers.",
+    "sources": [
+      "https://www.britannica.com/technology/C-computer-programming-language",
+      "https://en.wikipedia.org/wiki/Dennis_Ritchie"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0020",
+    "question": "Which Hungarian architecture professor invented the Rubik's Cube in 1974?",
+    "answer": "Ernő Rubik",
+    "acceptedAnswers": [
+      "Erno Rubik",
+      "Rubik"
+    ],
+    "wrongOptions": [
+      "John von Neumann",
+      "Laszlo Biro",
+      "Dennis Gabor"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "He first called it the Magic Cube, built as a classroom tool for teaching 3D geometry, and took a month to solve it himself.",
+    "sources": [
+      "https://www.smithsonianmag.com/innovation/brief-history-rubiks-cube-180975911/",
+      "https://en.wikipedia.org/wiki/Ern%C5%91_Rubik"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0021",
+    "question": "At which university was the ENIAC, unveiled in 1946, built?",
+    "answer": "University of Pennsylvania",
+    "acceptedAnswers": [
+      "Penn",
+      "UPenn",
+      "Penn Engineering"
+    ],
+    "wrongOptions": [
+      "MIT",
+      "Harvard University",
+      "Princeton University"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "ENIAC weighed about 30 tons and used roughly 18,000 vacuum tubes.",
+    "sources": [
+      "https://www.engineering.upenn.edu/about/history-heritage/eniac/",
+      "https://www.britannica.com/technology/ENIAC"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0022",
+    "question": "What kind of creature was taped into the Harvard Mark II logbook in 1947 with the note 'first actual case of bug being found'?",
+    "answer": "Moth",
+    "acceptedAnswers": [
+      "A moth"
+    ],
+    "wrongOptions": [
+      "Beetle",
+      "Cockroach",
+      "Ant"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "The logbook page survives and is held by the Smithsonian's National Museum of American History.",
+    "sources": [
+      "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+      "https://www.computerhistory.org/tdih/September/9/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0023",
+    "question": "Which Danish computer scientist began creating C++ at Bell Labs in 1979, first as 'C with Classes'?",
+    "answer": "Bjarne Stroustrup",
+    "acceptedAnswers": [
+      "Stroustrup"
+    ],
+    "wrongOptions": [
+      "Dennis Ritchie",
+      "James Gosling",
+      "Larry Wall"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "The name C++ is a joke on C's increment operator, meaning 'one better than C'.",
+    "sources": [
+      "https://www.bell-labs.com/bell-labs/about/history/innovation-stories/rise-c-plus-plus",
+      "https://www.britannica.com/technology/C-computer-language"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0024",
+    "question": "Who wrote the first version of JavaScript at Netscape in 1995?",
+    "answer": "Brendan Eich",
+    "acceptedAnswers": [
+      "Eich"
+    ],
+    "wrongOptions": [
+      "Marc Andreessen",
+      "James Gosling",
+      "Rasmus Lerdorf"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "It was first called Mocha, then LiveScript, before the Java-flavoured name was chosen for marketing reasons.",
+    "sources": [
+      "https://developers.redhat.com/blog/2019/07/23/the-browser-wars-and-the-birth-of-javascript",
+      "https://www.computer.org/publications/tech-news/computing-conversations/javascript-designing-a-language-in-10-days"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0025",
+    "question": "Niklaus Wirth's teaching language of about 1970 was named after which French mathematician?",
+    "answer": "Blaise Pascal",
+    "acceptedAnswers": [
+      "Pascal"
+    ],
+    "wrongOptions": [
+      "Rene Descartes",
+      "Pierre de Fermat",
+      "Henri Poincare"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Wirth designed the language to encourage structured programming in university courses.",
+    "sources": [
+      "https://museo.inf.upv.es/en/pascal/",
+      "https://ebsco.com/research-starters/biography/niklaus-wirth"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0026",
+    "question": "Which business-oriented programming language of 1959 drew heavily on Grace Hopper's FLOW-MATIC?",
+    "answer": "COBOL",
+    "acceptedAnswers": [
+      "Common Business-Oriented Language"
+    ],
+    "wrongOptions": [
+      "ALGOL",
+      "BASIC",
+      "APL"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Billions of lines of it still run in banking and government systems.",
+    "sources": [
+      "https://www.ebsco.com/research-starters/history/hopper-invents-computer-language-cobol",
+      "https://en.wikipedia.org/wiki/COBOL"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0027",
+    "question": "What was the name of Intel's 1971 chip, widely regarded as the first commercial single-chip microprocessor?",
+    "answer": "Intel 4004",
+    "acceptedAnswers": [
+      "4004"
+    ],
+    "wrongOptions": [
+      "Intel 8008",
+      "Intel 8080",
+      "Intel 8086"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "It was designed for a Japanese calculator maker, Busicom, with Federico Faggin leading the chip design.",
+    "sources": [
+      "https://newsroom.intel.com/opinion/the-chip-that-changed-the-world",
+      "https://www.computerhistory.org/siliconengine/microprocessor-integrates-cpu-function-onto-a-single-chip/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0028",
+    "question": "At which company did Jack Kilby build the first working integrated circuit in 1958?",
+    "answer": "Texas Instruments",
+    "acceptedAnswers": [
+      "TI"
+    ],
+    "wrongOptions": [
+      "Bell Labs",
+      "IBM",
+      "Motorola"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Kilby shared the 2000 Nobel Prize in Physics for the invention.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/physics/2000/kilby/facts/",
+      "https://en.wikipedia.org/wiki/Jack_Kilby"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0029",
+    "question": "What was the name of Konrad Zuse's 1941 Berlin machine, regarded as the first working programmable, fully automatic digital computer?",
+    "answer": "Z3",
+    "acceptedAnswers": [
+      "Zuse Z3"
+    ],
+    "wrongOptions": [
+      "Colossus",
+      "Harvard Mark I",
+      "ENIAC"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "The original was destroyed in a 1943 Allied bombing raid on Berlin; a replica was built in the 1960s.",
+    "sources": [
+      "https://www.britannica.com/technology/Zuse-computer",
+      "https://en.wikipedia.org/wiki/Z3_(computer)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0030",
+    "question": "Whose punched-card tabulating machines processed the 1890 US census, in a company that later became part of IBM?",
+    "answer": "Herman Hollerith",
+    "acceptedAnswers": [
+      "Hollerith"
+    ],
+    "wrongOptions": [
+      "Thomas Watson",
+      "John Mauchly",
+      "Vannevar Bush"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "His firm merged into the Computing-Tabulating-Recording Company in 1911, renamed IBM in 1924.",
+    "sources": [
+      "https://www.ibm.com/history/punched-card-tabulator",
+      "https://www.si.edu/spotlight/tabulating-equipment/from-herman-hollerith-to-ibm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0031",
+    "question": "Joseph Marie Jacquard's 1804 loom controlled woven patterns using what, a technique later copied by early computers?",
+    "answer": "Punched cards",
+    "acceptedAnswers": [
+      "Punch cards",
+      "Cards with holes"
+    ],
+    "wrongOptions": [
+      "Vacuum tubes",
+      "Magnetic drums",
+      "Optical disks"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Charles Babbage planned to feed instructions to his Analytical Engine using similar cards.",
+    "sources": [
+      "https://www.thehenryford.org/collections/explore/articles/sparking-innovation-the-jacquard-loom",
+      "https://www.columbia.edu/cu/computinghistory/jacquard.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0032",
+    "question": "Which US government department commissioned the programming language Ada, named after Ada Lovelace?",
+    "answer": "Department of Defense",
+    "acceptedAnswers": [
+      "US Department of Defense",
+      "DoD",
+      "Pentagon"
+    ],
+    "wrongOptions": [
+      "NASA",
+      "Department of Energy",
+      "Department of Commerce"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Its 1983 standard was numbered MIL-STD-1815, a nod to Lovelace's birth year of 1815.",
+    "sources": [
+      "https://www.adacore.com/about-ada/timeline-of-ada",
+      "https://www.britannica.com/technology/Ada-computer-language"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0033",
+    "question": "In what year did IBM introduce the 305 RAMAC, the first commercial computer with a hard disk drive?",
+    "answer": "1956",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1948",
+      "1964",
+      "1971"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "It stored about 5 million characters on fifty 24-inch disks, and was leased rather than sold.",
+    "sources": [
+      "https://www.ibm.com/history/ramac",
+      "https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0034",
+    "question": "Which Dutch electronics company introduced the compact cassette in 1963?",
+    "answer": "Philips",
+    "acceptedAnswers": [
+      "Royal Philips"
+    ],
+    "wrongOptions": [
+      "Sony",
+      "Grundig",
+      "Telefunken"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Engineer Lou Ottens led the team and reportedly wanted the tape to fit in a coat pocket.",
+    "sources": [
+      "https://www.npr.org/2021/03/10/975598869/lou-ottens-inventor-of-the-cassette-tape-has-died",
+      "https://www.philips.nl/en/a-w/philips-museum/stories/soundtrack-to-peoples-lives.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0035",
+    "question": "Which Hollywood actress co-patented a frequency-hopping radio guidance system for torpedoes in 1942?",
+    "answer": "Hedy Lamarr",
+    "acceptedAnswers": [
+      "Lamarr"
+    ],
+    "wrongOptions": [
+      "Greta Garbo",
+      "Marlene Dietrich",
+      "Ingrid Bergman"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Her co-inventor was the composer George Antheil; spread-spectrum ideas like theirs underlie modern wireless systems.",
+    "sources": [
+      "https://lemelson.mit.edu/resources/hedy-lamarr",
+      "https://prologue.blogs.archives.gov/2020/05/26/the-world-war-ii-era-actress-that-invented-wi-fi-hedy-lamarr"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0036",
+    "question": "Gordon Moore, namesake of Moore's law, co-founded which chip company in 1968?",
+    "answer": "Intel",
+    "acceptedAnswers": [
+      "Intel Corporation"
+    ],
+    "wrongOptions": [
+      "Texas Instruments",
+      "Motorola",
+      "Qualcomm"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "His 1965 forecast of yearly doubling was revised in 1975 to a doubling roughly every two years.",
+    "sources": [
+      "https://www.intel.com/content/www/us/en/newsroom/resources/moores-law.html",
+      "https://www.britannica.com/biography/Gordon-Moore"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0037",
+    "question": "Which Bell Labs programmer and Unix co-creator wrote B, the language that preceded C?",
+    "answer": "Ken Thompson",
+    "acceptedAnswers": [
+      "Thompson",
+      "Kenneth Thompson"
+    ],
+    "wrongOptions": [
+      "Brian Kernighan",
+      "Bjarne Stroustrup",
+      "Larry Wall"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "B was a stripped-down version of BCPL, shrunk to fit the tiny memory of a PDP-7 minicomputer.",
+    "sources": [
+      "https://www.bell-labs.com/usr/dmr/www/chist.html",
+      "https://en.wikipedia.org/wiki/B_(programming_language)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0038",
+    "question": "Gosling's team renamed their language Oak to Java after a slang term for which drink?",
+    "answer": "Coffee",
+    "acceptedAnswers": [
+      "Java coffee"
+    ],
+    "wrongOptions": [
+      "Tea",
+      "Cocoa",
+      "Cola"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Oak had to be renamed because the name was already trademarked.",
+    "sources": [
+      "https://www.infoworld.com/article/2077265/so-why-did-they-decide-to-call-it-java.html",
+      "https://en.wikipedia.org/wiki/Oak_(programming_language)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0039",
+    "question": "In which country did Yukihiro Matsumoto create the Ruby programming language, released in 1995?",
+    "answer": "Japan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "South Korea",
+      "India",
+      "Germany"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Ruby's name is said to come from a colleague's birthstone.",
+    "sources": [
+      "https://www.ruby-lang.org/en/about/",
+      "https://en.wikipedia.org/wiki/Yukihiro_Matsumoto"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0040",
+    "question": "Which physicist shared the 1956 Nobel Prize in Physics with William Shockley and Walter Brattain for the transistor?",
+    "answer": "John Bardeen",
+    "acceptedAnswers": [
+      "Bardeen"
+    ],
+    "wrongOptions": [
+      "Robert Noyce",
+      "Charles Townes",
+      "Jack Kilby"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Bardeen won a second Physics Nobel in 1972 for superconductivity, the only person to win it twice.",
+    "sources": [
+      "https://www.nokia.com/bell-labs/about/awards/1956-nobel-prize-physics/",
+      "https://www.britannica.com/technology/transistor/Innovation-at-Bell-Labs"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0041",
+    "question": "Which university's computer ran the world's first electronic stored program in June 1948?",
+    "answer": "University of Manchester",
+    "acceptedAnswers": [
+      "Manchester",
+      "Victoria University of Manchester"
+    ],
+    "wrongOptions": [
+      "University of Cambridge",
+      "Princeton University",
+      "MIT"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "The machine, nicknamed 'Baby', stored just 32 words of memory on a cathode-ray tube.",
+    "sources": [
+      "https://www.manchester.ac.uk/discover/news/how-a-70-year-old-baby-changed-the-face-of-modern-computing/",
+      "https://www.computerhistory.org/revolution/story/87"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0042",
+    "question": "Which Post Office engineer designed the Colossus codebreaking computers used at Bletchley Park?",
+    "answer": "Tommy Flowers",
+    "acceptedAnswers": [
+      "Thomas Flowers"
+    ],
+    "wrongOptions": [
+      "Max Newman",
+      "Gordon Welchman",
+      "Maurice Wilkes"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Ten Colossi were built, and wartime secrecy kept Flowers's achievement unrecognised for decades.",
+    "sources": [
+      "https://www.britannica.com/technology/Colossus-computer",
+      "https://en.wikipedia.org/wiki/Tommy_Flowers"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0043",
+    "question": "Claude Shannon's 1937 MIT master's thesis showed that which type of algebra could be used to design switching circuits?",
+    "answer": "Boolean algebra",
+    "acceptedAnswers": [
+      "Boolean logic",
+      "Boolean"
+    ],
+    "wrongOptions": [
+      "Linear algebra",
+      "Differential calculus",
+      "Euclidean geometry"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Psychologist Howard Gardner called it possibly the most important master's thesis of the century.",
+    "sources": [
+      "https://bentley.umich.edu/news-events/magazine/the-elegant-philosophy-of-ones-and-zeros",
+      "https://en.wikipedia.org/wiki/A_Symbolic_Analysis_of_Relay_and_Switching_Circuits"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0044",
+    "question": "At which institution did John Atanasoff and Clifford Berry build their electronic digital Atanasoff-Berry Computer around 1939 to 1942?",
+    "answer": "Iowa State College",
+    "acceptedAnswers": [
+      "Iowa State University",
+      "Iowa State"
+    ],
+    "wrongOptions": [
+      "University of Iowa",
+      "Drake University",
+      "Grinnell College"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "It used binary arithmetic and capacitor-based memory, but it was not programmable.",
+    "sources": [
+      "https://www.britannica.com/technology/Atanasoff-Berry-Computer",
+      "https://en.wikipedia.org/wiki/Atanasoff%E2%80%93Berry_computer"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0045",
+    "question": "Which element was the semiconductor in the first transistor demonstrated at Bell Labs in 1947?",
+    "answer": "Germanium",
+    "acceptedAnswers": [
+      "Ge"
+    ],
+    "wrongOptions": [
+      "Silicon",
+      "Gallium",
+      "Selenium"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Silicon later took over; Texas Instruments announced the first commercial silicon transistor in 1954.",
+    "sources": [
+      "https://spectrum.ieee.org/transistor-history",
+      "https://www.britannica.com/technology/transistor/Innovation-at-Bell-Labs"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0046",
+    "question": "Which MIT researcher created the Lisp programming language in 1958?",
+    "answer": "John McCarthy",
+    "acceptedAnswers": [
+      "McCarthy"
+    ],
+    "wrongOptions": [
+      "Marvin Minsky",
+      "Allen Newell",
+      "Herbert Simon"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "McCarthy also coined the term 'artificial intelligence' for a 1956 Dartmouth workshop proposal.",
+    "sources": [
+      "https://spectrum.ieee.org/remembering-john-mccarthy-1927-2011",
+      "https://museo.inf.upv.es/en/lisp/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0047",
+    "question": "Who wrote Sketchpad, a pioneering interactive graphics program, as his 1963 MIT doctoral thesis?",
+    "answer": "Ivan Sutherland",
+    "acceptedAnswers": [
+      "Sutherland"
+    ],
+    "wrongOptions": [
+      "Alan Kay",
+      "Steve Russell",
+      "Ted Nelson"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Drawing with a light pen, users could resize and copy shapes, making it an ancestor of CAD and graphical interfaces.",
+    "sources": [
+      "https://www.britannica.com/technology/Sketchpad",
+      "https://dspace.mit.edu/handle/1721.1/14979"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0048",
+    "question": "In which country was Simula, often called the first object-oriented programming language, developed in the 1960s?",
+    "answer": "Norway",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sweden",
+      "Switzerland",
+      "United States"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Its creators, Ole-Johan Dahl and Kristen Nygaard, introduced classes and objects that later inspired C++ and Smalltalk.",
+    "sources": [
+      "https://www.britannica.com/biography/Ole-Johan-Dahl",
+      "https://en.wikipedia.org/wiki/Simula"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0049",
+    "question": "What was the name of the high-level language Konrad Zuse designed in the 1940s, which went unimplemented for decades?",
+    "answer": "Plankalkül",
+    "acceptedAnswers": [
+      "Plankalkul"
+    ],
+    "wrongOptions": [
+      "Short Code",
+      "Autocode",
+      "FLOW-MATIC"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "It included example programs for tasks such as playing chess.",
+    "sources": [
+      "https://cacm.acm.org/research/the-plankalkul-of-konrad-zuse/",
+      "https://en.wikipedia.org/wiki/Plankalk%C3%BCl"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0050",
+    "question": "Which programming language, released by an IBM team led by John Backus in 1957, was among the first widely used high-level languages?",
+    "answer": "FORTRAN",
+    "acceptedAnswers": [
+      "Fortran"
+    ],
+    "wrongOptions": [
+      "ALGOL",
+      "SNOBOL",
+      "APL"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Backus also devised the Backus-Naur notation for describing a language's syntax.",
+    "sources": [
+      "https://www.ibm.com/history/fortran",
+      "https://www.ebsco.com/research-starters/history/ibm-develops-fortran-computer-language"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0051",
+    "question": "At which European research organisation did Tim Berners-Lee invent the World Wide Web?",
+    "answer": "CERN",
+    "acceptedAnswers": [
+      "European Organization for Nuclear Research",
+      "European Organisation for Nuclear Research"
+    ],
+    "wrongOptions": [
+      "ESA",
+      "CNRS",
+      "Max Planck Institute"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "CERN put the web software into the public domain in April 1993, so anyone could use it without paying royalties.",
+    "sources": [
+      "https://home.cern/science/computing/birth-web/short-history-web",
+      "https://en.wikipedia.org/wiki/Tim_Berners-Lee"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0052",
+    "question": "What quirky name did Larry Page and Sergey Brin first give their Stanford search engine before it became Google?",
+    "answer": "BackRub",
+    "acceptedAnswers": [
+      "Back Rub"
+    ],
+    "wrongOptions": [
+      "PageRank",
+      "SearchBot",
+      "WebCrawler"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "The name Google comes from 'googol', the number 1 followed by 100 zeros, and was reportedly a misspelling.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Google",
+      "https://graphics.stanford.edu/~dk/google_name_origin.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0053",
+    "question": "Which animals does Jawed Karim talk about in 'Me at the zoo', the first video uploaded to YouTube?",
+    "answer": "Elephants",
+    "acceptedAnswers": [
+      "Elephant"
+    ],
+    "wrongOptions": [
+      "Giraffes",
+      "Penguins",
+      "Lions"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "The 19-second clip from April 2005 has Karim remarking that the elephants have 'really, really, really long trunks'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Me_at_the_zoo",
+      "https://time.com/72892/the-first-youtube-video-was-uploaded-9-years-ago-today"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0054",
+    "question": "What kind of product did Amazon sell when it first launched as an online store in 1995?",
+    "answer": "Books",
+    "acceptedAnswers": [
+      "Book",
+      "Online books"
+    ],
+    "wrongOptions": [
+      "Compact discs",
+      "Toys",
+      "Electronics"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Jeff Bezos first called the company Cadabra, but changed it after a lawyer misheard the name as 'cadaver'.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/july-5/amazon-is-founded-by-jeff-bezos",
+      "https://en.wikipedia.org/wiki/History_of_Amazon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0055",
+    "question": "Which country launched Sputnik 1, the first artificial satellite, in 1957?",
+    "answer": "Soviet Union",
+    "acceptedAnswers": [
+      "USSR",
+      "Russia",
+      "U.S.S.R."
+    ],
+    "wrongOptions": [
+      "United States",
+      "United Kingdom",
+      "China"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "'Sputnik' means 'fellow traveler' in Russian, and its radio beeps could be picked up by amateur radio operators worldwide.",
+    "sources": [
+      "https://www.nasa.gov/image-article/oct-4-1957-sputnik-dawn-of-space-age",
+      "https://www.esa.int/About_Us/ESA_history/4_October"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0056",
+    "question": "At which university did Mark Zuckerberg launch Facebook from his dorm room in 2004?",
+    "answer": "Harvard University",
+    "acceptedAnswers": [
+      "Harvard"
+    ],
+    "wrongOptions": [
+      "Stanford University",
+      "Yale University",
+      "MIT"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "The site began as 'TheFacebook' and was limited to Harvard students before spreading to other colleges.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/facebook-launches-mark-zuckerberg",
+      "https://www.harvardmagazine.com/index.php/technology/harvard-facebook-history-mark-zuckerberg-winklevoss"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0057",
+    "question": "In what year did Steve Jobs first unveil the iPhone?",
+    "answer": "2007",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "2004",
+      "2005",
+      "2009"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Jobs introduced it as three products in one: a widescreen iPod, a mobile phone and an internet communicator.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/january-9/steve-jobs-debuts-the-iphone",
+      "https://www.weforum.org/stories/economic-growth/the-iphone-is-10-years-old-watch-as-steve-jobs-unveils-the-very-first/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0058",
+    "question": "In which country were emoji first created?",
+    "answer": "Japan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "South Korea",
+      "United States",
+      "China"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Shigetaka Kurita designed the original 176 emoji, only 12x12 pixels each, for NTT DoCoMo in 1999. They are now in MoMA's collection.",
+    "sources": [
+      "https://www.moma.org/collection/works/196070",
+      "https://en.wikipedia.org/wiki/Shigetaka_Kurita"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0059",
+    "question": "Which Rick Astley song is used in the internet prank known as 'Rickrolling'?",
+    "answer": "Never Gonna Give You Up",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Together Forever",
+      "Cry for Help",
+      "She Wants to Dance with Me"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Astley himself surprised crowds by appearing in the 2008 Macy's Thanksgiving Day Parade, rickrolling viewers live.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rickrolling",
+      "https://content.time.com/time/specials/packages/article/0,28804,1974961_1974925_1970486,00.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0060",
+    "question": "When Twitter launched, what was the maximum number of characters allowed in a tweet?",
+    "answer": "140",
+    "acceptedAnswers": [
+      "140 characters"
+    ],
+    "wrongOptions": [
+      "100",
+      "160",
+      "280"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "The limit was chosen so a tweet plus a username would fit in a 160-character SMS text message.",
+    "sources": [
+      "https://www.livescience.com/32938-tweets-140-characters.html",
+      "https://en.wikipedia.org/wiki/Character_limit"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0061",
+    "question": "What did Netflix originally offer customers when it started in 1998?",
+    "answer": "DVD rentals by mail",
+    "acceptedAnswers": [
+      "DVDs by mail",
+      "Mail-order DVD rental",
+      "DVD rental"
+    ],
+    "wrongOptions": [
+      "Live TV streaming",
+      "Video game downloads",
+      "Cable television"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Streaming only arrived in 2007, nearly a decade after the DVD-by-mail service began.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Netflix,_Inc.",
+      "https://www.britannica.com/topic/Netflix-Inc"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0062",
+    "question": "Which company released the chatbot ChatGPT to the public in November 2022?",
+    "answer": "OpenAI",
+    "acceptedAnswers": [
+      "Open AI"
+    ],
+    "wrongOptions": [
+      "DeepMind",
+      "Anthropic",
+      "Meta"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "ChatGPT was widely reported to have reached one million users within about five days of launch.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/chatgpt-released-openai",
+      "https://techcrunch.com/2025/11/30/chatgpt-launched-three-years-ago-today"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0063",
+    "question": "What does the computer connector abbreviation USB stand for?",
+    "answer": "Universal Serial Bus",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Universal Signal Board",
+      "Unified Serial Block",
+      "Universal Storage Bridge"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "The first USB standard arrived in 1996, aiming to replace the tangle of different ports on a PC.",
+    "sources": [
+      "https://ethw.org/Milestones:Universal_Serial_Bus_(USB),_1996",
+      "https://spectrum.ieee.org/how-usb-came-to-be"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0064",
+    "question": "Who co-founded Microsoft with Bill Gates in 1975?",
+    "answer": "Paul Allen",
+    "acceptedAnswers": [
+      "Paul G. Allen"
+    ],
+    "wrongOptions": [
+      "Steve Ballmer",
+      "Steve Wozniak",
+      "Larry Ellison"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Gates and Allen met as students at Lakeside School in Seattle, where they first got to use a computer.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/april-4/microsoft-founded",
+      "https://historylink.org/File/2294"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0065",
+    "question": "Which company bought the photo-sharing app Instagram in 2012 for about $1 billion?",
+    "answer": "Facebook",
+    "acceptedAnswers": [
+      "Meta",
+      "Facebook Inc."
+    ],
+    "wrongOptions": [
+      "Google",
+      "Twitter",
+      "Microsoft"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Instagram had launched only in 2010 and was iPhone-only for its first two years.",
+    "sources": [
+      "https://money.cnn.com/2012/04/09/technology/facebook_acquires_instagram/index.htm",
+      "https://fortune.com/2012/04/09/breaking-facebook-buying-instagram-for-1-billion/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0066",
+    "question": "Which South Korean singer's 2012 music video was the first on YouTube to reach one billion views?",
+    "answer": "Psy",
+    "acceptedAnswers": [
+      "PSY",
+      "Park Jae-sang"
+    ],
+    "wrongOptions": [
+      "BTS",
+      "Rain",
+      "G-Dragon"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Gangnam Style's popularity reportedly pushed YouTube to change its view counter to handle numbers beyond a 32-bit integer.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/gangnam-style-first-youtube-video-to-hit-one-billion-views",
+      "https://blog.youtube/news-and-events/ytvev"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0067",
+    "question": "In which country is ByteDance, the parent company of TikTok, headquartered?",
+    "answer": "China",
+    "acceptedAnswers": [
+      "People's Republic of China",
+      "PRC"
+    ],
+    "wrongOptions": [
+      "South Korea",
+      "Singapore",
+      "United States"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "ByteDance launched Douyin in China in 2016, and TikTok followed in 2017 as its separate international version.",
+    "sources": [
+      "https://www.britannica.com/topic/ByteDance",
+      "https://www.androidauthority.com/who-owns-tiktok-3176134/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0068",
+    "question": "Which iPhone model was the first to include the Siri voice assistant?",
+    "answer": "iPhone 4S",
+    "acceptedAnswers": [
+      "4S"
+    ],
+    "wrongOptions": [
+      "iPhone 4",
+      "iPhone 3GS",
+      "iPhone 5"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Siri began as a spin-off from a DARPA-funded project at SRI International, and Apple bought the start-up in 2010.",
+    "sources": [
+      "https://www.macrumors.com/2017/10/04/apples-siri-turns-six",
+      "https://sri.com/hoi/siri/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0069",
+    "question": "In what year was Wikipedia launched?",
+    "answer": "2001",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1997",
+      "1999",
+      "2004"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Wikipedia began as a side project to feed Nupedia, an earlier online encyclopedia written by experts.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/wikipedia-launches",
+      "https://www.britannica.com/topic/Wikipedia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0070",
+    "question": "Which company bought the start-up Android Inc. in 2005 and turned it into a smartphone platform?",
+    "answer": "Google",
+    "acceptedAnswers": [
+      "Alphabet"
+    ],
+    "wrongOptions": [
+      "Samsung",
+      "Microsoft",
+      "Nokia"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "easy",
+    "funFact": "Android was first conceived as an operating system for digital cameras before the focus shifted to phones.",
+    "sources": [
+      "https://fortune.com/2011/08/16/how-android-came-to-dominate/",
+      "https://www.androidauthority.com/google-android-acquisition-884194/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0071",
+    "question": "What two-letter fragment was the first message sent over ARPANET in 1969 before the system crashed?",
+    "answer": "LO",
+    "acceptedAnswers": [
+      "Lo"
+    ],
+    "wrongOptions": [
+      "HI",
+      "OK",
+      "GO"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "The operators were trying to type 'LOGIN' from UCLA to Stanford Research Institute, but the system failed after two letters.",
+    "sources": [
+      "https://www.universityofcalifornia.edu/news/lo-and-behold-internet",
+      "https://www.history.com/this-day-in-history/October-29/first-electronic-message-sent-arpanet-internet-precursor"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0072",
+    "question": "Which keyboard symbol did Ray Tomlinson pick in 1971 to separate the user name from the computer name in email addresses?",
+    "answer": "@",
+    "acceptedAnswers": [
+      "At sign",
+      "At symbol",
+      "Ampersat"
+    ],
+    "wrongOptions": [
+      "#",
+      "&",
+      "%"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Tomlinson later said he could not remember the first test message, guessing it was something like 'QWERTYUIOP'.",
+    "sources": [
+      "https://www.npr.org/2016/03/06/469428062/ray-tomlinson-inventor-of-modern-email-has-died",
+      "https://en.wikipedia.org/wiki/Ray_Tomlinson"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0073",
+    "question": "At which US university's supercomputing center was the Mosaic web browser developed in the early 1990s?",
+    "answer": "University of Illinois at Urbana-Champaign",
+    "acceptedAnswers": [
+      "University of Illinois",
+      "UIUC",
+      "Illinois",
+      "NCSA"
+    ],
+    "wrongOptions": [
+      "Stanford University",
+      "MIT",
+      "Carnegie Mellon University"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Mosaic helped popularise the web by displaying images inline with text rather than in separate windows.",
+    "sources": [
+      "https://ncsa.illinois.edu/research/project-highlights/ncsa-mosaic/",
+      "https://en.wikipedia.org/wiki/NCSA_Mosaic"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0074",
+    "question": "What was the final score of the 1997 rematch in which IBM's Deep Blue beat chess champion Garry Kasparov?",
+    "answer": "3.5-2.5",
+    "acceptedAnswers": [
+      "3½-2½",
+      "3.5 to 2.5",
+      "3.5–2.5"
+    ],
+    "wrongOptions": [
+      "4-2",
+      "5-1",
+      "4.5-1.5"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Kasparov had beaten an earlier version of Deep Blue 4-2 in 1996 before losing the rematch.",
+    "sources": [
+      "https://www.ibm.com/history/deep-blue",
+      "https://www.history.com/this-day-in-history/may-11/deep-blue-defeats-garry-kasparov-in-chess-match"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0075",
+    "question": "How many of the five games in their 2016 match did Go champion Lee Sedol win against DeepMind's AlphaGo?",
+    "answer": "One",
+    "acceptedAnswers": [
+      "1"
+    ],
+    "wrongOptions": [
+      "None",
+      "Two",
+      "Three"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Lee's win in game four came after his 'divine move' 78, which confused the program.",
+    "sources": [
+      "https://deepmind.google/research/alphago/",
+      "https://blog.google/topics/machine-learning/what-we-learned-in-seoul-with-alphago/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0076",
+    "question": "Which country granted citizenship to the humanoid robot Sophia in 2017, a world first?",
+    "answer": "Saudi Arabia",
+    "acceptedAnswers": [
+      "KSA"
+    ],
+    "wrongOptions": [
+      "United Arab Emirates",
+      "Japan",
+      "Singapore"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Sophia was built by Hanson Robotics, a company based in Hong Kong.",
+    "sources": [
+      "https://www.weforum.org/stories/2017/10/a-robot-has-just-been-granted-citizenship-of-saudi-arabia/",
+      "https://en.wikipedia.org/wiki/Sophia_(robot)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0077",
+    "question": "What historic item did NASA's Ingenuity Mars helicopter carry a small piece of?",
+    "answer": "Fabric from the Wright brothers' 1903 Flyer",
+    "acceptedAnswers": [
+      "Wright Flyer fabric",
+      "Wright Flyer wing fabric",
+      "Wright brothers wing fabric",
+      "Wright Brothers Flyer"
+    ],
+    "wrongOptions": [
+      "A sliver of the Flyer's propeller",
+      "A bolt from the Flyer's engine",
+      "A strip of the Flyer's skid"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Ingenuity made the first powered, controlled flight on another planet on April 19, 2021, lasting about 39 seconds.",
+    "sources": [
+      "https://www.astronomy.com/science/relic-from-the-wright-brothers-first-plane-flies-again-on-mars/",
+      "https://www.jpl.nasa.gov/news/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0078",
+    "question": "What was the text of the first SMS text message, sent in December 1992?",
+    "answer": "Merry Christmas",
+    "acceptedAnswers": [
+      "Merry Christmas!"
+    ],
+    "wrongOptions": [
+      "Hello World",
+      "Can you hear me?",
+      "Happy New Year"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Engineer Neil Papworth sent it from a computer to a Vodafone director's phone at a Christmas party.",
+    "sources": [
+      "https://www.vodafone.com/news/technology/25-anniversary-text-message",
+      "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0079",
+    "question": "Who proposed using the # symbol to group topics on Twitter in August 2007, creating the hashtag?",
+    "answer": "Chris Messina",
+    "acceptedAnswers": [
+      "Messina"
+    ],
+    "wrongOptions": [
+      "Jack Dorsey",
+      "Biz Stone",
+      "Evan Williams"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Messina says Twitter dismissed the idea as being 'for nerds'; hashtags only became clickable links in 2009.",
+    "sources": [
+      "https://www.npr.org/sections/thetwo-way/2017/08/23/545604420/-happy-birthday-twitters-signature-feature-turns-ten",
+      "https://www.smithsonianmag.com/smart-news/decade-ago-hashtag-reshaped-internet-180964605/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0080",
+    "question": "The developers behind Skype came from which small Baltic country?",
+    "answer": "Estonia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Latvia",
+      "Lithuania",
+      "Finland"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Skype's success helped seed Estonia's start-up scene, often called the 'Skype Mafia'.",
+    "sources": [
+      "https://estonianworld.com/technology/skype-estonian-start-ecosystem/",
+      "https://news.err.ee/1609621340/skype-s-legacy-much-more-than-just-free-internet-and-video-calls"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0081",
+    "question": "In mobile networks such as 5G, what does the 'G' stand for?",
+    "answer": "Generation",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Gigabit",
+      "Global",
+      "Gateway"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Each generation has brought a step change in capability: 1G was analog voice, 2G added digital texting, and 4G brought mobile broadband.",
+    "sources": [
+      "https://www.wpi.edu/news/explainers/5g-technology",
+      "https://www.cisco.com/c/en/us/solutions/what-is-5g.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0082",
+    "question": "Nokia began in 1865 as what kind of business?",
+    "answer": "A wood-pulp (paper) mill",
+    "acceptedAnswers": [
+      "Paper mill",
+      "Wood pulp mill",
+      "Pulp mill",
+      "Paper"
+    ],
+    "wrongOptions": [
+      "A shipyard",
+      "A glassworks",
+      "A brewery"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "The company took its name from the Nokianvirta river in Finland, where founder Fredrik Idestam built a second mill.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Nokia",
+      "https://finland.fi/business-innovation/nokias-tradition-of-adaptability/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0083",
+    "question": "At which university were the founders of Snapchat studying when they created the app?",
+    "answer": "Stanford University",
+    "acceptedAnswers": [
+      "Stanford"
+    ],
+    "wrongOptions": [
+      "Harvard University",
+      "MIT",
+      "University of California, Berkeley"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "The disappearing-photo app was an early idea of Evan Spiegel's class project at Stanford, and its ghost logo is called Ghostface Chillah.",
+    "sources": [
+      "https://www.biography.com/business-leaders/evan-spiegel",
+      "https://en.wikipedia.org/wiki/Snapchat"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0084",
+    "question": "In which Chinese city did Jack Ma found Alibaba in 1999?",
+    "answer": "Hangzhou",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Shenzhen",
+      "Beijing",
+      "Shanghai"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Alibaba began in Ma's apartment, with 17 co-founders gathered around him.",
+    "sources": [
+      "https://www.cnbc.com/2019/09/10/video-jack-ma-goes-back-to-apartment-where-he-started-alibaba-in-1999.html",
+      "https://www.weforum.org/stories/all/factbox-alibaba/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0085",
+    "question": "Which start-up accelerator funded Reddit's founders in 2005?",
+    "answer": "Y Combinator",
+    "acceptedAnswers": [
+      "YC"
+    ],
+    "wrongOptions": [
+      "Techstars",
+      "500 Startups",
+      "Sequoia Capital"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "The founders first pitched a phone-based food-ordering app, which Y Combinator rejected in favour of a different idea.",
+    "sources": [
+      "https://www.ycombinator.com/blog/the-reddits",
+      "https://en.wikipedia.org/wiki/Reddit"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0086",
+    "question": "How much did Google pay for YouTube in 2006?",
+    "answer": "$1.65 billion",
+    "acceptedAnswers": [
+      "1.65 billion",
+      "$1.65bn",
+      "1.65 billion dollars"
+    ],
+    "wrongOptions": [
+      "$650 million",
+      "$3.2 billion",
+      "$500 million"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "YouTube was only about 18 months old and had been founded by three former PayPal employees.",
+    "sources": [
+      "https://money.cnn.com/2006/10/09/technology/googleyoutube_deal/index.htm",
+      "https://www.npr.org/2006/10/10/6229733/google-youtube-purchase-a-shift-in-strategy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0087",
+    "question": "In 1962, Telstar 1 became the first satellite to relay live what across the Atlantic?",
+    "answer": "Television pictures",
+    "acceptedAnswers": [
+      "Television",
+      "TV",
+      "Live TV",
+      "TV broadcast"
+    ],
+    "wrongOptions": [
+      "Photographs",
+      "Weather data",
+      "GPS signals"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "The instrumental hit 'Telstar' by The Tornados was inspired by the satellite and topped charts in 1962.",
+    "sources": [
+      "https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television",
+      "https://www.space.com/19756-telstar.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0088",
+    "question": "Who is credited with proposing :-) in 1982 to flag jokes on a Carnegie Mellon online message board?",
+    "answer": "Scott Fahlman",
+    "acceptedAnswers": [
+      "Scott E. Fahlman"
+    ],
+    "wrongOptions": [
+      "Ray Tomlinson",
+      "Vint Cerf",
+      "Tim Berners-Lee"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "His original post was recovered from old backup tapes in 2002 after being lost for two decades.",
+    "sources": [
+      "https://www.cmu.edu/homepage/beyond/2007/summer/happy-25th-emoticon.shtml",
+      "https://www.guinnessworldrecords.com/world-records/first-digital-emoticon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0089",
+    "question": "In which US city was Microsoft founded in 1975?",
+    "answer": "Albuquerque",
+    "acceptedAnswers": [
+      "Albuquerque, New Mexico"
+    ],
+    "wrongOptions": [
+      "Seattle",
+      "Redmond",
+      "San Jose"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "Microsoft moved to the Seattle area in 1979 after starting out writing BASIC for the Altair 8800 computer.",
+    "sources": [
+      "https://windowscentral.com/microsoft-41-years-old-today",
+      "https://www.history.com/this-day-in-history/april-4/microsoft-founded"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0090",
+    "question": "Which pair of NASA probes launched in 1977 each carry a golden record of Earth's sounds and images?",
+    "answer": "Voyager 1 and Voyager 2",
+    "acceptedAnswers": [
+      "Voyager 1 and 2",
+      "Voyagers",
+      "Voyager"
+    ],
+    "wrongOptions": [
+      "Pioneer 10 and Pioneer 11",
+      "Mariner 9 and Mariner 10",
+      "Viking 1 and Viking 2"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "medium",
+    "funFact": "The records include greetings in 55 languages, as well as music from many cultures.",
+    "sources": [
+      "https://science.nasa.gov/mission/voyager/voyager-golden-record-overview",
+      "https://en.wikipedia.org/wiki/Voyager_Golden_Record"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0091",
+    "question": "At which university was the world's first webcam set up in 1991 to monitor a coffee pot?",
+    "answer": "University of Cambridge",
+    "acceptedAnswers": [
+      "Cambridge"
+    ],
+    "wrongOptions": [
+      "University of Oxford",
+      "MIT",
+      "Stanford University"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "A later coffee machine seen on the camera, a Krups, was sold on eBay in 2001 for £3,350.",
+    "sources": [
+      "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+      "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0092",
+    "question": "Which company bought the first clickable web banner ad, which ran on HotWired in 1994?",
+    "answer": "AT&T",
+    "acceptedAnswers": [
+      "ATT"
+    ],
+    "wrongOptions": [
+      "Pepsi",
+      "Nike",
+      "Sony"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "The ad ran on HotWired in October 1994 and asked 'Have you ever clicked your mouse right here? You will.'",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/107110-first-banner-ad",
+      "https://digiday.com/marketing/how-the-banner-ad-was-born"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0093",
+    "question": "Which MIT computer scientist created ELIZA, the 1960s chatbot that imitated a psychotherapist?",
+    "answer": "Joseph Weizenbaum",
+    "acceptedAnswers": [
+      "Weizenbaum"
+    ],
+    "wrongOptions": [
+      "Marvin Minsky",
+      "John McCarthy",
+      "Alan Turing"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Weizenbaum was alarmed that users, including his own secretary, formed emotional attachments to the simple program.",
+    "sources": [
+      "https://spectrum.ieee.org/eliza-chatbot-source-code",
+      "https://en.wikipedia.org/wiki/ELIZA"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0094",
+    "question": "What was the name of the first internet search engine, created in 1990 at McGill University?",
+    "answer": "Archie",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "WebCrawler",
+      "Lycos",
+      "AltaVista"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Its name is short for 'archive'; the later Gopher search tools Veronica and Jughead were named as a joke after the comic.",
+    "sources": [
+      "https://200.mcgill.ca/history/creation-of-the-first-internet-search-engine/",
+      "https://www.britannica.com/biography/Alan-Emtage"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0095",
+    "question": "Which US car maker first installed the Unimate industrial robot on an assembly line, in 1961?",
+    "answer": "General Motors",
+    "acceptedAnswers": [
+      "GM"
+    ],
+    "wrongOptions": [
+      "Ford",
+      "Chrysler",
+      "Toyota"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Unimate later appeared on The Tonight Show, where it poured a beer and sank a golf putt.",
+    "sources": [
+      "https://www.automate.org/robotics/engelberger/joseph-engelberger-unimate",
+      "https://en.wikipedia.org/wiki/Unimate"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0096",
+    "question": "In what year did Microsoft acquire the webmail service Hotmail?",
+    "answer": "1997",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1995",
+      "1999",
+      "2001"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Hotmail had launched on July 4, 1996, a date picked to symbolise freedom from ISP-based email.",
+    "sources": [
+      "https://news.microsoft.com/1997/12/31/microsoft-acquires-hotmail/",
+      "https://en.wikipedia.org/wiki/Hotmail"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0097",
+    "question": "What was the exact text of the first tweet, posted by Jack Dorsey on March 21, 2006?",
+    "answer": "just setting up my twttr",
+    "acceptedAnswers": [
+      "Just setting up my twttr"
+    ],
+    "wrongOptions": [
+      "hello twitter world",
+      "testing 1 2 3 twttr",
+      "what's happening"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "A copy of the tweet was sold as an NFT in 2021 for about $2.9 million.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/first-tweet",
+      "https://www.mentalfloss.com/culture/internet/what-was-first-ever-tweet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0098",
+    "question": "Which Wikipedia co-founder is credited with coming up with the name 'Wikipedia'?",
+    "answer": "Larry Sanger",
+    "acceptedAnswers": [
+      "Sanger"
+    ],
+    "wrongOptions": [
+      "Ward Cunningham",
+      "Brewster Kahle",
+      "Aaron Swartz"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "The name blends 'wiki', Hawaiian for quick, with 'encyclopedia'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larry_Sanger",
+      "https://www.britannica.com/topic/Wikipedia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0099",
+    "question": "Which research institute built Shakey, often called the first mobile robot able to reason about its own actions?",
+    "answer": "SRI International",
+    "acceptedAnswers": [
+      "SRI",
+      "Stanford Research Institute"
+    ],
+    "wrongOptions": [
+      "Bell Labs",
+      "Carnegie Mellon University",
+      "Xerox PARC"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "Shakey got its name from its wobbly movement, and its planning software later influenced GPS-style route finding.",
+    "sources": [
+      "https://www.computerhistory.org/revolution/artificial-intelligence-robotics/13/289",
+      "https://en.wikipedia.org/wiki/Shakey_the_robot"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "tec-0100",
+    "question": "The Roomba's maker, iRobot, was founded in 1990 by researchers from which university?",
+    "answer": "MIT",
+    "acceptedAnswers": [
+      "Massachusetts Institute of Technology"
+    ],
+    "wrongOptions": [
+      "Stanford University",
+      "Carnegie Mellon University",
+      "Caltech"
+    ],
+    "category": "Technology & Internet",
+    "difficulty": "hard",
+    "funFact": "iRobot made military and space robots before launching the Roomba vacuum in 2002.",
+    "sources": [
+      "https://about.irobot.com/History",
+      "https://www.technologyreview.com/2003/10/01/234054/robotriumvirate/"
+    ],
+    "timeSensitive": false
+  }
+]

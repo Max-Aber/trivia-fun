@@ -1,0 +1,2175 @@
+[
+  {
+    "id": "myt-0001",
+    "question": "Which weapon does Zeus famously hurl in Greek myth?",
+    "answer": "Thunderbolt",
+    "acceptedAnswers": [
+      "Lightning bolt",
+      "Lightning",
+      "Thunderbolts"
+    ],
+    "wrongOptions": [
+      "Trident",
+      "Bow and arrows",
+      "Double-headed axe"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "The Cyclopes forged his thunderbolts after Zeus freed them from Tartarus, according to Hesiod.",
+    "sources": [
+      "https://www.britannica.com/topic/Zeus",
+      "https://en.wikipedia.org/wiki/Zeus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0002",
+    "question": "Which Roman god is the counterpart of the Greek god Zeus?",
+    "answer": "Jupiter",
+    "acceptedAnswers": [
+      "Jove"
+    ],
+    "wrongOptions": [
+      "Mars",
+      "Neptune",
+      "Saturn"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Jupiter was worshipped on Rome's Capitoline Hill alongside Juno and Minerva.",
+    "sources": [
+      "https://www.britannica.com/topic/Jupiter-Roman-god",
+      "https://www.newworldencyclopedia.org/entry/Jupiter_(mythology)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0003",
+    "question": "What is the name of Thor's mighty hammer in Norse mythology?",
+    "answer": "Mjölnir",
+    "acceptedAnswers": [
+      "Mjolnir",
+      "Mjollnir"
+    ],
+    "wrongOptions": [
+      "Gungnir",
+      "Gram",
+      "Skofnung"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Hammer-shaped Mjölnir pendants have been found in Viking Age graves across Scandinavia.",
+    "sources": [
+      "https://www.britannica.com/topic/Mjollnir",
+      "https://en.wikipedia.org/wiki/Mj%C3%B6lnir"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0004",
+    "question": "Which Egyptian god ruled the underworld and judged the dead?",
+    "answer": "Osiris",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ra",
+      "Bastet",
+      "Sobek"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Osiris was often painted with green skin, a symbol of regrowth and rebirth.",
+    "sources": [
+      "https://www.britannica.com/topic/Osiris-Egyptian-god",
+      "https://en.wikipedia.org/wiki/Osiris"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0005",
+    "question": "In Greek myth, what happened to anyone who looked directly at Medusa?",
+    "answer": "They turned to stone",
+    "acceptedAnswers": [
+      "Turned to stone",
+      "Became stone",
+      "Petrified"
+    ],
+    "wrongOptions": [
+      "They went blind forever",
+      "They aged to dust",
+      "They were turned into birds"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Perseus beheaded her by looking only at her reflection in a polished shield.",
+    "sources": [
+      "https://www.britannica.com/topic/Medusa-Greek-mythology",
+      "https://en.wikipedia.org/wiki/Medusa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0006",
+    "question": "The Minotaur of Greek myth was imprisoned inside which structure?",
+    "answer": "The Labyrinth",
+    "acceptedAnswers": [
+      "Labyrinth",
+      "The maze"
+    ],
+    "wrongOptions": [
+      "The Colossus",
+      "The Parthenon",
+      "The Pillars of Hercules"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "The Labyrinth was designed by the craftsman Daedalus for King Minos of Crete.",
+    "sources": [
+      "https://www.britannica.com/topic/Minotaur",
+      "https://en.wikipedia.org/wiki/Minotaur"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0007",
+    "question": "Which Greek goddess sprang fully grown and armed from the head of Zeus?",
+    "answer": "Athena",
+    "acceptedAnswers": [
+      "Pallas Athena"
+    ],
+    "wrongOptions": [
+      "Artemis",
+      "Hera",
+      "Aphrodite"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "In some versions of the story, Hephaestus split open Zeus's skull with an axe to release her.",
+    "sources": [
+      "https://kids.britannica.com/students/article/Athena/272994",
+      "https://en.wikipedia.org/wiki/Athena"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0008",
+    "question": "What is the name of the realm where the Aesir gods live in Norse mythology?",
+    "answer": "Asgard",
+    "acceptedAnswers": [
+      "Asgardr",
+      "Ásgarðr"
+    ],
+    "wrongOptions": [
+      "Helheim",
+      "Jotunheim",
+      "Niflheim"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "The rainbow bridge Bifröst links Asgard to Midgard, the world of humans.",
+    "sources": [
+      "https://www.britannica.com/topic/Asgard",
+      "https://en.wikipedia.org/wiki/Asgard"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0009",
+    "question": "Which ancient Egyptian god was the sun god, often shown with a falcon's head and a sun disk?",
+    "answer": "Ra",
+    "acceptedAnswers": [
+      "Re",
+      "Amun-Ra"
+    ],
+    "wrongOptions": [
+      "Anubis",
+      "Thoth",
+      "Ptah"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Egyptians believed Ra sailed across the sky by day and through the underworld by night in a boat.",
+    "sources": [
+      "https://www.britannica.com/topic/Re",
+      "https://en.wikipedia.org/wiki/Ra"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0010",
+    "question": "How many labours was the hero Heracles required to complete?",
+    "answer": "Twelve",
+    "acceptedAnswers": [
+      "12"
+    ],
+    "wrongOptions": [
+      "Seven",
+      "Nine",
+      "Ten"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "The labours were penance for killing his own family in a fit of madness sent by Hera.",
+    "sources": [
+      "https://www.britannica.com/topic/Labours-of-Heracles",
+      "https://en.wikipedia.org/wiki/Labours_of_Hercules"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0011",
+    "question": "Which monstrous three-headed dog guards the entrance to the Greek underworld?",
+    "answer": "Cerberus",
+    "acceptedAnswers": [
+      "Kerberos"
+    ],
+    "wrongOptions": [
+      "Chimera",
+      "Orthrus",
+      "Sphinx"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Capturing Cerberus and bringing him to the surface was the twelfth and final labour of Heracles.",
+    "sources": [
+      "https://www.britannica.com/topic/Cerberus",
+      "https://en.wikipedia.org/wiki/Cerberus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0012",
+    "question": "What is the winged horse of Greek mythology called?",
+    "answer": "Pegasus",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sleipnir",
+      "Bucephalus",
+      "Incitatus"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "According to Hesiod, Pegasus carried Zeus's thunderbolts on Olympus.",
+    "sources": [
+      "https://www.britannica.com/topic/Pegasus-Greek-mythology",
+      "https://en.wikipedia.org/wiki/Pegasus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0013",
+    "question": "Which city did the Greeks enter by hiding soldiers inside a giant wooden horse?",
+    "answer": "Troy",
+    "acceptedAnswers": [
+      "Ilium",
+      "Ilion"
+    ],
+    "wrongOptions": [
+      "Sparta",
+      "Thebes",
+      "Mycenae"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Odysseus is traditionally credited with the idea of the wooden horse.",
+    "sources": [
+      "https://www.britannica.com/topic/Trojan-horse",
+      "https://en.wikipedia.org/wiki/Trojan_Horse"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0014",
+    "question": "Which Roman god of war was the father of the twin founders of Rome, Romulus and Remus?",
+    "answer": "Mars",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Jupiter",
+      "Vulcan",
+      "Neptune"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "The wolf that suckled the twins was an animal sacred to Mars.",
+    "sources": [
+      "https://www.britannica.com/topic/Mars-Roman-god",
+      "https://www.newworldencyclopedia.org/entry/Mars_(mythology)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0015",
+    "question": "In which country is the legendary Loch Ness Monster said to live?",
+    "answer": "Scotland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ireland",
+      "Wales",
+      "Norway"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "A 7th-century biography of St Columba contains an early account of a water beast in the River Ness.",
+    "sources": [
+      "https://britannica.com/topic/Loch-Ness-monster-legendary-creature",
+      "https://en.wikipedia.org/wiki/Nessie"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0016",
+    "question": "In which mountain range is the Yeti, or Abominable Snowman, said to roam?",
+    "answer": "The Himalayas",
+    "acceptedAnswers": [
+      "Himalayas",
+      "Himalaya"
+    ],
+    "wrongOptions": [
+      "The Andes",
+      "The Rocky Mountains",
+      "The Alps"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Large footprints photographed by explorer Eric Shipton in 1951 helped make the legend world famous.",
+    "sources": [
+      "https://britannica.com/EBchecked/topic/1481",
+      "https://en.wikipedia.org/wiki/Yeti"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0017",
+    "question": "Which mythical bird is said to burst into flames and be reborn from its own ashes?",
+    "answer": "Phoenix",
+    "acceptedAnswers": [
+      "The phoenix"
+    ],
+    "wrongOptions": [
+      "Griffin",
+      "Roc",
+      "Thunderbird"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Herodotus wrote that Heliopolis priests said the phoenix came to Egypt once every 500 years, when the old bird died.",
+    "sources": [
+      "https://britannica.com/topic/phoenix-mythological-bird",
+      "https://en.wikipedia.org/wiki/Phoenix_(mythology)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0018",
+    "question": "Which jackal-headed Egyptian god is associated with mummification and guiding the dead?",
+    "answer": "Anubis",
+    "acceptedAnswers": [
+      "Anpu",
+      "Inpu"
+    ],
+    "wrongOptions": [
+      "Horus",
+      "Sobek",
+      "Bastet"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "At the weighing of the heart, Anubis is shown tending the scales.",
+    "sources": [
+      "https://www.britannica.com/topic/Anubis",
+      "https://en.wikipedia.org/wiki/Anubis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0019",
+    "question": "Which Norse god is famous as a shape-shifting trickster?",
+    "answer": "Loki",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Baldr",
+      "Heimdall",
+      "Tyr"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Though born a giant's son, Loki was Odin's sworn blood-brother in the myths.",
+    "sources": [
+      "https://www.britannica.com/topic/Loki",
+      "https://en.wikipedia.org/wiki/Loki"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0020",
+    "question": "Which Greek god of the sea carries a trident?",
+    "answer": "Poseidon",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Hades",
+      "Apollo",
+      "Ares"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Poseidon was also the god of earthquakes and horses.",
+    "sources": [
+      "https://www.britannica.com/topic/Poseidon",
+      "https://theoi.com/Olympios/Poseidon.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0021",
+    "question": "What name is given to the foretold final battle and doom of the gods in Norse mythology?",
+    "answer": "Ragnarök",
+    "acceptedAnswers": [
+      "Ragnarok"
+    ],
+    "wrongOptions": [
+      "Valhalla",
+      "Ginnungagap",
+      "Jotunheim"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "In the myth, a new green world rises from the sea after Ragnarök and some gods return.",
+    "sources": [
+      "https://www.britannica.com/topic/Ragnarok",
+      "https://en.wikipedia.org/wiki/Ragnar%C3%B6k"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0022",
+    "question": "What is the giant ash tree that links the nine worlds in Norse cosmology?",
+    "answer": "Yggdrasil",
+    "acceptedAnswers": [
+      "Yggdrasill"
+    ],
+    "wrongOptions": [
+      "Glasir",
+      "Barnstokkr",
+      "Irminsul"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The squirrel Ratatoskr scurries up and down the tree carrying messages between an eagle and a dragon.",
+    "sources": [
+      "https://www.britannica.com/topic/Yggdrasill",
+      "https://en.wikipedia.org/wiki/Yggdrasil"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0023",
+    "question": "What are the names of the two ravens that bring news to Odin?",
+    "answer": "Huginn and Muninn",
+    "acceptedAnswers": [
+      "Hugin and Munin",
+      "Huginn & Muninn"
+    ],
+    "wrongOptions": [
+      "Geri and Freki",
+      "Ratatoskr and Nidhogg",
+      "Sleipnir and Gullinbursti"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Odin sends them out each dawn to fly across the world and report back to him.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Huginn_and_Muninn",
+      "https://snl.no/Hugin_og_Munin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0024",
+    "question": "Which Norse god lost his hand to the wolf Fenrir?",
+    "answer": "Tyr",
+    "acceptedAnswers": [
+      "Týr",
+      "Tiw"
+    ],
+    "wrongOptions": [
+      "Thor",
+      "Heimdall",
+      "Njord"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Fenrir was bound by Gleipnir, a ribbon made of things like the sound of a cat's footfall.",
+    "sources": [
+      "https://www.britannica.com/topic/Fenrir",
+      "https://en.wikipedia.org/wiki/Fenrir"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0025",
+    "question": "In Norse myth, whom do the valkyries choose and carry to Valhalla?",
+    "answer": "Slain warriors",
+    "acceptedAnswers": [
+      "Fallen warriors",
+      "Warriors killed in battle",
+      "The slain"
+    ],
+    "wrongOptions": [
+      "Sailors lost at sea",
+      "Newborn kings",
+      "Wise poets"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Wagner's opera Die Walküre helped popularize the valkyries in modern culture.",
+    "sources": [
+      "https://www.britannica.com/topic/Valkyrie-Norse-mythology",
+      "https://en.wikipedia.org/wiki/Valkyrie"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0026",
+    "question": "In Egyptian belief, the heart of the dead was weighed against what object?",
+    "answer": "A feather",
+    "acceptedAnswers": [
+      "Feather of Ma'at",
+      "Feather of Maat",
+      "The feather of truth"
+    ],
+    "wrongOptions": [
+      "A golden scarab",
+      "A lotus flower",
+      "A sacred stone"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Egyptian embalmers left the heart in the body but pulled the brain out through the nose.",
+    "sources": [
+      "https://www.britannica.com/topic/Judgment-of-Osiris",
+      "https://en.wikipedia.org/wiki/Maat"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0027",
+    "question": "Which Egyptian god murdered his brother Osiris in the myth?",
+    "answer": "Set",
+    "acceptedAnswers": [
+      "Seth",
+      "Setekh"
+    ],
+    "wrongOptions": [
+      "Horus",
+      "Thoth",
+      "Khonsu"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Isis, Osiris's wife, gathered his scattered body parts and revived him long enough to conceive Horus.",
+    "sources": [
+      "https://www.worldhistory.org/Set_(Egyptian_God)/",
+      "https://en.wikipedia.org/wiki/Osiris_myth"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0028",
+    "question": "Which ibis-headed Egyptian god was the patron of writing and scribes?",
+    "answer": "Thoth",
+    "acceptedAnswers": [
+      "Djehuty"
+    ],
+    "wrongOptions": [
+      "Sobek",
+      "Khnum",
+      "Sekhmet"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The Greeks identified Thoth with their god Hermes.",
+    "sources": [
+      "https://www.britannica.com/topic/Thoth",
+      "https://en.wikipedia.org/wiki/Thoth"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0029",
+    "question": "Which hero, helped by his nephew Iolaus, slew the Lernaean Hydra?",
+    "answer": "Heracles",
+    "acceptedAnswers": [
+      "Hercules"
+    ],
+    "wrongOptions": [
+      "Perseus",
+      "Theseus",
+      "Achilles"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Heracles later dipped his arrows in the Hydra's poisonous blood.",
+    "sources": [
+      "https://www.britannica.com/topic/Hydra-Greek-mythology",
+      "https://en.wikipedia.org/wiki/Lernaean_Hydra"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0030",
+    "question": "Which fruit did Persephone eat that bound her to the Greek underworld?",
+    "answer": "Pomegranate",
+    "acceptedAnswers": [
+      "Pomegranate seeds",
+      "Pomegranates"
+    ],
+    "wrongOptions": [
+      "Fig",
+      "Apple",
+      "Grape"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "In the myth, her mother Demeter's grief at their separation explains why the seasons change.",
+    "sources": [
+      "https://britannica.com/topic/Persephone-Greek-goddess",
+      "https://www.ebsco.com/research-starters/religion-and-philosophy/persephone-deity"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0031",
+    "question": "What did the Titan Prometheus steal from the gods to give to humankind?",
+    "answer": "Fire",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Music",
+      "Wine",
+      "Grain"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "As punishment, he was chained to a rock where an eagle ate his liver, which grew back each day.",
+    "sources": [
+      "https://www.britannica.com/topic/Prometheus-Greek-god",
+      "https://en.wikipedia.org/wiki/Prometheus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0032",
+    "question": "What task was Sisyphus condemned to repeat forever in the underworld?",
+    "answer": "Pushing a boulder up a hill",
+    "acceptedAnswers": [
+      "Rolling a boulder uphill",
+      "Rolling a rock up a hill",
+      "Pushing a rock uphill"
+    ],
+    "wrongOptions": [
+      "Carrying the sky on his shoulders",
+      "Filling a bottomless jar with water",
+      "Reaching for fruit that always moves away"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Albert Camus used the myth for his 1942 essay The Myth of Sisyphus.",
+    "sources": [
+      "https://www.britannica.com/topic/Sisyphus",
+      "https://en.wikipedia.org/wiki/Sisyphus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0033",
+    "question": "What was the name of the ship Jason sailed in his quest for the Golden Fleece?",
+    "answer": "Argo",
+    "acceptedAnswers": [
+      "The Argo"
+    ],
+    "wrongOptions": [
+      "Nautilus",
+      "Calypso",
+      "Pequod"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Its crew of Argonauts included Heracles and the musician Orpheus.",
+    "sources": [
+      "https://www.britannica.com/topic/Argonaut-Greek-mythology",
+      "https://golden-fleece.fitzmuseum.cam.ac.uk/myth/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0034",
+    "question": "Which sea monster of Scandinavian legend was said to be big enough to be mistaken for an island?",
+    "answer": "Kraken",
+    "acceptedAnswers": [
+      "The Kraken"
+    ],
+    "wrongOptions": [
+      "Leviathan",
+      "Scylla",
+      "Makara"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Bishop Erik Pontoppidan described it in his 1752 Natural History of Norway.",
+    "sources": [
+      "https://www.britannica.com/topic/kraken",
+      "https://en.wikipedia.org/wiki/Kraken"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0035",
+    "question": "In which city does legend say Rabbi Judah Loew created a clay golem?",
+    "answer": "Prague",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Vienna",
+      "Warsaw",
+      "Budapest"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The golem was said to be animated by the Hebrew word emet (truth), and erasing one letter turned it into met (dead).",
+    "sources": [
+      "https://www.britannica.com/topic/golem-Jewish-folklore",
+      "https://www.jewishmuseum.cz/novinka/the-golem-of-prague-the-legend-of-rabbi-loew-s-creation"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0036",
+    "question": "On which Caribbean island did reports of mysteriously drained livestock in 1995 launch the chupacabra legend?",
+    "answer": "Puerto Rico",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cuba",
+      "Jamaica",
+      "Haiti"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Researcher Benjamin Radford traced the creature's look to the 1995 film Species.",
+    "sources": [
+      "https://www.britannica.com/topic/chupacabra",
+      "https://m.csmonitor.com/Science/2011/0322/El-Chupacabra-mystery-origins-traced-to-1995-sci-fi-film"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0037",
+    "question": "The wendigo, a cannibalistic winter spirit, comes from the folklore of which family of Native American peoples?",
+    "answer": "Algonquian peoples",
+    "acceptedAnswers": [
+      "Algonquian",
+      "Algonkian",
+      "Algonquian-speaking peoples"
+    ],
+    "wrongOptions": [
+      "Inuit",
+      "Navajo",
+      "Haudenosaunee"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The wendigo is a cautionary figure about greed, famine and winter in northern forests.",
+    "sources": [
+      "https://www.britannica.com/topic/wendigo",
+      "https://thecanadianencyclopedia.ca/en/article/windigo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0038",
+    "question": "In Greek myth, what was the Titan Atlas condemned to hold up?",
+    "answer": "The sky",
+    "acceptedAnswers": [
+      "The heavens",
+      "The sky on his shoulders"
+    ],
+    "wrongOptions": [
+      "The gates of the underworld",
+      "Mount Olympus",
+      "The sea"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Atlas had led the Titans in their war against Zeus and the Olympians.",
+    "sources": [
+      "https://www.britannica.com/topic/Atlas-Greek-mythology",
+      "https://www.theoi.com/Titan/TitanAtlas.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0039",
+    "question": "Whose hut stands on chicken legs in Slavic folklore?",
+    "answer": "Baba Yaga",
+    "acceptedAnswers": [
+      "Baba Jaga"
+    ],
+    "wrongOptions": [
+      "Koschei",
+      "Rusalka",
+      "Domovoi"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "She is said to fly in a mortar, steering with a pestle.",
+    "sources": [
+      "https://www.britannica.com/topic/Baba-Yaga",
+      "https://en.wikipedia.org/wiki/Baba_Yaga"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0040",
+    "question": "How many legs does Odin's horse Sleipnir have?",
+    "answer": "Eight",
+    "acceptedAnswers": [
+      "8"
+    ],
+    "wrongOptions": [
+      "Four",
+      "Six",
+      "Ten"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The Poetic Edda calls Sleipnir the best of all horses.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sleipnir",
+      "https://kids.britannica.com/students/article/Sleipnir/313575"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0041",
+    "question": "Which dragon gnaws at the roots of Yggdrasil?",
+    "answer": "Níðhöggr",
+    "acceptedAnswers": [
+      "Nidhogg",
+      "Nidhoggr",
+      "Nidhug"
+    ],
+    "wrongOptions": [
+      "Fafnir",
+      "Jörmungandr",
+      "Ladon"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "The Völuspá says it sucks the blood of the dead, and the squirrel Ratatoskr carries its insults up to an eagle in the tree's crown.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nidhogg",
+      "https://myndir.uvic.ca/NdHgR01.html",
+      "https://norse-mythology.org/gods-and-creatures/giants/nidhogg/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0042",
+    "question": "In Egyptian myth, which part-lion, part-hippopotamus, part-crocodile creature devours the hearts of the unworthy?",
+    "answer": "Ammit",
+    "acceptedAnswers": [
+      "Ammut",
+      "Ammit the Devourer"
+    ],
+    "wrongOptions": [
+      "Apep",
+      "Sobek",
+      "Bes"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "She waited beside the scales during the weighing of the heart, but was not worshipped as a deity.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ammit",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=58"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0043",
+    "question": "Which giant serpent attacks Ra's solar barque each night in Egyptian myth?",
+    "answer": "Apep",
+    "acceptedAnswers": [
+      "Apophis",
+      "Apopis"
+    ],
+    "wrongOptions": [
+      "Ammit",
+      "Wadjet",
+      "Sobek"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "Priests performed rituals such as burning wax figures of Apep to help Ra win each night.",
+    "sources": [
+      "https://www.britannica.com/topic/Apopis-Egyptian-god",
+      "https://en.wikipedia.org/wiki/Apep"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0044",
+    "question": "What did Odin sacrifice to drink from Mímir's well of wisdom?",
+    "answer": "One of his eyes",
+    "acceptedAnswers": [
+      "An eye",
+      "His eye"
+    ],
+    "wrongOptions": [
+      "His right hand",
+      "One of his ravens",
+      "His horse Sleipnir"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "After Mímir was beheaded, Odin is said to have preserved the head and consulted it for counsel.",
+    "sources": [
+      "https://www.britannica.com/topic/Mimir",
+      "https://en.wikipedia.org/wiki/M%C3%ADmisbrunnr"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0045",
+    "question": "Which two immortal sisters of Medusa made up the other Gorgons?",
+    "answer": "Stheno and Euryale",
+    "acceptedAnswers": [
+      "Euryale and Stheno"
+    ],
+    "wrongOptions": [
+      "Scylla and Charybdis",
+      "Phorcys and Ceto",
+      "Echidna and Typhon"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "Medusa was the only one of the three Gorgons who was mortal.",
+    "sources": [
+      "https://kids.britannica.com/students/article/Gorgon/324903",
+      "https://en.wikipedia.org/wiki/Gorgon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0046",
+    "question": "In Norse myth, what was the name of the stallion that helped a giant build a wall around Asgard?",
+    "answer": "Svaðilfari",
+    "acceptedAnswers": [
+      "Svadilfari"
+    ],
+    "wrongOptions": [
+      "Gullfaxi",
+      "Grani",
+      "Hófvarpnir"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "Loki, disguised as a mare, lured it away, and later gave birth to Sleipnir.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sva%C3%B0ilfari",
+      "https://kids.britannica.com/students/article/Sleipnir/313575"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0047",
+    "question": "Which Egyptian bird deity, linked to Heliopolis and creation, is thought to have inspired the Greek phoenix?",
+    "answer": "Bennu",
+    "acceptedAnswers": [
+      "Benu"
+    ],
+    "wrongOptions": [
+      "Nekhbet",
+      "Wadjet",
+      "Sopdu"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "The Bennu is usually shown as a heron and was tied to the sun god and the soul of Ra.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bennu",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=296",
+      "https://livius.org/articles/mythology/phoenix"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0048",
+    "question": "In the Arabian Nights tales of Sindbad the Sailor, which gigantic bird carries off elephants to feed its young?",
+    "answer": "Roc",
+    "acceptedAnswers": [
+      "Rukh",
+      "Ruc"
+    ],
+    "wrongOptions": [
+      "Simurgh",
+      "Garuda",
+      "Thunderbird"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "Marco Polo reported a giant bird said to live on Madagascar that people called the roc.",
+    "sources": [
+      "https://www.britannica.com/topic/roc-legendary-bird",
+      "https://en.wikipedia.org/wiki/Roc_(mythology)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0049",
+    "question": "Which Egyptian god of Memphis was said to have created the world through thought and speech?",
+    "answer": "Ptah",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Atum",
+      "Amun",
+      "Khnum"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "The Greeks identified Ptah with Hephaestus, as he was the patron of craftsmen.",
+    "sources": [
+      "https://www.britannica.com/topic/Ptah",
+      "https://en.wikipedia.org/wiki/Ptah"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0050",
+    "question": "Which daughter of Loki rules the Norse realm of the dead, Helheim?",
+    "answer": "Hel",
+    "acceptedAnswers": [
+      "Hela"
+    ],
+    "wrongOptions": [
+      "Freyja",
+      "Idun",
+      "Sif"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "Snorri describes her as half black (or blue) and half flesh-coloured, with a downcast, fierce look.",
+    "sources": [
+      "https://www.britannica.com/topic/Hel-Norse-deity",
+      "https://worldhistory.org/Hel"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0051",
+    "question": "In the Hindu Trimurti, which deity is associated with destruction and transformation?",
+    "answer": "Shiva",
+    "acceptedAnswers": [
+      "Siva",
+      "Lord Shiva"
+    ],
+    "wrongOptions": [
+      "Brahma",
+      "Vishnu",
+      "Indra"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Shiva is often shown with a third eye and with the river Ganges flowing from his matted hair.",
+    "sources": [
+      "https://www.britannica.com/topic/trimurti-Hinduism",
+      "https://en.wikipedia.org/wiki/Trimurti"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0052",
+    "question": "Which elephant-headed Hindu god is traditionally invoked at the start of new ventures?",
+    "answer": "Ganesha",
+    "acceptedAnswers": [
+      "Ganesh",
+      "Ganapati",
+      "Vinayaka"
+    ],
+    "wrongOptions": [
+      "Hanuman",
+      "Kartikeya",
+      "Garuda"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Tradition says Ganesha broke off one of his own tusks to write down the Mahabharata as it was dictated.",
+    "sources": [
+      "https://www.britannica.com/topic/Ganesha",
+      "https://southasia.ucla.edu/religions/avatars-divinities/ganesh"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0053",
+    "question": "What is the central holy book of Islam called?",
+    "answer": "Quran",
+    "acceptedAnswers": [
+      "Qur'an",
+      "Koran",
+      "The Quran"
+    ],
+    "wrongOptions": [
+      "Torah",
+      "Avesta",
+      "Guru Granth Sahib"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "The Quran has 114 chapters, and its shortest chapter, Al-Kawthar, has only three verses.",
+    "sources": [
+      "https://www.britannica.com/topic/Quran",
+      "https://www.worldhistory.org/Quran/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0054",
+    "question": "By what personal name was the Buddha known before he attained enlightenment?",
+    "answer": "Siddhartha Gautama",
+    "acceptedAnswers": [
+      "Siddhartha",
+      "Siddhattha Gotama",
+      "Gautama"
+    ],
+    "wrongOptions": [
+      "Vardhamana",
+      "Ashoka",
+      "Bodhidharma"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "He was born in Lumbini, in present-day Nepal, a site now listed by UNESCO as a World Heritage Site.",
+    "sources": [
+      "https://kids.britannica.com/students/article/Buddha/273389",
+      "https://whc.unesco.org/en/list/666"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0055",
+    "question": "What is the name of the annual Islamic pilgrimage to Mecca that every able Muslim is expected to make at least once?",
+    "answer": "Hajj",
+    "acceptedAnswers": [
+      "Haj"
+    ],
+    "wrongOptions": [
+      "Zakat",
+      "Salat",
+      "Sawm"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Pilgrims wear simple white garments called ihram and walk around the Kaaba seven times.",
+    "sources": [
+      "https://www.britannica.com/topic/hajj",
+      "https://www.pbs.org/newshour/world/the-hajj-pilgrimage-and-why-its-significant-for-muslims"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0056",
+    "question": "What is the name of Japan's indigenous religion, which centres on the worship of spirits called kami?",
+    "answer": "Shinto",
+    "acceptedAnswers": [
+      "Shintō",
+      "Shintoism"
+    ],
+    "wrongOptions": [
+      "Taoism",
+      "Jainism",
+      "Confucianism"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Shinto shrines are marked by torii gates, which signal the passage from the ordinary world into sacred space.",
+    "sources": [
+      "https://www.britannica.com/topic/Shinto",
+      "https://en.wikipedia.org/wiki/Shinto"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0057",
+    "question": "Which animal comes first in the 12-year Chinese zodiac cycle?",
+    "answer": "Rat",
+    "acceptedAnswers": [
+      "The Rat",
+      "Mouse"
+    ],
+    "wrongOptions": [
+      "Ox",
+      "Tiger",
+      "Dragon"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "In the best-known legend, the rat won the race by riding on the ox's back and leaping ahead at the finish line.",
+    "sources": [
+      "https://www.britannica.com/topic/Chinese-zodiac",
+      "https://en.wikipedia.org/wiki/Rat_(zodiac)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0058",
+    "question": "Which river, flowing through Varanasi, is considered the holiest in Hinduism?",
+    "answer": "Ganges",
+    "acceptedAnswers": [
+      "Ganga",
+      "River Ganges"
+    ],
+    "wrongOptions": [
+      "Indus",
+      "Mekong",
+      "Tigris"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Many Hindus believe bathing in the river cleanses sins, and Varanasi's riverside steps are among India's most sacred sites.",
+    "sources": [
+      "https://britannica.com/question/Why-is-the-Ganges-River-considered-holy-in-Hinduism",
+      "https://www.britannica.com/place/Varanasi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0059",
+    "question": "In which Indian city is the Golden Temple (Harmandir Sahib), the most sacred gurdwara of Sikhism?",
+    "answer": "Amritsar",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ludhiana",
+      "Chandigarh",
+      "Jalandhar"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "The shrine has four entrances to show it is open to people of every faith, and its kitchen serves free meals to huge crowds daily.",
+    "sources": [
+      "https://www.britannica.com/topic/Golden-Temple",
+      "https://www.incredibleindia.gov.in/en/punjab/amritsar/sri-harmandir-sahib-golden-temple"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0060",
+    "question": "What is the Jewish Day of Atonement, observed with fasting and prayer, called?",
+    "answer": "Yom Kippur",
+    "acceptedAnswers": [
+      "Yom Kipur"
+    ],
+    "wrongOptions": [
+      "Purim",
+      "Sukkot",
+      "Shavuot"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "It falls on the 10th of Tishrei, ten days after Rosh Hashanah, and is widely regarded as the holiest day of the Jewish year.",
+    "sources": [
+      "https://www.britannica.com/topic/Yom-Kippur",
+      "https://www.nationalgeographic.com/history/article/yom-kippur-history-traditions"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0061",
+    "question": "What was the name of the Aztec capital, built on an island in Lake Texcoco?",
+    "answer": "Tenochtitlan",
+    "acceptedAnswers": [
+      "Tenochtitlán"
+    ],
+    "wrongOptions": [
+      "Teotihuacan",
+      "Chichen Itza",
+      "Cusco"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Its ruins lie beneath modern Mexico City, and the island city was linked to the shore by long causeways.",
+    "sources": [
+      "https://www.britannica.com/place/Tenochtitlan",
+      "https://education.nationalgeographic.org/resource/tenochtitlan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0062",
+    "question": "Which sun goddess is the central deity of Shinto and the legendary ancestor of Japan's imperial family?",
+    "answer": "Amaterasu",
+    "acceptedAnswers": [
+      "Amaterasu Omikami",
+      "Amaterasu-ōmikami"
+    ],
+    "wrongOptions": [
+      "Izanami",
+      "Benzaiten",
+      "Uzume"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Her chief shrine, Ise Grand Shrine, is ritually rebuilt every 20 years.",
+    "sources": [
+      "https://www.britannica.com/topic/Amaterasu",
+      "https://www.nippon.com/en/japan-topics/g00748/amaterasu-the-japanese-sun-goddess.html?pnum=1"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0063",
+    "question": "In the Hindu epic Ramayana, which demon king of Lanka kidnaps Rama's wife Sita?",
+    "answer": "Ravana",
+    "acceptedAnswers": [
+      "Ravan",
+      "Raavan"
+    ],
+    "wrongOptions": [
+      "Kumbhakarna",
+      "Bharata",
+      "Jatayu"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Ravana is traditionally shown with ten heads, and effigies of him are burned during the Dussehra festival.",
+    "sources": [
+      "https://www.britannica.com/topic/Ravana",
+      "https://maxwell.syr.edu/moynihan/sac/The_Ramayana"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0064",
+    "question": "Siddhartha Gautama is said to have reached enlightenment while meditating beneath which kind of tree?",
+    "answer": "Bodhi tree",
+    "acceptedAnswers": [
+      "Bo tree",
+      "Sacred fig",
+      "Ficus religiosa",
+      "Peepal",
+      "Pipal"
+    ],
+    "wrongOptions": [
+      "Banyan",
+      "Oak",
+      "Cypress"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "The Bodhi tree is a species of fig, and its heart-shaped leaves are a common motif in Buddhist art.",
+    "sources": [
+      "https://www.britannica.com/plant/Bo-tree",
+      "https://en.wikipedia.org/wiki/Bodhi_tree"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0065",
+    "question": "Which feathered serpent deity was a major god of wind, learning and the morning star in Aztec religion?",
+    "answer": "Quetzalcoatl",
+    "acceptedAnswers": [
+      "Quetzalcóatl"
+    ],
+    "wrongOptions": [
+      "Tlaloc",
+      "Mictlantecuhtli",
+      "Xipe Totec"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "His name comes from Nahuatl words for the quetzal bird's feathers and for a serpent.",
+    "sources": [
+      "https://www.britannica.com/topic/Quetzalcoatl",
+      "https://en.wikipedia.org/wiki/Quetzalc%C5%8D%C4%81tl"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0066",
+    "question": "Who founded Sikhism in the late 15th century?",
+    "answer": "Guru Nanak",
+    "acceptedAnswers": [
+      "Nanak",
+      "Guru Nanak Dev"
+    ],
+    "wrongOptions": [
+      "Guru Gobind Singh",
+      "Guru Arjan",
+      "Kabir"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "He was born in 1469 in Talwandi, now called Nankana Sahib in Pakistan.",
+    "sources": [
+      "https://www.britannica.com/biography/Guru-Nanak",
+      "https://southasia.ucla.edu/religions/gurus-saints/guru-nanak"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0067",
+    "question": "The Bhagavad Gita forms part of which great Sanskrit epic?",
+    "answer": "Mahabharata",
+    "acceptedAnswers": [
+      "The Mahabharata",
+      "Mahabharat"
+    ],
+    "wrongOptions": [
+      "Ramayana",
+      "Upanishads",
+      "Manusmriti"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "The Mahabharata is one of the longest poems ever composed, with roughly 100,000 couplets.",
+    "sources": [
+      "https://www.britannica.com/topic/Bhagavadgita",
+      "https://www.worldhistory.org/Bhagavad_Gita/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0068",
+    "question": "Which ancient Chinese sage is traditionally credited with writing the Tao Te Ching?",
+    "answer": "Laozi",
+    "acceptedAnswers": [
+      "Lao Tzu",
+      "Lao-tzu",
+      "Laotze",
+      "Lao Tse"
+    ],
+    "wrongOptions": [
+      "Confucius",
+      "Mencius",
+      "Sun Tzu"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Legend says he wrote it at a border pass at the request of a guard before leaving China.",
+    "sources": [
+      "https://www.britannica.com/biography/Laozi",
+      "https://plato.stanford.edu/entries/laozi/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0069",
+    "question": "Which month of the Islamic calendar is observed with fasting from dawn to sunset?",
+    "answer": "Ramadan",
+    "acceptedAnswers": [
+      "Ramadhan"
+    ],
+    "wrongOptions": [
+      "Muharram",
+      "Rajab",
+      "Shawwal"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Because the Islamic calendar is lunar, Ramadan shifts about 11 days earlier against the solar calendar each year.",
+    "sources": [
+      "https://www.britannica.com/topic/Ramadan",
+      "https://www.nationalgeographic.com/culture/article/ramadan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0070",
+    "question": "Which Christian holiday celebrates the resurrection of Jesus?",
+    "answer": "Easter",
+    "acceptedAnswers": [
+      "Easter Sunday"
+    ],
+    "wrongOptions": [
+      "Pentecost",
+      "Epiphany",
+      "Ash Wednesday"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "easy",
+    "funFact": "Its date uses the Church's calculated 'ecclesiastical' full moon rather than the real one, so Easter can fall between 22 March and 25 April.",
+    "sources": [
+      "https://www.britannica.com/topic/Easter-holiday",
+      "https://en.wikipedia.org/wiki/Easter",
+      "https://aa.usno.navy.mil/faq/easter"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0071",
+    "question": "In the folklore of the Akan people of West Africa, what kind of animal is the trickster Anansi?",
+    "answer": "Spider",
+    "acceptedAnswers": [
+      "A spider"
+    ],
+    "wrongOptions": [
+      "Tortoise",
+      "Hare",
+      "Hyena"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Anansi stories crossed the Atlantic with enslaved Africans and remain popular in Jamaica and across the Caribbean.",
+    "sources": [
+      "https://www.britannica.com/topic/Ananse",
+      "https://en.wikipedia.org/wiki/Anansi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0072",
+    "question": "Which hero of Irish mythology single-handedly defends Ulster in the epic Táin Bó Cúailnge?",
+    "answer": "Cú Chulainn",
+    "acceptedAnswers": [
+      "Cuchulainn",
+      "Cuchulain",
+      "Setanta",
+      "Sétanta"
+    ],
+    "wrongOptions": [
+      "Fionn mac Cumhaill",
+      "Oisín",
+      "Diarmuid"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "He was born Sétanta and took his name, meaning Hound of Culann, after killing a smith's guard dog.",
+    "sources": [
+      "https://www.britannica.com/topic/Cu-Chulainn",
+      "https://en.wikipedia.org/wiki/Ulster_Cycle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0073",
+    "question": "What is the name of the mischievous Monkey King in the Chinese novel Journey to the West?",
+    "answer": "Sun Wukong",
+    "acceptedAnswers": [
+      "Monkey King",
+      "Wukong",
+      "Sun Wu Kong"
+    ],
+    "wrongOptions": [
+      "Zhu Bajie",
+      "Sha Wujing",
+      "Nezha"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "He can perform 72 transformations and cover 108,000 li in a single somersault.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sun_Wukong",
+      "https://www.nationalgeographic.com/history/article/who-is-sun-wukong-monkey-king"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0074",
+    "question": "Which text, completed in 712 CE, is Japan's oldest surviving chronicle and records the myth of the islands' creation?",
+    "answer": "Kojiki",
+    "acceptedAnswers": [
+      "Kojiki (Record of Ancient Matters)",
+      "Record of Ancient Matters"
+    ],
+    "wrongOptions": [
+      "Man'yoshu",
+      "Heike Monogatari",
+      "The Tale of Genji"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "It was compiled by the court scribe Ō no Yasumaro from the recitations of a storyteller named Hieda no Are.",
+    "sources": [
+      "https://www.britannica.com/topic/Kojiki",
+      "https://www.worldhistory.org/Kojiki"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0075",
+    "question": "Which K'iche' Maya book tells of the creation of the world and the adventures of the Hero Twins?",
+    "answer": "Popol Vuh",
+    "acceptedAnswers": [
+      "Popol Wuj",
+      "The Popol Vuh"
+    ],
+    "wrongOptions": [
+      "Chilam Balam",
+      "Dresden Codex",
+      "Florentine Codex"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The surviving text was copied and translated by a Spanish friar, Francisco Ximénez, in the early 1700s.",
+    "sources": [
+      "https://www.britannica.com/topic/Popol-Vuh",
+      "https://www.penn.museum/sites/paintedmetaphors/popol-vuh.php"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0076",
+    "question": "Which avatar of Vishnu appears as half man and half lion to defeat the demon Hiranyakashipu?",
+    "answer": "Narasimha",
+    "acceptedAnswers": [
+      "Narasingha",
+      "Narsimha",
+      "Nrisimha"
+    ],
+    "wrongOptions": [
+      "Varaha",
+      "Matsya",
+      "Vamana"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The demon had a boon making him unkillable by man or beast, by day or night, so Narasimha struck at twilight on a threshold.",
+    "sources": [
+      "https://www.britannica.com/topic/Narasimha",
+      "https://en.wikipedia.org/wiki/Narasimha"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0077",
+    "question": "What is the name of the ancient Gaelic festival held around 31 October to 1 November that is often linked to the origins of Halloween?",
+    "answer": "Samhain",
+    "acceptedAnswers": [
+      "Samain"
+    ],
+    "wrongOptions": [
+      "Beltane",
+      "Imbolc",
+      "Lughnasadh"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The Celts believed the boundary between the living and the dead grew thin at this time of year.",
+    "sources": [
+      "https://www.britannica.com/topic/Samhain",
+      "https://www.history.com/topics/halloween/samhain"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0078",
+    "question": "Which Yoruba orisha, associated with a double-headed axe, is the deity of thunder and lightning?",
+    "answer": "Shango",
+    "acceptedAnswers": [
+      "Sango",
+      "Changó",
+      "Chango",
+      "Xango"
+    ],
+    "wrongOptions": [
+      "Ogun",
+      "Yemoja",
+      "Eshu"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "He is revered in Nigeria, Cuba (as Changó) and Brazil, and tradition says he was once a king of Oyo.",
+    "sources": [
+      "https://www.britannica.com/topic/Shango",
+      "https://en.wikipedia.org/wiki/Shango"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0079",
+    "question": "In Irish legend, which creature's flesh gave the young Fionn mac Cumhaill supernatural wisdom when he tasted it?",
+    "answer": "Salmon",
+    "acceptedAnswers": [
+      "The Salmon of Knowledge",
+      "Salmon of Knowledge"
+    ],
+    "wrongOptions": [
+      "Stag",
+      "Raven",
+      "Boar"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Fionn burned his thumb while cooking the fish for his teacher and put it in his mouth, gaining its knowledge.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Salmon_of_Knowledge",
+      "https://askaboutireland.ie/reading-room/life-society/irish-language-legends/the-salmon-of-knowledge"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0080",
+    "question": "Which Aztec god of sun and war was the patron deity of Tenochtitlan?",
+    "answer": "Huitzilopochtli",
+    "acceptedAnswers": [
+      "Huitzilopochtli (Hummingbird of the South)"
+    ],
+    "wrongOptions": [
+      "Xipe Totec",
+      "Mictlantecuhtli",
+      "Coatlicue"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The Templo Mayor in Tenochtitlan had twin shrines, one for him and one for the rain god Tlaloc.",
+    "sources": [
+      "https://www.worldhistory.org/huitzilopochtli/",
+      "https://www.ebsco.com/research-starters/social-sciences-and-humanities/huitzilopochtli-deity"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0081",
+    "question": "The Dalai Lama belongs to which school of Tibetan Buddhism?",
+    "answer": "Gelug",
+    "acceptedAnswers": [
+      "Gelugpa",
+      "Geluk",
+      "Yellow Hat"
+    ],
+    "wrongOptions": [
+      "Nyingma",
+      "Kagyu",
+      "Sakya"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The Gelug school was founded by Tsongkhapa in the early 1400s and is nicknamed the Yellow Hat school.",
+    "sources": [
+      "https://www.britannica.com/topic/Dge-lugs-pa",
+      "https://en.wikipedia.org/wiki/Gelug"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0082",
+    "question": "At which site near Varanasi did the Buddha give his first sermon after enlightenment?",
+    "answer": "Sarnath",
+    "acceptedAnswers": [
+      "Isipatana",
+      "Deer Park"
+    ],
+    "wrongOptions": [
+      "Bodh Gaya",
+      "Kushinagar",
+      "Rajgir"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Ashoka's lion capital, found at this site, became the national emblem of India.",
+    "sources": [
+      "https://tricycle.org/magazine/the-first-sermon-of-the-buddha",
+      "https://en.wikipedia.org/wiki/Sarnath"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0083",
+    "question": "Which city hosted the 325 CE council called by Emperor Constantine that produced the original Nicene Creed?",
+    "answer": "Nicaea",
+    "acceptedAnswers": [
+      "Nicea",
+      "Iznik",
+      "İznik"
+    ],
+    "wrongOptions": [
+      "Ephesus",
+      "Chalcedon",
+      "Antioch"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Nicaea is today the Turkish town of İznik.",
+    "sources": [
+      "https://www.britannica.com/event/First-Council-of-Nicaea-325",
+      "https://www.nationalgeographic.com/history/article/christianity-nicene-creed-first-council-of-nicaea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0084",
+    "question": "In Japanese Shinto tradition, which animal serves as the messenger of the deity Inari?",
+    "answer": "Fox",
+    "acceptedAnswers": [
+      "Kitsune",
+      "The fox"
+    ],
+    "wrongOptions": [
+      "Crane",
+      "Tortoise",
+      "Cat"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Fushimi Inari shrine in Kyoto is famed for thousands of vermilion torii gates and many fox statues.",
+    "sources": [
+      "https://www.britannica.com/topic/Inari",
+      "https://en.wikipedia.org/wiki/Inari_%C5%8Ckami"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0085",
+    "question": "Which Chinese moon goddess, who swallowed an elixir of immortality, is honoured at the Mid-Autumn Festival?",
+    "answer": "Chang'e",
+    "acceptedAnswers": [
+      "Change",
+      "Chang E",
+      "Chang-e",
+      "Heng-o"
+    ],
+    "wrongOptions": [
+      "Nuwa",
+      "Xihe",
+      "Guanyin"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "In many versions her husband, the archer Houyi, shot down nine of the ten suns that scorched the earth.",
+    "sources": [
+      "https://www.britannica.com/topic/Change-Chinese-deity",
+      "https://folklore.usc.edu/change-journey-to-the-moon-and-the-origin-of-mid-autumn-festival/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0086",
+    "question": "Which Sikh guru founded the Khalsa order at Anandpur in 1699?",
+    "answer": "Guru Gobind Singh",
+    "acceptedAnswers": [
+      "Gobind Singh",
+      "Gobind Rai"
+    ],
+    "wrongOptions": [
+      "Guru Nanak",
+      "Guru Arjan",
+      "Guru Tegh Bahadur"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Khalsa initiates take the surname Singh (men) or Kaur (women) and adopt the five Ks.",
+    "sources": [
+      "https://britannica.com/topic/Sikhism/Guru-Gobind-Singh-and-the-founding-of-the-Khalsa",
+      "https://en.wikipedia.org/wiki/Khalsa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0087",
+    "question": "Sundiata Keita, hero of a famous West African oral epic, founded which medieval empire?",
+    "answer": "Mali Empire",
+    "acceptedAnswers": [
+      "Mali",
+      "Empire of Mali"
+    ],
+    "wrongOptions": [
+      "Songhai Empire",
+      "Ghana Empire",
+      "Kanem-Bornu Empire"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "His epic is preserved by griots, and he won a decisive victory at the Battle of Kirina around 1235.",
+    "sources": [
+      "https://www.britannica.com/biography/Sundiata-Keita",
+      "https://en.wikipedia.org/wiki/Battle_of_Kirina"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0088",
+    "question": "What is the Maya underworld, ruled by lords of death and entered by the Hero Twins, called?",
+    "answer": "Xibalba",
+    "acceptedAnswers": [
+      "Xibalbá"
+    ],
+    "wrongOptions": [
+      "Mictlan",
+      "Tlalocan",
+      "Aaru"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Its name is often translated as \"place of fright\".",
+    "sources": [
+      "https://www.worldhistory.org/Xibalba",
+      "https://en.wikipedia.org/wiki/Xibalba"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0089",
+    "question": "Which deity is the supreme \"Wise Lord\" of Zoroastrianism?",
+    "answer": "Ahura Mazda",
+    "acceptedAnswers": [
+      "Ahura Mazdā",
+      "Ohrmazd",
+      "Ormazd"
+    ],
+    "wrongOptions": [
+      "Mithra",
+      "Anahita",
+      "Angra Mainyu"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "The Persian king Darius I credited Ahura Mazda in his inscriptions, and the god appears in carvings at Persepolis.",
+    "sources": [
+      "https://www.britannica.com/topic/Ahura-Mazda",
+      "https://www.worldhistory.org/Ahura_Mazda/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0090",
+    "question": "Which Chinese poet's death in a river is traditionally remembered by the Dragon Boat Festival?",
+    "answer": "Qu Yuan",
+    "acceptedAnswers": [
+      "Qu Yuan (Chu Yuan)",
+      "Ch'ü Yüan"
+    ],
+    "wrongOptions": [
+      "Wang Wei",
+      "Du Fu",
+      "Su Shi"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "medium",
+    "funFact": "Legend says villagers threw rice into the water to stop fish eating his body, inspiring zongzi dumplings.",
+    "sources": [
+      "https://www.britannica.com/topic/Dragon-Boat-festival",
+      "https://www.smithsonianmag.com/arts-culture/the-legends-behind-the-dragon-boat-festival-135634582/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0091",
+    "question": "What does the name of the Aztec god Tezcatlipoca translate to in English?",
+    "answer": "Smoking Mirror",
+    "acceptedAnswers": [
+      "Lord of the Smoking Mirror",
+      "Smoking Obsidian Mirror"
+    ],
+    "wrongOptions": [
+      "Flayed Lord",
+      "Lord of the Dawn",
+      "Hummingbird of the South"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "He was said to see all human deeds in an obsidian mirror, and he was a rival of Quetzalcoatl in myth.",
+    "sources": [
+      "https://www.britannica.com/topic/Tezcatlipoca",
+      "https://en.wikipedia.org/wiki/Tezcatlipoca"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0092",
+    "question": "The Sanskrit term Tripitaka, naming the Buddhist canon, literally means what?",
+    "answer": "Three baskets",
+    "acceptedAnswers": [
+      "Triple basket",
+      "Three Baskets"
+    ],
+    "wrongOptions": [
+      "Three Jewels",
+      "Three Vehicles",
+      "Three Poisons"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "The Pali version holds the Vinaya, Sutta and Abhidhamma, and was first written down in Sri Lanka in the 1st century BCE.",
+    "sources": [
+      "https://www.britannica.com/topic/Tipitaka",
+      "https://www.encyclopediaofbuddhism.org/wiki/Tripi%E1%B9%ADaka"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0093",
+    "question": "At the Second Battle of Mag Tuired, which mythical people did the Tuatha Dé Danann defeat?",
+    "answer": "Fomorians",
+    "acceptedAnswers": [
+      "Fomori",
+      "Fomorii",
+      "Fomoire"
+    ],
+    "wrongOptions": [
+      "Milesians",
+      "Fir Bolg",
+      "Partholonians"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "Their champion Lugh slew his own grandfather, the Fomorian Balor of the evil eye.",
+    "sources": [
+      "https://www.britannica.com/topic/Mag-Tuired",
+      "https://celt.ucc.ie/document/T300011/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0094",
+    "question": "According to the Kojiki, which sword did Susanoo find in the tail of the eight-headed serpent Yamata no Orochi?",
+    "answer": "Kusanagi",
+    "acceptedAnswers": [
+      "Kusanagi-no-Tsurugi",
+      "Ame-no-Murakumo",
+      "Kusanagi no Tsurugi"
+    ],
+    "wrongOptions": [
+      "Honjo Masamune",
+      "Juzumaru",
+      "Dojigiri"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "It became one of Japan's Three Sacred Treasures, alongside a mirror and a jewel.",
+    "sources": [
+      "https://www.nippon.com/en/japan-topics/b11204/susanoo-and-the-eight-headed-serpent-yamata-no-orochi.html",
+      "https://en.wikipedia.org/wiki/Yamata_no_Orochi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0095",
+    "question": "In the religion of the Fon people of Dahomey, which creator goddess, linked with the moon, is paired with the sun god Lisa?",
+    "answer": "Mawu",
+    "acceptedAnswers": [
+      "Mawu-Lisa"
+    ],
+    "wrongOptions": [
+      "Olorun",
+      "Nyame",
+      "Yemoja"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "In some accounts the pair are children of the primal being Nana Buluku.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mawu",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/mawu-lisa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0096",
+    "question": "In the Hindu myth of churning the Ocean of Milk, which serpent king serves as the churning rope?",
+    "answer": "Vasuki",
+    "acceptedAnswers": [
+      "Vasuki Naga",
+      "Vāsuki"
+    ],
+    "wrongOptions": [
+      "Shesha",
+      "Takshaka",
+      "Kaliya"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "Mount Mandara served as the churning rod, held steady by Vishnu in the form of a tortoise.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Samudra_Manthana",
+      "https://www.britannica.com/print/article/117369"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0097",
+    "question": "What is the name of the Maya feathered serpent god whose shadow appears to slither down El Castillo at Chichén Itzá during the equinoxes?",
+    "answer": "Kukulkan",
+    "acceptedAnswers": [
+      "Kukulcan",
+      "K'uk'ulkan"
+    ],
+    "wrongOptions": [
+      "Itzamna",
+      "Chaac",
+      "Ah Puch"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "El Castillo has 91 steps on each of its four sides, which with the top platform totals 365.",
+    "sources": [
+      "https://annex.exploratorium.edu/ancientobs/chichen/HTML/castillo.html",
+      "https://science.gsfc.nasa.gov/attic/sunearthday.nasa.gov/2005/locations/chichen_itza.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0098",
+    "question": "The famous Chi Rho monogram page of the Book of Kells opens the account of Christ's birth in which Gospel?",
+    "answer": "Matthew",
+    "acceptedAnswers": [
+      "Gospel of Matthew",
+      "Matthew's Gospel"
+    ],
+    "wrongOptions": [
+      "Mark",
+      "Luke",
+      "John"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "The manuscript is kept at Trinity College Dublin, and its lavish decoration has been dated to around 800 CE.",
+    "sources": [
+      "https://www.visittrinity.ie/what-is-the-book-of-kells/",
+      "https://smarthistory.org/the-astonishing-book-of-kells/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0099",
+    "question": "Which sea goddess, worshipped by Chinese sailors and known in Hong Kong as Tin Hau, was born as Lin Moniang?",
+    "answer": "Mazu",
+    "acceptedAnswers": [
+      "Matsu",
+      "Tianhou",
+      "Tin Hau",
+      "Mazu (goddess)"
+    ],
+    "wrongOptions": [
+      "Guanyin",
+      "Nuwa",
+      "Xi Wangmu"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "Temples to her stand across coastal China, Taiwan and Southeast Asia, wherever Chinese seafarers settled.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mazu",
+      "https://roots.gov.sg/Collection-Landing/listing/1023805"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "myt-0100",
+    "question": "Which Yoruba orisha of storms, winds and cemeteries is identified with the Niger River?",
+    "answer": "Oya",
+    "acceptedAnswers": [
+      "Ọya",
+      "Yansan",
+      "Iansã"
+    ],
+    "wrongOptions": [
+      "Yemoja",
+      "Oshun",
+      "Obatala"
+    ],
+    "category": "Mythology & Religion",
+    "difficulty": "hard",
+    "funFact": "In Afro-Brazilian faith she is known as Iansã, and the Yoruba name for the Niger is Odò Ọya.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oya",
+      "https://sk.sagepub.com/ency/edvol/embed/africanreligion/chpt/oya"
+    ],
+    "timeSensitive": false
+  }
+]

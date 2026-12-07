@@ -1,0 +1,2131 @@
+[
+  {
+    "id": "pop-0001",
+    "question": "What was Elton John's name at birth?",
+    "answer": "Reginald Dwight",
+    "acceptedAnswers": [
+      "Reginald Kenneth Dwight",
+      "Reg Dwight"
+    ],
+    "wrongOptions": [
+      "Edward Johnston",
+      "Robert Elton",
+      "Rex Delaney"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "He took 'Elton' from saxophonist Elton Dean and 'John' from singer Long John Baldry, both bandmates in Bluesology.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elton_John",
+      "https://www.britannica.com/biography/Elton-John"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0002",
+    "question": "What is Lady Gaga's birth name?",
+    "answer": "Stefani Germanotta",
+    "acceptedAnswers": [
+      "Stefani Joanne Angelina Germanotta",
+      "Stefani Joanne Germanotta"
+    ],
+    "wrongOptions": [
+      "Stefani Gallagher",
+      "Stephanie Garibaldi",
+      "Stella Germani"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Her stage name was inspired by the Queen song 'Radio Ga Ga'.",
+    "sources": [
+      "https://www.britannica.com/biography/Lady-Gaga",
+      "https://en.wikipedia.org/wiki/Lady_Gaga"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0003",
+    "question": "Marilyn Monroe was born with which first and middle name?",
+    "answer": "Norma Jeane",
+    "acceptedAnswers": [
+      "Norma Jean",
+      "Norma Jeane Mortenson",
+      "Norma Jeane Baker"
+    ],
+    "wrongOptions": [
+      "Eleanor Jean",
+      "Margaret Louise",
+      "Joan Elaine"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "She legally changed her name to Marilyn Monroe in 1956.",
+    "sources": [
+      "https://www.britannica.com/biography/Marilyn-Monroe",
+      "https://en.wikipedia.org/wiki/Marilyn_Monroe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0004",
+    "question": "In 2023, which singer's tour became the first ever to gross more than $1 billion, according to Pollstar?",
+    "answer": "Taylor Swift",
+    "acceptedAnswers": [
+      "Swift",
+      "Taylor Alison Swift"
+    ],
+    "wrongOptions": [
+      "Beyoncé",
+      "Ed Sheeran",
+      "Harry Styles"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The Eras Tour grossed about $1.04 billion from 60 dates and more than 4 million tickets sold, a record for any concert tour.",
+    "sources": [
+      "https://www.cbsnews.com/news/taylor-swift-eras-tour-billion-dollar-record-pollstar",
+      "https://en.wikipedia.org/wiki/The_Eras_Tour"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0005",
+    "question": "Freddie Mercury of Queen was born under which name?",
+    "answer": "Farrokh Bulsara",
+    "acceptedAnswers": [
+      "Farrokh Bulsara",
+      "Farrokh Bulsara Mercury"
+    ],
+    "wrongOptions": [
+      "Farid Basra",
+      "Faroukh Batliwala",
+      "Fredrick Merchant"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "He was born in Zanzibar, and took 'Mercury' from a lyric in his song 'My Fairy King'.",
+    "sources": [
+      "https://www.britannica.com/biography/Freddie-Mercury",
+      "https://en.wikipedia.org/wiki/Freddie_Mercury"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0006",
+    "question": "The arrow in the Amazon logo points from which letter to which letter?",
+    "answer": "A to Z",
+    "acceptedAnswers": [
+      "A to Z",
+      "from A to Z",
+      "a to z"
+    ],
+    "wrongOptions": [
+      "A to M",
+      "B to Y",
+      "S to Z"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The arrow doubles as a smile, hinting at happy customers.",
+    "sources": [
+      "https://creativebloq.com/design/logos-icons/amazon-logo-history",
+      "https://www.thedrum.com/news/2018/11/05/amazon-look-the-logo-fronting-the-worlds-biggest-retailer"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0007",
+    "question": "Colonel Sanders of KFC fame received his 'colonel' title as an honour from which US state?",
+    "answer": "Kentucky",
+    "acceptedAnswers": [
+      "KY"
+    ],
+    "wrongOptions": [
+      "Tennessee",
+      "Ohio",
+      "Virginia"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Sanders was actually born in Indiana, and began franchising his chicken at about age 62.",
+    "sources": [
+      "https://www.britannica.com/money/Harland-Sanders",
+      "https://www.history.com/articles/8-facts-real-colonel-sanders-kfc"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0008",
+    "question": "Who won the first season of American Idol in 2002?",
+    "answer": "Kelly Clarkson",
+    "acceptedAnswers": [
+      "Clarkson"
+    ],
+    "wrongOptions": [
+      "Carrie Underwood",
+      "Fantasia Barrino",
+      "Jordin Sparks"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The finale was held at the Kodak Theatre in Hollywood in September 2002, with Justin Guarini as runner-up.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/kelly-clarkson-wins-first-american-idol",
+      "https://en.wikipedia.org/wiki/Kelly_Clarkson"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0009",
+    "question": "Hello Kitty was created by a company based in which country?",
+    "answer": "Japan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "South Korea",
+      "China",
+      "United States"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Sanrio's character first appeared in 1975 on a vinyl coin purse.",
+    "sources": [
+      "https://www.britannica.com/topic/Hello-Kitty",
+      "https://corporate.sanrio.co.jp/en/business-info/brands/hello_kity/index.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0010",
+    "question": "The two-piece swimsuit called the bikini, launched in 1946, was named after Bikini Atoll in which island nation?",
+    "answer": "Marshall Islands",
+    "acceptedAnswers": [
+      "Republic of the Marshall Islands",
+      "The Marshall Islands"
+    ],
+    "wrongOptions": [
+      "Fiji",
+      "Cook Islands",
+      "Solomon Islands"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Designer Louis Reard named it days after nuclear tests were held at the atoll.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bikini",
+      "https://www.history.com/this-day-in-history/july-5/bikini-introduced"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0011",
+    "question": "What colour are the soles of a Christian Louboutin shoe?",
+    "answer": "Red",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Gold",
+      "Black",
+      "White"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "He first painted a sole red in 1992 using an assistant's nail polish.",
+    "sources": [
+      "https://us.christianlouboutin.com/ca_en/red-sole",
+      "https://amp.cnn.com/cnn/style/christian-louboutin-red-bottom-soles"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0012",
+    "question": "Which 2013 Disney animated film features the Oscar-winning song 'Let It Go'?",
+    "answer": "Frozen",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Tangled",
+      "Moana",
+      "Brave"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Let It Go won the Academy Award for Best Original Song in 2014, sung in the film by Idina Menzel as Elsa.",
+    "sources": [
+      "https://www.rollingstone.com/music/music-news/oscars-2014-frozen-track-let-it-go-wins-best-song-184501/",
+      "https://en.wikipedia.org/wiki/Let_It_Go"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0013",
+    "question": "Which actor, a former professional wrestler, is known by the nickname 'The Rock'?",
+    "answer": "Dwayne Johnson",
+    "acceptedAnswers": [
+      "Dwayne 'The Rock' Johnson",
+      "Dwayne Douglas Johnson"
+    ],
+    "wrongOptions": [
+      "Dave Bautista",
+      "John Cena",
+      "Hulk Hogan"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "He debuted in WWF in 1996 as Rocky Maivia, a ring name combining those of his father and grandfather, before becoming The Rock.",
+    "sources": [
+      "https://www.britannica.com/biography/Dwayne-Johnson",
+      "https://en.wikipedia.org/wiki/Dwayne_Johnson"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0014",
+    "question": "Matryoshka nesting dolls are a traditional folk craft of which country?",
+    "answer": "Russia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Poland",
+      "Norway",
+      "Greece"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The first Russian set was carved in 1890 and was inspired by Japanese nesting figures.",
+    "sources": [
+      "https://www.britannica.com/topic/matryoshka",
+      "https://en.wikipedia.org/wiki/Matryoshka_doll"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0015",
+    "question": "In which year was the first Barbie doll unveiled at the New York Toy Fair?",
+    "answer": "1959",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1955",
+      "1962",
+      "1967"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Creator Ruth Handler based her on a German doll called Bild Lilli.",
+    "sources": [
+      "https://www.britannica.com/topic/Barbie",
+      "https://www.history.com/this-day-in-history/march-9/barbie-makes-her-debut"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0016",
+    "question": "Which 1990s British girl group's members were nicknamed Scary, Sporty, Baby, Ginger and Posh?",
+    "answer": "Spice Girls",
+    "acceptedAnswers": [
+      "The Spice Girls",
+      "Spice Girls"
+    ],
+    "wrongOptions": [
+      "All Saints",
+      "Atomic Kitten",
+      "Bananarama"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The nicknames were reportedly devised by staff of Top of the Pops magazine after a lunch with the group, and they stuck worldwide.",
+    "sources": [
+      "https://www.britannica.com/topic/Spice-Girls",
+      "https://en.wikipedia.org/wiki/Spice_Girls"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0017",
+    "question": "Tony the Tiger is the mascot of which breakfast cereal?",
+    "answer": "Frosted Flakes",
+    "acceptedAnswers": [
+      "Frosties",
+      "Kellogg's Frosted Flakes"
+    ],
+    "wrongOptions": [
+      "Froot Loops",
+      "Lucky Charms",
+      "Cocoa Puffs"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "His catchphrase is 'They're Gr-r-reat!' and he debuted in 1952.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_the_Tiger",
+      "https://filecache.mediaroom.com/mr5mr_kelloggs/119507/download/BIOTony%20the%20Tiger.pdf"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0018",
+    "question": "Adidas takes its name from the nickname of which German founder?",
+    "answer": "Adi Dassler",
+    "acceptedAnswers": [
+      "Adolf Dassler",
+      "Adolf 'Adi' Dassler"
+    ],
+    "wrongOptions": [
+      "Phil Knight",
+      "Hans Riegel",
+      "Ole Kirk Christiansen"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "He and his brother first ran the Gebruder Dassler shoe factory in 1924.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Adolf_Dassler",
+      "https://www.history.com/articles/adidas-puma-rivalry-dassler"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0019",
+    "question": "In which Italian city was the fashion house Gucci founded in 1921?",
+    "answer": "Florence",
+    "acceptedAnswers": [
+      "Firenze"
+    ],
+    "wrongOptions": [
+      "Milan",
+      "Rome",
+      "Naples"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Guccio Gucci reportedly worked at London's Savoy Hotel before starting his leather goods business.",
+    "sources": [
+      "https://www.britannica.com/topic/Gucci",
+      "https://en.wikipedia.org/wiki/Gucci"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0020",
+    "question": "The name Starbucks comes from the first mate in which classic novel?",
+    "answer": "Moby-Dick",
+    "acceptedAnswers": [
+      "Moby Dick"
+    ],
+    "wrongOptions": [
+      "Treasure Island",
+      "Mutiny on the Bounty",
+      "The Old Man and the Sea"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The founders also considered 'Pequod', the name of the whaling ship in the same book.",
+    "sources": [
+      "https://vinepair.com/articles/starbucks-naming-history",
+      "https://www.tastingtable.com/873652/how-moby-dick-inspired-the-name-of-starbucks"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0021",
+    "question": "What is Bruno Mars's birth name?",
+    "answer": "Peter Gene Hernandez",
+    "acceptedAnswers": [
+      "Peter Hernandez"
+    ],
+    "wrongOptions": [
+      "Antonio Gene Ramirez",
+      "Carlos Mendez",
+      "Marcus Rivera"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "He took 'Bruno' from wrestler Bruno Sammartino, a nickname from his father.",
+    "sources": [
+      "https://www.britannica.com/biography/Bruno-Mars",
+      "https://en.wikipedia.org/wiki/Bruno_Mars"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0022",
+    "question": "Whoopi Goldberg was born with which first and middle name?",
+    "answer": "Caryn Elaine",
+    "acceptedAnswers": [
+      "Caryn Elaine Johnson",
+      "Caryn Johnson"
+    ],
+    "wrongOptions": [
+      "Carol Eileen",
+      "Karen Elise",
+      "Catherine Ellen"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Her stage first name is a playful nod to the whoopee cushion.",
+    "sources": [
+      "https://www.britannica.com/facts/Whoopi-Goldberg",
+      "https://en.wikipedia.org/wiki/Whoopi_Goldberg"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0023",
+    "question": "Singer Sting was born with which name?",
+    "answer": "Gordon Sumner",
+    "acceptedAnswers": [
+      "Gordon Matthew Thomas Sumner",
+      "Gordon Matthew Sumner"
+    ],
+    "wrongOptions": [
+      "Gordon Sutton",
+      "Graham Sumpter",
+      "Gerald Sumsion"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "The nickname came from a black-and-yellow striped jumper he wore, which a bandleader said made him look like a wasp.",
+    "sources": [
+      "https://www.britannica.com/biography/Sting-British-musician",
+      "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/sting-0"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0024",
+    "question": "Jackie Chan was born in Hong Kong under which name?",
+    "answer": "Chan Kong-sang",
+    "acceptedAnswers": [
+      "Chan Kwong-sang",
+      "Chan Kong Sang"
+    ],
+    "wrongOptions": [
+      "Wong Kar-sang",
+      "Chan Siu-lung",
+      "Lee Kong-sang"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "His birth name means 'born in Hong Kong'.",
+    "sources": [
+      "https://www.britannica.com/print/article/105246",
+      "https://en.wikipedia.org/wiki/Jackie_Chan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0025",
+    "question": "Rapper Snoop Dogg was born with which name?",
+    "answer": "Calvin Broadus",
+    "acceptedAnswers": [
+      "Calvin Cordozar Broadus Jr.",
+      "Calvin Broadus Jr.",
+      "Calvin Cordozar Broadus"
+    ],
+    "wrongOptions": [
+      "Cordell Brooks",
+      "Curtis Broadnax",
+      "Calvin Bradshaw"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "His mother nicknamed him 'Snoopy' as a child after the Peanuts cartoon beagle.",
+    "sources": [
+      "https://www.britannica.com/biography/Snoop-Dogg",
+      "https://blackpast.org/aaw/snoop-lion-snoop-doggy-dogg-broadus-calvin-cordozar-1971"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0026",
+    "question": "How much was graphic design student Carolyn Davidson paid for creating the Nike swoosh in 1971?",
+    "answer": "$35",
+    "acceptedAnswers": [
+      "35 dollars",
+      "$35 USD"
+    ],
+    "wrongOptions": [
+      "$350",
+      "$3,500",
+      "$500"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "She was later given a gold ring with a diamond-set swoosh and Nike shares.",
+    "sources": [
+      "https://creativemarket.com/blog/the-35-nike-logo-and-the-woman-",
+      "https://www.retailbrew.com/stories/2022/09/09/logo-big-or-go-home-how-nike-got-its-swoosh-for-just-usd35"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0027",
+    "question": "In the FedEx logo, a hidden arrow sits in the negative space between which two letters?",
+    "answer": "E and x",
+    "acceptedAnswers": [
+      "The E and the x",
+      "E and the lowercase x",
+      "Ex"
+    ],
+    "wrongOptions": [
+      "F and e",
+      "e and d",
+      "d and E"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Designer Lindon Leader created it in 1994, and it has won many design awards.",
+    "sources": [
+      "https://creativebloq.com/news/fedex-logo-secret",
+      "https://retailbrew.com/stories/2022/10/07/logo-big-or-go-home-how-fedex-s-secret-arrow-was-created-accidentally"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0028",
+    "question": "What is the name of the aggressive onstage alter ego Beyoncé introduced on her 2008 double album?",
+    "answer": "Sasha Fierce",
+    "acceptedAnswers": [
+      "Sasha"
+    ],
+    "wrongOptions": [
+      "Tasha Thunder",
+      "Vera Vixen",
+      "Roxy Blaze"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Beyoncé has said Sasha Fierce was born while she was making 'Crazy in Love' in 2003, and that the persona is for the stage only.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/I_Am..._Sasha_Fierce",
+      "https://www.cbc.ca/amp/1.715986"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0029",
+    "question": "René Lacoste, founder of the brand with the crocodile logo, was a champion in which sport?",
+    "answer": "Tennis",
+    "acceptedAnswers": [
+      "Lawn tennis"
+    ],
+    "wrongOptions": [
+      "Golf",
+      "Fencing",
+      "Cycling"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "The press nicknamed him 'the Crocodile' after he bet on a crocodile-skin suitcase.",
+    "sources": [
+      "https://www.smithsonianmag.com/arts-culture/the-story-behind-the-lacoste-crocodile-shirt-91276898/",
+      "https://www.lacoste.com/us/the-story-of-the-crocodile.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0030",
+    "question": "What is the official name of the Michelin Man?",
+    "answer": "Bibendum",
+    "acceptedAnswers": [
+      "Bib"
+    ],
+    "wrongOptions": [
+      "Pneumo",
+      "Monsieur Rubber",
+      "Michelot"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "A famous 1898 poster showed him toasting with the Latin line 'Nunc est bibendum' from Horace, meaning 'Now is the time to drink'.",
+    "sources": [
+      "https://guide.michelin.com/sg/en/article/features/8-fun-facts-about-bibendum",
+      "https://en.wikipedia.org/wiki/Michelin_Man"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0031",
+    "question": "The Hermes Birkin bag is named after which English-born actress and singer?",
+    "answer": "Jane Birkin",
+    "acceptedAnswers": [
+      "Birkin"
+    ],
+    "wrongOptions": [
+      "Brigitte Bardot",
+      "Catherine Deneuve",
+      "Charlotte Gainsbourg"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "The design grew from a 1984 flight where she chatted with Hermes boss Jean-Louis Dumas.",
+    "sources": [
+      "https://www.britannica.com/art/Birkin-bag",
+      "https://www.smithsonianmag.com/smart-news/the-original-birkin-bag-was-made-after-actress-jane-birkin-spilled-her-belongings-on-the-ceo-of-hermes-in-1983-180986756/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0032",
+    "question": "Designer Mary Quant said she named the miniskirt after her favourite what?",
+    "answer": "Car",
+    "acceptedAnswers": [
+      "Mini car",
+      "The Mini",
+      "Austin Mini",
+      "Mini"
+    ],
+    "wrongOptions": [
+      "Poem",
+      "Perfume",
+      "Dress"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "She collected her 1966 OBE wearing a miniskirt.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mary_Quant",
+      "https://fashionista.com/2023/04/mary-quant-mini-skirt-inspiration-history"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0033",
+    "question": "In which year did Christian Dior launch the 'New Look' with its nipped waists and full skirts?",
+    "answer": "1947",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1939",
+      "1953",
+      "1960"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Harper's Bazaar editor Carmel Snow is credited with the 'New Look' phrase.",
+    "sources": [
+      "https://www.dior.com/en_ch/one/the-new-look",
+      "https://www.metmuseum.org/essays/christian-dior-1905-1957"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0034",
+    "question": "An engineer developing ship-stabilising equipment for the US Navy accidentally invented which classic toy in 1943?",
+    "answer": "Slinky",
+    "acceptedAnswers": [
+      "The Slinky"
+    ],
+    "wrongOptions": [
+      "Yo-yo",
+      "Etch A Sketch",
+      "Hula hoop"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "His wife Betty named it, and the first 400 reportedly sold out in under two hours at a Philadelphia department store in 1945.",
+    "sources": [
+      "https://lemelson.mit.edu/resources/richard-james",
+      "https://www.smithsonianmag.com/innovation/accidental-invention-slinky-180973016/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0035",
+    "question": "Play-Doh was originally marketed as a cleaner for removing soot from what household item?",
+    "answer": "Wallpaper",
+    "acceptedAnswers": [
+      "Wallpaper cleaner"
+    ],
+    "wrongOptions": [
+      "Carpets",
+      "Windows",
+      "Ovens"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Sales of the cleaner dropped as vinyl wallpaper spread, and classroom use as modelling clay revived the product.",
+    "sources": [
+      "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/",
+      "https://www.museumofplay.org/blog/the-history-of-play-doh-good-clean-fun/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0036",
+    "question": "The Frisbee's name is borrowed from a pie company in which US state?",
+    "answer": "Connecticut",
+    "acceptedAnswers": [
+      "CT"
+    ],
+    "wrongOptions": [
+      "Ohio",
+      "Maine",
+      "Oregon"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Inventor Fred Morrison first sold it in 1957 under the name Pluto Platter.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frisbie_Pie_Company",
+      "https://connecticuthistory.org/?p=42600"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0037",
+    "question": "Barbie's full name is Barbara Millicent what?",
+    "answer": "Roberts",
+    "acceptedAnswers": [
+      "Barbara Millicent Roberts"
+    ],
+    "wrongOptions": [
+      "Thompson",
+      "Mitchell",
+      "Anderson"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Her boyfriend Ken is named after creator Ruth Handler's son Kenneth.",
+    "sources": [
+      "https://www.biography.com/history-culture/a44544592/barbie",
+      "https://en.wikipedia.org/wiki/Barbie"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0038",
+    "question": "In which year did Bandai release the Tamagotchi in Japan?",
+    "answer": "1996",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1993",
+      "1999",
+      "2002"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Its name blends the Japanese words for 'egg' and 'watch'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tamagotchi",
+      "https://www.museumofplay.org/games/tamagotchi/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0039",
+    "question": "What word did the Hollywood Sign spell out when it was first built in 1923?",
+    "answer": "Hollywoodland",
+    "acceptedAnswers": [
+      "Hollywood Land"
+    ],
+    "wrongOptions": [
+      "Hollywood Heights",
+      "Hollywoodville",
+      "Cinemaland"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "It advertised a housing development and was lit by 4,000 bulbs; the last four letters were removed in 1949.",
+    "sources": [
+      "https://www.history.com/news/90-years-later-8-things-you-may-not-know-about-the-hollywood-sign",
+      "https://www.laconservancy.org/learn/historic-places/the-hollywood-sign/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0040",
+    "question": "Who founded the sportswear company Puma in 1948?",
+    "answer": "Rudolf Dassler",
+    "acceptedAnswers": [
+      "Rudi Dassler"
+    ],
+    "wrongOptions": [
+      "Hugo Boss",
+      "Ferdinand Porsche",
+      "Karl Lagerfeld"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "He and his brother's rival firms ended up on opposite sides of a river in Herzogenaurach.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rudolf_Dassler",
+      "https://www.history.com/articles/adidas-puma-rivalry-dassler"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0041",
+    "question": "Cary Grant was born with which name in Bristol, England?",
+    "answer": "Archibald Leach",
+    "acceptedAnswers": [
+      "Archie Leach",
+      "Archibald Alexander Leach"
+    ],
+    "wrongOptions": [
+      "Alexander Grant",
+      "Cedric Lawrence",
+      "Albert Leigh"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "He took 'Cary' from a character he played in a 1927 Broadway musical.",
+    "sources": [
+      "https://www.britannica.com/biography/Cary-grant",
+      "https://en.wikipedia.org/wiki/Cary_Grant"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0042",
+    "question": "Natalie Portman was born in Jerusalem under which name?",
+    "answer": "Neta-Lee Hershlag",
+    "acceptedAnswers": [
+      "Natalie Hershlag",
+      "Neta Lee Hershlag"
+    ],
+    "wrongOptions": [
+      "Naomi Lee Herschel",
+      "Nira Hershberg",
+      "Noa Levin"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "'Portman' was her grandmother's surname, adopted when she began acting.",
+    "sources": [
+      "https://www.britannica.com/biography/Natalie-Portman",
+      "https://jwa.org/encyclopedia/article/portman-natalie"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0043",
+    "question": "Judy Garland was born under which name?",
+    "answer": "Frances Ethel Gumm",
+    "acceptedAnswers": [
+      "Frances Gumm",
+      "Frances Ethel Gumm"
+    ],
+    "wrongOptions": [
+      "Judith Ethel Gordon",
+      "Francine Gallagher",
+      "Frances Ethel Garrett"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "She picked 'Judy' from a Hoagy Carmichael song and 'Garland' from a theatre critic.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/226023",
+      "https://en.wikipedia.org/wiki/Judy_Garland"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0044",
+    "question": "Which scientist was pictured sitting under a tree in Apple's very first 1976 logo?",
+    "answer": "Isaac Newton",
+    "acceptedAnswers": [
+      "Newton",
+      "Sir Isaac Newton"
+    ],
+    "wrongOptions": [
+      "Galileo Galilei",
+      "Albert Einstein",
+      "Charles Darwin"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "Co-founder Ronald Wayne drew it; it was soon replaced by Rob Janoff's bitten-apple design.",
+    "sources": [
+      "https://www.creativebloq.com/news/apple-logo-history",
+      "https://www.infobae.com/en/2022/03/15/the-story-behind-apples-first-logo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0045",
+    "question": "A Virginia schoolboy won a 1916 contest to design Planters' mascot Mr. Peanut. What was his name?",
+    "answer": "Antonio Gentile",
+    "acceptedAnswers": [
+      "Gentile"
+    ],
+    "wrongOptions": [
+      "Arthur Pickett",
+      "Anthony Bellini",
+      "Albert Peyton"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "He won $5 for his pencil sketch of a peanut figure; a commercial artist later polished it, adding the top hat, monocle and cane.",
+    "sources": [
+      "https://www.smithsonianmag.com/smithsonian-institution/how-italian-american-schoolboy-created-mr-peanut-180974040/",
+      "https://www.hormelfoods.com/newsroom/news/mr-peanut-was-the-creation-of-an-italian-american-schoolboy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0046",
+    "question": "A famous Italian First World War fighter pilot's emblem inspired Ferrari's prancing horse. What was his name?",
+    "answer": "Francesco Baracca",
+    "acceptedAnswers": [
+      "Baracca"
+    ],
+    "wrongOptions": [
+      "Italo Balbo",
+      "Manfred von Richthofen",
+      "Umberto Nobile"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "Enzo Ferrari added a canary-yellow background, the colour of his hometown Modena.",
+    "sources": [
+      "https://www.ferrari.com/magazine/articles/it-started-with-a-sketch-the-prancing-horse-emblem",
+      "https://en.wikipedia.org/wiki/Prancing_Horse"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0047",
+    "question": "What is the full first and middle name of the cereal mascot Cap'n Crunch, given as Horatio ___ Crunch?",
+    "answer": "Magellan",
+    "acceptedAnswers": [
+      "Horatio Magellan Crunch"
+    ],
+    "wrongOptions": [
+      "Columbus",
+      "Drake",
+      "Cortez"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "His ship is called the S.S. Guppy.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cap%27n_Crunch",
+      "https://culinarylore.com/food-history:what-is-captain-crunchs-full-name/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0048",
+    "question": "The black bear mascot Kumamon represents which Japanese prefecture?",
+    "answer": "Kumamoto",
+    "acceptedAnswers": [
+      "Kumamoto Prefecture"
+    ],
+    "wrongOptions": [
+      "Nagano",
+      "Aomori",
+      "Hokkaido"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "He was created in 2010, and his red cheeks nod to Kumamoto's 'Land of Fire' nickname.",
+    "sources": [
+      "https://www.nippon.com/en/articles/-/12502",
+      "https://web-japan.org/trends/11_culture/pop130812.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0049",
+    "question": "What advertising first did Mr. Potato Head achieve for toys in 1952?",
+    "answer": "First toy advertised on TV",
+    "acceptedAnswers": [
+      "First toy advertised on television",
+      "first toy to be advertised on television",
+      "first TV-advertised toy"
+    ],
+    "wrongOptions": [
+      "First toy made of plastic",
+      "First toy sold by mail order",
+      "First toy with a battery"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "Early kits came with plastic parts to push into a real potato; a plastic body arrived in 1964.",
+    "sources": [
+      "https://www.pbs.org/wgbh/americanexperience/features/mr-potato-head",
+      "https://en.wikipedia.org/wiki/Mr._Potato_Head"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0050",
+    "question": "Which American woman patented The Landlord's Game in 1904, an early board game that inspired Monopoly?",
+    "answer": "Lizzie Magie",
+    "acceptedAnswers": [
+      "Elizabeth Magie",
+      "Elizabeth Magie Phillips",
+      "Magie"
+    ],
+    "wrongOptions": [
+      "Ruth Handler",
+      "Betty James",
+      "Margaret Knight"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "Parker Brothers later bought her patent for $500.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lizzie_Magie",
+      "https://www.bl.uk/stories/blogs/posts/lizzie-magie-and-the-history-of-monopoly"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0051",
+    "question": "The 2014 Ice Bucket Challenge raised awareness and money for research into which disease?",
+    "answer": "ALS",
+    "acceptedAnswers": [
+      "Amyotrophic lateral sclerosis",
+      "Lou Gehrig's disease"
+    ],
+    "wrongOptions": [
+      "Parkinson's disease",
+      "Multiple sclerosis",
+      "Alzheimer's disease"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The ALS Association says the viral challenge brought in over $100 million in a few weeks, helping fund the discovery of a gene linked to the disease.",
+    "sources": [
+      "https://www.als.org/IBC",
+      "https://www.nbcnews.com/nightly-news/momentum-ice-bucket-challenge-floods-als-cash-n181986"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0052",
+    "question": "In the 2015 viral photo that split the internet, what were the dress's actual colours?",
+    "answer": "Blue and black",
+    "acceptedAnswers": [
+      "Black and blue"
+    ],
+    "wrongOptions": [
+      "Pink and grey",
+      "Red and black",
+      "Green and gold"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The photo spread from a Tumblr post by Caitlin McNeill in February 2015; the dress was a Roman Originals design.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_dress",
+      "https://time.com/4238688/the-dress-1-year-anniversary-white-gold-blue-black"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0053",
+    "question": "How many seconds long could a video on the Vine app be?",
+    "answer": "6 seconds",
+    "acceptedAnswers": [
+      "Six seconds",
+      "6",
+      "six",
+      "6s"
+    ],
+    "wrongOptions": [
+      "10 seconds",
+      "15 seconds",
+      "30 seconds"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Twitter, which owned Vine, announced its shutdown in October 2016 and closed the app in January 2017.",
+    "sources": [
+      "https://fortune.com/2017/01/17/twitter-shut-down-vine-tuesday/",
+      "https://www.nbcnews.com/pop-culture/pop-culture-news/look-back-vine-six-second-video-app-made-us-scream-laugh-cry-rcna10910"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0054",
+    "question": "Which singer is widely known by the nickname 'the King of Pop'?",
+    "answer": "Michael Jackson",
+    "acceptedAnswers": [
+      "Jackson",
+      "Michael Joseph Jackson"
+    ],
+    "wrongOptions": [
+      "Prince",
+      "Elvis Presley",
+      "Stevie Wonder"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "In 1989 Elizabeth Taylor called him 'the true king of pop, rock and soul' while presenting him with a Soul Train award.",
+    "sources": [
+      "https://www.britannica.com/biography/Michael-Jackson",
+      "https://en.wikipedia.org/wiki/Michael_Jackson"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0055",
+    "question": "Which Colombian singer co-headlined the 2020 Super Bowl halftime show with Jennifer Lopez?",
+    "answer": "Shakira",
+    "acceptedAnswers": [
+      "Shakira Isabel Mebarak Ripoll"
+    ],
+    "wrongOptions": [
+      "Gloria Estefan",
+      "Selena Gomez",
+      "Rosalía"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Her tongue-wagging trill during the show became a viral meme; about 103 million US viewers watched the performance.",
+    "sources": [
+      "https://www.npr.org/2020/02/03/802299866/2020-super-bowl-the-game-the-halftime-show-and-the-commercials",
+      "https://en.wikipedia.org/wiki/Super_Bowl_LIV_halftime_show"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0056",
+    "question": "Which sportswear brand launched the slogan \"Just Do It\" in 1988?",
+    "answer": "Nike",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Adidas",
+      "Reebok",
+      "Puma"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Ad man Dan Wieden said the line was inspired by the final words of a condemned murderer, \"Let's do it.\"",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Just_Do_It",
+      "https://www.npr.org/2022/10/06/1127032721/nike-just-do-it-slogan-success-dan-wieden-kennedy-dies"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0057",
+    "question": "Which fast-food giant launched the \"i'm lovin' it\" campaign worldwide in 2003?",
+    "answer": "McDonald's",
+    "acceptedAnswers": [
+      "McDonalds",
+      "Mcdonald's"
+    ],
+    "wrongOptions": [
+      "Burger King",
+      "Wendy's",
+      "KFC"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The jingle was first created for the German market as \"ich liebe es\" before going global, with Justin Timberlake fronting it.",
+    "sources": [
+      "https://mcdonalds.mediaroom.com/2003-09-02-McDonalds-Unveils-im-lovin-it-Worldwide-Brand-Campaign",
+      "https://en.wikipedia.org/wiki/Ich_liebe_es"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0058",
+    "question": "What is the name of Superman's home planet?",
+    "answer": "Krypton",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mongo",
+      "Apokolips",
+      "Thanagar"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Superman's birth name there is Kal-El, and he debuted in Action Comics #1 in 1938.",
+    "sources": [
+      "https://www.britannica.com/topic/Superman-fictional-character/The-Man-of-Steel-in-the-Golden-Age",
+      "https://en.wikipedia.org/wiki/Kal-El"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0059",
+    "question": "Which Marvel Comics co-creator was famous for making brief cameo appearances in Marvel films?",
+    "answer": "Stan Lee",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Jack Kirby",
+      "Steve Ditko",
+      "Bob Kane"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Lee co-created characters such as Spider-Man, the Hulk and the X-Men with artists like Steve Ditko and Jack Kirby.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_cameo_appearances_by_Stan_Lee",
+      "https://empireonline.com/movies/features/stan-lee-marvel-cameos-updated"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0060",
+    "question": "In Spider-Man's origin story, which relative of Peter Parker is shot by a burglar, pushing him to become a hero?",
+    "answer": "Uncle Ben",
+    "acceptedAnswers": [
+      "Ben Parker",
+      "Benjamin Parker"
+    ],
+    "wrongOptions": [
+      "Aunt May",
+      "Richard Parker",
+      "Uncle Sam"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The line \"with great power comes great responsibility\" first appeared as a narration caption in Amazing Fantasy #15, not as Ben's dialogue.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uncle_Ben",
+      "https://en.wikipedia.org/wiki/With_great_power_comes_great_responsibility"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0061",
+    "question": "At which fictional newspaper does Clark Kent work as a reporter?",
+    "answer": "The Daily Planet",
+    "acceptedAnswers": [
+      "Daily Planet"
+    ],
+    "wrongOptions": [
+      "The Daily Bugle",
+      "The Gotham Gazette",
+      "The Daily Star"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "In the earliest 1938 stories Clark actually worked at the Daily Star; the paper became the Daily Planet in 1940.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Daily_Planet",
+      "https://www.britannica.com/topic/Superman-fictional-character/The-Man-of-Steel-in-the-Golden-Age"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0062",
+    "question": "What is the name of Batman's teenage sidekick, who first appeared in 1940?",
+    "answer": "Robin",
+    "acceptedAnswers": [
+      "Dick Grayson",
+      "Robin the Boy Wonder"
+    ],
+    "wrongOptions": [
+      "Kid Flash",
+      "Speedy",
+      "Aqualad"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Robin was named after Robin Hood and was introduced as a circus acrobat, partly to give young readers someone to identify with.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dick_Grayson",
+      "https://www.smithsonianmag.com/smart-news/batmans-sidekick-robin-celebrates-80th-anniversary-180974468/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0063",
+    "question": "Which Marvel superhero is the alter ego of the billionaire inventor Tony Stark?",
+    "answer": "Iron Man",
+    "acceptedAnswers": [
+      "Ironman"
+    ],
+    "wrongOptions": [
+      "Captain America",
+      "Thor",
+      "Hawkeye"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Iron Man debuted in Tales of Suspense #39 in 1963, wearing a clunky grey armour before the familiar red-and-gold design.",
+    "sources": [
+      "https://www.britannica.com/topic/Iron-Man-comic-book-character",
+      "https://en.wikipedia.org/wiki/Iron_Man"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0064",
+    "question": "Which messaging app, launched by Stanford students in 2011, became famous for photos that vanish after being viewed?",
+    "answer": "Snapchat",
+    "acceptedAnswers": [
+      "Snap"
+    ],
+    "wrongOptions": [
+      "WhatsApp",
+      "Telegram",
+      "Viber"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Snapchat was originally released under the name Picaboo before being renamed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Snapchat",
+      "https://www.cnbc.com/2014/06/16/disruptors-in-2014-snapchat.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0065",
+    "question": "Which short-video app absorbed Musical.ly in August 2018?",
+    "answer": "TikTok",
+    "acceptedAnswers": [
+      "Tik Tok",
+      "Douyin"
+    ],
+    "wrongOptions": [
+      "Vine",
+      "Triller",
+      "Dubsmash"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "Chinese company ByteDance had bought Musical.ly in 2017 for a reported figure of up to $1 billion.",
+    "sources": [
+      "https://techcrunch.com/2018/08/02/musically-tiktok",
+      "https://en.wikipedia.org/wiki/Musical.ly"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0066",
+    "question": "Which company's 1997 advertising campaign told people to \"Think Different\"?",
+    "answer": "Apple",
+    "acceptedAnswers": [
+      "Apple Inc.",
+      "Apple Computer"
+    ],
+    "wrongOptions": [
+      "Microsoft",
+      "IBM",
+      "Sony"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The \"Here's to the crazy ones\" ad that aired was narrated by actor Richard Dreyfuss.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Think_different",
+      "https://www.creativereview.co.uk/apple-think-different-slogan/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0067",
+    "question": "Which fast-food chain used the slogan \"It's finger lickin' good\" for decades?",
+    "answer": "KFC",
+    "acceptedAnswers": [
+      "Kentucky Fried Chicken"
+    ],
+    "wrongOptions": [
+      "Popeyes",
+      "Chick-fil-A",
+      "Wendy's"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "In 2020 KFC temporarily set the slogan aside because it clashed with COVID-19 hygiene advice.",
+    "sources": [
+      "https://global.kfc.com/press-releases/and-the-winner-of-the-award-for-the-most-inappropriate-slogan-for-2020-goes-to-kfc",
+      "https://en.wikipedia.org/wiki/KFC"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0068",
+    "question": "Which breed of dog is shown in the \"Doge\" meme?",
+    "answer": "Shiba Inu",
+    "acceptedAnswers": [
+      "Shiba",
+      "Shiba Inu dog"
+    ],
+    "wrongOptions": [
+      "Akita",
+      "Corgi",
+      "Siberian Husky"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The dog is named Kabosu; her owner, a Japanese kindergarten teacher, posted the photo on her blog in 2010.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kabosu_(dog)",
+      "https://www.nbcnews.com/news/world/kabosu-dog-doge-internet-meme-died-rcna4472"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0069",
+    "question": "Which talk-show host and 2014 Oscars host took a star-packed group selfie that became the most retweeted tweet at the time?",
+    "answer": "Ellen DeGeneres",
+    "acceptedAnswers": [
+      "Ellen",
+      "Ellen Degeneres"
+    ],
+    "wrongOptions": [
+      "Seth MacFarlane",
+      "Billy Crystal",
+      "Neil Patrick Harris"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "It passed 2 million retweets, far beyond Barack Obama's 2012 record of about 778,000, and briefly knocked Twitter offline.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/news/2014/3/oscars-selfie-from-ellen-degeneres-sets-a-new-retweet-world-record-on-twitter-55583",
+      "https://en.wikipedia.org/wiki/Oscar_selfie"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0070",
+    "question": "What nickname is given to the golden statuette of the Academy Awards?",
+    "answer": "Oscar",
+    "acceptedAnswers": [
+      "The Oscar"
+    ],
+    "wrongOptions": [
+      "Emmy",
+      "Tony",
+      "Grammy"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "easy",
+    "funFact": "The official name is the Academy Award of Merit; a popular story says a librarian said it looked like her uncle Oscar.",
+    "sources": [
+      "https://www.oscars.org/oscars/statuette",
+      "https://www.britannica.com/topic/Academy-Awards"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0071",
+    "question": "What is the real name of Grumpy Cat?",
+    "answer": "Tardar Sauce",
+    "acceptedAnswers": [
+      "Tarder Sauce",
+      "Tardar"
+    ],
+    "wrongOptions": [
+      "Sauce Boss",
+      "Lord Fluffington",
+      "Marmalade"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Her permanent scowl came from an underbite and feline dwarfism.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grumpy_Cat",
+      "https://www.mentalfloss.com/article/53217/16-fun-facts-about-grumpy-cat"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0072",
+    "question": "Which cartoonist created Pepe the Frog, who first appeared in the comic Boy's Club?",
+    "answer": "Matt Furie",
+    "acceptedAnswers": [
+      "Furie"
+    ],
+    "wrongOptions": [
+      "Ryan North",
+      "Kate Beaton",
+      "Randall Munroe"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Pepe's \"feels good man\" line comes from a 2005 Boy's Club strip; Furie later symbolically \"killed\" the character in 2017.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pepe_the_Frog",
+      "https://www.cbsnews.com/amp/news/pepe-the-frog-dead-cartoonist-matt-furie-boys-club-comic-book"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0073",
+    "question": "In which year did the Harlem Shake video meme explode on YouTube?",
+    "answer": "2013",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "2011",
+      "2015",
+      "2017"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "The craze used Baauer's 2012 track, and thousands of copycat videos appeared within days of a February 2013 clip.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harlem_Shake_(meme)",
+      "https://techcrunch.com/2013/02/18/what-is-the-harlem-shake-so-popular/amp/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0074",
+    "question": "Who co-founded Instagram in 2010 alongside Mike Krieger?",
+    "answer": "Kevin Systrom",
+    "acceptedAnswers": [
+      "Systrom"
+    ],
+    "wrongOptions": [
+      "Evan Spiegel",
+      "Jack Dorsey",
+      "Jan Koum"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Instagram grew out of Burbn, a location check-in app that the pair stripped down to its photo features.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kevin_Systrom",
+      "https://www.britannica.com/money/Instagram"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0075",
+    "question": "Who was automatically every new user's first friend on MySpace?",
+    "answer": "Tom Anderson",
+    "acceptedAnswers": [
+      "Tom",
+      "MySpace Tom"
+    ],
+    "wrongOptions": [
+      "Chris DeWolfe",
+      "Jimmy Wales",
+      "Evan Williams"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Anderson co-founded MySpace in 2003 and the site was sold to News Corp in 2005 for about $580 million.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Anderson",
+      "https://ebsco.com/research-starters/biography/tom-anderson"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0076",
+    "question": "In November 2017, Twitter doubled its tweet length limit from 140 characters to how many?",
+    "answer": "280",
+    "acceptedAnswers": [
+      "280 characters"
+    ],
+    "wrongOptions": [
+      "240",
+      "300",
+      "500"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Japanese, Chinese and Korean were excluded from the change because those languages convey more in fewer characters.",
+    "sources": [
+      "https://www.npr.org/2017/11/08/562798423/some-twitter-users-embrace-longer-tweets-some-stay-terse",
+      "https://fortune.com/2017/11/07/twitter-280-characters-worldwide/amp"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0077",
+    "question": "Which word was named Oxford Dictionaries' Word of the Year for 2013?",
+    "answer": "Selfie",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Twerk",
+      "Bitcoin",
+      "Binge-watch"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Oxford reported that use of the word rose by about 17,000 percent in a year.",
+    "sources": [
+      "https://www.npr.org/sections/thetwo-way/2013/11/19/246121195/picture-this-selfie-is-word-of-the-year",
+      "https://www.pbs.org/newshour/arts/oxfords-word-of-the-year-is-selfie"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0078",
+    "question": "At which venue was the first Academy Awards ceremony held in May 1929?",
+    "answer": "Hollywood Roosevelt Hotel",
+    "acceptedAnswers": [
+      "Roosevelt Hotel",
+      "The Hollywood Roosevelt"
+    ],
+    "wrongOptions": [
+      "Grauman's Chinese Theatre",
+      "Biltmore Hotel",
+      "Shrine Auditorium"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Winners had been announced months earlier, and the whole ceremony lasted only about 15 minutes.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/may-16/first-academy-awards-ceremony",
+      "https://www.academymuseum.org/en/hollywood-past-and-present/roosevelt-hotel"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0079",
+    "question": "What does the winged woman on the Emmy Award statuette hold?",
+    "answer": "An atom",
+    "acceptedAnswers": [
+      "Atom",
+      "A model of an atom"
+    ],
+    "wrongOptions": [
+      "A film reel",
+      "A torch",
+      "A lightning bolt"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Sculptor Louis McManus modelled the figure on his wife; the wings stand for art and the atom for science.",
+    "sources": [
+      "https://www.televisionacademy.com/academy/about/statuette",
+      "https://kids.britannica.com/students/article/Emmy/322462"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0080",
+    "question": "Which stage figure are the Tony Awards named after?",
+    "answer": "Antoinette Perry",
+    "acceptedAnswers": [
+      "Antoinette \"Tony\" Perry",
+      "Tony Perry"
+    ],
+    "wrongOptions": [
+      "Tony Bennett",
+      "Anthony Perkins",
+      "Tony Curtis"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Perry was an actress, director and wartime leader of the American Theatre Wing, and the first Tonys were given in 1947.",
+    "sources": [
+      "https://www.britannica.com/biography/Antoinette-Perry",
+      "https://www.tonyawards.com/history/antoinette-perry/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0081",
+    "question": "Which actress became the first African American to win an Oscar, for Gone with the Wind?",
+    "answer": "Hattie McDaniel",
+    "acceptedAnswers": [
+      "McDaniel"
+    ],
+    "wrongOptions": [
+      "Butterfly McQueen",
+      "Ethel Waters",
+      "Dorothy Dandridge"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "At the 1940 ceremony she was seated at a segregated table at the back of the room.",
+    "sources": [
+      "https://britannica.com/biography/Hattie-McDaniel",
+      "https://www.history.com/this-day-in-history/february-29/mcdaniel-wins-oscar"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0082",
+    "question": "For which 2001 film did Halle Berry become the first Black woman to win the Best Actress Oscar?",
+    "answer": "Monster's Ball",
+    "acceptedAnswers": [
+      "Monsters Ball"
+    ],
+    "wrongOptions": [
+      "Swordfish",
+      "Die Another Day",
+      "Bulworth"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "That same night in 2002, Denzel Washington won Best Actor and Sidney Poitier received an honorary Oscar.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/march-24/halle-berry-first-black-woman-to-win-best-actress-oscar",
+      "https://www.cbsnews.com/news/2002-oscar-makes-history-24-03-2002/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0083",
+    "question": "The Met Gala is an annual fundraiser for which part of New York's Metropolitan Museum of Art?",
+    "answer": "The Costume Institute",
+    "acceptedAnswers": [
+      "Costume Institute"
+    ],
+    "wrongOptions": [
+      "The Department of Egyptian Art",
+      "The Arms and Armor department",
+      "The Department of Musical Instruments"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Publicist Eleanor Lambert started it in 1948 as a midnight supper to raise money for the then-new institute.",
+    "sources": [
+      "https://www.britannica.com/topic/Met-gala",
+      "https://www.metmuseum.org/perspectives/met-gala-costume-institute-benefit-brief-history"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0084",
+    "question": "Which company's marketing slogan, \"A Diamond Is Forever\", was written in 1947 by copywriter Frances Gerety?",
+    "answer": "De Beers",
+    "acceptedAnswers": [
+      "DeBeers"
+    ],
+    "wrongOptions": [
+      "Tiffany & Co.",
+      "Cartier",
+      "Harry Winston"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Advertising Age named it the best advertising slogan of the 20th century.",
+    "sources": [
+      "https://www.sothebys.com/en/articles/how-de-beers-changed-the-diamond-market-with-one-simple-tagline",
+      "https://en.wikipedia.org/wiki/Mary_Frances_Gerety"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0085",
+    "question": "Which advertising agency from Chicago created the rugged cowboy Marlboro Man campaign in the 1950s?",
+    "answer": "Leo Burnett",
+    "acceptedAnswers": [
+      "Leo Burnett Company",
+      "Leo Burnett Worldwide"
+    ],
+    "wrongOptions": [
+      "Ogilvy & Mather",
+      "Doyle Dane Bernbach",
+      "Saatchi & Saatchi"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Marlboro had previously been sold to women as a mild cigarette with the slogan \"Mild as May\".",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marlboro_Man",
+      "https://www.wttw.com/chicago-stories/real-mad-men/ten-advertising-campaigns-that-were-born-in-chicago"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0086",
+    "question": "Which car maker has used the slogan \"The Ultimate Driving Machine\" in the US since 1975?",
+    "answer": "BMW",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mercedes-Benz",
+      "Audi",
+      "Porsche"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "The line was created by the agency Ammirati & Puris for BMW of North America.",
+    "sources": [
+      "https://www.press.bmwgroup.com/usa/article/detail/T0447993EN_US/chapter-6",
+      "https://www.stjohns.edu/academics/schools/college-professional-studies/ammirati-puris-archive-st-johns-university/bmw-ultimate-driving-machine"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0087",
+    "question": "Which American psychologist created Wonder Woman, who debuted in 1941?",
+    "answer": "William Moulton Marston",
+    "acceptedAnswers": [
+      "Marston",
+      "William Marston"
+    ],
+    "wrongOptions": [
+      "Max Gaines",
+      "Bob Kane",
+      "Jack Kirby"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Marston also helped develop an early blood-pressure test that fed into the invention of the lie detector.",
+    "sources": [
+      "https://www.britannica.com/topic/Wonder-Woman",
+      "https://www.apa.org/monitor/2008/12/wonder-woman"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0088",
+    "question": "Whom does Captain America punch on the cover of his 1941 debut comic?",
+    "answer": "Adolf Hitler",
+    "acceptedAnswers": [
+      "Hitler"
+    ],
+    "wrongOptions": [
+      "Benito Mussolini",
+      "Hermann Goring",
+      "Hideki Tojo"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "The issue was cover-dated March 1941, months before the United States entered the Second World War.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Captain_America_Comics",
+      "https://www.marvel.com/comics/issue/7849"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0089",
+    "question": "In which year was the first San Diego Comic-Con, then called the Golden State Comic Book Convention, held?",
+    "answer": "1970",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1964",
+      "1975",
+      "1982"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "The first full convention was held in the basement of a San Diego hotel.",
+    "sources": [
+      "https://www.comic-con.org/toucan/friday-flashback-002-a-blast-from-the-past/",
+      "https://www.smithsonianmag.com/smart-news/san-diegos-first-comic-con-was-held-basement-180955891/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0090",
+    "question": "Which Japanese creator, nicknamed the \"God of Manga\", created Astro Boy?",
+    "answer": "Osamu Tezuka",
+    "acceptedAnswers": [
+      "Tezuka"
+    ],
+    "wrongOptions": [
+      "Akira Toriyama",
+      "Hayao Miyazaki",
+      "Eiichiro Oda"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "medium",
+    "funFact": "Astro Boy debuted as a manga in 1952 and became Japan's first TV anime series in 1963.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Astro_Boy",
+      "https://sf-encyclopedia.com/entry/tezuka_osamu"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0091",
+    "question": "Which photographer took the 2015 stock photo that became the \"Distracted Boyfriend\" meme?",
+    "answer": "Antonio Guillem",
+    "acceptedAnswers": [
+      "Guillem"
+    ],
+    "wrongOptions": [
+      "Mario Testino",
+      "Steve McCurry",
+      "Alex Webb"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "The image was shot in 2015 and only went viral in 2017.",
+    "sources": [
+      "https://petapixel.com/2017/09/18/story-behind-viral-distracted-boyfriend-meme-photo",
+      "https://en.wikipedia.org/wiki/Distracted_boyfriend"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0092",
+    "question": "In the Success Kid meme, what is the baby clutching in his fist?",
+    "answer": "Sand",
+    "acceptedAnswers": [
+      "A fistful of sand",
+      "Beach sand"
+    ],
+    "wrongOptions": [
+      "A candy",
+      "A coin",
+      "A toy"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "The boy, Sammy Griner, later became a teen whose meme fame helped crowdfund his father's kidney transplant.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Success_Kid",
+      "https://www.cbsnews.com/news/what-happened-to-success-kid-sammy-griner-viral-meme-9-years-later"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0093",
+    "question": "Which Moldovan group's song did Gary Brolsma lip-sync to in his 2004 \"Numa Numa\" webcam video?",
+    "answer": "O-Zone",
+    "acceptedAnswers": [
+      "O Zone",
+      "OZone"
+    ],
+    "wrongOptions": [
+      "Vengaboys",
+      "Aqua",
+      "Eiffel 65"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "The song was 2003's \"Dragostea din tei\", which became a European hit in its own right.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Numa_Numa_(video)",
+      "https://gizmodo.com/o-zone-dragostea-din-tei-1441837930"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0094",
+    "question": "In which year did Facebook introduce its \"Like\" button?",
+    "answer": "2009",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "2007",
+      "2011",
+      "2013"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "The team briefly considered naming it the \"Awesome\" button.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Facebook_like_button",
+      "https://www.theringer.com/2017/02/15/tech/how-the-like-button-took-over-the-internet-ebe778be2459"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0095",
+    "question": "How tall is the Oscar statuette?",
+    "answer": "13.5 inches",
+    "acceptedAnswers": [
+      "13.5 in",
+      "34 cm",
+      "13 1/2 inches",
+      "About 13.5 inches"
+    ],
+    "wrongOptions": [
+      "9 inches",
+      "18 inches",
+      "24 inches"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "It weighs about 8.5 pounds, and since 2016 it has been cast in bronze plated with 24-karat gold.",
+    "sources": [
+      "https://www.oscars.org/oscars/statuette",
+      "https://www.hollywoodreporter.com/news/origins-oscar-how-prized-statue-870191"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0096",
+    "question": "Which designer made the swan dress Björk wore to the 2001 Oscars?",
+    "answer": "Marjan Pejoski",
+    "acceptedAnswers": [
+      "Pejoski"
+    ],
+    "wrongOptions": [
+      "Alexander McQueen",
+      "Jean Paul Gaultier",
+      "Vivienne Westwood"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "She playfully \"laid\" an egg on the red carpet, a stunt that added to the dress's fame.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swan_dress",
+      "https://www.history.com/this-day-in-history/march-25/icelandic-pop-singer-bjork-makes-splash-at-the-oscars"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0097",
+    "question": "In which comic book issue did Spider-Man make his first appearance in 1962?",
+    "answer": "Amazing Fantasy #15",
+    "acceptedAnswers": [
+      "Amazing Fantasy 15",
+      "Amazing Fantasy"
+    ],
+    "wrongOptions": [
+      "Tales of Suspense #39",
+      "Fantastic Four #1",
+      "Strange Tales #110"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "The anthology series was cancelled with that issue, but strong sales led to his own title in 1963.",
+    "sources": [
+      "https://www.marvel.com/comics/issue/16926",
+      "https://blogs.loc.gov/loc/2024/06/treasures-gallery-spider-mans-origin-story/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0098",
+    "question": "In which Marvel title did Black Panther first appear, in 1966?",
+    "answer": "Fantastic Four",
+    "acceptedAnswers": [
+      "Fantastic Four #52",
+      "The Fantastic Four"
+    ],
+    "wrongOptions": [
+      "The Avengers",
+      "Tales of Suspense",
+      "X-Men"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "His July 1966 debut came a few months before the Black Panther Party was founded in Oakland.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/1939094/Black-Panther",
+      "https://www.marvel.com/articles/comics/black-panther-s-fantastic-debut"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0099",
+    "question": "Which director made Apple's famous \"1984\" Macintosh commercial that aired during the Super Bowl?",
+    "answer": "Ridley Scott",
+    "acceptedAnswers": [
+      "Ridley Scott"
+    ],
+    "wrongOptions": [
+      "Steven Spielberg",
+      "George Lucas",
+      "Stanley Kubrick"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "It aired nationally only once, during Super Bowl XVIII in January 1984, even though Apple's board disliked it.",
+    "sources": [
+      "https://www.britannica.com/story/what-was-the-super-bowls-first-blockbuster-commercial",
+      "https://en.wikipedia.org/wiki/1984_(advertisement)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "pop-0100",
+    "question": "Which writer co-created Batman but went largely uncredited until DC officially acknowledged him in 2015?",
+    "answer": "Bill Finger",
+    "acceptedAnswers": [
+      "Finger",
+      "William Finger"
+    ],
+    "wrongOptions": [
+      "Jerry Siegel",
+      "Joe Simon",
+      "Stan Lee"
+    ],
+    "category": "Pop Culture & Celebrities",
+    "difficulty": "hard",
+    "funFact": "Finger helped devise Batman's costume, the cowl and the name Gotham City, while Bob Kane took sole credit for decades.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Finger",
+      "https://gizmodo.com/dc-will-finally-credit-bill-finger-as-co-creator-of-bat-1731947676"
+    ],
+    "timeSensitive": false
+  }
+]

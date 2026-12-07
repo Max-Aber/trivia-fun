@@ -1,0 +1,2066 @@
+[
+  {
+    "id": "geo-0001",
+    "question": "What is the capital city of Australia?",
+    "answer": "Canberra",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Canberra's layout was chosen in an international design contest won by American architect Walter Burley Griffin.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Canberra",
+      "https://www.nca.gov.au/siting-and-naming-canberra",
+      "https://www.nma.gov.au/defining-moments/resources/founding-of-canberra"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0002",
+    "question": "Which city is the capital of Canada?",
+    "answer": "Ottawa",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Toronto",
+      "Montreal",
+      "Vancouver"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The city was known as Bytown until 1855, and Queen Victoria picked it as the capital in 1857.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ottawa",
+      "https://www.britannica.com/place/Ottawa",
+      "https://www.pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=1578"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0003",
+    "question": "What is the capital of Brazil?",
+    "answer": "Brasília",
+    "acceptedAnswers": [
+      "Brasilia"
+    ],
+    "wrongOptions": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Brasília was built from scratch in the interior and inaugurated in 1960, with buildings by Oscar Niemeyer.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brasília",
+      "https://www.britannica.com/place/Brasilia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0004",
+    "question": "Which city is the capital of Turkey?",
+    "answer": "Ankara",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Istanbul",
+      "Izmir",
+      "Bursa"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Ankara was once called Angora, which is where the name of angora wool and angora goats comes from.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ankara",
+      "https://www.britannica.com/place/Ankara"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0005",
+    "question": "Which country has the largest land area in the world?",
+    "answer": "Russia",
+    "acceptedAnswers": [
+      "Russian Federation"
+    ],
+    "wrongOptions": [
+      "Canada",
+      "China",
+      "United States"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Russia stretches across 11 time zones, from Kaliningrad in the west to Kamchatka in the east.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Russia",
+      "https://www.britannica.com/place/Russia",
+      "https://kids.nationalgeographic.com/geography/countries/article/russia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0006",
+    "question": "What is the smallest country in the world by area?",
+    "answer": "Vatican City",
+    "acceptedAnswers": [
+      "Vatican",
+      "Holy See",
+      "The Vatican"
+    ],
+    "wrongOptions": [
+      "Monaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "It covers only about 0.44 square kilometres and has fewer than 1,000 residents.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vatican_City",
+      "https://www.britannica.com/topic/list-of-the-smallest-countries-by-area",
+      "https://www.guinnessworldrecords.com/world-records/smallest-country"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0007",
+    "question": "Which city is the capital of Egypt?",
+    "answer": "Cairo",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Alexandria",
+      "Giza",
+      "Luxor"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Cairo was founded in 969 by the Fatimid dynasty; its Arabic name, Al-Qahira, means 'the victorious'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cairo",
+      "https://www.britannica.com/place/Cairo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0008",
+    "question": "What is the largest island in the world that is not itself a continent?",
+    "answer": "Greenland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Madagascar",
+      "Borneo",
+      "Baffin Island"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Around 80 percent of Greenland is covered by a vast ice sheet.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Greenland",
+      "https://www.britannica.com/place/Greenland",
+      "https://www.britannica.com/list/the-largest-islands-in-the-world"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0009",
+    "question": "Which country's flag is a plain red disc in the centre of a white field?",
+    "answer": "Japan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Bangladesh",
+      "Palau",
+      "South Korea"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The flag is known as Nisshōki or Hinomaru, 'sun disc', and became the official national flag by law in 1999.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Japan",
+      "https://www.britannica.com/topic/flag-of-Japan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0010",
+    "question": "What is the capital of Kenya?",
+    "answer": "Nairobi",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mombasa",
+      "Kampala",
+      "Dodoma"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The name comes from a Maasai phrase meaning 'place of cool waters', and the city began as a railway depot in 1899.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nairobi",
+      "https://www.britannica.com/place/Nairobi"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0011",
+    "question": "Which continent contains the most countries?",
+    "answer": "Africa",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Asia",
+      "Europe",
+      "South America"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Africa has 54 recognised countries, more than a quarter of the world's total.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Africa",
+      "https://www.worldatlas.com/articles/which-continent-has-the-most-countries.html",
+      "https://www.guinnessworldrecords.com/world-records/96275-continent-with-the-most-countries"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0012",
+    "question": "What is the capital of Argentina?",
+    "answer": "Buenos Aires",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Córdoba",
+      "Rosario",
+      "Mendoza"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "People from the city are called porteños, meaning 'people of the port'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires",
+      "https://www.britannica.com/place/Buenos-Aires"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0013",
+    "question": "Which city is the capital of Thailand?",
+    "answer": "Bangkok",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Chiang Mai",
+      "Phuket",
+      "Pattaya"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Bangkok's full ceremonial name in Thai is among the longest place names in the world.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangkok",
+      "https://www.guinnessworldrecords.com/world-records/67273-longest-place-name"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0014",
+    "question": "What is the capital of Spain?",
+    "answer": "Madrid",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Barcelona",
+      "Seville",
+      "Valencia"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "At roughly 650 metres above sea level, Madrid is the highest capital city in the European Union.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Madrid",
+      "https://www.britannica.com/place/Madrid"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0015",
+    "question": "Which island is the largest in the Caribbean?",
+    "answer": "Cuba",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Hispaniola",
+      "Jamaica",
+      "Puerto Rico"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Cuba is also the most populous Caribbean island, with roughly 10 million people.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cuba",
+      "https://www.britannica.com/place/Cuba"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0016",
+    "question": "Which city is the capital of India?",
+    "answer": "New Delhi",
+    "acceptedAnswers": [
+      "Delhi"
+    ],
+    "wrongOptions": [
+      "Mumbai",
+      "Kolkata",
+      "Bengaluru"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The new capital was inaugurated in 1931, with its grand layout largely designed by Edwin Lutyens.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Delhi",
+      "https://www.britannica.com/place/New-Delhi",
+      "https://www.mapsofindia.com/on-this-day/13-february-1931-new-delhi-became-the-capital-of-india"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0017",
+    "question": "Which country completely surrounds the independent state of Vatican City?",
+    "answer": "Italy",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "France",
+      "Switzerland",
+      "Spain"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Vatican City is one of only three countries entirely enclosed by another, along with San Marino and Lesotho.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vatican_City",
+      "https://www.worldatlas.com/articles/which-are-the-three-enclaved-countries-of-the-world.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0018",
+    "question": "Which of the seven continents has the smallest land area?",
+    "answer": "Australia",
+    "acceptedAnswers": [
+      "Oceania",
+      "Australia/Oceania"
+    ],
+    "wrongOptions": [
+      "Europe",
+      "Antarctica",
+      "South America"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Australia is the only continent that is also a single country, though Oceania often refers to the wider region.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Australia_(continent)",
+      "https://www.britannica.com/place/Why-is-Australia-considered-the-smallest-continent"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0019",
+    "question": "What is the capital of Peru?",
+    "answer": "Lima",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cusco",
+      "Arequipa",
+      "Quito"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Francisco Pizarro founded Lima in 1535 and named it the 'City of the Kings'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lima",
+      "https://www.britannica.com/place/Lima",
+      "https://www.brown.edu/Facilities/John_Carter_Brown_Library/exhibitions/peru/peru/lima.php"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0020",
+    "question": "Which city is the capital of New Zealand?",
+    "answer": "Wellington",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Auckland",
+      "Christchurch",
+      "Dunedin"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Wellington is the world's southernmost capital of a sovereign state.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellington",
+      "https://www.britannica.com/place/Wellington-New-Zealand",
+      "https://www.guinnessworldrecords.com/world-records/65047-most-southerly-capital-city"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0021",
+    "question": "Which kingdom is completely surrounded by the territory of South Africa?",
+    "answer": "Lesotho",
+    "acceptedAnswers": [
+      "Kingdom of Lesotho"
+    ],
+    "wrongOptions": [
+      "Eswatini",
+      "Botswana",
+      "Namibia"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Every part of Lesotho lies above 1,000 metres, earning it the nickname 'Kingdom in the Sky'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lesotho",
+      "https://www.britannica.com/place/Lesotho"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0022",
+    "question": "Which country is counted as having the most islands in the world, with more than 200,000?",
+    "answer": "Sweden",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Indonesia",
+      "Philippines",
+      "Japan"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Most of its islands are tiny and uninhabited, many scattered through the Stockholm archipelago.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_countries_by_number_of_islands",
+      "https://www.worldatlas.com/articles/which-countries-have-the-most-islands.html",
+      "https://www.statista.com/chart/15364/the-estimated-number-of-islands-by-country"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0023",
+    "question": "What is the capital of Myanmar?",
+    "answer": "Naypyidaw",
+    "acceptedAnswers": [
+      "Nay Pyi Taw",
+      "Naypyitaw"
+    ],
+    "wrongOptions": [
+      "Yangon",
+      "Mandalay",
+      "Bago"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "The government moved there from Yangon in 2005, and the purpose-built city is famous for its huge, empty roads.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Naypyidaw",
+      "https://www.britannica.com/place/Nay-Pyi-Taw",
+      "https://www.npr.org/2011/11/18/142506821/myanmars-capital-a-white-elephant-in-the-jungle"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0024",
+    "question": "Which Alpine country has a national flag showing a white cross on a red field that is exactly square?",
+    "answer": "Switzerland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Denmark",
+      "Austria",
+      "Finland"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "The Red Cross emblem reverses the Swiss flag's colours in honour of the organisation's Swiss founder, Henry Dunant.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Switzerland",
+      "https://www.swissinfo.ch/eng/swiss-abroad/cross-purposes-the-unique-swiss-flag/89284039",
+      "https://www.aboutswitzerland.eda.admin.ch/en/swiss-flag"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0025",
+    "question": "Which South American country has its seat of government in La Paz and its constitutional capital in Sucre?",
+    "answer": "Bolivia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Peru",
+      "Ecuador",
+      "Paraguay"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "La Paz sits at roughly 3,600 metres, making it the highest seat of government in the world.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivia",
+      "https://www.britannica.com/place/Bolivia",
+      "https://www.worldatlas.com/articles/what-is-the-capital-of-bolivia.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0026",
+    "question": "Which city replaced Lagos as the capital of Nigeria in 1991?",
+    "answer": "Abuja",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Kano",
+      "Ibadan",
+      "Port Harcourt"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Abuja is a planned city built around Aso Rock, a huge monolith that towers over the capital.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abuja",
+      "https://www.britannica.com/summary/Nigeria",
+      "https://www.blackpast.org/gah/abuja-nigeria-1991"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0027",
+    "question": "Kaliningrad, a Baltic Sea exclave between Poland and Lithuania, belongs to which country?",
+    "answer": "Russia",
+    "acceptedAnswers": [
+      "Russian Federation"
+    ],
+    "wrongOptions": [
+      "Germany",
+      "Belarus",
+      "Latvia"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Kaliningrad was formerly Königsberg, the home city of the philosopher Immanuel Kant.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaliningrad_Oblast",
+      "https://www.britannica.com/place/Kaliningrad-oblast-Russia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0028",
+    "question": "What is the largest island in the Mediterranean Sea?",
+    "answer": "Sicily",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sardinia",
+      "Cyprus",
+      "Crete"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Sicily is home to Mount Etna, one of the most active volcanoes in the world.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sicily",
+      "https://www.britannica.com/place/Sicily",
+      "https://www.worldatlas.com/articles/biggest-islands-in-the-mediterranean-sea.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0029",
+    "question": "Which Balkan country's flag shows a black double-headed eagle on a red background?",
+    "answer": "Albania",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Bulgaria",
+      "Greece",
+      "Slovenia"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Albanians call their country Shqipëria, often translated as 'Land of the Eagles'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Albania",
+      "https://www.britannica.com/topic/flag-of-Albania",
+      "https://www.cia.gov/the-world-factbook/countries/albania/flag"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0030",
+    "question": "Which sovereign country has the highest population density in the world?",
+    "answer": "Monaco",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Singapore",
+      "Bangladesh",
+      "Malta"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "At around 2 square kilometres, Monaco is smaller than New York's Central Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Monaco",
+      "https://www.britannica.com/facts/Monaco",
+      "https://www.guinnessworldrecords.com/world-records/most-densely-populated-country"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0031",
+    "question": "Greenland is a self-governing territory within the Kingdom of which country?",
+    "answer": "Denmark",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Norway",
+      "Iceland",
+      "Canada"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Greenland gained expanded self-rule in 2009, and Kalaallisut is its sole official language.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Greenland",
+      "https://www.britannica.com/place/Greenland",
+      "https://um.dk/japan/en/about-denmark/greenland/political-system/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0032",
+    "question": "Which national capital is usually ranked the coldest in the world?",
+    "answer": "Ulaanbaatar",
+    "acceptedAnswers": [
+      "Ulan Bator",
+      "Ulanbator"
+    ],
+    "wrongOptions": [
+      "Moscow",
+      "Helsinki",
+      "Reykjavik"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Nearly half of all Mongolians live in Ulaanbaatar, which sits about 1,300 metres above sea level.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ulaanbaatar",
+      "https://www.worldatlas.com/articles/the-coldest-capital-cities-in-the-world.html",
+      "https://kids.britannica.com/students/article/Ulaanbaatar/277487"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0033",
+    "question": "Which island is the largest of the Hawaiian Islands, nicknamed the 'Big Island'?",
+    "answer": "Hawaii",
+    "acceptedAnswers": [
+      "Hawai'i",
+      "Island of Hawaii",
+      "Hawaii Island"
+    ],
+    "wrongOptions": [
+      "Maui",
+      "Oahu",
+      "Kauai"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "It is the youngest and still-volcanic Hawaiian island, and lava from Kilauea has repeatedly added new land to its coast.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hawaii_(island)",
+      "https://www.britannica.com/place/Hawaii-island-Hawaii"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0034",
+    "question": "Which small sultanate shares the island of Borneo with Malaysia and Indonesia?",
+    "answer": "Brunei",
+    "acceptedAnswers": [
+      "Brunei Darussalam"
+    ],
+    "wrongOptions": [
+      "Singapore",
+      "East Timor",
+      "Philippines"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Brunei is split into two separate parts by a strip of Malaysian territory.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunei",
+      "https://www.britannica.com/place/Brunei",
+      "https://www.worldatlas.com/articles/which-countries-border-brunei.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0035",
+    "question": "Which country is the smallest in Africa by land area?",
+    "answer": "Seychelles",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mauritius",
+      "Comoros",
+      "São Tomé and Príncipe"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "This Indian Ocean nation is made up of 115 islands.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seychelles",
+      "https://www.britannica.com/place/Seychelles",
+      "https://www.worldatlas.com/articles/which-are-the-10-smallest-countries-of-africa-by-size.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0036",
+    "question": "Which country's flag features a copper-coloured outline of the island itself above two olive branches?",
+    "answer": "Cyprus",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Malta",
+      "Greece",
+      "Iceland"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "The flag deliberately avoids blue and red, the colours of Greece and Turkey.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flag_of_Cyprus",
+      "https://www.cia.gov/the-world-factbook/countries/cyprus/flag"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0037",
+    "question": "What is the capital of Morocco?",
+    "answer": "Rabat",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Casablanca",
+      "Marrakesh",
+      "Fez"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "The city's unfinished 12th-century Hassan Tower was meant to be one of the world's largest minarets.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rabat",
+      "https://www.britannica.com/place/Rabat"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0038",
+    "question": "Which Central Asian nation is the biggest of all the countries with no sea coast?",
+    "answer": "Kazakhstan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mongolia",
+      "Chad",
+      "Ethiopia"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Russia leases the Baikonur Cosmodrome in Kazakhstan, the launch site of Yuri Gagarin's flight.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kazakhstan",
+      "https://www.britannica.com/place/Kazakhstan",
+      "https://www.guinnessworldrecords.com/world-records/largest-landlocked-country"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0039",
+    "question": "Which country governs the Galápagos Islands?",
+    "answer": "Ecuador",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Peru",
+      "Chile",
+      "Colombia"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "The islands lie about 1,000 kilometres off the mainland, and Charles Darwin visited them in 1835.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Galápagos_Islands",
+      "https://www.britannica.com/place/Galapagos-Islands",
+      "https://education.nationalgeographic.org/resource/galapagos-islands/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0040",
+    "question": "After Greenland, which is the second-largest island in the world?",
+    "answer": "New Guinea",
+    "acceptedAnswers": [
+      "Papua"
+    ],
+    "wrongOptions": [
+      "Borneo",
+      "Madagascar",
+      "Baffin Island"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "The island is shared between Indonesia in the west and Papua New Guinea in the east.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Guinea",
+      "https://www.britannica.com/place/New-Guinea",
+      "https://www.britannica.com/list/the-largest-islands-in-the-world"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0041",
+    "question": "Which small town on the Dutch-Belgian border is split into dozens of enclaves and counter-enclaves belonging to both countries?",
+    "answer": "Baarle",
+    "acceptedAnswers": [
+      "Baarle-Hertog",
+      "Baarle-Nassau",
+      "Baarle-Hertog/Baarle-Nassau"
+    ],
+    "wrongOptions": [
+      "Maastricht",
+      "Breda",
+      "Eupen"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Iron pins mark the border along the streets, and one house is cut by the line so it has two numbers: Loveren 2 in Belgium and Loveren 19 in the Netherlands.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baarle-Hertog",
+      "https://en.wikipedia.org/wiki/Baarle-Nassau",
+      "https://www.euronews.com/2018/03/21/this-is-the-world-s-most-complex-border-situation"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0042",
+    "question": "Which country splits its executive, legislative and judicial capitals between Pretoria, Cape Town and Bloemfontein?",
+    "answer": "South Africa",
+    "acceptedAnswers": [
+      "Republic of South Africa"
+    ],
+    "wrongOptions": [
+      "Namibia",
+      "Botswana",
+      "Zambia"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Pretoria hosts the government, Cape Town the parliament and Bloemfontein the Supreme Court of Appeal.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Africa",
+      "https://www.britannica.com/place/South-Africa",
+      "https://www.worldatlas.com/articles/what-is-the-capital-of-south-africa.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0043",
+    "question": "Nakhchivan, a territory cut off from the rest of its country by Armenia, belongs to which nation?",
+    "answer": "Azerbaijan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Turkey",
+      "Georgia",
+      "Iran"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Nakhchivan borders Armenia, Iran and Turkey, and is Azerbaijan's only land link to Turkey.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nakhchivan_Autonomous_Republic",
+      "https://www.britannica.com/place/Naxcivan-republic-Azerbaijan",
+      "https://www.worldatlas.com/articles/what-is-the-nakhchivan-autonomous-republic.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0044",
+    "question": "Which country is almost completely surrounded by Senegal, following the course of a river inland from the coast?",
+    "answer": "The Gambia",
+    "acceptedAnswers": [
+      "Gambia"
+    ],
+    "wrongOptions": [
+      "Guinea-Bissau",
+      "Benin",
+      "Sierra Leone"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "It is the smallest country on the African mainland, just a narrow strip along the Gambia River.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Gambia",
+      "https://www.britannica.com/place/The-Gambia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0045",
+    "question": "The Oecusse exclave, surrounded by Indonesian West Timor, belongs to which country?",
+    "answer": "East Timor",
+    "acceptedAnswers": [
+      "Timor-Leste",
+      "Timor Leste"
+    ],
+    "wrongOptions": [
+      "Portugal",
+      "Australia",
+      "Papua New Guinea"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Portuguese sandalwood traders used Lifau, in Oecusse, as a landing place, and it became the capital of Portuguese Timor in 1702.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oecusse",
+      "https://www.durham.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/boundary-amp-territory-briefings/btb_3-5.pdf",
+      "https://www.insideindonesia.org/archive/articles/the-oecussi-ambeno-enclave-2324"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0046",
+    "question": "Cabinda, an oil-rich coastal province cut off from the rest of its country by a strip of the Democratic Republic of the Congo, is part of which country?",
+    "answer": "Angola",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Republic of the Congo",
+      "Gabon",
+      "Namibia"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Cabinda produces a large share of its country's oil, and a separatist movement has long contested its status.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cabinda_Province",
+      "https://www.britannica.com/place/Cabinda-province-Angola",
+      "https://www.cmi.no/publications/7719-cabinda-separatism"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0047",
+    "question": "Which Pacific nation lies across both the equator and the 180th meridian, placing it in all four hemispheres?",
+    "answer": "Kiribati",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Tuvalu",
+      "Fiji",
+      "Nauru"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "In 1995 it moved the date line so that the whole country shares one calendar day.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiribati",
+      "https://www.snopes.com/fact-check/kiribati-touch-all-4-hemispheres/",
+      "https://www.worldatlas.com/articles/which-is-the-only-country-in-the-world-that-spreads-across-all-four-hemispheres.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0048",
+    "question": "Which Alpine microstate is one of only two countries in the world that is doubly landlocked?",
+    "answer": "Liechtenstein",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Andorra",
+      "San Marino",
+      "Luxembourg"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "The other doubly landlocked country is Uzbekistan, so reaching the sea from either means crossing two borders.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liechtenstein",
+      "https://www.britannica.com/one-good-fact/which-countries-are-doubly-landlocked"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0049",
+    "question": "Which small inland town is the official capital of Ivory Coast, even though the far larger Abidjan hosts much of the government?",
+    "answer": "Yamoussoukro",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Bouaké",
+      "San-Pédro",
+      "Korhogo"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Its Basilica of Our Lady of Peace is one of the largest churches in the world.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Yamoussoukro",
+      "https://www.britannica.com/place/Yamoussoukro"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0050",
+    "question": "What is the capital of Palau, a purpose-built government centre that replaced Koror in 2006?",
+    "answer": "Ngerulmud",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Koror",
+      "Airai",
+      "Kayangel"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "It sits on the island of Babeldaob and is one of the smallest capitals in the world by population.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ngerulmud",
+      "https://www.britannica.com/place/Melekeok",
+      "https://worldatlas.com/articles/what-is-the-capital-of-palau.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0051",
+    "question": "Which mountain has the highest summit above sea level?",
+    "answer": "Mount Everest",
+    "acceptedAnswers": [
+      "Everest",
+      "Sagarmatha",
+      "Chomolungma"
+    ],
+    "wrongOptions": [
+      "K2",
+      "Kangchenjunga",
+      "Lhotse"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "A joint Nepal–China survey announced in 2020 set its height at 8,848.86 metres, a little above the older 8,848 m figure.",
+    "sources": [
+      "https://www.britannica.com/place/Mount-Everest",
+      "https://en.wikipedia.org/wiki/Mount_Everest"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0052",
+    "question": "Which is the largest ocean on Earth?",
+    "answer": "Pacific Ocean",
+    "acceptedAnswers": [
+      "Pacific"
+    ],
+    "wrongOptions": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "It is so vast that it covers more area than all of the world's land put together.",
+    "sources": [
+      "https://www.britannica.com/place/Pacific-Ocean",
+      "https://oceanexplorer.noaa.gov/facts/pacific-size.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0053",
+    "question": "Which city is nicknamed the Big Apple?",
+    "answer": "New York City",
+    "acceptedAnswers": [
+      "New York",
+      "NYC"
+    ],
+    "wrongOptions": [
+      "Los Angeles",
+      "Chicago",
+      "Boston"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Sportswriter John J. Fitz Gerald used it for New York's racetracks in the 1920s; a 1970s tourism campaign made the nickname famous.",
+    "sources": [
+      "https://www.history.com/news/why-is-new-york-city-nicknamed-the-big-apple",
+      "https://en.wikipedia.org/wiki/Big_Apple"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0054",
+    "question": "In which Indian city does the Taj Mahal stand?",
+    "answer": "Agra",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Delhi",
+      "Jaipur",
+      "Lucknow"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Emperor Shah Jahan built the white marble mausoleum for his wife Mumtaz Mahal; the main building was finished around 1648.",
+    "sources": [
+      "https://www.britannica.com/topic/Taj-Mahal",
+      "https://en.wikipedia.org/wiki/Taj_Mahal"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0055",
+    "question": "Which large desert stretches across southern Mongolia and northern China?",
+    "answer": "Gobi Desert",
+    "acceptedAnswers": [
+      "Gobi"
+    ],
+    "wrongOptions": [
+      "Kalahari Desert",
+      "Thar Desert",
+      "Sonoran Desert"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Fossil hunters in the 1920s found the first known dinosaur eggs there, putting the Gobi on the paleontology map.",
+    "sources": [
+      "https://www.britannica.com/place/Gobi",
+      "https://en.wikipedia.org/wiki/Gobi_Desert"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0056",
+    "question": "Which country gave the Statue of Liberty to the United States?",
+    "answer": "France",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "United Kingdom",
+      "Italy",
+      "Spain"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The statue's green colour is natural patina: it was originally shiny copper-brown when it arrived in 1885.",
+    "sources": [
+      "https://www.nps.gov/stli/learn/historyculture/the-french-connection.htm",
+      "https://www.britannica.com/topic/Statue-of-Liberty"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0057",
+    "question": "Which river carved the Grand Canyon?",
+    "answer": "Colorado River",
+    "acceptedAnswers": [
+      "Colorado"
+    ],
+    "wrongOptions": [
+      "Rio Grande",
+      "Columbia River",
+      "Snake River"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The canyon is about 446 km long and more than a mile deep in places.",
+    "sources": [
+      "https://home.nps.gov/grca/learn/nature/grca-geology.htm",
+      "https://www.britannica.com/place/Grand-Canyon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0058",
+    "question": "In which country are the Inca ruins of Machu Picchu?",
+    "answer": "Peru",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Bolivia",
+      "Ecuador",
+      "Chile"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The mountaintop citadel dates from the mid-1400s and became world famous after explorer Hiram Bingham's 1911 visit.",
+    "sources": [
+      "https://www.britannica.com/place/Machu-Picchu",
+      "https://whc.unesco.org/en/list/274"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0059",
+    "question": "Off the coast of which Australian state does the Great Barrier Reef lie?",
+    "answer": "Queensland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Western Australia",
+      "New South Wales",
+      "Victoria"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Stretching roughly 2,300 km, it is the largest coral reef system on Earth and is visible from space.",
+    "sources": [
+      "https://www.britannica.com/place/Great-Barrier-Reef",
+      "https://www.museum.qld.gov.au/learn-and-discover/queenslands-environments-and-biodiversity/the-great-barrier-reef"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0060",
+    "question": "Which salt lake between Israel and Jordan has the lowest shoreline of any lake on land, over 400 metres below sea level?",
+    "answer": "Dead Sea",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Red Sea",
+      "Black Sea",
+      "Aral Sea"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "It is so salty that swimmers float effortlessly, and its water level has been dropping by roughly a metre a year.",
+    "sources": [
+      "https://www.britannica.com/place/Dead-Sea",
+      "https://en.wikipedia.org/wiki/Dead_Sea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0061",
+    "question": "Which river flows through the Egyptian capital, Cairo?",
+    "answer": "Nile",
+    "acceptedAnswers": [
+      "Nile River",
+      "River Nile"
+    ],
+    "wrongOptions": [
+      "Niger",
+      "Congo",
+      "Zambezi"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The Nile flows northward, ending in a huge delta on the Mediterranean coast.",
+    "sources": [
+      "https://www.britannica.com/place/Nile-River",
+      "https://education.nationalgeographic.org/resource/nile-river/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0062",
+    "question": "Niagara Falls lies on the border between the United States and which other country?",
+    "answer": "Canada",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mexico",
+      "Brazil",
+      "Russia"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Niagara is made up of three falls; the Canadian Horseshoe Falls carries most of the water.",
+    "sources": [
+      "https://www.britannica.com/place/Niagara-Falls-waterfall-North-America",
+      "https://en.wikipedia.org/wiki/Niagara_Falls"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0063",
+    "question": "The prime meridian, 0 degrees longitude, runs through which district of London?",
+    "answer": "Greenwich",
+    "acceptedAnswers": [
+      "Royal Observatory Greenwich"
+    ],
+    "wrongOptions": [
+      "Westminster",
+      "Kensington",
+      "Wimbledon"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Greenwich was chosen as the world's prime meridian at an 1884 conference in Washington, D.C.; France and Brazil abstained.",
+    "sources": [
+      "https://www.rmg.co.uk/stories/time/what-prime-meridian-why-it-greenwich",
+      "https://en.wikipedia.org/wiki/Prime_meridian_(Greenwich)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0064",
+    "question": "Which two oceans does the Panama Canal link?",
+    "answer": "Atlantic and Pacific",
+    "acceptedAnswers": [
+      "Atlantic and Pacific Oceans",
+      "Pacific and Atlantic"
+    ],
+    "wrongOptions": [
+      "Atlantic and Indian",
+      "Pacific and Arctic",
+      "Indian and Southern"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Opened in 1914, its locks lift ships about 26 metres up to Gatun Lake and back down again.",
+    "sources": [
+      "https://www.britannica.com/topic/Panama-Canal",
+      "https://en.wikipedia.org/wiki/Panama_Canal"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0065",
+    "question": "Which of the five Great Lakes has the largest surface area?",
+    "answer": "Lake Superior",
+    "acceptedAnswers": [
+      "Superior"
+    ],
+    "wrongOptions": [
+      "Lake Huron",
+      "Lake Michigan",
+      "Lake Erie"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "It is the world's largest freshwater lake by surface area, shared by Canada and the United States.",
+    "sources": [
+      "https://www.britannica.com/summary/Lake-Superior-lake-North-America",
+      "https://www.seagrant.wisc.edu/resources/the-formation-of-the-great-lakes/lake-superior/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0066",
+    "question": "Which mountain is the highest in Japan?",
+    "answer": "Mount Fuji",
+    "acceptedAnswers": [
+      "Fuji",
+      "Fujisan",
+      "Mt. Fuji"
+    ],
+    "wrongOptions": [
+      "Mount Ontake",
+      "Mount Aso",
+      "Mount Tateyama"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Its last eruption was in 1707, and it joined the UNESCO World Heritage list in 2013 as a cultural landscape.",
+    "sources": [
+      "https://www.britannica.com/place/Mount-Fuji",
+      "https://en.wikipedia.org/wiki/Mount_Fuji"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0067",
+    "question": "The shell-roofed Opera House on Bennelong Point sits beside which famous harbour?",
+    "answer": "Sydney Harbour",
+    "acceptedAnswers": [
+      "Port Jackson",
+      "Sydney Harbor"
+    ],
+    "wrongOptions": [
+      "Port Phillip Bay",
+      "Botany Bay",
+      "Moreton Bay"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "Architect Jørn Utzon left the project in 1966 and never saw the finished building, which opened in 1973.",
+    "sources": [
+      "https://www.britannica.com/topic/Sydney-Opera-House",
+      "https://whc.unesco.org/en/list/166"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0068",
+    "question": "Which city is known as the Eternal City?",
+    "answer": "Rome",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Athens",
+      "Jerusalem",
+      "Cairo"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The Roman poet Tibullus is credited with the earliest use of the idea, calling the city 'urbs aeterna'.",
+    "sources": [
+      "https://www.britannica.com/place/Rome",
+      "https://en.wikipedia.org/wiki/Rome"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0069",
+    "question": "Big Ben, the Houses of Parliament and Tower Bridge all stand beside which river?",
+    "answer": "River Thames",
+    "acceptedAnswers": [
+      "Thames",
+      "The Thames"
+    ],
+    "wrongOptions": [
+      "Seine",
+      "Mersey",
+      "Severn"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "At roughly 346 km, the Thames is the longest river that lies entirely within England.",
+    "sources": [
+      "https://www.britannica.com/place/River-Thames",
+      "https://en.wikipedia.org/wiki/River_Thames"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0070",
+    "question": "Which river runs past the Eiffel Tower in Paris?",
+    "answer": "Seine",
+    "acceptedAnswers": [
+      "River Seine",
+      "La Seine"
+    ],
+    "wrongOptions": [
+      "Loire",
+      "Rhône",
+      "Garonne"
+    ],
+    "category": "Geography",
+    "difficulty": "easy",
+    "funFact": "The tower was meant to stand for only 20 years, but its value as a radio antenna saved it from demolition.",
+    "sources": [
+      "https://www.britannica.com/topic/Eiffel-Tower-Paris-France",
+      "https://www.history.com/articles/eiffel-tower"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0071",
+    "question": "Which Siberian lake is the deepest in the world?",
+    "answer": "Lake Baikal",
+    "acceptedAnswers": [
+      "Baikal"
+    ],
+    "wrongOptions": [
+      "Lake Ladoga",
+      "Lake Superior",
+      "Lake Winnipeg"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "At about 1,640 m deep and around 25 million years old, it is the oldest lake and holds roughly a fifth of the planet's unfrozen fresh water.",
+    "sources": [
+      "https://www.britannica.com/place/Lake-Baikal",
+      "https://www.guinnessworldrecords.com/world-records/deepest-lake"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0072",
+    "question": "Which mountain is the second highest on Earth?",
+    "answer": "K2",
+    "acceptedAnswers": [
+      "Mount Godwin-Austen",
+      "Chogori"
+    ],
+    "wrongOptions": [
+      "Kangchenjunga",
+      "Lhotse",
+      "Makalu"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Climbers call it the Savage Mountain because of its steep, dangerous climb; its name comes from a survey code.",
+    "sources": [
+      "https://www.britannica.com/place/K2",
+      "https://earthobservatory.nasa.gov/features/8000MeterPeaks/page14.php"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0073",
+    "question": "Which desert along Chile's Pacific coast is considered the driest non-polar desert on Earth?",
+    "answer": "Atacama Desert",
+    "acceptedAnswers": [
+      "Atacama"
+    ],
+    "wrongOptions": [
+      "Patagonian Desert",
+      "Sechura Desert",
+      "Monte Desert"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Some areas get almost no rain for years, so researchers use the terrain to test Mars-exploration instruments.",
+    "sources": [
+      "https://astrobiology.nasa.gov/nai/articles/2002/4/24/the-driest-place-on-earth/index.html",
+      "https://en.wikipedia.org/wiki/Atacama_Desert"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0074",
+    "question": "Which Indian city is nicknamed the Pink City?",
+    "answer": "Jaipur",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Jodhpur",
+      "Udaipur",
+      "Jaisalmer"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Its old town was painted pink in 1876 to welcome the visiting Prince of Wales, the future King Edward VII.",
+    "sources": [
+      "https://www.mentalfloss.com/article/542269/why-jaipurs-king-painted-his-city-pink-impress-prince-wales",
+      "https://en.wikipedia.org/wiki/History_of_Jaipur"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0075",
+    "question": "Which huge country, spanning about five geographic time zones, uses a single official time across the whole nation?",
+    "answer": "China",
+    "acceptedAnswers": [
+      "People's Republic of China",
+      "PRC"
+    ],
+    "wrongOptions": [
+      "Russia",
+      "Brazil",
+      "Canada"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "In far-western Xinjiang the official clock puts sunrise very late, so many locals informally follow a time two hours behind Beijing.",
+    "sources": [
+      "https://www.timeanddate.com/time/china/one-time-zone.html",
+      "https://en.wikipedia.org/wiki/Time_in_China"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0076",
+    "question": "Which country's standard time is UTC+5:45, an unusual 45-minute offset?",
+    "answer": "Nepal",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "India",
+      "Bangladesh",
+      "Sri Lanka"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Nepal Time runs 15 minutes ahead of neighbouring India's UTC+5:30.",
+    "sources": [
+      "https://www.timeanddate.com/time/zone/nepal",
+      "https://en.wikipedia.org/wiki/Nepal_Standard_Time"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0077",
+    "question": "Which sea in the North Atlantic is the only one with no coastline, being bounded by ocean currents instead?",
+    "answer": "Sargasso Sea",
+    "acceptedAnswers": [
+      "Sargasso"
+    ],
+    "wrongOptions": [
+      "Caribbean Sea",
+      "Labrador Sea",
+      "Irish Sea"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "It is named for floating Sargassum seaweed, and European and American eels travel there to spawn.",
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/sargassosea.html",
+      "https://en.wikipedia.org/wiki/Sargasso_Sea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0078",
+    "question": "What is the name of the deepest known point of the world's oceans, in the Mariana Trench?",
+    "answer": "Challenger Deep",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Horizon Deep",
+      "Milwaukee Deep",
+      "Molloy Deep"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Named after the survey ship HMS Challenger, it is nearly 11 km deep and was first reached by the bathyscaphe Trieste in 1960.",
+    "sources": [
+      "https://www.rmg.co.uk/stories/ocean/challenger-deep-deepest-point-ocean",
+      "https://en.wikipedia.org/wiki/Challenger_Deep"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0079",
+    "question": "Which enclosed body of water, bordered by Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan, is the largest inland water body on Earth?",
+    "answer": "Caspian Sea",
+    "acceptedAnswers": [
+      "Caspian"
+    ],
+    "wrongOptions": [
+      "Aral Sea",
+      "Lake Baikal",
+      "Dead Sea"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Its sturgeon supply most of the world's finest caviar.",
+    "sources": [
+      "https://www.britannica.com/place/Caspian-Sea",
+      "https://en.wikipedia.org/wiki/Caspian_Sea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0080",
+    "question": "Which African country is home to Mount Kilimanjaro?",
+    "answer": "Tanzania",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Kenya",
+      "Uganda",
+      "Ethiopia"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "At 5,895 m, this dormant volcano is Africa's highest peak, and its glaciers have been shrinking for decades.",
+    "sources": [
+      "https://www.britannica.com/place/Kilimanjaro",
+      "https://www.livescience.com/23421-kilimanjaro.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0081",
+    "question": "In which country is Angel Falls, the world's tallest uninterrupted waterfall?",
+    "answer": "Venezuela",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Brazil",
+      "Peru",
+      "Ecuador"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "The roughly 979 m drop is named for pilot Jimmie Angel, who flew over it in 1933.",
+    "sources": [
+      "https://www.britannica.com/place/Angel-Falls",
+      "https://en.wikipedia.org/wiki/Angel_Falls"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0082",
+    "question": "Which river plunges over Victoria Falls on the border of Zambia and Zimbabwe?",
+    "answer": "Zambezi",
+    "acceptedAnswers": [
+      "Zambezi River"
+    ],
+    "wrongOptions": [
+      "Limpopo",
+      "Orange",
+      "Congo"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Locals call the falls Mosi-oa-Tunya, 'the smoke that thunders'.",
+    "sources": [
+      "https://www.britannica.com/place/Victoria-Falls-waterfall-Zambia-Zimbabwe",
+      "https://en.wikipedia.org/wiki/Victoria_Falls"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0083",
+    "question": "Which large Andean lake straddles the border between Peru and Bolivia?",
+    "answer": "Lake Titicaca",
+    "acceptedAnswers": [
+      "Titicaca"
+    ],
+    "wrongOptions": [
+      "Lake Maracaibo",
+      "Lake Nicaragua",
+      "Lake Poopó"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "At roughly 3,800 m, it is among the world's highest navigable lakes, and the Uros people live on floating reed islands there.",
+    "sources": [
+      "https://www.britannica.com/place/Lake-Titicaca",
+      "https://guinnessworldrecords.com/world-records/highest-commercially-navigable-lake"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0084",
+    "question": "Which Alaskan mountain is the highest peak in North America?",
+    "answer": "Denali",
+    "acceptedAnswers": [
+      "Mount McKinley",
+      "McKinley"
+    ],
+    "wrongOptions": [
+      "Mount Logan",
+      "Mount Whitney",
+      "Pico de Orizaba"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Rising some 5,500 m from its base, it has one of the largest base-to-peak rises of any mountain entirely above sea level.",
+    "sources": [
+      "https://www.britannica.com/place/Denali",
+      "https://education.nationalgeographic.org/resource/denali/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0085",
+    "question": "In which Australian state or territory does Uluru stand?",
+    "answer": "Northern Territory",
+    "acceptedAnswers": [
+      "NT"
+    ],
+    "wrongOptions": [
+      "Queensland",
+      "Western Australia",
+      "South Australia"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Ownership was handed back to the Anangu people in 1985, and climbing the rock has been banned since October 2019.",
+    "sources": [
+      "https://www.britannica.com/place/Uluru-Ayers-Rock",
+      "https://en.wikipedia.org/wiki/Uluru"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0086",
+    "question": "In which country is Angkor Wat, often called the largest religious monument in the world?",
+    "answer": "Cambodia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Thailand",
+      "Vietnam",
+      "Myanmar"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "Built in the early 1100s as a Hindu temple to Vishnu, it later became Buddhist and appears on Cambodia's national flag.",
+    "sources": [
+      "https://www.britannica.com/topic/Angkor-Wat",
+      "https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0087",
+    "question": "Which lake is the largest in Africa by surface area?",
+    "answer": "Lake Victoria",
+    "acceptedAnswers": [
+      "Victoria"
+    ],
+    "wrongOptions": [
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Chad"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "British explorer John Hanning Speke named it for Queen Victoria in 1858 while seeking the source of the Nile.",
+    "sources": [
+      "https://www.britannica.com/place/Lake-Victoria",
+      "https://en.wikipedia.org/wiki/Lake_Victoria"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0088",
+    "question": "Which narrow strait separates Spain from Morocco and links the Atlantic Ocean with the Mediterranean?",
+    "answer": "Strait of Gibraltar",
+    "acceptedAnswers": [
+      "Gibraltar Strait",
+      "Gibraltar"
+    ],
+    "wrongOptions": [
+      "Bosphorus",
+      "Strait of Hormuz",
+      "Strait of Malacca"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "At its narrowest it is only about 14 km wide; ancient Greeks placed the Pillars of Hercules here.",
+    "sources": [
+      "https://www.britannica.com/place/Strait-of-Gibraltar",
+      "https://en.wikipedia.org/wiki/Strait_of_Gibraltar"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0089",
+    "question": "What is the longest river in Asia?",
+    "answer": "Yangtze",
+    "acceptedAnswers": [
+      "Yangtze River",
+      "Chang Jiang",
+      "Yangzi"
+    ],
+    "wrongOptions": [
+      "Yellow River",
+      "Mekong",
+      "Ganges"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "The Three Gorges Dam on this river is the world's largest hydroelectric power station by installed capacity.",
+    "sources": [
+      "https://www.britannica.com/place/Yangtze-River",
+      "https://www.livescience.com/57905-yangtze-river-facts.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0090",
+    "question": "Which river is the longest in Europe?",
+    "answer": "Volga",
+    "acceptedAnswers": [
+      "Volga River"
+    ],
+    "wrongOptions": [
+      "Rhine",
+      "Elbe",
+      "Danube"
+    ],
+    "category": "Geography",
+    "difficulty": "medium",
+    "funFact": "It flows entirely within Russia and empties into the Caspian Sea through a wide delta.",
+    "sources": [
+      "https://www.britannica.com/place/Volga-River",
+      "https://en.wikipedia.org/wiki/Volga"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0091",
+    "question": "Which European river flows through more national capital cities than any other?",
+    "answer": "Danube",
+    "acceptedAnswers": [
+      "River Danube"
+    ],
+    "wrongOptions": [
+      "Rhine",
+      "Elbe",
+      "Vistula"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "It passes through four capitals (Vienna, Bratislava, Budapest and Belgrade) and borders or crosses ten countries.",
+    "sources": [
+      "https://worldatlas.com/articles/which-river-passes-through-most-national-capital-cities.html",
+      "https://en.wikipedia.org/wiki/Danube"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0092",
+    "question": "Which Ecuadorian volcano's summit is the farthest point on Earth's surface from the planet's centre?",
+    "answer": "Chimborazo",
+    "acceptedAnswers": [
+      "Mount Chimborazo"
+    ],
+    "wrongOptions": [
+      "Cotopaxi",
+      "Cayambe",
+      "Pichincha"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Earth's equatorial bulge puts its peak about 2 km farther from the centre than Everest's summit.",
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/highestpoint.html",
+      "https://en.wikipedia.org/wiki/Chimborazo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0093",
+    "question": "Which mountain is the tallest in the world when measured from its base to its summit, at roughly 10,200 metres?",
+    "answer": "Mauna Kea",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mount Rainier",
+      "Mount Etna",
+      "Mount Teide"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Only about 4,200 m of it rises above sea level; the rest is hidden beneath the Pacific.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/tallest-mountain",
+      "https://en.wikipedia.org/wiki/Mauna_Kea"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0094",
+    "question": "As of 2025, which country has the most time zones when its overseas territories are counted?",
+    "answer": "France",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Russia",
+      "United States",
+      "United Kingdom"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Its zones range from UTC-10 in French Polynesia to UTC+12 in Wallis and Futuna.",
+    "sources": [
+      "https://www.timeanddate.com/time/country-with-the-most-time-zones.html",
+      "https://www.guinnessworldrecords.com/world-records/584626-country-with-the-most-time-zones"
+    ],
+    "timeSensitive": true
+  },
+  {
+    "id": "geo-0095",
+    "question": "What is the name of the remote South Pacific spot farthest from any land, where retired spacecraft are deliberately crashed?",
+    "answer": "Point Nemo",
+    "acceptedAnswers": [
+      "Oceanic Pole of Inaccessibility",
+      "Spacecraft Cemetery"
+    ],
+    "wrongOptions": [
+      "Point Zero",
+      "Cape Horn Deep",
+      "Kermadec Point"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Its name nods to Captain Nemo, and the nearest humans are often astronauts on the International Space Station.",
+    "sources": [
+      "https://www.livescience.com/planet-earth/rivers-oceans/what-is-point-nemo-the-remote-watery-satellite-graveyard-where-the-iss-will-go-to-die",
+      "https://en.wikipedia.org/wiki/Point_Nemo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0096",
+    "question": "Which Bolivian salt flat is the largest on Earth?",
+    "answer": "Salar de Uyuni",
+    "acceptedAnswers": [
+      "Uyuni Salt Flat",
+      "Uyuni"
+    ],
+    "wrongOptions": [
+      "Salar de Atacama",
+      "Bonneville Salt Flats",
+      "Etosha Pan"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "After rain, a thin sheet of water turns it into a giant mirror of the sky, and it sits on huge lithium-rich brine.",
+    "sources": [
+      "https://www.britannica.com/place/Uyuni-Salt-Flat",
+      "https://www.livescience.com/planet-earth/geology/salar-de-uyuni-the-world-s-largest-salt-desert-and-lithium-reservoir-surrounded-by-volcanoes"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0097",
+    "question": "Which peak on the Chile–Argentina border is the highest volcano in the world?",
+    "answer": "Ojos del Salado",
+    "acceptedAnswers": [
+      "Nevado Ojos del Salado"
+    ],
+    "wrongOptions": [
+      "Aconcagua",
+      "Llullaillaco",
+      "Cotopaxi"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "At about 6,893 m, it is the second-highest peak in both the Western and Southern Hemispheres, after Aconcagua.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ojos_del_Salado",
+      "https://chile.travel/en/attractions/ojos-del-salado-volcano/",
+      "https://worldatlas.com/mountains/ojos-del-salado.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0098",
+    "question": "Which Pacific nation skipped December 30, 2011, by moving to the other side of the International Date Line?",
+    "answer": "Samoa",
+    "acceptedAnswers": [
+      "Independent State of Samoa"
+    ],
+    "wrongOptions": [
+      "Tonga",
+      "Fiji",
+      "Vanuatu"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "The switch put Samoa ahead of Australia and New Zealand, closer to its main trading partners.",
+    "sources": [
+      "https://www.aljazeera.com/news/2011/12/30/pacific-islands-lose-a-day-in-dateline-warp",
+      "https://en.wikipedia.org/wiki/Time_in_Samoa"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0099",
+    "question": "Which country holds the lowest point on land in Africa, about 155 metres below sea level?",
+    "answer": "Djibouti",
+    "acceptedAnswers": [
+      "Republic of Djibouti"
+    ],
+    "wrongOptions": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "The spot is Lake Assal, whose water is about ten times saltier than the sea, and one of the saltiest bodies of water on Earth.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lake_Assal_(Djibouti)",
+      "https://www.britannica.com/place/Lake-Assal",
+      "https://www.worldatlas.com/lakes/lake-assal.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "geo-0100",
+    "question": "Which desert in China's Tarim Basin was skirted by northern and southern Silk Road routes?",
+    "answer": "Taklamakan Desert",
+    "acceptedAnswers": [
+      "Taklamakan",
+      "Takla Makan"
+    ],
+    "wrongOptions": [
+      "Karakum Desert",
+      "Kyzylkum Desert",
+      "Thar Desert"
+    ],
+    "category": "Geography",
+    "difficulty": "hard",
+    "funFact": "Caravans avoided its dunes by hopping between oasis towns along the desert's northern and southern edges.",
+    "sources": [
+      "https://www.britannica.com/place/Takla-Makan-Desert",
+      "https://en.wikipedia.org/wiki/Taklamakan_Desert"
+    ],
+    "timeSensitive": false
+  }
+]

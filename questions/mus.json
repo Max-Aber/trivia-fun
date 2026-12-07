@@ -1,0 +1,2122 @@
+[
+  {
+    "id": "mus-0001",
+    "question": "How many strings does a standard guitar have?",
+    "answer": "Six",
+    "acceptedAnswers": [
+      "6"
+    ],
+    "wrongOptions": [
+      "Four",
+      "Eight",
+      "Twelve"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Standard tuning, from the lowest string to the highest, is E-A-D-G-B-E.",
+    "sources": [
+      "https://www.fender.com/articles/setup/tuning-tip-standard-tuning",
+      "https://www.daddario.com/blogs/guitar/six-guitar-string-notes"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0002",
+    "question": "Which composer wrote the Symphony No. 5 in C minor, which opens with a famous four-note motif?",
+    "answer": "Ludwig van Beethoven",
+    "acceptedAnswers": [
+      "Beethoven"
+    ],
+    "wrongOptions": [
+      "Wolfgang Amadeus Mozart",
+      "Johannes Brahms",
+      "Joseph Haydn"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "It premiered in Vienna in December 1808 at a marathon concert that also debuted his Sixth Symphony.",
+    "sources": [
+      "https://britannica.com/topic/Symphony-No-5-in-C-Minor-Op-67",
+      "https://www.bso.org/works/beethoven-symphony-no-5"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0003",
+    "question": "Freddie Mercury was the lead singer of which British rock band?",
+    "answer": "Queen",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "The Who",
+      "Genesis",
+      "Deep Purple"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Mercury was born Farrokh Bulsara on the island of Zanzibar.",
+    "sources": [
+      "https://www.britannica.com/biography/Freddie-Mercury",
+      "https://www.songhall.org/profile/Freddie_Mercury"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0004",
+    "question": "In which English city did The Beatles form?",
+    "answer": "Liverpool",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Manchester",
+      "London",
+      "Birmingham"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Before fame, they honed their stagecraft playing long nightly sets in Hamburg clubs in 1960-62.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Cavern-1688336",
+      "https://www.biography.com/news/how-the-beatles-formed"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0005",
+    "question": "How many keys does a standard modern piano have?",
+    "answer": "88",
+    "acceptedAnswers": [
+      "Eighty-eight",
+      "eighty eight"
+    ],
+    "wrongOptions": [
+      "66",
+      "76",
+      "96"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Of the 88 keys, 52 are white and 36 are black.",
+    "sources": [
+      "https://classicfm.com/discover-music/instruments/piano/why-pianos-have-88-keys/",
+      "https://skoove.com/blog/piano-keys"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0006",
+    "question": "Which Baroque composer wrote the set of violin concertos called The Four Seasons?",
+    "answer": "Antonio Vivaldi",
+    "acceptedAnswers": [
+      "Vivaldi"
+    ],
+    "wrongOptions": [
+      "Johann Sebastian Bach",
+      "George Frideric Handel",
+      "Arcangelo Corelli"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Each concerto is linked to a sonnet describing the scenes of its season.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+      "https://www.chambermusicsociety.org/about-the-music/compositions/vivaldi-four-seasons"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0007",
+    "question": "Which US city is widely regarded as the birthplace of jazz?",
+    "answer": "New Orleans",
+    "acceptedAnswers": [
+      "New Orleans, Louisiana"
+    ],
+    "wrongOptions": [
+      "Chicago",
+      "New York City",
+      "Memphis"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Enslaved and free people gathered to dance and drum at Congo Square, a root of the city's music.",
+    "sources": [
+      "https://www.nps.gov/jazz/learn/historyculture/history_early.htm",
+      "https://www.neworleans.com/things-to-do/music/history-and-traditions/birthplace-of-jazz/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0008",
+    "question": "In which Austrian city was Wolfgang Amadeus Mozart born?",
+    "answer": "Salzburg",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Vienna",
+      "Linz",
+      "Graz"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "His baptismal name was Johannes Chrysostomus Wolfgangus Theophilus Mozart.",
+    "sources": [
+      "https://www.britannica.com/biography/Wolfgang-Amadeus-Mozart",
+      "https://en.wikipedia.org/wiki/Mozart%27s_name"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0009",
+    "question": "How many lines does a standard musical staff have?",
+    "answer": "Five",
+    "acceptedAnswers": [
+      "5"
+    ],
+    "wrongOptions": [
+      "Four",
+      "Six",
+      "Seven"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Medieval plainchant was often written on a staff of just four lines.",
+    "sources": [
+      "https://www.britannica.com/art/staff",
+      "https://en.wikipedia.org/wiki/Staff_(music)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0010",
+    "question": "Which band released the 1973 album The Dark Side of the Moon?",
+    "answer": "Pink Floyd",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Led Zeppelin",
+      "Genesis",
+      "Yes"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "It first charted in 1973 and finally left the Billboard 200 in 1988, a run of about 15 years.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Dark-Side-of-the-Moon",
+      "https://www.rollingstone.com/feature/pink-floyds-dark-side-of-the-moon-10-things-you-didnt-know-201743/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0011",
+    "question": "In which Italian city is the famous opera house La Scala?",
+    "answer": "Milan",
+    "acceptedAnswers": [
+      "Milano"
+    ],
+    "wrongOptions": [
+      "Rome",
+      "Venice",
+      "Naples"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The theatre opened in 1778 on the site of a church called Santa Maria alla Scala.",
+    "sources": [
+      "https://www.britannica.com/topic/La-Scala",
+      "https://teatroallascala.org/en/the-theater/history.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0012",
+    "question": "Which band recorded Stairway to Heaven on its untitled fourth album?",
+    "answer": "Led Zeppelin",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Deep Purple",
+      "Black Sabbath",
+      "The Who"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The album has no title on its cover, so fans call it Led Zeppelin IV.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stairway_to_Heaven",
+      "https://www.rollingstone.com/feature/led-zeppelin-iv-how-band-struck-back-at-critics-with-1971-masterpiece-126755/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0013",
+    "question": "Which Russian composer wrote the ballet The Nutcracker?",
+    "answer": "Pyotr Ilyich Tchaikovsky",
+    "acceptedAnswers": [
+      "Tchaikovsky",
+      "Peter Tchaikovsky"
+    ],
+    "wrongOptions": [
+      "Sergei Prokofiev",
+      "Igor Stravinsky",
+      "Sergei Rachmaninoff"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Its Dance of the Sugar Plum Fairy was one of the first major uses of the celesta in an orchestra.",
+    "sources": [
+      "https://britannica.com/topic/The-Nutcracker",
+      "https://en.tchaikovsky-research.net/pages/Nutcracker"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0014",
+    "question": "Which singer, famous for her hit Respect, is nicknamed the Queen of Soul?",
+    "answer": "Aretha Franklin",
+    "acceptedAnswers": [
+      "Aretha"
+    ],
+    "wrongOptions": [
+      "Diana Ross",
+      "Whitney Houston",
+      "Tina Turner"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "In 1987 she became the first woman inducted into the Rock and Roll Hall of Fame.",
+    "sources": [
+      "https://www.britannica.com/biography/Aretha-Franklin",
+      "https://www.pbs.org/newshour/arts/aretha-franklin-queen-of-soul-dies-at-76"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0015",
+    "question": "In which US city was the Motown record label founded in 1959?",
+    "answer": "Detroit",
+    "acceptedAnswers": [
+      "Detroit, Michigan"
+    ],
+    "wrongOptions": [
+      "Chicago",
+      "Memphis",
+      "Philadelphia"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The name Motown blends 'motor' and 'town', a nod to Detroit's car industry.",
+    "sources": [
+      "https://www.britannica.com/topic/Motown",
+      "https://www.smithsonianmag.com/arts-culture/motown-turns-50-143158529/?page=1"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0016",
+    "question": "Kurt Cobain fronted which grunge band from Washington State?",
+    "answer": "Nirvana",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Pearl Jam",
+      "Soundgarden",
+      "Alice in Chains"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The band formed in the small logging town of Aberdeen, Washington.",
+    "sources": [
+      "https://britannica.com:443/topic/Nirvana-band",
+      "https://kids.britannica.com/students/article/Nirvana/603671"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0017",
+    "question": "In which US city is Elvis Presley's home Graceland?",
+    "answer": "Memphis",
+    "acceptedAnswers": [
+      "Memphis, Tennessee"
+    ],
+    "wrongOptions": [
+      "Nashville",
+      "Tupelo",
+      "New Orleans"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Elvis bought the mansion in 1957, when he was just 22 years old.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/elvis-presley-puts-a-down-payment-on-graceland",
+      "https://www.britannica.com/print/article/240487"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0018",
+    "question": "To which family of instruments does the trumpet belong?",
+    "answer": "Brass",
+    "acceptedAnswers": [
+      "Brass family"
+    ],
+    "wrongOptions": [
+      "Woodwind",
+      "Percussion",
+      "Strings"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Brass instruments make sound when the player's buzzing lips vibrate in a cup-shaped mouthpiece.",
+    "sources": [
+      "https://www.britannica.com/art/brass-instrument",
+      "https://hub.yamaha.com/winds/brass/the-brass-family-explained/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0019",
+    "question": "Who has been the lead singer of The Rolling Stones since the band formed in 1962?",
+    "answer": "Mick Jagger",
+    "acceptedAnswers": [
+      "Jagger"
+    ],
+    "wrongOptions": [
+      "Keith Richards",
+      "Roger Daltrey",
+      "Rod Stewart"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Jagger and Keith Richards were schoolmates who met again by chance on a train in Dartford.",
+    "sources": [
+      "https://www.britannica.com/biography/Mick-Jagger",
+      "https://www.britannica.com/topic/the-Rolling-Stones"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0020",
+    "question": "In which country did the pop group ABBA form?",
+    "answer": "Sweden",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Norway",
+      "Denmark",
+      "Finland"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The name ABBA comes from the first letters of the four members' first names.",
+    "sources": [
+      "https://www.britannica.com/topic/ABBA",
+      "https://en.wikipedia.org/wiki/ABBA"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0021",
+    "question": "Which French composer wrote the opera Carmen, which got a lukewarm reception at its 1875 premiere?",
+    "answer": "Georges Bizet",
+    "acceptedAnswers": [
+      "Bizet"
+    ],
+    "wrongOptions": [
+      "Charles Gounod",
+      "Jules Massenet",
+      "Jacques Offenbach"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Bizet died about three months after the premiere, never knowing it would become hugely popular.",
+    "sources": [
+      "https://www.britannica.com/topic/Carmen-opera-by-Bizet",
+      "https://www.ebsco.com/research-starters/history/first-performance-bizets-carmen"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0022",
+    "question": "Which composer's ballet The Rite of Spring caused an uproar at its 1913 Paris premiere?",
+    "answer": "Igor Stravinsky",
+    "acceptedAnswers": [
+      "Stravinsky"
+    ],
+    "wrongOptions": [
+      "Claude Debussy",
+      "Maurice Ravel",
+      "Sergei Prokofiev"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The choreography was by Vaslav Nijinsky for the Ballets Russes.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Rite-of-Spring",
+      "https://www.npr.org/sections/deceptivecadence/2013/05/25/186497792/then-the-curtain-opened-the-bracing-impact-of-stravinskys-rite"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0023",
+    "question": "The jazz standard Take Five is famous for which unusual time signature?",
+    "answer": "5/4",
+    "acceptedAnswers": [
+      "five-four",
+      "five four",
+      "5 4"
+    ],
+    "wrongOptions": [
+      "7/8",
+      "3/4",
+      "6/8"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The tune was written by the quartet's alto saxophonist Paul Desmond, not by leader Dave Brubeck.",
+    "sources": [
+      "https://www.npr.org/2000/11/19/1114201/take-five",
+      "https://en.wikipedia.org/wiki/Take_Five"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0024",
+    "question": "Which trumpeter led the 1959 recording sessions for the landmark jazz album Kind of Blue?",
+    "answer": "Miles Davis",
+    "acceptedAnswers": [
+      "Davis"
+    ],
+    "wrongOptions": [
+      "Dizzy Gillespie",
+      "Louis Armstrong",
+      "Chet Baker"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The album was recorded in just two sessions at Columbia's 30th Street Studio in New York.",
+    "sources": [
+      "https://daily.jstor.org/why-miles-daviss-kind-of-blue-is-so-beloved",
+      "https://www.npr.org/2011/01/04/10862796/miles-davis-kind-of-blue"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0025",
+    "question": "Who composed Rhapsody in Blue, first performed in New York in 1924?",
+    "answer": "George Gershwin",
+    "acceptedAnswers": [
+      "Gershwin"
+    ],
+    "wrongOptions": [
+      "Aaron Copland",
+      "Leonard Bernstein",
+      "Duke Ellington"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Gershwin played the piano part at the premiere, while Ferde Grofe made the orchestration.",
+    "sources": [
+      "https://www.britannica.com/print/article/501026",
+      "https://blogs.loc.gov/music/2024/02/rhapsody-in-blue-at-100/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0026",
+    "question": "How many separate operas make up Wagner's Ring cycle?",
+    "answer": "Four",
+    "acceptedAnswers": [
+      "4"
+    ],
+    "wrongOptions": [
+      "Three",
+      "Five",
+      "Six"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Performing the whole cycle takes roughly 15 hours spread over four evenings.",
+    "sources": [
+      "https://www.britannica.com/topic/Der-Ring-des-Nibelungen",
+      "https://www.pbs.org/wnet/gperf/gp-at-the-met-wagner-e2-80-99s-ring-cycle-the-story-of-the-ring-opera-synopses/1377/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0027",
+    "question": "Which Italian instrument maker is credited with inventing the piano around 1700?",
+    "answer": "Bartolomeo Cristofori",
+    "acceptedAnswers": [
+      "Cristofori"
+    ],
+    "wrongOptions": [
+      "Antonio Stradivari",
+      "Andrea Amati",
+      "Giuseppe Guarneri"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "He worked for the Medici court in Florence and first called it a 'gravicembalo col piano e forte'.",
+    "sources": [
+      "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731",
+      "https://www.britannica.com/print/article/143328"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0028",
+    "question": "The 1969 Woodstock festival was actually held on a farm near which New York town?",
+    "answer": "Bethel",
+    "acceptedAnswers": [
+      "Bethel, New York"
+    ],
+    "wrongOptions": [
+      "Saratoga Springs",
+      "Ithaca",
+      "Poughkeepsie"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The festival's landowner was dairy farmer Max Yasgur.",
+    "sources": [
+      "https://www.britannica.com/event/Woodstock",
+      "https://www.nps.gov/places/woodstock-music-festival-site.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0029",
+    "question": "Which soul singer was nicknamed the Godfather of Soul?",
+    "answer": "James Brown",
+    "acceptedAnswers": [
+      "Brown"
+    ],
+    "wrongOptions": [
+      "Otis Redding",
+      "Marvin Gaye",
+      "Ray Charles"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "He was among the first group of artists inducted into the Rock and Roll Hall of Fame in 1986.",
+    "sources": [
+      "https://www.britannica.com/facts/James-Brown-American-singer",
+      "https://music.si.edu/spotlight/james-brown"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0030",
+    "question": "Which Belgian instrument maker invented the saxophone in the 1840s?",
+    "answer": "Adolphe Sax",
+    "acceptedAnswers": [
+      "Sax",
+      "Antoine-Joseph Sax"
+    ],
+    "wrongOptions": [
+      "Theobald Boehm",
+      "Johann Heckel",
+      "Jean-Baptiste Vuillaume"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "He patented the instrument in Paris in 1846.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/525956/Adolphe-Sax",
+      "https://www.smithsonianmag.com/smart-news/first-saxophone-made-of-wood-180962541/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0031",
+    "question": "Which Beethoven symphony ends with a choral setting of Schiller's Ode to Joy?",
+    "answer": "Symphony No. 9",
+    "acceptedAnswers": [
+      "Ninth",
+      "Ninth Symphony",
+      "Choral Symphony",
+      "No. 9"
+    ],
+    "wrongOptions": [
+      "Symphony No. 3",
+      "Symphony No. 5",
+      "Symphony No. 7"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "By the 1824 premiere Beethoven was almost completely deaf and had to be turned around to see the applause.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/may-7/beethoven-ninth-symphony-debuts-vienna",
+      "https://ebsco.com/research-starters/history/beethovens-ninth-symphony"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0032",
+    "question": "Which nickname was given to bebop saxophonist Charlie Parker?",
+    "answer": "Bird",
+    "acceptedAnswers": [
+      "Yardbird"
+    ],
+    "wrongOptions": [
+      "Prez",
+      "Duke",
+      "Trane"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Parker and Dizzy Gillespie were the central figures in creating bebop in the 1940s.",
+    "sources": [
+      "https://www.britannica.com/biography/Charlie-Parker",
+      "https://www.merriam-webster.com/wordplay/charlie-parker-centennial-bebop-etymology"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0033",
+    "question": "Which 1977 Fleetwood Mac album, shaped by the band members' breakups, includes Go Your Own Way and Dreams?",
+    "answer": "Rumours",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Tusk",
+      "Mirage",
+      "Tango in the Night"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "It won the Grammy for Album of the Year in 1978.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rumours_(album)",
+      "https://www.cbc.ca/lite/story/1.5074844"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0034",
+    "question": "In which year did Fender introduce the Stratocaster electric guitar?",
+    "answer": "1954",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1948",
+      "1951",
+      "1958"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Leo Fender's design added a third pickup and a built-in tremolo arm.",
+    "sources": [
+      "https://www.britannica.com/art/Fender-Stratocaster",
+      "https://www.smithsonianmag.com/arts-culture/stratocaster-became-rock-music-most-iconic-guitar-70-years-ago-180984913/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0035",
+    "question": "On which 1975 Queen album does Bohemian Rhapsody appear?",
+    "answer": "A Night at the Opera",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sheer Heart Attack",
+      "News of the World",
+      "A Day at the Races"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The title was borrowed from a Marx Brothers film, and the follow-up album borrowed another.",
+    "sources": [
+      "https://www.britannica.com/topic/A-Night-at-the-Opera-album-by-Queen",
+      "https://americansongwriter.com/behind-the-album-a-night-at-the-opera-the-record-where-queen-went-for-broke-and-nailed-it/?nb=1"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0036",
+    "question": "From which English city did the heavy metal pioneers Black Sabbath come?",
+    "answer": "Birmingham",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Manchester",
+      "Sheffield",
+      "Liverpool"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Guitarist Tony Iommi lost fingertips in a factory accident and played with plastic thimble tips.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Black_Sabbath",
+      "https://www.rollingstone.com/music/music-features/black-sabbath-on-sixties-origins-we-were-rejected-again-and-again-192645/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0037",
+    "question": "The punk band the Ramones came from which New York City borough?",
+    "answer": "Queens",
+    "acceptedAnswers": [
+      "Forest Hills, Queens"
+    ],
+    "wrongOptions": [
+      "Brooklyn",
+      "The Bronx",
+      "Manhattan"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "All the members adopted the stage surname Ramone, though none were related.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Ramones",
+      "https://en.wikipedia.org/wiki/Ramones"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0038",
+    "question": "What was the title of The Beatles' first UK studio album, mostly recorded in a single day in February 1963?",
+    "answer": "Please Please Me",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "With the Beatles",
+      "A Hard Day's Night",
+      "Help!"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "John Lennon, with a sore throat, sang Twist and Shout as the final recording of that session.",
+    "sources": [
+      "https://www.udiscovermusic.com/stories/history-one-day-beatles-record-please-please-me",
+      "https://www.abbeyroad.com/news/the-beatles-please-please-me-turns-60-3313"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0039",
+    "question": "Which novel by Alexandre Dumas fils inspired Verdi's opera La traviata?",
+    "answer": "The Lady of the Camellias",
+    "acceptedAnswers": [
+      "La Dame aux Camelias",
+      "La Dame aux Camélias",
+      "Camille"
+    ],
+    "wrongOptions": [
+      "Les Miserables",
+      "The Count of Monte Cristo",
+      "Madame Bovary"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The 1853 premiere at La Fenice in Venice was a failure, and Verdi revised it the following year.",
+    "sources": [
+      "https://www.britannica.com/topic/La-traviata",
+      "https://www.metopera.org/link/0cd94c77d1eb40ae9e5a21bce6007de6.aspx"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0040",
+    "question": "Which Mississippi bluesman is said to have sold his soul to the devil at a crossroads?",
+    "answer": "Robert Johnson",
+    "acceptedAnswers": [
+      "Johnson"
+    ],
+    "wrongOptions": [
+      "Muddy Waters",
+      "B.B. King",
+      "Howlin' Wolf"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "He recorded only 29 songs and died in 1938, aged 27.",
+    "sources": [
+      "https://www.britannica.com/biography/Robert-Johnson-American-musician",
+      "https://www.nps.gov/locations/lowermsdeltaregion/robert-johnson.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0041",
+    "question": "Who was the pianist at the 1952 premiere of John Cage's silent piece 4'33\"?",
+    "answer": "David Tudor",
+    "acceptedAnswers": [
+      "Tudor"
+    ],
+    "wrongOptions": [
+      "Glenn Gould",
+      "Philip Glass",
+      "Morton Feldman"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "Tudor marked the three movements by opening and closing the keyboard lid at Maverick Concert Hall near Woodstock.",
+    "sources": [
+      "https://www.moma.org/collection/works/163616",
+      "https://yourclassical.org/episode/2022/08/29/john-cage-at-woodstock"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0042",
+    "question": "In which city did Verdi's opera Aida have its world premiere in 1871?",
+    "answer": "Cairo",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Milan",
+      "Paris",
+      "Alexandria"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "The premiere was delayed because the sets and costumes were stuck in Paris during the Franco-Prussian War.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aida",
+      "https://metopera.org/discover/education/educator-guides/aida/the-operas-plot-and-creation/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0043",
+    "question": "In which year was John Coltrane's album A Love Supreme released?",
+    "answer": "1965",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1959",
+      "1961",
+      "1967"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "The quartet recorded the whole suite in a single session in December 1964.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/A_Love_Supreme",
+      "https://www.npr.org/2000/10/23/148148986/a-love-supreme"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0044",
+    "question": "Which musical mode underlies the main theme of Miles Davis's So What?",
+    "answer": "Dorian",
+    "acceptedAnswers": [
+      "Dorian mode",
+      "D Dorian"
+    ],
+    "wrongOptions": [
+      "Lydian",
+      "Phrygian",
+      "Mixolydian"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "In the bridge, the music shifts up a half step to E-flat Dorian.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/So_What_(Miles_Davis_composition)",
+      "https://online.berklee.edu/takenote/harmonic-considerations-modal-harmony/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0045",
+    "question": "Which German-born producer co-founded the jazz label Blue Note Records in 1939?",
+    "answer": "Alfred Lion",
+    "acceptedAnswers": [
+      "Lion"
+    ],
+    "wrongOptions": [
+      "Norman Granz",
+      "Creed Taylor",
+      "George Wein"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "His partner Francis Wolff, also German-born, photographed many of the label's sessions.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alfred_Lion",
+      "https://www.udiscovermusic.com/in-depth-features/blue-note-finest-jazz-since-1939/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0046",
+    "question": "Scott Joplin's Maple Leaf Rag, published in 1899, was named for a social club in which Missouri town?",
+    "answer": "Sedalia",
+    "acceptedAnswers": [
+      "Sedalia, Missouri"
+    ],
+    "wrongOptions": [
+      "Springfield",
+      "Kansas City",
+      "St. Joseph"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "Publisher John Stark paid Joplin a royalty of one cent per copy sold.",
+    "sources": [
+      "https://blogs.loc.gov/loc/2024/11/scott-joplin-the-magical-maple-leaf-rag/",
+      "https://en.wikipedia.org/wiki/Maple_Leaf_Rag"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0047",
+    "question": "Which Memphis label run by Sam Phillips first recorded Elvis Presley, Johnny Cash and Jerry Lee Lewis?",
+    "answer": "Sun Records",
+    "acceptedAnswers": [
+      "Sun"
+    ],
+    "wrongOptions": [
+      "Stax Records",
+      "Chess Records",
+      "Atlantic Records"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "A famous impromptu jam known as the Million Dollar Quartet took place at its studio on December 4, 1956.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sun_Records",
+      "https://sunrecords.com/million-dollar-quartet-dec-4-1956/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0048",
+    "question": "Which numbered Shostakovich symphony, nicknamed Leningrad, was performed in the besieged city in August 1942?",
+    "answer": "Symphony No. 7",
+    "acceptedAnswers": [
+      "Seventh",
+      "No. 7",
+      "Seventh Symphony",
+      "Symphony 7"
+    ],
+    "wrongOptions": [
+      "Symphony No. 5",
+      "Symphony No. 9",
+      "Symphony No. 10"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "Starving musicians were given extra rations to rehearse, and the concert was broadcast by loudspeaker toward German lines.",
+    "sources": [
+      "https://www.npr.org/2014/11/02/358124326/amid-hunger-and-cold-an-unforgettable-symphony-premiere",
+      "https://en.wikipedia.org/wiki/Symphony_No._7_(Shostakovich)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0049",
+    "question": "To which nobleman did Bach dedicate his Brandenburg Concertos in 1721?",
+    "answer": "Christian Ludwig, Margrave of Brandenburg",
+    "acceptedAnswers": [
+      "Margrave of Brandenburg",
+      "Christian Ludwig"
+    ],
+    "wrongOptions": [
+      "Frederick the Great",
+      "Prince Leopold of Anhalt-Cothen",
+      "Augustus III of Poland"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "There is no record that the Margrave ever had the works performed; the score sat in his library.",
+    "sources": [
+      "https://www.britannica.com/print/article/77678",
+      "https://en.wikipedia.org/wiki/Brandenburg_Concertos"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0050",
+    "question": "Which German city was home to the electronic pioneers Kraftwerk, who released Autobahn in 1974?",
+    "answer": "Dusseldorf",
+    "acceptedAnswers": [
+      "Düsseldorf"
+    ],
+    "wrongOptions": [
+      "Berlin",
+      "Hamburg",
+      "Cologne"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "They recorded in their own Kling Klang studio in the city.",
+    "sources": [
+      "https://www.britannica.com/topic/Kraftwerk",
+      "https://en.wikipedia.org/wiki/Kraftwerk"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0051",
+    "question": "Which Austrian composer wrote the opera The Magic Flute, first staged in Vienna in 1791?",
+    "answer": "Wolfgang Amadeus Mozart",
+    "acceptedAnswers": [
+      "Mozart"
+    ],
+    "wrongOptions": [
+      "Joseph Haydn",
+      "Ludwig van Beethoven",
+      "Franz Schubert"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Mozart conducted the premiere in September 1791 and died just over two months later, in December.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Magic-Flute",
+      "https://en.wikipedia.org/wiki/The_Magic_Flute"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0052",
+    "question": "Which K-pop group's 2020 song \"Dynamite\" debuted at number one on the US Billboard Hot 100?",
+    "answer": "BTS",
+    "acceptedAnswers": [
+      "Bangtan Boys",
+      "Bangtan Sonyeondan"
+    ],
+    "wrongOptions": [
+      "BLACKPINK",
+      "EXO",
+      "TWICE"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "\"Dynamite\" was the group's first single sung entirely in English, and it made them the first all-South Korean act to top the Hot 100.",
+    "sources": [
+      "https://www.koreatimes.co.kr/entertainment/k-pop/20200901/with-dynamite-bts-becomes-first-korean-group-to-top-billboard-hot-100",
+      "https://en.wikipedia.org/wiki/Dynamite_(BTS_song)",
+      "https://thewrap.com/bts-first-south-korean-act-top-billboard-hot-100-single-dynamite"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0053",
+    "question": "Which Caribbean island is the birthplace of reggae music?",
+    "answer": "Jamaica",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cuba",
+      "Trinidad and Tobago",
+      "Barbados"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Reggae grew out of the earlier Jamaican styles ska and rocksteady in the late 1960s.",
+    "sources": [
+      "https://www.britannica.com/art/reggae",
+      "https://en.wikipedia.org/wiki/Reggae",
+      "https://jis.gov.jm/jamaica/reggae/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0054",
+    "question": "Which Colombian singer topped the Billboard Hot 100 in 2006 with \"Hips Don't Lie\"?",
+    "answer": "Shakira",
+    "acceptedAnswers": [
+      "Shakira Mebarak"
+    ],
+    "wrongOptions": [
+      "Jennifer Lopez",
+      "Gloria Estefan",
+      "Thalia"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The song, featuring Wyclef Jean, gave Shakira her first number one in the United States.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hips_Don%27t_Lie",
+      "https://stereogum.com/2212163/the-number-ones-shakiras-hips-dont-lie-feat-wyclef-jean/columns/the-number-ones",
+      "https://officialcharts.com/chart-news/number-1-today-in-2006-shakira-beats-christina-to-the-top__10143"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0055",
+    "question": "Which rapper's real name is Marshall Mathers?",
+    "answer": "Eminem",
+    "acceptedAnswers": [
+      "Slim Shady",
+      "Marshall Bruce Mathers III"
+    ],
+    "wrongOptions": [
+      "Dr. Dre",
+      "50 Cent",
+      "Snoop Dogg"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "His stage name comes from pronouncing his initials, M and M.",
+    "sources": [
+      "https://www.britannica.com/biography/Eminem",
+      "https://en.wikipedia.org/wiki/Eminem",
+      "https://kids.britannica.com/students/article/Eminem/571650"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0056",
+    "question": "Which Puerto Rican singer teamed up with Daddy Yankee on the 2017 mega-hit \"Despacito\"?",
+    "answer": "Luis Fonsi",
+    "acceptedAnswers": [
+      "Fonsi"
+    ],
+    "wrongOptions": [
+      "Ricky Martin",
+      "Enrique Iglesias",
+      "Marc Anthony"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "A remix with Justin Bieber helped the song tie the record of 16 weeks at number one on the US Hot 100.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luis_Fonsi",
+      "https://en.wikipedia.org/wiki/Despacito",
+      "https://www.cbc.ca/lite/story/1.5220405"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0057",
+    "question": "Which Taylor Swift album, named after the year she was born, features \"Shake It Off\"?",
+    "answer": "1989",
+    "acceptedAnswers": [
+      "1989 (Taylor Swift album)"
+    ],
+    "wrongOptions": [
+      "Fearless",
+      "Red",
+      "Reputation"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The album was her first fully pop record and won the Grammy for Album of the Year in 2016.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shake_It_Off",
+      "https://britannica.com/topic/1989-Taylor-Swift-album",
+      "https://www.britannica.com/topic/Shake-It-Off"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0058",
+    "question": "How many strings does a standard violin have?",
+    "answer": "Four",
+    "acceptedAnswers": [
+      "4"
+    ],
+    "wrongOptions": [
+      "Three",
+      "Five",
+      "Six"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The strings are tuned in perfect fifths to G, D, A and E, from lowest to highest.",
+    "sources": [
+      "https://www.britannica.com/art/stringed-instrument/The-violin-family",
+      "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism002.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0059",
+    "question": "Which Michael Jackson album, released in 1982, is generally listed as the best-selling album of all time?",
+    "answer": "Thriller",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Bad",
+      "Off the Wall",
+      "Dangerous"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "It won a then-record eight Grammys at the 1984 ceremony.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/70133-best-selling-album",
+      "https://en.wikipedia.org/wiki/Thriller_(album)",
+      "https://www.britannica.com/topic/Thriller-recording-by-Jackson"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0060",
+    "question": "What object is the shape of the golden trophy handed out at the Grammy Awards?",
+    "answer": "A gramophone",
+    "acceptedAnswers": [
+      "Gramophone",
+      "Phonograph",
+      "Record player"
+    ],
+    "wrongOptions": [
+      "A microphone",
+      "A vinyl record",
+      "A harp"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The word Grammy is short for gramophone.",
+    "sources": [
+      "https://www.britannica.com/art/Grammy-Award",
+      "https://en.wikipedia.org/wiki/Grammy_Awards",
+      "https://www.lafilm.edu/blog/grammy-fun-facts"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0061",
+    "question": "Which Swedish group won the 1974 Eurovision Song Contest with \"Waterloo\"?",
+    "answer": "ABBA",
+    "acceptedAnswers": [
+      "Abba"
+    ],
+    "wrongOptions": [
+      "Roxette",
+      "Ace of Base",
+      "Europe"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The win in Brighton, England, launched the quartet's international career.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1974",
+      "https://en.wikipedia.org/wiki/Waterloo_(song)",
+      "https://www.eurovision.com/eurovision-song-contest/brighton-1974/participants/abba/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0062",
+    "question": "In which country was the music streaming service Spotify founded?",
+    "answer": "Sweden",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Norway",
+      "Germany",
+      "United Kingdom"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Founded in 2006 by Daniel Ek and Martin Lorentzon, it launched to the public in October 2008.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Spotify",
+      "https://www.britannica.com/topic/Spotify",
+      "https://www.britannica.com/money/Daniel-Ek"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0063",
+    "question": "Which Caribbean island is the home country of singer Rihanna?",
+    "answer": "Barbados",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Jamaica",
+      "Trinidad and Tobago",
+      "Haiti"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "She was 17 when her debut single \"Pon de Replay\" came out in 2005.",
+    "sources": [
+      "https://www.britannica.com/biography/Rihanna",
+      "https://kids.britannica.com/students/article/Rihanna/570949",
+      "https://blackpast.org/african-american-history/rihanna-1988"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0064",
+    "question": "Which British singer's 2011 album, named after her age, includes \"Rolling in the Deep\" and \"Someone Like You\"?",
+    "answer": "Adele",
+    "acceptedAnswers": [
+      "Adele Adkins"
+    ],
+    "wrongOptions": [
+      "Amy Winehouse",
+      "Dua Lipa",
+      "Lily Allen"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The album, 21, earned her six Grammys in a single night in 2012.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rolling_in_the_Deep",
+      "https://www.britannica.com/topic/21-album-by-Adele",
+      "https://www.britannica.com/biography/Adele"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0065",
+    "question": "Which Toronto-born rapper had a huge 2015 hit with \"Hotline Bling\"?",
+    "answer": "Drake",
+    "acceptedAnswers": [
+      "Aubrey Graham",
+      "Aubrey Drake Graham"
+    ],
+    "wrongOptions": [
+      "The Weeknd",
+      "Travis Scott",
+      "Kanye West"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Before music fame he played Jimmy Brooks on the Canadian teen drama Degrassi: The Next Generation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hotline_Bling",
+      "https://www.britannica.com/biography/Drake",
+      "https://thecanadianencyclopedia.ca/en/article/drake"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0066",
+    "question": "Afrobeat, a blend of highlife, jazz and funk, was pioneered by Fela Kuti of which country?",
+    "answer": "Nigeria",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ghana",
+      "South Africa",
+      "Senegal"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Fela often used his music to criticize military rulers in Nigeria and led a band called Africa 70.",
+    "sources": [
+      "https://www.britannica.com/biography/Fela-Kuti",
+      "https://en.wikipedia.org/wiki/Afrobeat",
+      "https://ebsco.com/research-starters/history/fela-kuti"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0067",
+    "question": "Which country does the robot-helmeted electronic duo Daft Punk come from?",
+    "answer": "France",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Belgium",
+      "Germany",
+      "Canada"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "Thomas Bangalter and Guy-Manuel de Homem-Christo formed the duo in Paris in the 1990s.",
+    "sources": [
+      "https://www.britannica.com/topic/Daft-Punk",
+      "https://en.wikipedia.org/wiki/Daft_Punk",
+      "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/daft-punk"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0068",
+    "question": "Which company launched the iPod in October 2001?",
+    "answer": "Apple",
+    "acceptedAnswers": [
+      "Apple Inc.",
+      "Apple Computer"
+    ],
+    "wrongOptions": [
+      "Sony",
+      "Microsoft",
+      "Creative"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The first model was pitched as \"1,000 songs in your pocket\" and held them on a 5 GB hard drive.",
+    "sources": [
+      "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/",
+      "https://www.history.com/this-day-in-history/october-23/first-ipod",
+      "https://www.npr.org/2021/10/23/1048706632/20-years-ago-the-ipod-was-born"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0069",
+    "question": "What was the title of Beyoncé's 2016 visual album that premiered on HBO?",
+    "answer": "Lemonade",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Renaissance",
+      "4",
+      "Dangerously in Love"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The project came out in April 2016 as an hour-long film and then as an album on Tidal.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lemonade_(album)",
+      "https://britannica.com/topic/Lemonade-by-Beyonce",
+      "https://www.npr.org/sections/thetwo-way/2016/04/24/475477369/beyonce-surprises-the-world-again-with-new-visual-album-lemonade"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0070",
+    "question": "Which Jamaican reggae legend sang \"No Woman, No Cry\"?",
+    "answer": "Bob Marley",
+    "acceptedAnswers": [
+      "Robert Nesta Marley",
+      "Bob Marley and the Wailers"
+    ],
+    "wrongOptions": [
+      "Peter Tosh",
+      "Jimmy Cliff",
+      "Burning Spear"
+    ],
+    "category": "Music",
+    "difficulty": "easy",
+    "funFact": "The famous live version was recorded at London's Lyceum Theatre in 1975 and became his first international hit.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/No_Woman_No_Cry",
+      "https://britannica.com:443/EBchecked/topic/365877/Bob-Marley",
+      "https://www.musicradar.com/artists/i-wasnt-prepared-for-what-i-saw-that-night-how-a-classic-song-recorded-live-in-london-set-bob-marley-on-the-path-to-global-superstardom"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0071",
+    "question": "Which 2019 Lil Nas X single spent 19 weeks at number one on the Billboard Hot 100, a record it later shared with Shaboozey?",
+    "answer": "Old Town Road",
+    "acceptedAnswers": [
+      "Old Town Road (Remix)"
+    ],
+    "wrongOptions": [
+      "Panini",
+      "Montero",
+      "Rodeo"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "It was removed from Billboard's country chart in 2019, sparking a genre debate; a Billy Ray Cyrus remix soon helped it soar.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Town_Road",
+      "https://www.nbcnews.com/pop-culture/music/old-town-road-dethroned-top-single-after-record-smashing-19-n1044461",
+      "https://www.rollingstone.com/music/music-news/kendrick-lamar-shaboozey-lil-nas-x-old-town-road-chart-records-1235135285/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0072",
+    "question": "Which rapper won the 2018 Pulitzer Prize for Music for his album \"DAMN.\"?",
+    "answer": "Kendrick Lamar",
+    "acceptedAnswers": [
+      "Kendrick Duckworth"
+    ],
+    "wrongOptions": [
+      "J. Cole",
+      "Jay-Z",
+      "Chance the Rapper"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "It was the first time the prize went to a work outside classical and jazz.",
+    "sources": [
+      "https://www.npr.org/sections/therecord/2018/04/16/602948758/kendrick-lamars-damn-wins-historic-pulitzer-prize-in-music",
+      "https://grammy.com/news/kendrick-lamar-earns-music-pulitzer-prize-damn",
+      "https://www.rollingstone.com/music/music-news/kendrick-lamar-wins-pulitzer-prize-for-music-629061/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0073",
+    "question": "Which country won Eurovision in 2006 with the monster-costumed rock band Lordi?",
+    "answer": "Finland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Norway",
+      "Germany",
+      "Ukraine"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "It was Finland's first Eurovision victory since it began entering the contest in 1961.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Finland_in_the_Eurovision_Song_Contest_2006",
+      "https://www.cbsnews.com/news/monster-rock-rules-euro-song-contest/",
+      "https://www.aljazeera.com/archive/2006/05/2008410141723346664.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0074",
+    "question": "Which country did Canadian singer Celine Dion represent when she won Eurovision in 1988?",
+    "answer": "Switzerland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Canada",
+      "France",
+      "Belgium"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "She edged out the United Kingdom's Scott Fitzgerald by a single point.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Switzerland_in_the_Eurovision_Song_Contest_1988",
+      "https://www.eurovision.com/eurovision-song-contest/dublin-1988/participants/celine-dion/",
+      "https://eurovisionworld.com/eurovision/1988/switzerland"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0075",
+    "question": "Which song was the first music video shown on MTV when the channel launched on 1 August 1981?",
+    "answer": "Video Killed the Radio Star",
+    "acceptedAnswers": [
+      "Video Killed the Radio Star by The Buggles"
+    ],
+    "wrongOptions": [
+      "Rio",
+      "Girls on Film",
+      "Don't You Want Me"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Pat Benatar's \"You Better Run\" followed it as the second video.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/101515-first-video-shown-on-mtv",
+      "https://www.history.com/this-day-in-history/august-1/mtv-launches",
+      "https://americansongwriter.com/video-killed-the-radio-star-mtv-the-buggles"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0076",
+    "question": "Which 1998 Cher hit brought the robotic Auto-Tune vocal effect to mainstream pop?",
+    "answer": "Believe",
+    "acceptedAnswers": [
+      "Believe (Cher song)"
+    ],
+    "wrongOptions": [
+      "Strong Enough",
+      "If I Could Turn Back Time",
+      "Gypsys, Tramps & Thieves"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Her producers reportedly tried to keep the effect secret, claiming they used a vocoder.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Believe_(Cher_song)",
+      "https://www.npr.org/2018/10/22/659611154/20-years-of-chers-believe-and-its-auto-tune-legacy",
+      "https://au.news.yahoo.com/cher-believe-autotune-061938631-113153812.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0077",
+    "question": "Which Irving Berlin song, recorded by Bing Crosby in 1942, is usually cited as the best-selling single of all time?",
+    "answer": "White Christmas",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Jingle Bell Rock",
+      "Silent Night",
+      "The Christmas Song"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Crosby reportedly recorded it in about 18 minutes.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/White_Christmas_(song)",
+      "https://www.guinnessworldrecords.com/world-records/72375-best-selling-single-for-christmas"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0078",
+    "question": "Which Brazilian music style gave the world the 1964 hit \"The Girl from Ipanema\"?",
+    "answer": "Bossa nova",
+    "acceptedAnswers": [
+      "Bossa Nova"
+    ],
+    "wrongOptions": [
+      "Tango",
+      "Cumbia",
+      "Mambo"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The album Getz/Gilberto, which contained the song, won Album of the Year at the 1965 Grammy Awards.",
+    "sources": [
+      "https://www.grammy.com/awards/categories/album-of-the-year/1965/",
+      "https://en.wikipedia.org/wiki/Getz/Gilberto",
+      "https://www.udiscovermusic.com/stories/getz-gilberto/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0079",
+    "question": "Which United Nations agency added reggae music of Jamaica to its Intangible Cultural Heritage list in 2018?",
+    "answer": "UNESCO",
+    "acceptedAnswers": [
+      "United Nations Educational, Scientific and Cultural Organization"
+    ],
+    "wrongOptions": [
+      "UNICEF",
+      "WHO",
+      "UNHCR"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "UNESCO praised reggae for its contribution to international discourse on injustice, resistance, love and humanity.",
+    "sources": [
+      "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398",
+      "https://www.npr.org/2018/11/29/671846799/reggae-a-voice-for-all-added-to-intangible-cultural-heritage-list-by-unesco",
+      "https://news.un.org/en/story/2018/11/1027061"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0080",
+    "question": "Which Nigerian artist won Best Global Music Album at the 2021 Grammys for \"Twice as Tall\"?",
+    "answer": "Burna Boy",
+    "acceptedAnswers": [
+      "Damini Ogulu"
+    ],
+    "wrongOptions": [
+      "Wizkid",
+      "Davido",
+      "Fela Kuti"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "It was his first Grammy win, after a nomination the year before for \"African Giant\".",
+    "sources": [
+      "https://www.grammy.com/awards/categories/best-global-music-album/2021/",
+      "https://africarenewal.un.org/en/magazine/grammy-awards-2021-nigerian-music-sensation-burna-boy-wins-global-award",
+      "https://revolt.tv/news/2021/3/14/22330658/burna-boy-grammy-twice-as-tall-album"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0081",
+    "question": "Which New York City borough is widely considered the birthplace of hip-hop?",
+    "answer": "The Bronx",
+    "acceptedAnswers": [
+      "Bronx"
+    ],
+    "wrongOptions": [
+      "Brooklyn",
+      "Queens",
+      "Manhattan"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "DJ Kool Herc's back-to-school party at 1520 Sedgwick Avenue on 11 August 1973 is often named as the genre's starting point.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1520_Sedgwick_Avenue",
+      "https://www.history.com/this-day-in-history/hip-hop-is-born-at-a-birthday-party-in-the-bronx",
+      "https://www.npr.org/2023/07/11/1186407223/50-years-ago-teenagers-partied-in-the-bronx-and-gave-rise-to-hip-hop"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0082",
+    "question": "Which Billy Joel album was the first ever released on compact disc, in Japan in 1982?",
+    "answer": "52nd Street",
+    "acceptedAnswers": [
+      "Fifty-Second Street"
+    ],
+    "wrongOptions": [
+      "The Stranger",
+      "Glass Houses",
+      "An Innocent Man"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "Sony's first CD player went on sale the same day, 1 October 1982.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/52nd_Street_(album)",
+      "https://americansongwriter.com/did-you-know-billy-joel-was-the-first-artist-released-on-cd-in-1982",
+      "https://thenextweb.com/news/the-first-commerically-available-cd-album-player-released-30-years-ago-today"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0083",
+    "question": "Which country did Conchita Wurst represent when winning the 2014 Eurovision Song Contest?",
+    "answer": "Austria",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Germany",
+      "Denmark",
+      "Switzerland"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "It was Austria's first Eurovision win since Udo Jürgens won in 1966.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austria_in_the_Eurovision_Song_Contest_2014",
+      "https://eurovision.tv/story/conchita-to-rise-like-a-phoenix-for-austria",
+      "https://www.eurovision.com/eurovision-song-contest/copenhagen-2014/participants/conchita-wurst-1/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0084",
+    "question": "Which Spanish duo had a 1996 smash hit with \"Macarena\"?",
+    "answer": "Los del Río",
+    "acceptedAnswers": [
+      "Los del Rio"
+    ],
+    "wrongOptions": [
+      "Gipsy Kings",
+      "Los Lobos",
+      "Baccara"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The Bayside Boys remix spent 14 weeks at number one on the US Hot 100.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Macarena",
+      "https://www.history.com/this-day-in-history/August-3/the-macarena-begins-its-reign-atop-the-u-s-pop-charts",
+      "https://www.grammy.com/news/feature-remember-when-los-del-rio-macarena-take-over-us/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0085",
+    "question": "Which singer swept the four major Grammy categories at the 2020 ceremony when she was just 18?",
+    "answer": "Billie Eilish",
+    "acceptedAnswers": [
+      "Billie Eilish O'Connell"
+    ],
+    "wrongOptions": [
+      "Lizzo",
+      "Ariana Grande",
+      "Lana Del Rey"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "She was only the second act to win all four, after Christopher Cross in 1981.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/609225-first-female-artist-to-win-all-four-grammy-award-general-field-categories-at-a-si",
+      "https://theweek.com/speedreads/891746/2020-grammys-billie-eilish-becomes-2nd-artist-sweep-every-major-category",
+      "https://www.etonline.com/billie-eilish-sweeps-top-4-categories-at-2020-grammy-awards-140279"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0086",
+    "question": "In which year did Sony launch the first Walkman cassette player?",
+    "answer": "1979",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1975",
+      "1983",
+      "1987"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The first model, the TPS-L2, went on sale in Japan on 1 July 1979.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/TPS-L2",
+      "https://www.networkworld.com/article/784038/wireless-happy-birthday-the-walkman-turns-30.html",
+      "https://spectrum.ieee.org/consumer-electronics/gadgets/the-consumer-electronics-hall-of-fame-sony-walkman"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0087",
+    "question": "Which music file-sharing service, launched in 1999 by Shawn Fanning, let users swap MP3s?",
+    "answer": "Napster",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Kazaa",
+      "LimeWire",
+      "Pandora"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "The name was Fanning's own nickname.",
+    "sources": [
+      "https://www.britannica.com/topic/Napster",
+      "https://en.wikipedia.org/wiki/Napster",
+      "https://www.britannica.com/biography/Shawn-Fanning"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0088",
+    "question": "Which Swedish singer won Eurovision with \"Euphoria\" in 2012 and again with \"Tattoo\" in 2023?",
+    "answer": "Loreen",
+    "acceptedAnswers": [
+      "Lorine Talhaoui"
+    ],
+    "wrongOptions": [
+      "Zara Larsson",
+      "Robyn",
+      "Tove Lo"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "She became the first woman to win the contest twice and holds a Guinness World Record for it.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loreen",
+      "https://www.guinnessworldrecords.com/world-records/750392-most-wins-of-the-eurovision-song-contest-by-a-performer-female",
+      "https://udiscovermusic.com/news/sweden-loreen-eurovision-song-contest-winner-twice"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0089",
+    "question": "Which K-pop girl group became the first Korean act to headline the Coachella festival, in 2023?",
+    "answer": "BLACKPINK",
+    "acceptedAnswers": [
+      "Black Pink"
+    ],
+    "wrongOptions": [
+      "TWICE",
+      "Girls' Generation",
+      "Red Velvet"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "They first played Coachella in 2019 in a much lower slot on the bill.",
+    "sources": [
+      "https://www.hollywoodreporter.com/news/music-news/blackpink-make-history-headliner-coachella-2023-1235376218/",
+      "https://abc7.com/coachella-indio-blackpink-korean/13135070/",
+      "https://www.koreatimes.co.kr/www/art/2023/04/398_349176.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0090",
+    "question": "In which year did Mariah Carey's 1994 song \"All I Want for Christmas Is You\" first reach number one on the Billboard Hot 100?",
+    "answer": "2019",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1995",
+      "2008",
+      "2014"
+    ],
+    "category": "Music",
+    "difficulty": "medium",
+    "funFact": "It hit the top 25 years after release, giving her a record 19th number one.",
+    "sources": [
+      "https://www.cbsnews.com/news/all-i-want-for-christmas-is-you-by-mariah-carey-hits-billboards-top-100-for-first-time-ever-2019-12-17",
+      "https://www.fox5atlanta.com/news/mariah-careys-all-i-want-for-christmas-is-you-tops-hot-100-for-1st-time-25-years-after-its-debut",
+      "https://www.guinnessworldrecords.com/world-records/560633-highest-charting-holiday-christmas-new-year-song-on-the-us-hot-100-by-a-solo-ar"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0091",
+    "question": "Who won the very first Eurovision Song Contest in 1956, performing \"Refrain\" for Switzerland?",
+    "answer": "Lys Assia",
+    "acceptedAnswers": [
+      "Rosa Mina Schärer"
+    ],
+    "wrongOptions": [
+      "Corry Brokken",
+      "Teddy Scholten",
+      "Jacqueline Boyer"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "Only seven countries took part that year, and each one performed two songs.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Refrain_(Lys_Assia_song)",
+      "https://www.eurovision.com/stories/first-eurovision-winner-lys-assia/",
+      "https://www.guinnessworldrecords.com/world-records/772228-first-eurovision-song-contest-winner"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0092",
+    "question": "Which group's 1979 single \"Rapper's Delight\" became the first hip-hop record to reach the US Top 40?",
+    "answer": "The Sugarhill Gang",
+    "acceptedAnswers": [
+      "Sugarhill Gang",
+      "Sugar Hill Gang"
+    ],
+    "wrongOptions": [
+      "Grandmaster Flash and the Furious Five",
+      "Run-DMC",
+      "Public Enemy"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "The track's groove borrowed heavily from Chic's \"Good Times\".",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rapper%27s_Delight",
+      "https://www.britannica.com/topic/Rappers-Delight",
+      "https://www.history.com/this-day-in-history/january-5/the-sugarhill-gangs-rappers-delight-becomes-hip-hops-first-top-40-hit"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0093",
+    "question": "Which trio's 1992 TV debut with the song \"I Know\" is often seen as the start of modern K-pop?",
+    "answer": "Seo Taiji and Boys",
+    "acceptedAnswers": [
+      "Seotaiji and Boys",
+      "Seo Taiji & Boys"
+    ],
+    "wrongOptions": [
+      "H.O.T.",
+      "Sechs Kies",
+      "Shinhwa"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "The song fused rap, rock and techno, unlike the ballads that then dominated Korean pop.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seo_Taiji_and_Boys",
+      "https://www.scmp.com/lifestyle/k-pop/artists-celebrities/article/3174628/k-pop-was-born-april-1992-i-know-seo-taiji-boys",
+      "https://www.britannica.com/art/K-pop"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0094",
+    "question": "Which Jamaican group's 1968 single \"Do the Reggay\" is credited with giving the genre reggae its name?",
+    "answer": "Toots and the Maytals",
+    "acceptedAnswers": [
+      "The Maytals",
+      "Toots & the Maytals"
+    ],
+    "wrongOptions": [
+      "The Wailers",
+      "Black Uhuru",
+      "Third World"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "The song described a new dance, and its spelling \"Reggay\" later settled into reggae.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Do_the_Reggay",
+      "https://www.wordorigins.org/big-list-entries/reggae",
+      "https://past.jamaica-gleaner.com/article/entertainment/20160320/toots-instructs-do-reggay"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0095",
+    "question": "Before inventing Auto-Tune, engineer Andy Hildebrand worked in which industry, interpreting seismic data?",
+    "answer": "Oil and gas exploration",
+    "acceptedAnswers": [
+      "Oil exploration",
+      "Oil industry",
+      "Petroleum industry"
+    ],
+    "wrongOptions": [
+      "Aerospace engineering",
+      "Telecommunications",
+      "Mining safety"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "He has said the idea began when a dinner guest asked for a gadget that would help her sing in tune.",
+    "sources": [
+      "https://www.worldoil.com/magazine/2010/november-2010/columns/innovative-thinkers",
+      "https://www.pbs.org/wgbh/nova/article/hildebrand-auto-tune",
+      "https://venturebeat.com/business/how-an-oil-engineer-created-auto-tune-changed-the-music-industry/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0096",
+    "question": "Which duo won the first Grammy for rap performance in 1989 but boycotted the ceremony?",
+    "answer": "DJ Jazzy Jeff & The Fresh Prince",
+    "acceptedAnswers": [
+      "DJ Jazzy Jeff and the Fresh Prince",
+      "Jazzy Jeff and Will Smith"
+    ],
+    "wrongOptions": [
+      "Salt-N-Pepa",
+      "Beastie Boys",
+      "Eric B. & Rakim"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "They stayed away because the rap award was not being broadcast live on the telecast.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grammy_Award_for_Best_Rap_Performance",
+      "https://www.grammy.com/awards/categories/best-rap-performance/1989/",
+      "https://www.guinnessworldrecords.com/world-records/first-rap-awards"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0097",
+    "question": "How many countries shared first place in the 1969 Eurovision Song Contest?",
+    "answer": "Four",
+    "acceptedAnswers": [
+      "4"
+    ],
+    "wrongOptions": [
+      "Two",
+      "Three",
+      "Five"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "Spain, the UK, the Netherlands and France tied; tie-break rules were added the next year.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eurovision_Song_Contest_1969",
+      "https://www.eurovision.com/stories/madrid-1969-victory-spain-france-netherlands-united-kingdom/",
+      "https://eurovision.tv/story/fifty-years-since-four-way-tie-at-eurovision-1969"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0098",
+    "question": "What name did Fela Kuti give to his Lagos home and commune, which he declared independent of Nigeria?",
+    "answer": "Kalakuta Republic",
+    "acceptedAnswers": [
+      "Kalakuta"
+    ],
+    "wrongOptions": [
+      "Africa 70 Commune",
+      "Freetown Republic",
+      "Lagos Free State"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "Soldiers raided and burned the compound in 1977.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kalakuta_Republic",
+      "https://www.britannica.com/biography/Fela-Kuti",
+      "https://faroutmagazine.co.uk/kalakuta-republic-fela-kuti-revolutionary-military-rule/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0099",
+    "question": "Which Atlanta duo won Album of the Year at the 2004 Grammys with a double album made of two solo discs?",
+    "answer": "OutKast",
+    "acceptedAnswers": [
+      "Outkast",
+      "Andre 3000 and Big Boi"
+    ],
+    "wrongOptions": [
+      "Run the Jewels",
+      "Clipse",
+      "UGK"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "The album, Speakerboxxx/The Love Below, contains \"Hey Ya!\" and was effectively one solo record from each member.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Speakerboxxx/The_Love_Below",
+      "https://www.grammy.com/awards/categories/album-of-the-year/2004/",
+      "https://www.xxlmag.com/today-hip-hop-outkast-speakerboxxxthe-love-wins-album-year-46th-grammy-awards/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mus-0100",
+    "question": "Which sitar virtuoso composed the score for Satyajit Ray's 1955 film \"Pather Panchali\"?",
+    "answer": "Ravi Shankar",
+    "acceptedAnswers": [
+      "Pandit Ravi Shankar"
+    ],
+    "wrongOptions": [
+      "Zakir Hussain",
+      "Bismillah Khan",
+      "Hariprasad Chaurasia"
+    ],
+    "category": "Music",
+    "difficulty": "hard",
+    "funFact": "He later taught sitar to George Harrison of the Beatles.",
+    "sources": [
+      "https://www.britannica.com/biography/Ravi-Shankar",
+      "https://artsandculture.google.com/story/WAWRytZAJxkRJg",
+      "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/shankar-ravi-0"
+    ],
+    "timeSensitive": false
+  }
+]

@@ -1,0 +1,2073 @@
+[
+  {
+    "id": "mov-0001",
+    "question": "Which 1937 Disney release was the first full-length cel-animated feature film?",
+    "answer": "Snow White and the Seven Dwarfs",
+    "acceptedAnswers": [
+      "Snow White"
+    ],
+    "wrongOptions": [
+      "Pinocchio",
+      "Bambi",
+      "Fantasia"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Hollywood insiders reportedly dubbed it 'Disney's Folly' before release, doubting audiences would sit through a cartoon feature.",
+    "sources": [
+      "https://www.britannica.com/topic/Snow-White-and-the-Seven-Dwarfs-film-1937",
+      "https://www.history.com/articles/disney-snow-white-full-length-animated-feature-film"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0002",
+    "question": "What was the first feature film released by Pixar?",
+    "answer": "Toy Story",
+    "acceptedAnswers": [
+      "Toy Story (1995)"
+    ],
+    "wrongOptions": [
+      "A Bug's Life",
+      "Monsters, Inc.",
+      "Finding Nemo"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Released in 1995, it was also the first feature film made entirely with computer animation.",
+    "sources": [
+      "https://guinnessworldrecords.com/world-records/774361-first-pixar-film",
+      "https://www.oscars.org/collection-highlights/toy-story"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0003",
+    "question": "Which 1942 film features the line 'Here's looking at you, kid'?",
+    "answer": "Casablanca",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Gone with the Wind",
+      "Citizen Kane",
+      "The Maltese Falcon"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The line most people remember, 'Play it again, Sam', is never actually spoken in the film.",
+    "sources": [
+      "https://www.britannica.com/topic/Casablanca-film-by-Curtiz",
+      "https://www.bfi.org.uk/features/casablanca-75-why-were-still-quoting-hollywoods-most-quotable-film"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0004",
+    "question": "Which actor played Rhett Butler and spoke the line 'Frankly, my dear, I don't give a damn' in Gone with the Wind?",
+    "answer": "Clark Gable",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cary Grant",
+      "Humphrey Bogart",
+      "James Stewart"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The American Film Institute ranked the line number one on its list of the greatest movie quotes.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frankly,_my_dear,_I_don%27t_give_a_damn",
+      "https://nzherald.co.nz/lifestyle/frankly-my-dear-named-no1-movie-quote/VSCSUU7HWBR5CZZUIX7DYXGK7I"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0005",
+    "question": "In Citizen Kane, what object does the dying Charles Foster Kane's last word 'Rosebud' turn out to refer to?",
+    "answer": "A sled",
+    "acceptedAnswers": [
+      "Sled",
+      "His childhood sled",
+      "Sledge"
+    ],
+    "wrongOptions": [
+      "A snow globe",
+      "A pocket watch",
+      "A locket"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Orson Welles directed, co-wrote and starred in the film while still in his mid-twenties.",
+    "sources": [
+      "https://www.britannica.com/topic/Citizen-Kane",
+      "https://www.smithsonianmag.com/smithsonian-institution/lasting-riddles-orson-welles-revolutionary-film-citizen-kane-180977625/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0006",
+    "question": "Who directed the 1975 shark thriller Jaws?",
+    "answer": "Steven Spielberg",
+    "acceptedAnswers": [
+      "Spielberg"
+    ],
+    "wrongOptions": [
+      "George Lucas",
+      "Francis Ford Coppola",
+      "Brian De Palma"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The crew nicknamed the often-malfunctioning mechanical shark 'Bruce'.",
+    "sources": [
+      "https://www.britannica.com/topic/Jaws-film-by-Spielberg",
+      "https://www.bfi.org.uk/film/98b20662-5754-5b8a-8e69-38fbec0d85c2/jaws"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0007",
+    "question": "What did the crew reportedly use as the fake blood in the black-and-white shower scene of Hitchcock's Psycho?",
+    "answer": "Chocolate syrup",
+    "acceptedAnswers": [
+      "Chocolate sauce",
+      "Bosco chocolate syrup"
+    ],
+    "wrongOptions": [
+      "Ketchup",
+      "Beetroot juice",
+      "Red wine"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The shower sequence has roughly 78 camera setups and 52 cuts, yet lasts under a minute.",
+    "sources": [
+      "https://www.bfi.org.uk/interviews/psycho-shower-scene-alfred-hitchcock",
+      "https://www.history.com/news/psycho-shower-scene-hitchcock-tricks-fooled-censors"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0008",
+    "question": "Which actor says 'I'll be back' in the 1984 film The Terminator?",
+    "answer": "Arnold Schwarzenegger",
+    "acceptedAnswers": [
+      "Schwarzenegger",
+      "Arnie"
+    ],
+    "wrongOptions": [
+      "Sylvester Stallone",
+      "Bruce Willis",
+      "Jean-Claude Van Damme"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Made on a modest budget of a few million dollars, the film earned many times its cost and launched James Cameron's career.",
+    "sources": [
+      "https://www.bfi.org.uk/features/arnie-70-praise-terminator",
+      "https://catalog.afi.com/Film/57224-THE-TERMINATOR"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0009",
+    "question": "What make of car was turned into the time machine in Back to the Future?",
+    "answer": "DeLorean",
+    "acceptedAnswers": [
+      "DMC DeLorean",
+      "DeLorean DMC-12"
+    ],
+    "wrongOptions": [
+      "Ford Mustang",
+      "Chevrolet Corvette",
+      "Pontiac Firebird"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Real DeLoreans were built in a factory near Belfast in Northern Ireland.",
+    "sources": [
+      "https://www.britannica.com/topic/Back-to-the-Future",
+      "https://en.wikipedia.org/wiki/DeLorean_time_machine"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0010",
+    "question": "Which candy does young Elliott use to lure the alien in E.T. the Extra-Terrestrial?",
+    "answer": "Reese's Pieces",
+    "acceptedAnswers": [
+      "Reeses Pieces"
+    ],
+    "wrongOptions": [
+      "M&M's",
+      "Skittles",
+      "Smarties"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Spielberg's first choice was M&M's, but Mars declined, and Reese's Pieces sales soared after the film.",
+    "sources": [
+      "https://hersheyarchives.org/encyclopedia/reeses-pieces-e-ts-favorite-candy/",
+      "https://content.time.com/time/magazine/article/0,9171,922960,00.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0011",
+    "question": "Which Japanese director made Spirited Away, My Neighbor Totoro and Princess Mononoke?",
+    "answer": "Hayao Miyazaki",
+    "acceptedAnswers": [
+      "Miyazaki"
+    ],
+    "wrongOptions": [
+      "Akira Kurosawa",
+      "Katsuhiro Otomo",
+      "Satoshi Kon"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "He has announced his retirement several times, only to return and make more films.",
+    "sources": [
+      "https://www.britannica.com/biography/Miyazaki-Hayao",
+      "https://www.oscars.org/collection-highlights/hayao-miyazaki"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0012",
+    "question": "In Disney's The Lion King, what is the name of Simba's father?",
+    "answer": "Mufasa",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Scar",
+      "Timon",
+      "Rafiki"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The 1994 film was developed under the working title 'King of the Jungle'.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Lion-King-film-by-Allers-and-Minkoff",
+      "https://d23.com/disney-a-to-z/lion-king-the-film"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0013",
+    "question": "Who directed the 1972 crime classic The Godfather?",
+    "answer": "Francis Ford Coppola",
+    "acceptedAnswers": [
+      "Coppola",
+      "Francis Coppola"
+    ],
+    "wrongOptions": [
+      "Martin Scorsese",
+      "Brian De Palma",
+      "Sidney Lumet"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Paramount executives resisted casting Marlon Brando as Vito Corleone, though he won an Oscar for it.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Godfather-film-by-Coppola",
+      "https://www.smithsonianmag.com/smithsonian-institution/studio-executives-did-not-want-marlon-brando-for-the-title-role-in-the-godfather-180979732/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0014",
+    "question": "In which 1980 film does Darth Vader reveal he is Luke Skywalker's father?",
+    "answer": "The Empire Strikes Back",
+    "acceptedAnswers": [
+      "Empire Strikes Back",
+      "Star Wars: Episode V"
+    ],
+    "wrongOptions": [
+      "A New Hope",
+      "Return of the Jedi",
+      "The Phantom Menace"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The actual line is 'No, I am your father'; the popular 'Luke, I am your father' is a misquote.",
+    "sources": [
+      "https://www.lucasfilm.com/news/defining-moments-i-am-your-father/",
+      "https://www.mentalfloss.com/entertainment/movies/darth-vader-doesnt-say-luke-i-am-your-father"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0015",
+    "question": "Who directed the 1997 film Titanic?",
+    "answer": "James Cameron",
+    "acceptedAnswers": [
+      "Cameron"
+    ],
+    "wrongOptions": [
+      "Steven Spielberg",
+      "Ridley Scott",
+      "Peter Jackson"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Titanic won 11 Academy Awards, equalling the record previously set by Ben-Hur.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/march-23/james-camerons-titanic-wins-11-academy-awards",
+      "https://kids.britannica.com/students/article/James-Cameron/310543"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0016",
+    "question": "Which silent-film star created the bowler-hatted 'Little Tramp' character?",
+    "answer": "Charlie Chaplin",
+    "acceptedAnswers": [
+      "Chaplin",
+      "Charles Chaplin"
+    ],
+    "wrongOptions": [
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Stan Laurel"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The Tramp first appeared on screen in 1914, in a short called Kid Auto Races at Venice.",
+    "sources": [
+      "https://britannica.com/art/Little-Tramp",
+      "https://www.npr.org/2008/02/11/18659688/the-little-tramp-frequently-down-never-out"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0017",
+    "question": "Which actress played Holly Golightly in Breakfast at Tiffany's?",
+    "answer": "Audrey Hepburn",
+    "acceptedAnswers": [
+      "Hepburn"
+    ],
+    "wrongOptions": [
+      "Grace Kelly",
+      "Marilyn Monroe",
+      "Elizabeth Taylor"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Author Truman Capote reportedly wanted Marilyn Monroe, not Hepburn, for the role.",
+    "sources": [
+      "https://britannica.com/topic/Breakfast-at-Tiffanys-film-by-Edwards",
+      "https://catalog.afi.com/Film/22674-BREAKFAST-AT-TIFFANYS"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0018",
+    "question": "Which actor improvised the line 'Here's Johnny!' in The Shining?",
+    "answer": "Jack Nicholson",
+    "acceptedAnswers": [
+      "Nicholson"
+    ],
+    "wrongOptions": [
+      "Robert De Niro",
+      "Al Pacino",
+      "Dustin Hoffman"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The line was borrowed from the way Ed McMahon introduced Johnny Carson on The Tonight Show.",
+    "sources": [
+      "https://slashfilm.com/777419/the-improvised-line-in-the-shining-that-became-an-instant-classic",
+      "https://nofilmschool.com/jack-nicholson-iconic-shining-line"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0019",
+    "question": "In which 1976 Martin Scorsese film does Robert De Niro ask his mirror reflection 'You talkin' to me?'",
+    "answer": "Taxi Driver",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Raging Bull",
+      "Mean Streets",
+      "Goodfellas"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Scorsese has said De Niro improvised the famous mirror scene.",
+    "sources": [
+      "https://uk.news.yahoo.com/martin-scorsese-says-robert-niro-015221072.html",
+      "https://www.mentalfloss.com/entertainment/movies/robert-de-niro-improvised-taxi-driver-line"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0020",
+    "question": "Which actor first played archaeologist Indiana Jones in Raiders of the Lost Ark?",
+    "answer": "Harrison Ford",
+    "acceptedAnswers": [
+      "Ford"
+    ],
+    "wrongOptions": [
+      "Kurt Russell",
+      "Mel Gibson",
+      "Michael Douglas"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Tom Selleck was first cast but was contractually tied to the TV series Magnum, P.I.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/688187/Raiders-of-the-Lost-Ark",
+      "https://www.lucasfilm.com/productions/raiders-of-the-lost-ark/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0021",
+    "question": "In L. Frank Baum's original Oz novel, what colour were Dorothy's magic shoes?",
+    "answer": "Silver",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ruby red",
+      "Gold",
+      "Emerald green"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The shoes were changed to ruby for the 1939 film to stand out against the yellow brick road in Technicolor.",
+    "sources": [
+      "https://americanhistory.si.edu/press/fact-sheets/ruby-slippers",
+      "https://www.smithsonianmag.com/arts-culture/for-those-ruby-red-slippers-theres-no-place-like-home-130170740/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0022",
+    "question": "Which Japanese director made Seven Samurai (1954)?",
+    "answer": "Akira Kurosawa",
+    "acceptedAnswers": [
+      "Kurosawa"
+    ],
+    "wrongOptions": [
+      "Yasujiro Ozu",
+      "Kenji Mizoguchi",
+      "Hiroshi Teshigahara"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Hollywood remade it as the western The Magnificent Seven in 1960.",
+    "sources": [
+      "https://britannica.com/topic/Seven-Samurai",
+      "https://www.britannica.com/topic/The-Magnificent-Seven"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0023",
+    "question": "Which director of Grave of the Fireflies co-founded Studio Ghibli alongside Hayao Miyazaki?",
+    "answer": "Isao Takahata",
+    "acceptedAnswers": [
+      "Takahata"
+    ],
+    "wrongOptions": [
+      "Mamoru Oshii",
+      "Satoshi Kon",
+      "Makoto Shinkai"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Grave of the Fireflies and My Neighbor Totoro opened together as a double bill in Japan in 1988.",
+    "sources": [
+      "https://www.britannica.com/money/Studio-Ghibli",
+      "https://tcm.com/tcmdb/person/188398%7C0/Isao-Takahata"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0024",
+    "question": "Which film was Pixar's second feature, released in 1998?",
+    "answer": "A Bug's Life",
+    "acceptedAnswers": [
+      "A Bugs Life"
+    ],
+    "wrongOptions": [
+      "Toy Story 2",
+      "Monsters, Inc.",
+      "Finding Nemo"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "DreamWorks released a similar insect-themed film, Antz, about two months earlier in 1998.",
+    "sources": [
+      "https://www.britannica.com/topic/A-Bugs-Life",
+      "https://d23.com/this-day/a-bugs-life-is-released/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0025",
+    "question": "In Disney's Fantasia (1940), Mickey Mouse stars in a segment set to which piece of music?",
+    "answer": "The Sorcerer's Apprentice",
+    "acceptedAnswers": [
+      "Sorcerer's Apprentice",
+      "L'apprenti sorcier"
+    ],
+    "wrongOptions": [
+      "The Nutcracker Suite",
+      "Night on a Bald Mountain",
+      "The Rite of Spring"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Fantasia was among the first commercial films to use multichannel stereo sound, called Fantasound.",
+    "sources": [
+      "https://www.britannica.com/topic/Fantasia-film",
+      "https://www.classical-music.com/features/tv-and-film-music/disneys-fantasia-all-the-pieces-of-classical-music-featured-in-the-animated-film/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0026",
+    "question": "Which German director made the 1927 silent science-fiction film Metropolis?",
+    "answer": "Fritz Lang",
+    "acceptedAnswers": [
+      "Lang"
+    ],
+    "wrongOptions": [
+      "F. W. Murnau",
+      "G. W. Pabst",
+      "Robert Wiene"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Its robot Maria is one of cinema's earliest robot characters and influenced later designs such as C-3PO.",
+    "sources": [
+      "https://www.britannica.com/topic/Metropolis-film-1927",
+      "https://www.bfi.org.uk/film/bda6ff8a-ed7e-5942-980d-c2910c0120ec"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0027",
+    "question": "Which 1927 film is credited as the first feature-length movie with synchronized dialogue?",
+    "answer": "The Jazz Singer",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sunrise",
+      "Wings",
+      "The General"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Star Al Jolson's ad-libbed line 'You ain't heard nothin' yet!' helped end the silent era.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Jazz-Singer-film-1927",
+      "https://historyofinformation.com/detail.php?entryid=3522"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0028",
+    "question": "In which city did the Lumière brothers hold their first public paid film screening in December 1895?",
+    "answer": "Paris",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Lyon",
+      "London",
+      "New York"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The show took place in the basement of the Grand Café, and the audience paid one franc each.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/first-commercial-movie-screened",
+      "https://www.nationalgeographic.com/history/history-magazine/article/creation-of-the-motion-picture-lumiere-brothers"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0029",
+    "question": "Which Italian director made The Good, the Bad and the Ugly (1966)?",
+    "answer": "Sergio Leone",
+    "acceptedAnswers": [
+      "Leone"
+    ],
+    "wrongOptions": [
+      "Sergio Corbucci",
+      "Federico Fellini",
+      "Dario Argento"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Ennio Morricone's theme famously imitates the howl of a coyote.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Good-the-Bad-and-the-Ugly",
+      "https://www.bfi.org.uk/lists/ennio-morricone-10-scores"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0030",
+    "question": "Which Italian director made La Dolce Vita (1960)?",
+    "answer": "Federico Fellini",
+    "acceptedAnswers": [
+      "Fellini"
+    ],
+    "wrongOptions": [
+      "Luchino Visconti",
+      "Michelangelo Antonioni",
+      "Vittorio De Sica"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "A photographer character named Paparazzo gave the English language the word 'paparazzi'.",
+    "sources": [
+      "https://www.britannica.com/topic/La-Dolce-Vita",
+      "https://www.festival-cannes.com/en/films/la-dolce-vita"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0031",
+    "question": "Which Indian director made Pather Panchali (1955), the first film of the Apu Trilogy?",
+    "answer": "Satyajit Ray",
+    "acceptedAnswers": [
+      "Ray"
+    ],
+    "wrongOptions": [
+      "Ritwik Ghatak",
+      "Raj Kapoor",
+      "Guru Dutt"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Ray reportedly pawned his wife's jewellery to help fund the shoot.",
+    "sources": [
+      "https://www.britannica.com/topic/Pather-Panchali",
+      "https://www.bfi.org.uk/film/bfbb9ef1-1b2c-58fd-b030-4f50c4827d91/pather-panchali"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0032",
+    "question": "Which 1975 Hindi action-adventure film featured the bandit villain Gabbar Singh?",
+    "answer": "Sholay",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Mother India",
+      "Deewaar",
+      "Mughal-e-Azam"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "It reportedly ran for more than five years in one Mumbai cinema.",
+    "sources": [
+      "https://britannica.com/topic/Sholay-Indian-motion-picture",
+      "https://indiancinema.sites.uiowa.edu/sholay"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0033",
+    "question": "Which 1988 Japanese anime film, set in Neo-Tokyo, was directed by Katsuhiro Otomo?",
+    "answer": "Akira",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ghost in the Shell",
+      "Perfect Blue",
+      "Princess Mononoke"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Otomo adapted his own manga, and the film helped introduce anime to Western audiences.",
+    "sources": [
+      "https://sf-encyclopedia.com/entry/akira",
+      "https://www.denofgeek.com/culture/akira-revisiting-katsuhiro-otomos-anime-classic/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0034",
+    "question": "Which actor played dance instructor Johnny Castle in Dirty Dancing?",
+    "answer": "Patrick Swayze",
+    "acceptedAnswers": [
+      "Swayze"
+    ],
+    "wrongOptions": [
+      "Tom Cruise",
+      "John Travolta",
+      "Kevin Bacon"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Swayze co-wrote and sang the film's song 'She's Like the Wind'.",
+    "sources": [
+      "https://catalog.afi.com/Catalog/moviedetails/57603",
+      "https://entertainment.time.com/2010/12/03/top-10-movie-dance-scenes/slide/no-one-puts-baby-in-the-corner-in-dirty-dancing/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0035",
+    "question": "Which actor played football star Rod Tidwell and shouted 'Show me the money!' in Jerry Maguire?",
+    "answer": "Cuba Gooding Jr.",
+    "acceptedAnswers": [
+      "Cuba Gooding Jr",
+      "Cuba Gooding"
+    ],
+    "wrongOptions": [
+      "Denzel Washington",
+      "Wesley Snipes",
+      "Samuel L. Jackson"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The role won him the Academy Award for Best Supporting Actor.",
+    "sources": [
+      "https://www.tcm.com/articles/70917/jerry-maguire",
+      "https://entertainment.time.com/2009/11/02/top-10-cameron-crowe-moments/slide/show-me-the-money-jerry-maguire/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0036",
+    "question": "Which 1991 Disney film became the first animated feature nominated for the Best Picture Oscar?",
+    "answer": "Beauty and the Beast",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "The Little Mermaid",
+      "Aladdin",
+      "The Lion King"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "It lost the top prize to The Silence of the Lambs.",
+    "sources": [
+      "https://www.britannica.com/topic/Beauty-and-the-Beast-animated-film-by-Trousdale",
+      "https://thewaltdisneycompany.com/news/beauty-and-the-beast-35th-anniversary/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0037",
+    "question": "In Ingmar Bergman's The Seventh Seal, who does the knight challenge to a game of chess?",
+    "answer": "Death",
+    "acceptedAnswers": [
+      "The Grim Reaper"
+    ],
+    "wrongOptions": [
+      "The Devil",
+      "A priest",
+      "A court jester"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The chess scene has been parodied in films including Bill & Ted's Bogus Journey.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Seventh-Seal",
+      "https://www.bfi.org.uk/features/7-reasons-seventh-seal-ingmar-bergman"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0038",
+    "question": "Which actor starred in and co-directed Singin' in the Rain (1952)?",
+    "answer": "Gene Kelly",
+    "acceptedAnswers": [
+      "Kelly"
+    ],
+    "wrongOptions": [
+      "Fred Astaire",
+      "Frank Sinatra",
+      "Bing Crosby"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Kelly reportedly shot the famous title number while suffering from a fever.",
+    "sources": [
+      "https://www.britannica.com/topic/Singin-in-the-Rain-film-1952",
+      "https://ebsco.com/research-starters/music/singin-rain-film"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0039",
+    "question": "Which 1928 short, with synchronized sound, introduced Mickey Mouse to the wider public?",
+    "answer": "Steamboat Willie",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "The Skeleton Dance",
+      "Flowers and Trees",
+      "Three Little Pigs"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Walt Disney himself provided Mickey's early squeaky voice.",
+    "sources": [
+      "https://www.britannica.com/topic/Steamboat-Willie",
+      "https://www.moma.org/collection/works/302797"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0040",
+    "question": "In Kiki's Delivery Service, what kind of animal is Kiki's talking companion Jiji?",
+    "answer": "A black cat",
+    "acceptedAnswers": [
+      "Cat",
+      "Black cat"
+    ],
+    "wrongOptions": [
+      "A raven",
+      "An owl",
+      "A dog"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The film is based on a 1985 children's novel by Eiko Kadono.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kiki%27s_Delivery_Service",
+      "https://www.nippon.com/en/articles/-/57316"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0041",
+    "question": "Studio Ghibli's name comes from the nickname of which Italian aircraft?",
+    "answer": "Caproni Ca.309",
+    "acceptedAnswers": [
+      "Caproni Ca 309",
+      "Ca.309 Ghibli"
+    ],
+    "wrongOptions": [
+      "Savoia-Marchetti SM.79",
+      "Macchi C.202 Folgore",
+      "Fiat G.50"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Ghibli is a Libyan Arabic word for a hot desert wind, which Miyazaki hoped would 'blow a wind through the anime industry'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Caproni_Ca.309",
+      "https://www.focus.it/cultura/curiosita/ghibli-studio-stile-aereo-caproni-Miyazaki"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0042",
+    "question": "Which German director made the 1922 vampire film Nosferatu, an unauthorized take on Dracula?",
+    "answer": "F. W. Murnau",
+    "acceptedAnswers": [
+      "Murnau",
+      "Friedrich Wilhelm Murnau"
+    ],
+    "wrongOptions": [
+      "Fritz Lang",
+      "Robert Wiene",
+      "Carl Theodor Dreyer"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Bram Stoker's widow sued and a court ordered all copies destroyed, but some survived.",
+    "sources": [
+      "https://www.britannica.com/topic/Nosferatu",
+      "https://mentalfloss.com/article/505079/how-nosferatu-ripped-dracula-and-became-plagiarism-success-story"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0043",
+    "question": "Which Soviet director made Battleship Potemkin (1925), famous for its Odessa Steps sequence?",
+    "answer": "Sergei Eisenstein",
+    "acceptedAnswers": [
+      "Eisenstein"
+    ],
+    "wrongOptions": [
+      "Dziga Vertov",
+      "Vsevolod Pudovkin",
+      "Andrei Tarkovsky"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "The massacre on the Odessa Steps was dramatized for the film and is not documented as a historical event.",
+    "sources": [
+      "https://www.britannica.com/topic/Battleship-Potemkin",
+      "https://www.sensesofcinema.com/2000/cteq/potemkin/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0044",
+    "question": "Which Japanese director made Tokyo Story (1953)?",
+    "answer": "Yasujiro Ozu",
+    "acceptedAnswers": [
+      "Ozu",
+      "Yasujirō Ozu"
+    ],
+    "wrongOptions": [
+      "Kenji Mizoguchi",
+      "Mikio Naruse",
+      "Nagisa Oshima"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "It topped the 2012 Sight and Sound directors' poll of the greatest films ever made.",
+    "sources": [
+      "https://www.bfi.org.uk/film/65edaa59-6546-57b5-9fa3-9409f93d1383",
+      "https://www.moma.org/collection/works/300675"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0045",
+    "question": "Which instrument, played by Anton Karas, provides the entire score of The Third Man (1949)?",
+    "answer": "Zither",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Accordion",
+      "Harpsichord",
+      "Mandolin"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Director Carol Reed reportedly discovered Karas playing in a Vienna wine tavern.",
+    "sources": [
+      "https://www.classicfm.com/composers/karas/music/the-third-man/",
+      "https://www.bfi.org.uk/film/66989662-47c2-5fc6-9085-b0107ca99723/the-third-man"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0046",
+    "question": "For candlelit scenes in Barry Lyndon, Kubrick used ultra-fast f/0.7 lenses originally developed for which organisation's space program?",
+    "answer": "NASA",
+    "acceptedAnswers": [
+      "National Aeronautics and Space Administration"
+    ],
+    "wrongOptions": [
+      "The US Air Force",
+      "The Soviet space program",
+      "The British Royal Navy"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Zeiss made the lenses for NASA's Apollo program in the 1960s; of the ten built, Kubrick got three. The far-side-of-the-Moon story is a myth.",
+    "sources": [
+      "https://www.digitalcameraworld.com/news/nasa-designed-lens-used-by-stanley-kubrick-on-display-at-zeiss-muesum",
+      "https://www.zeiss.com/photonics-and-optics/en/home/content/newsroom/news-overview/2022/zeiss-planar-07-50.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0047",
+    "question": "Which Soviet director made the 1979 film Stalker?",
+    "answer": "Andrei Tarkovsky",
+    "acceptedAnswers": [
+      "Tarkovsky"
+    ],
+    "wrongOptions": [
+      "Sergei Parajanov",
+      "Elem Klimov",
+      "Nikita Mikhalkov"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Much of the first footage was reportedly ruined in processing, so Tarkovsky re-shot the film.",
+    "sources": [
+      "https://www.bfi.org.uk/film/0ee193c2-080e-5ff8-9d4b-842cffd8e53a",
+      "https://www.criterion.com/current/posts/4739-stalker-meaning-and-making"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0048",
+    "question": "Which 1986 Pixar short by John Lasseter features the hopping desk lamp that later appeared in Pixar's logo?",
+    "answer": "Luxo Jr.",
+    "acceptedAnswers": [
+      "Luxo Jr",
+      "Luxo Junior"
+    ],
+    "wrongOptions": [
+      "Tin Toy",
+      "Knick Knack",
+      "Red's Dream"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "It was the first computer-animated film to be nominated for an Oscar.",
+    "sources": [
+      "https://computerhistory.org/blog/pixars-luxo-jr/",
+      "https://Pixar.com/our-story-pixar"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0049",
+    "question": "Which 1986 film was the first one released after Studio Ghibli was founded?",
+    "answer": "Castle in the Sky",
+    "acceptedAnswers": [
+      "Laputa: Castle in the Sky",
+      "Laputa"
+    ],
+    "wrongOptions": [
+      "My Neighbor Totoro",
+      "Nausicaa of the Valley of the Wind",
+      "Kiki's Delivery Service"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Nausicaa (1984) is often counted as a Ghibli film but was made before the studio existed.",
+    "sources": [
+      "https://www.britannica.com/money/Studio-Ghibli",
+      "https://www.slashfilm.com/1613566/nausicaa-of-the-valley-of-the-wind-studio-ghibli-success"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0050",
+    "question": "What was the title of Charlie Chaplin's 1940 first full talking film, a satire of Hitler?",
+    "answer": "The Great Dictator",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Modern Times",
+      "City Lights",
+      "Monsieur Verdoux"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Chaplin played both the dictator Adenoid Hynkel and a Jewish barber.",
+    "sources": [
+      "https://www.britannica.com/EBchecked/topic/243180/The-Great-Dictator",
+      "https://www.npr.org/2025/10/15/nx-s1-5554555/the-great-dictator-charlie-chaplin-anniversary-hitler"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0051",
+    "question": "Which South Korean film made history in 2020 as the first non-English-language movie to win the Best Picture Oscar?",
+    "answer": "Parasite",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Oldboy",
+      "Train to Busan",
+      "Burning"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Parasite had already won the Palme d'Or at Cannes in 2019, the first Korean film to do so.",
+    "sources": [
+      "https://www.pbs.org/newshour/arts/parasite-becomes-first-non-english-language-film-to-win-best-picture-oscar",
+      "https://www.cbsnews.com/news/oscars-2020-parasite-makes-history-as-first-foreign-film-to-win-best-picture-academy-award-today-2020-02-09"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0052",
+    "question": "Which actor won a posthumous Oscar for playing the Joker in The Dark Knight?",
+    "answer": "Heath Ledger",
+    "acceptedAnswers": [
+      "Ledger"
+    ],
+    "wrongOptions": [
+      "Jared Leto",
+      "Joaquin Phoenix",
+      "Jack Nicholson"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Ledger's win was the first acting Oscar for a performance in a comic-book-based film, according to Guinness World Records.",
+    "sources": [
+      "https://www.britannica.com/biography/Heath-Ledger",
+      "https://www.guinnessworldrecords.com/world-records/744071-first-actor-playing-a-comic-book-character-to-win-an-oscar"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0053",
+    "question": "What is the name of the fictional African nation that is home to Marvel's Black Panther?",
+    "answer": "Wakanda",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Zamunda",
+      "Genovia",
+      "Latveria"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Wakanda debuted in a 1966 Fantastic Four comic, alongside the first appearance of Black Panther himself.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wakanda",
+      "https://marvel.com/places-locations/wakanda"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0054",
+    "question": "Bollywood, the Hindi-language film industry, is mainly based in which Indian city?",
+    "answer": "Mumbai",
+    "acceptedAnswers": [
+      "Bombay"
+    ],
+    "wrongOptions": [
+      "Chennai",
+      "Kolkata",
+      "New Delhi"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The name Bollywood blends 'Bombay', Mumbai's former name, with 'Hollywood'.",
+    "sources": [
+      "https://britannica.com/topic/Bollywood-film-industry-India",
+      "https://en.wikipedia.org/wiki/Bollywood"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0055",
+    "question": "The Nollywood film industry takes its name from, and is centred in, which African country?",
+    "answer": "Nigeria",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Ghana",
+      "Kenya",
+      "South Africa"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Nollywood is often ranked among the world's largest film industries by number of releases each year.",
+    "sources": [
+      "https://britannica.com/topic/Nollywood",
+      "https://en.wikipedia.org/wiki/Nollywood"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0056",
+    "question": "What is the name of the top prize awarded at the Cannes Film Festival?",
+    "answer": "Palme d'Or",
+    "acceptedAnswers": [
+      "Golden Palm",
+      "Palme d Or"
+    ],
+    "wrongOptions": [
+      "Golden Lion",
+      "Golden Bear",
+      "Golden Shell"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "It was introduced in 1955, but from 1964 to 1974 the top prize reverted to the name Grand Prix.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Palme_d'Or",
+      "https://www.festival-cannes.com/en/festival/history-of-the-official-selection/palme-dor"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0057",
+    "question": "What is the name of the top prize at the Berlin International Film Festival?",
+    "answer": "Golden Bear",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Golden Lion",
+      "Golden Leopard",
+      "Palme d'Or"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The bear on the trophy comes from the heraldic animal on Berlin's coat of arms.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Golden_Bear",
+      "https://www.berlinale.de/en/festival/awards-and-juries/international-jury.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0058",
+    "question": "Which 2003 fantasy epic tied the record for most Oscars ever won by a single film, with 11?",
+    "answer": "The Lord of the Rings: The Return of the King",
+    "acceptedAnswers": [
+      "Return of the King",
+      "LOTR Return of the King",
+      "The Return of the King"
+    ],
+    "wrongOptions": [
+      "Avatar",
+      "Gladiator",
+      "The Aviator"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "It won every one of its 11 nominations, a perfect sweep that no other 11-win film has matched.",
+    "sources": [
+      "https://www.npr.org/2004/03/01/1724892/rings-sweeps-oscars-with-11-wins",
+      "https://abcnews.go.com/Entertainment/Oscars2005/lord-rings-wins-11-oscars/story?id=116560"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0059",
+    "question": "Which composer scored Christopher Nolan's Inception, including its booming horn blasts?",
+    "answer": "Hans Zimmer",
+    "acceptedAnswers": [
+      "Zimmer"
+    ],
+    "wrongOptions": [
+      "John Williams",
+      "Howard Shore",
+      "Ludwig Goransson"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The film's brassy fanfare resembles a slowed-down version of Edith Piaf's 'Non, je ne regrette rien', which Zimmer wove into the score.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inception_(soundtrack)",
+      "https://screendaily.com/hans-zimmer-composer-inception/5021864.article"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0060",
+    "question": "Which film directed by Christopher Nolan won Best Picture at the Oscars held in March 2024?",
+    "answer": "Oppenheimer",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Barbie",
+      "Poor Things",
+      "Killers of the Flower Moon"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "It was Nolan's first Oscar win for directing, and the film took home seven statuettes in total.",
+    "sources": [
+      "https://fortune.com/2024/03/11/oppenheimer-dominates-academy-awards-7-oscars-hollywood-old-guard-laps-streaming-companies/",
+      "https://newsletter.oscars.org/features/96th-oscars-full-winners-list-2024"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0061",
+    "question": "Which 2008 film kicked off the Marvel Cinematic Universe?",
+    "answer": "Iron Man",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "The Incredible Hulk",
+      "Thor",
+      "Captain America: The First Avenger"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "A post-credits scene had Samuel L. Jackson's Nick Fury mention the 'Avengers Initiative', teasing the shared universe.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Iron_man_(film)",
+      "https://collider.com/iron-man-movie-mcu/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0062",
+    "question": "At the 2017 Academy Awards, which film was wrongly announced as Best Picture before Moonlight was declared the real winner?",
+    "answer": "La La Land",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Arrival",
+      "Hidden Figures",
+      "Manchester by the Sea"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Presenters Warren Beatty and Faye Dunaway had been handed the wrong envelope, which was the Best Actress card.",
+    "sources": [
+      "https://abc7.com/entertainment/a-look-back-at-2017s-oscars-moonlight-envelope-mistake/3175042/",
+      "https://www.snopes.com/2017/02/27/oscars-mix-up/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0063",
+    "question": "Which Indian composer won two Oscars in one night for Slumdog Millionaire?",
+    "answer": "A. R. Rahman",
+    "acceptedAnswers": [
+      "AR Rahman",
+      "Rahman",
+      "A.R. Rahman"
+    ],
+    "wrongOptions": [
+      "Pritam",
+      "Shankar Mahadevan",
+      "Amit Trivedi"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "His Best Original Song win for 'Jai Ho' was shared with lyricist Gulzar.",
+    "sources": [
+      "https://www.deseret.com/2009/2/23/20303493/slumdog-composer-rahman-wins-2-oscars/",
+      "https://www.bmi.com/news/entry/a.r._rahman_sweeps_oscars"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0064",
+    "question": "Which Mexican filmmaker directed the dark fantasy Pan's Labyrinth?",
+    "answer": "Guillermo del Toro",
+    "acceptedAnswers": [
+      "Del Toro"
+    ],
+    "wrongOptions": [
+      "Alfonso Cuaron",
+      "Alejandro Gonzalez Inarritu",
+      "Carlos Reygadas"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Del Toro later won the Best Director Oscar for The Shape of Water.",
+    "sources": [
+      "https://britannica.com/topic/Pans-Labyrinth",
+      "https://www.britannica.com/biography/Guillermo-del-Toro"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0065",
+    "question": "Which singer won the Oscar for Best Original Song for the James Bond theme 'Skyfall'?",
+    "answer": "Adele",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Tina Turner",
+      "Shirley Bassey",
+      "Billie Eilish"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "It was the first Bond theme ever to win an Oscar, according to Guinness World Records.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/108160-first-bond-theme-to-win-an-oscar",
+      "https://en.wikipedia.org/wiki/Skyfall_(song)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0066",
+    "question": "Who directed the 2023 hit film Barbie?",
+    "answer": "Greta Gerwig",
+    "acceptedAnswers": [
+      "Gerwig"
+    ],
+    "wrongOptions": [
+      "Sofia Coppola",
+      "Kathryn Bigelow",
+      "Jane Campion"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Barbie became the first film directed solely by a woman to gross over a billion dollars worldwide.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barbie_(film)",
+      "https://eb.com/topic/Barbie-film"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0067",
+    "question": "In which country was Peter Jackson's Lord of the Rings trilogy mostly filmed?",
+    "answer": "New Zealand",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Australia",
+      "Ireland",
+      "Canada"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The Hobbiton set was built on a working sheep farm near Matamata and is now a tourist attraction.",
+    "sources": [
+      "https://www.newzealand.com/us/feature/the-lord-of-the-rings-trilogy-filming-locations/",
+      "https://en.wikivoyage.org/wiki/Lord_of_the_Rings_tourism"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0068",
+    "question": "Which British actor played Harry Potter in all eight film adaptations?",
+    "answer": "Daniel Radcliffe",
+    "acceptedAnswers": [
+      "Radcliffe"
+    ],
+    "wrongOptions": [
+      "Rupert Grint",
+      "Tom Felton",
+      "Eddie Redmayne"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "He was cast at age 11, partly thanks to his role as young David Copperfield in a BBC adaptation.",
+    "sources": [
+      "https://www.britannica.com/biography/Daniel-Radcliffe",
+      "https://en.wikipedia.org/wiki/Daniel_Radcliffe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0069",
+    "question": "Which Australian actor won the Best Actor Oscar for playing Maximus in Gladiator?",
+    "answer": "Russell Crowe",
+    "acceptedAnswers": [
+      "Crowe"
+    ],
+    "wrongOptions": [
+      "Mel Gibson",
+      "Hugh Jackman",
+      "Eric Bana"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "Gladiator also won Best Picture and three other Oscars, five in all.",
+    "sources": [
+      "https://www.britannica.com/topic/Gladiator-film-by-Scott",
+      "https://abcnews.go.com/Entertainment/story?id=107726"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0070",
+    "question": "Which actor played Captain Jack Sparrow in the Pirates of the Caribbean films?",
+    "answer": "Johnny Depp",
+    "acceptedAnswers": [
+      "Depp"
+    ],
+    "wrongOptions": [
+      "Orlando Bloom",
+      "Geoffrey Rush",
+      "Russell Brand"
+    ],
+    "category": "Movies",
+    "difficulty": "easy",
+    "funFact": "The role earned Depp his first Oscar nomination, for Best Actor, in 2004.",
+    "sources": [
+      "https://www.britannica.com/topic/Pirates-of-the-Caribbean-The-Curse-of-the-Black-Pearl",
+      "https://en.wikipedia.org/wiki/List_of_accolades_received_by_the_Pirates_of_the_Caribbean_film_series"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0071",
+    "question": "For which 2022 multiverse film did Michelle Yeoh become the first Asian Best Actress Oscar winner?",
+    "answer": "Everything Everywhere All at Once",
+    "acceptedAnswers": [
+      "Everything Everywhere All At Once",
+      "EEAAO"
+    ],
+    "wrongOptions": [
+      "Crouching Tiger, Hidden Dragon",
+      "Crazy Rich Asians",
+      "Tar"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The film won seven Oscars in total, including Best Picture.",
+    "sources": [
+      "https://www.npr.org/2023/03/12/1158764789/michelle-yeoh-best-actress-oscar-everything-everywhere-all-at-once",
+      "https://www.nbcnews.com/news/asian-america/michelle-yeoh-becomes-first-asian-win-best-actress-oscar-rcna73582"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0072",
+    "question": "Which South Korean director's revenge thriller Oldboy won the Grand Prix at Cannes in 2004?",
+    "answer": "Park Chan-wook",
+    "acceptedAnswers": [
+      "Park Chanwook"
+    ],
+    "wrongOptions": [
+      "Bong Joon-ho",
+      "Kim Ki-duk",
+      "Lee Chang-dong"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Quentin Tarantino was president of the Cannes jury that year.",
+    "sources": [
+      "https://www.festival-cannes.com/en/medialibrary/grand-prix-old-boy-de-park-chan-wook/",
+      "https://en.wikipedia.org/wiki/2004_Cannes_Film_Festival"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0073",
+    "question": "Which French director won the 2021 Palme d'Or for Titane, only the second woman ever to win it?",
+    "answer": "Julia Ducournau",
+    "acceptedAnswers": [
+      "Ducournau"
+    ],
+    "wrongOptions": [
+      "Celine Sciamma",
+      "Agnes Varda",
+      "Justine Triet"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The first woman to win was Jane Campion, for The Piano in 1993.",
+    "sources": [
+      "https://www.aljazeera.com/news/2021/7/18/titane-wins-top-cannes-award-second-ever-for-female-director",
+      "https://www.rogerebert.com/festivals/cannes-2021-titane-wins-palme-dor"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0074",
+    "question": "Who became the first woman to win the Best Director Oscar, for The Hurt Locker?",
+    "answer": "Kathryn Bigelow",
+    "acceptedAnswers": [
+      "Bigelow"
+    ],
+    "wrongOptions": [
+      "Jane Campion",
+      "Sofia Coppola",
+      "Lina Wertmuller"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "She beat her ex-husband James Cameron, nominated for Avatar, to take the award.",
+    "sources": [
+      "https://www.britannica.com/biography/Kathryn-Bigelow",
+      "https://www.history.com/this-day-in-history/kathryn-bigelow-becomes-the-first-female-director-to-win-an-oscar"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0075",
+    "question": "Which Telugu-language Indian film featured 'Naatu Naatu', the first song from an Indian film to win the Best Original Song Oscar?",
+    "answer": "RRR",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Baahubali",
+      "Dangal",
+      "Lagaan"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The song was composed by M. M. Keeravani with lyrics by Chandrabose.",
+    "sources": [
+      "https://www.npr.org/2023/03/12/1161379659/rrr-naatu-naatu-best-original-song-oscar",
+      "https://www.aljazeera.com/news/2023/3/13/india-celebrates-as-rrr-song-the-elephant-whisperers-win-oscar"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0076",
+    "question": "Which Mexican director won the Best Director Oscar in consecutive years for Birdman and The Revenant?",
+    "answer": "Alejandro Gonzalez Inarritu",
+    "acceptedAnswers": [
+      "Alejandro G. Inarritu",
+      "Inarritu",
+      "Alejandro Gonzalez Iñárritu",
+      "Iñárritu"
+    ],
+    "wrongOptions": [
+      "Guillermo del Toro",
+      "Alfonso Cuaron",
+      "Carlos Cuaron"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Alfonso Cuarón had won for Gravity just before, giving Mexican directors three straight Best Director wins.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu",
+      "https://www.nbcnews.com/news/latino/oscars-2016-mexican-filmmakers-take-home-big-awards-again-n526876"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0077",
+    "question": "Which French musician composed the accordion-and-piano score for the 2001 film Amelie?",
+    "answer": "Yann Tiersen",
+    "acceptedAnswers": [
+      "Tiersen"
+    ],
+    "wrongOptions": [
+      "Alexandre Desplat",
+      "Michel Legrand",
+      "Ennio Morricone"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Much of the score reused pieces from his earlier albums, including the waltz that became the film's signature tune.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Am%C3%A9lie_(soundtrack)",
+      "https://encyclopedia.com/education/news-wires-white-papers-and-books/tiersen-yann"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0078",
+    "question": "Which mostly silent, black-and-white French film won Best Picture at the Oscars in 2012?",
+    "answer": "The Artist",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Hugo",
+      "Amelie",
+      "The Intouchables"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "It was the first mostly silent Best Picture winner since Wings took the very first award in 1929.",
+    "sources": [
+      "https://www.britannica.com/topic/The-Artist",
+      "https://www.npr.org/2012/02/27/147488751/silence-is-golden-for-the-artist"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0079",
+    "question": "What is the name of the moon on which James Cameron's Avatar takes place?",
+    "answer": "Pandora",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Endor",
+      "Titan",
+      "Io"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "In the story, Pandora orbits the gas giant Polyphemus in the Alpha Centauri star system.",
+    "sources": [
+      "https://www.space.com/7698-real-science-avatar.html",
+      "https://www.nbcnews.com/id/wbna34515704"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0080",
+    "question": "Which pair of siblings directed both Avengers: Infinity War and Avengers: Endgame?",
+    "answer": "The Russo brothers",
+    "acceptedAnswers": [
+      "Anthony and Joe Russo",
+      "Russo brothers",
+      "Joe and Anthony Russo"
+    ],
+    "wrongOptions": [
+      "The Wachowskis",
+      "The Coen brothers",
+      "The Safdie brothers"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Before Infinity War they directed Captain America: The Winter Soldier, having come from TV comedy.",
+    "sources": [
+      "https://www.dga.org/craft/dgaq/issues/1902-spring-2019/dga-interview-joe-russo-anthony-russo",
+      "https://en.wikipedia.org/wiki/Russo_brothers"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0081",
+    "question": "For which Quentin Tarantino film did Ennio Morricone win his first competitive Oscar?",
+    "answer": "The Hateful Eight",
+    "acceptedAnswers": [
+      "Hateful Eight"
+    ],
+    "wrongOptions": [
+      "Django Unchained",
+      "Kill Bill",
+      "Inglourious Basterds"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "He was 87 at the time and had already received an honorary Oscar in 2007.",
+    "sources": [
+      "https://variety.com/2016/film/news/ennio-morricone-best-original-score-the-hateful-eight-oscars-2016-1201717438",
+      "https://www.ansa.it/english/news/lifestyle/arts/2016/02/29/morricone-hailed-after-oscar-win_0aa535a4-4b6e-4532-929f-d9c097ff76da.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0082",
+    "question": "Which Icelandic cellist and composer won the Best Original Score Oscar for Joker?",
+    "answer": "Hildur Gudnadottir",
+    "acceptedAnswers": [
+      "Hildur Guonadottir",
+      "Hildur Guðnadóttir",
+      "Hildur"
+    ],
+    "wrongOptions": [
+      "Johann Johannsson",
+      "Olafur Arnalds",
+      "Jonsi"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "She was the first woman in 23 years to win the Best Original Score Oscar.",
+    "sources": [
+      "https://www.hollywoodreporter.com/news/oscars-hildur-gudnadottir-becomes-first-woman-win-best-original-score-1276317",
+      "https://www.grammy.com/news/hildur-guonadottir-wins-best-original-score-joker-2020-oscars/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0083",
+    "question": "Which actor gave the motion-capture performance of Gollum in The Lord of the Rings films?",
+    "answer": "Andy Serkis",
+    "acceptedAnswers": [
+      "Serkis"
+    ],
+    "wrongOptions": [
+      "Ian McKellen",
+      "Elijah Wood",
+      "Sean Astin"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Serkis has said Gollum's famous throaty sound was inspired by his cat coughing up hairballs.",
+    "sources": [
+      "https://www.cbsnews.com/pictures/andy-serkis-getting-under-his-characters-skin",
+      "https://ebsco.com/research-starters/biography/andy-serkis"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0084",
+    "question": "In which African country was most of Mad Max: Fury Road shot?",
+    "answer": "Namibia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "South Africa",
+      "Morocco",
+      "Botswana"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The film won six Oscars, all in technical categories such as costume design and editing.",
+    "sources": [
+      "https://www.npr.org/sections/goatsandsoda/2016/03/04/469070891/mad-max-is-mad-about-namibia-but-some-namibians-are-mad-at-the-crew",
+      "https://www.screenaustralia.gov.au/sa/Screen-News/2016/03-01-mad-max-fury-road-dominates-technical-oscars"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0085",
+    "question": "Which Bollywood star played the wrestler Mahavir Phogat in Dangal and Rancho in 3 Idiots?",
+    "answer": "Aamir Khan",
+    "acceptedAnswers": [
+      "Aamir"
+    ],
+    "wrongOptions": [
+      "Shah Rukh Khan",
+      "Salman Khan",
+      "Hrithik Roshan"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "For Dangal he reportedly gained about 30 kg to play the older wrestler, then slimmed down for the younger scenes.",
+    "sources": [
+      "https://www.britannica.com/biography/Aamir-Khan",
+      "https://en.wikipedia.org/wiki/Aamir_Khan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0086",
+    "question": "Which streaming service's film CODA became the first streaming release to win Best Picture, in 2022?",
+    "answer": "Apple TV+",
+    "acceptedAnswers": [
+      "Apple TV",
+      "Apple TV Plus"
+    ],
+    "wrongOptions": [
+      "Netflix",
+      "Amazon Prime Video",
+      "Disney+"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "CODA's Troy Kotsur became the first deaf man to win an acting Oscar.",
+    "sources": [
+      "https://www.nbcnews.com/pop-culture/awards/apple-tv-makes-history-first-streaming-service-win-best-picture-coda-rcna20851",
+      "https://www.guinnessworldrecords.com/world-records/696567-first-best-picture-oscar-winner-released-by-a-streaming-service"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0087",
+    "question": "Which Italian city hosts the world's oldest film festival, founded in 1932?",
+    "answer": "Venice",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Cannes",
+      "Rome",
+      "Milan"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "The very first edition was held on a terrace of the Hotel Excelsior on the Lido.",
+    "sources": [
+      "https://britannica.com/art/Venice-Film-Festival",
+      "https://www.labiennale.org/en/history-venice-film-festival"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0088",
+    "question": "Which director and writer was the first Black winner of the Best Original Screenplay Oscar, for Get Out?",
+    "answer": "Jordan Peele",
+    "acceptedAnswers": [
+      "Peele"
+    ],
+    "wrongOptions": [
+      "Ryan Coogler",
+      "Barry Jenkins",
+      "Spike Lee"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Get Out cost about 4.5 million dollars to make and grossed over 250 million.",
+    "sources": [
+      "https://time.com/5184780/jordan-peele-oscars-best-screenplay",
+      "https://cbsnews.com/news/oscars-2018-jordan-peele-makes-history-first-black-writer-win-get-out-best-original-screenplay"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0089",
+    "question": "Which Canadian director made both Dune (2021) and Dune: Part Two?",
+    "answer": "Denis Villeneuve",
+    "acceptedAnswers": [
+      "Villeneuve"
+    ],
+    "wrongOptions": [
+      "James Cameron",
+      "David Cronenberg",
+      "Xavier Dolan"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "Hans Zimmer chose to score Dune instead of Christopher Nolan's Tenet and won an Oscar for it.",
+    "sources": [
+      "https://www.britannica.com/biography/Denis-Villeneuve",
+      "https://screenrant.com/dune-score-hans-zimmer-christopher-nolan-tenet-reaction/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0090",
+    "question": "Which Japanese film, adapted from a Haruki Murakami short story, won Best International Feature at the 2022 Oscars?",
+    "answer": "Drive My Car",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Shoplifters",
+      "Spirited Away",
+      "Departures"
+    ],
+    "category": "Movies",
+    "difficulty": "medium",
+    "funFact": "It was also the first Japanese film ever nominated for the Best Picture Oscar.",
+    "sources": [
+      "https://www.nippon.com/en/news/reu20220328KCN2LP042",
+      "https://en.wikipedia.org/wiki/List_of_accolades_received_by_Drive_My_Car_(film)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0091",
+    "question": "Which Iranian director won the 2015 Berlin Golden Bear for Taxi, despite being banned from making films?",
+    "answer": "Jafar Panahi",
+    "acceptedAnswers": [
+      "Panahi"
+    ],
+    "wrongOptions": [
+      "Asghar Farhadi",
+      "Abbas Kiarostami",
+      "Mohsen Makhmalbaf"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Panahi could not travel, so his niece Hana Saeidi, who appears in the film, accepted the prize.",
+    "sources": [
+      "https://www.berlinale.de/en/2015/programme/201511112.html",
+      "https://www.irishtimes.com/culture/film/banned-iranian-director-panahi-s-taxi-wins-berlin-s-golden-bear-1.2104679"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0092",
+    "question": "Which Genevieve Nnaji-directed film was Nigeria's first official Oscar submission, before being disqualified?",
+    "answer": "Lionheart",
+    "acceptedAnswers": [
+      "Lion Heart"
+    ],
+    "wrongOptions": [
+      "Half of a Yellow Sun",
+      "October 1",
+      "Living in Bondage"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "It was disqualified because too much of its dialogue was in English for the international category.",
+    "sources": [
+      "https://www.aljazeera.com/amp/features/2019/11/5/nigerias-oscar-race-entry-lionheart-disqualified-by-academy",
+      "https://www.okayafrica.com/genevieve-nnajis-lion-heart-is-nigerias-first-ever-entry-to-the-oscars/160815"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0093",
+    "question": "Hans Zimmer's Interstellar score features a pipe organ recorded in which London church?",
+    "answer": "Temple Church",
+    "acceptedAnswers": [
+      "The Temple Church"
+    ],
+    "wrongOptions": [
+      "St Paul's Cathedral",
+      "Westminster Abbey",
+      "Southwark Cathedral"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "The organ was played by Temple Church's own organist, Roger Sayer.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Interstellar_(soundtrack)",
+      "https://gramophone.co.uk/choir-and-organ/news/article/interstellar-at-10"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0094",
+    "question": "For which Wong Kar-wai film did Tony Leung win the Best Actor prize at Cannes in 2000?",
+    "answer": "In the Mood for Love",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Chungking Express",
+      "2046",
+      "Happy Together"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Leung plays the newspaper editor Mr. Chow opposite Maggie Cheung's Mrs. Chan.",
+    "sources": [
+      "https://www.festival-cannes.com/en/medialibrary/tony-leung-chiu-wai-award-for-best-actor-in-the-mood-for-love/",
+      "https://www.sensesofcinema.com/2001/wong-kar-wai/leung/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0095",
+    "question": "Which 2001 Indian cricket-themed period drama was nominated for the Best Foreign Language Film Oscar?",
+    "answer": "Lagaan",
+    "acceptedAnswers": [
+      "Lagaan: Once Upon a Time in India"
+    ],
+    "wrongOptions": [
+      "Dil Chahta Hai",
+      "Devdas",
+      "Kabhi Khushi Kabhie Gham"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "It lost to Bosnia's No Man's Land and was only the third Indian film ever nominated in that category.",
+    "sources": [
+      "https://www.britannica.com/topic/Lagaan",
+      "https://en.wikipedia.org/wiki/List_of_accolades_received_by_Lagaan"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0096",
+    "question": "Which black-and-white Mexican film earned its director the Oscar for Best Cinematography in 2019?",
+    "answer": "Roma",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Gravity",
+      "Pan's Labyrinth",
+      "Amores Perros"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Alfonso Cuarón shot it himself after his usual cinematographer, Emmanuel Lubezki, was unavailable.",
+    "sources": [
+      "https://www.hollywoodreporter.com/behind-screen/alfonso-cuaron-claims-cinematography-oscar-roma-1186456",
+      "https://faroutmagazine.co.uk/oscars-2019-roma-and-alfonso-cuaron-win-best-cinematography/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0097",
+    "question": "Which composer won the Best Original Score Oscar for Black Panther after recording with West African musicians in Senegal?",
+    "answer": "Ludwig Goransson",
+    "acceptedAnswers": [
+      "Ludwig Göransson",
+      "Goransson"
+    ],
+    "wrongOptions": [
+      "Hans Zimmer",
+      "Michael Giacchino",
+      "Alan Silvestri"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "In Senegal he collaborated with the singer Baaba Maal, whose voice runs through the score.",
+    "sources": [
+      "https://www.npr.org/2019/02/23/697124438/how-ludwig-g-ransson-helped-orchestrate-americas-conversation-on-race-in-2018",
+      "https://musicinafrica.net/magazine/black-panther-and-african-musics-indirect-oscar-win/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0098",
+    "question": "Which Romanian film by Cristian Mungiu won the Palme d'Or at Cannes in 2007?",
+    "answer": "4 Months, 3 Weeks and 2 Days",
+    "acceptedAnswers": [
+      "4 Months 3 Weeks and 2 Days",
+      "Four Months, Three Weeks and Two Days"
+    ],
+    "wrongOptions": [
+      "The Death of Mr. Lazarescu",
+      "Police, Adjective",
+      "California Dreamin'"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "It was the first Romanian film ever to win the Palme d'Or.",
+    "sources": [
+      "https://www.festival-cannes.com/en/2007/palme-d-or-4-months-3-weeks-and-2-days-by-cristian-mungiu/",
+      "https://variety.com/2007/film/markets-festivals/4-months-wins-palme-d-or-1117965877"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0099",
+    "question": "Which Thai director won the 2010 Palme d'Or for Uncle Boonmee Who Can Recall His Past Lives?",
+    "answer": "Apichatpong Weerasethakul",
+    "acceptedAnswers": [
+      "Apichatpong",
+      "Joe Weerasethakul"
+    ],
+    "wrongOptions": [
+      "Pen-Ek Ratanaruang",
+      "Prachya Pinkaew",
+      "Nonzee Nimibutr"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "It was Thailand's first Palme d'Or, chosen by a jury headed by Tim Burton.",
+    "sources": [
+      "https://www.festival-cannes.com/en/2010/palme-d-or/",
+      "https://www.nme.com/news/uncle-boonmee-wins-palm-d-or-at-cannes-film-fe-868694"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "mov-0100",
+    "question": "Which 1992 Nigerian direct-to-video movie is widely credited with launching the Nollywood boom?",
+    "answer": "Living in Bondage",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Lionheart",
+      "Osuofia in London",
+      "Ije: The Journey"
+    ],
+    "category": "Movies",
+    "difficulty": "hard",
+    "funFact": "Producer Kenneth Nnebue, an electronics trader, sold it on video cassettes rather than releasing it in cinemas.",
+    "sources": [
+      "https://britannica.com/topic/Living-in-Bondage",
+      "https://en.wikipedia.org/wiki/Living_in_Bondage"
+    ],
+    "timeSensitive": false
+  }
+]

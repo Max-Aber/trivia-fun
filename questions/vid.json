@@ -1,0 +1,2173 @@
+[
+  {
+    "id": "vid-0001",
+    "question": "Which Japanese company released the arcade game Pac-Man in 1980?",
+    "answer": "Namco",
+    "acceptedAnswers": [
+      "Namco Limited",
+      "Bandai Namco"
+    ],
+    "wrongOptions": [
+      "Taito",
+      "Sega",
+      "Konami"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Pac-Man was first called Puck-Man in Japan; the name was changed abroad partly to stop vandals altering the P into an F on cabinets.",
+    "sources": [
+      "https://www.britannica.com/topic/Pac-Man-1688279",
+      "https://en.wikipedia.org/wiki/T%C5%8Dru_Iwatani"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0002",
+    "question": "Which Nintendo designer created Mario, Donkey Kong and The Legend of Zelda?",
+    "answer": "Shigeru Miyamoto",
+    "acceptedAnswers": [
+      "Miyamoto"
+    ],
+    "wrongOptions": [
+      "Gunpei Yokoi",
+      "Satoru Iwata",
+      "Hideo Kojima"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Miyamoto joined Nintendo in 1977 as an artist and was working as a staff designer when he was handed the Donkey Kong project.",
+    "sources": [
+      "https://www.npr.org/sections/alltechconsidered/2015/06/19/415456813/the-legendary-mr-miyamoto-father-of-mario-and-donkey-kong",
+      "https://en.wikipedia.org/wiki/Shigeru_Miyamoto"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0003",
+    "question": "Which falling-blocks puzzle game was packed in with the Game Boy when it launched in North America in 1989?",
+    "answer": "Tetris",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Super Mario Land",
+      "Kirby's Dream Land",
+      "Dr. Mario"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Nintendo chose Tetris over Super Mario Land as the pack-in partly because it would appeal to adults as well as kids.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Game_Boy",
+      "https://www.npr.org/2024/07/31/nx-s1-4877124/nintendo-game-boy-gaming-hit-in-america-1989"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0004",
+    "question": "Which company released the 1972 arcade game Pong?",
+    "answer": "Atari",
+    "acceptedAnswers": [
+      "Atari Inc."
+    ],
+    "wrongOptions": [
+      "Magnavox",
+      "Namco",
+      "Midway"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Engineer Al Alcorn built Pong as a training exercise, and a prototype in a California bar broke down because its coin box was jammed full of quarters.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pong",
+      "https://www.computerhistory.org/revolution/story/183"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0005",
+    "question": "Which company made the 1978 arcade hit Space Invaders?",
+    "answer": "Taito",
+    "acceptedAnswers": [
+      "Taito Corporation"
+    ],
+    "wrongOptions": [
+      "Namco",
+      "Atari",
+      "Nintendo"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "In Space Invaders the aliens speed up as their numbers shrink, an effect caused by faster processing that designer Tomohiro Nishikado chose to keep.",
+    "sources": [
+      "https://www.britannica.com/topic/Space-Invaders",
+      "https://www.pcgamer.com/games/space-invaders-creator-recalls-building-arcade-games-with-mirrors-creating-a-prototype-console-that-never-saw-release-and-how-short-sighted-taitos-sales-team-was-about-videogames-these-things-will-never-sell"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0006",
+    "question": "What was the Sega Genesis called in Japan?",
+    "answer": "Mega Drive",
+    "acceptedAnswers": [
+      "Sega Mega Drive",
+      "MegaDrive"
+    ],
+    "wrongOptions": [
+      "Super Famicom",
+      "Dream Drive",
+      "PC Engine"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Sega reportedly could not secure the Mega Drive trademark in North America, so it picked the name Genesis for the 1989 launch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sega_Genesis",
+      "https://segaretro.org/History_of_the_Sega_Mega_Drive"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0007",
+    "question": "In which city did Alexey Pajitnov create Tetris in 1984?",
+    "answer": "Moscow",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Leningrad",
+      "Kyiv",
+      "Warsaw"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Pajitnov first wrote Tetris on an Electronika 60 computer that had no graphics, so the blocks were drawn with text characters.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexey_Pajitnov",
+      "https://www.scientificamerican.com/blog/news-blog/tetris-hits-25-years-of-geometric-d-2009-06-02/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0008",
+    "question": "Before making video games, Nintendo was founded in 1889 to produce what?",
+    "answer": "Playing cards",
+    "acceptedAnswers": [
+      "Hanafuda",
+      "Hanafuda cards",
+      "Cards"
+    ],
+    "wrongOptions": [
+      "Toy trains",
+      "Pianos",
+      "Silk kimonos"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "In the 1960s Nintendo also ran a taxi company, a love hotel chain and an instant rice brand before settling on toys and games.",
+    "sources": [
+      "https://www.nintendo.co.jp/corporate/en/history/index.html",
+      "https://en.wikipedia.org/wiki/Nintendo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0009",
+    "question": "Which Pokemon is number 25 in the National Pokedex?",
+    "answer": "Pikachu",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Jigglypuff",
+      "Eevee",
+      "Meowth"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Pikachu's name combines the Japanese words for a sparkling sound (pika) and a mouse's squeak (chu).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pikachu",
+      "https://bulbapedia.bulbagarden.net/wiki/Sugimori_Ken"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0010",
+    "question": "Which Nintendo console, launched in March 2017, can be docked to a TV or carried as a handheld?",
+    "answer": "Nintendo Switch",
+    "acceptedAnswers": [
+      "Switch"
+    ],
+    "wrongOptions": [
+      "Wii U",
+      "Nintendo 3DS",
+      "GameCube"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "It launched in the US on March 3, 2017 at $299, and its removable controllers can be used separately for local multiplayer.",
+    "sources": [
+      "https://time.com/4634083/nintendo-switch-release",
+      "https://gematsu.com/2017/01/nintendo-switch-launches-march-3-299",
+      "https://fortune.com/2017/01/13/nintendo-switch-faq/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0011",
+    "question": "Which company created Sonic the Hedgehog as a mascot to rival Mario?",
+    "answer": "Sega",
+    "acceptedAnswers": [
+      "SEGA"
+    ],
+    "wrongOptions": [
+      "Namco",
+      "Atari",
+      "Capcom"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Naoto Ohshima's hedgehog won an internal Sega contest over his other ideas, including an armadillo and a mustached man who became Dr. Robotnik.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog",
+      "https://techradar.com/news/sonic-boom-sega-designer-tells-the-origin-story-of-a-gaming-legend",
+      "https://gamedeveloper.com/design/-i-sonic-the-hedgehog-i-s-origin-story-according-to-the-devs-who-made-him"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0012",
+    "question": "Which game was packed in with most Wii consoles from their 2006 launch outside Japan?",
+    "answer": "Wii Sports",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Wii Play",
+      "Mario Kart Wii",
+      "Wii Fit"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Because it was bundled with consoles, Wii Sports sold more than 80 million copies, making it one of the best-selling games ever.",
+    "sources": [
+      "https://www.britannica.com/topic/Nintendo-Wii",
+      "https://www.museumofplay.org/games/wii-sports/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0013",
+    "question": "In which fictional kingdom is The Legend of Zelda set?",
+    "answer": "Hyrule",
+    "acceptedAnswers": [
+      "Kingdom of Hyrule"
+    ],
+    "wrongOptions": [
+      "Mushroom Kingdom",
+      "Dream Land",
+      "Eorzea"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Miyamoto has said the game was inspired by exploring the countryside, caves and woods near his childhood home.",
+    "sources": [
+      "https://www.mentalfloss.com/fun/video-games/17-fascinating-facts-about-nintendo-legend-shigeru-miyamoto",
+      "https://www.wgbh.org/news/2015-06-19/q-a-shigeru-miyamoto-on-the-origins-of-nintendos-famous-characters"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0014",
+    "question": "Which company developed the 1991 fighting game Street Fighter II?",
+    "answer": "Capcom",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "SNK",
+      "Konami",
+      "Namco"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Street Fighter II's combo system began as a glitch in testing that the developers decided to keep.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Street_Fighter_II",
+      "https://www.museumofplay.org/games/street-fighter-ii/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0015",
+    "question": "Unsold cartridges of which Atari 2600 tie-in game were buried in a New Mexico landfill in 1983?",
+    "answer": "E.T. the Extra-Terrestrial",
+    "acceptedAnswers": [
+      "E.T.",
+      "ET"
+    ],
+    "wrongOptions": [
+      "Raiders of the Lost Ark",
+      "Pitfall!",
+      "Superman"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "When the landfill was excavated in 2014, diggers also found other Atari titles such as Centipede and Missile Command.",
+    "sources": [
+      "https://www.npr.org/sections/thetwo-way/2014/04/26/307178240/e-t-s-home-is-found-trove-of-atari-games-unearthed-at-landfill",
+      "https://archaeology.org/issues/online/collection/new-mexico-atari-dump-site-excavation/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0016",
+    "question": "What is the name of Mario's younger brother?",
+    "answer": "Luigi",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Wario",
+      "Waluigi",
+      "Toad"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Luigi first appeared in the 1983 arcade game Mario Bros. as the second player's character.",
+    "sources": [
+      "https://www.britannica.com/topic/Super-Mario-Bros",
+      "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0017",
+    "question": "On which console did Crash Bandicoot make his debut in 1996?",
+    "answer": "PlayStation",
+    "acceptedAnswers": [
+      "Sony PlayStation",
+      "PS1",
+      "PSX"
+    ],
+    "wrongOptions": [
+      "Nintendo 64",
+      "Sega Saturn",
+      "Atari Jaguar"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Crash was created by Naughty Dog, and an early working title for the character was Willie the Wombat.",
+    "sources": [
+      "https://gamesradar.com/the-making-of-crash-bandicoot-25th-anniversary",
+      "https://www.rollingstone.com/culture/culture-news/crash-bandicoot-at-20-an-oral-history-127814/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0018",
+    "question": "What is the name of Sonic's two-tailed fox sidekick?",
+    "answer": "Tails",
+    "acceptedAnswers": [
+      "Miles Prower",
+      "Miles \"Tails\" Prower"
+    ],
+    "wrongOptions": [
+      "Knuckles",
+      "Amy",
+      "Shadow"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "His real name, Miles Prower, is a pun on the phrase 'miles per hour'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog",
+      "https://www.mentalfloss.com/fun/video-games/14-facts-about-sonic-hedgehog"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0019",
+    "question": "What job did the hero Jumpman, later named Mario, have in the original Donkey Kong?",
+    "answer": "Carpenter",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Plumber",
+      "Painter",
+      "Firefighter"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Mario was named after Mario Segale, the landlord of Nintendo of America's warehouse.",
+    "sources": [
+      "https://www.npr.org/sections/alltechconsidered/2015/06/19/415456813/the-legendary-mr-miyamoto-father-of-mario-and-donkey-kong",
+      "https://www.history.com/articles/super-mario-history-nintendo-donkey-kong-facts"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0020",
+    "question": "How many ghosts chase Pac-Man in the original 1980 arcade game?",
+    "answer": "Four",
+    "acceptedAnswers": [
+      "4"
+    ],
+    "wrongOptions": [
+      "Three",
+      "Five",
+      "Six"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Each ghost has its own targeting rule, and Pinky tries to ambush Pac-Man by aiming at a spot ahead of him.",
+    "sources": [
+      "https://www.britannica.com/topic/Pac-Man-1688279",
+      "https://www.mentalfloss.com/fun/video-games/10-fast-facts-about-pac-man"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0021",
+    "question": "Which 1972 machine is considered the first commercial home video game console?",
+    "answer": "Magnavox Odyssey",
+    "acceptedAnswers": [
+      "Odyssey",
+      "Magnavox Odyssey"
+    ],
+    "wrongOptions": [
+      "Atari 2600",
+      "Fairchild Channel F",
+      "Intellivision"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "It was based on Ralph Baer's 'Brown Box' prototype, and it came with plastic screen overlays to add colour to the simple on-screen dots.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+      "https://www.si.edu/object/magnavox-odyssey-video-game-unit-1972:nmah_1302004"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0022",
+    "question": "On which computer was Spacewar! first programmed at MIT in 1962?",
+    "answer": "PDP-1",
+    "acceptedAnswers": [
+      "DEC PDP-1"
+    ],
+    "wrongOptions": [
+      "IBM 704",
+      "UNIVAC I",
+      "Altair 8800"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Digital Equipment Corporation later shipped Spacewar with new PDP-1 machines as a test program.",
+    "sources": [
+      "https://www.computerhistory.org/pdp-1/spacewar/",
+      "https://www.technologyreview.com/2005/06/01/230884/the-start-of-computer-games/amp/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0023",
+    "question": "Which physicist built the 1958 game Tennis for Two to entertain visitors at Brookhaven National Laboratory?",
+    "answer": "William Higinbotham",
+    "acceptedAnswers": [
+      "Willy Higinbotham",
+      "Higinbotham"
+    ],
+    "wrongOptions": [
+      "Ralph Baer",
+      "Nolan Bushnell",
+      "Steve Russell"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Higinbotham had earlier worked on the Manhattan Project and later helped found the Federation of American Scientists.",
+    "sources": [
+      "https://www.bnl.gov/about/history/firstvideo.php",
+      "https://en.wikipedia.org/wiki/Tennis_for_Two"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0024",
+    "question": "Which company, founded in 1979 by former Atari programmers, became the first independent third-party game developer?",
+    "answer": "Activision",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Electronic Arts",
+      "Konami",
+      "Midway"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "The founders left Atari partly because the company gave game programmers no credit or royalties, even on million-sellers.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/88481-first-third-party-videogame-developer",
+      "https://gameinformer.com/b/features/archive/2013/02/26/activisionaries-how-four-programmers-changed-the-game-industry-forever"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0025",
+    "question": "Which programmer hid his own name in a secret room in the 1980 Atari 2600 game Adventure?",
+    "answer": "Warren Robinett",
+    "acceptedAnswers": [
+      "Robinett"
+    ],
+    "wrongOptions": [
+      "David Crane",
+      "Rob Fulop",
+      "Howard Scott Warshaw"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Atari discovered the hidden credit only after the game shipped and chose not to recall it, and the trick became known as an Easter egg.",
+    "sources": [
+      "https://atari.com/blogs/atari/so-let-s-talk-about-that-easter-egg",
+      "https://www.gamedeveloper.com/game-platforms/playing-catch-up-i-adventure-i-s-warren-robinett"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0026",
+    "question": "Which 1976 console was the first to use swappable ROM cartridges?",
+    "answer": "Fairchild Channel F",
+    "acceptedAnswers": [
+      "Channel F",
+      "Video Entertainment System"
+    ],
+    "wrongOptions": [
+      "Atari 2600",
+      "Magnavox Odyssey 2",
+      "Intellivision"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Its cartridges were called Videocarts, and the console was released three years before Mattel's Intellivision.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/111191-first-videogame-console-to-use-rom-cartridges",
+      "https://www.computerhistory.org/revolution/artifact/1562"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0027",
+    "question": "Which 1995 Nintendo system showed its games only in shades of red on black?",
+    "answer": "Virtual Boy",
+    "acceptedAnswers": [
+      "Nintendo Virtual Boy"
+    ],
+    "wrongOptions": [
+      "Game Boy Color",
+      "Game Boy Advance",
+      "Game Gear"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Despite its 3D effect, it was discontinued within roughly a year of launch after poor sales.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Virtual_Boy",
+      "https://www.pocketgamer.com/history-of-nintendo/nintendos-portable-history-part-3-virtual-boy/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0028",
+    "question": "Sega's origins trace to Standard Games, founded in 1940 in which US territory?",
+    "answer": "Hawaii",
+    "acceptedAnswers": [
+      "Honolulu",
+      "Territory of Hawaii"
+    ],
+    "wrongOptions": [
+      "Alaska",
+      "Puerto Rico",
+      "Guam"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Standard Games later became Service Games, which gave Sega its name; the company supplied coin-operated machines to US military bases.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Sega",
+      "https://kotaku.com/5788468/meet-the-four-americans-who-built-sega"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0029",
+    "question": "Which Nintendo handheld line was the first to feature the cross-shaped D-pad, debuting with its Donkey Kong model?",
+    "answer": "Game & Watch",
+    "acceptedAnswers": [
+      "Game and Watch",
+      "Game & Watch"
+    ],
+    "wrongOptions": [
+      "Game Boy",
+      "Virtual Boy",
+      "Color TV-Game"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Designer Gunpei Yokoi reportedly got the idea after seeing a bored commuter fiddling with a calculator on a train.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Game_%26_Watch",
+      "https://engadget.com/2260782/nintendo-game-watch-explained"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0030",
+    "question": "Which British studio developed Donkey Kong Country for the Super Nintendo in 1994?",
+    "answer": "Rare",
+    "acceptedAnswers": [
+      "Rare Ltd",
+      "Rare Limited"
+    ],
+    "wrongOptions": [
+      "HAL Laboratory",
+      "Argonaut Games",
+      "Psygnosis"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "The game's 3D-looking sprites were created by pre-rendering models on Silicon Graphics workstations.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+      "https://gamegrin.com/articles/why-donkey-kong-country-was-a-technical-marvel"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0031",
+    "question": "Which 8-bit home computer from 1982 is listed by Guinness World Records as the best-selling single desktop computer model?",
+    "answer": "Commodore 64",
+    "acceptedAnswers": [
+      "C64",
+      "Commodore C64"
+    ],
+    "wrongOptions": [
+      "ZX Spectrum",
+      "Apple II",
+      "Atari 800"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Sales estimates for the C64 range from about 12.5 to 17 million units.",
+    "sources": [
+      "https://guinnessworldrecords.com/world-records/72695-most-computer-sales",
+      "https://bgr.com/2171990/commodore-64-best-selling-computer-80s-icon/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0032",
+    "question": "Ms. Pac-Man began life as an unauthorised modification kit called what?",
+    "answer": "Crazy Otto",
+    "acceptedAnswers": [
+      "Crazy Otto kit"
+    ],
+    "wrongOptions": [
+      "Puck-Woman",
+      "Mrs. Puck",
+      "Pac-Lady"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Midway acquired the Crazy Otto concept and released Ms. Pac-Man, which became one of the best-selling arcade games in the United States.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ms._Pac-Man",
+      "https://www.museumofplay.org/games/ms-pacman/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0033",
+    "question": "Which Sega designer created the arcade racers Hang-On and Out Run?",
+    "answer": "Yu Suzuki",
+    "acceptedAnswers": [
+      "Suzuki"
+    ],
+    "wrongOptions": [
+      "Yuji Naka",
+      "Tetsuya Mizuguchi",
+      "Naoto Ohshima"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Out Run's deluxe cabinet pitched and swayed with the car, and players picked one of three songs to drive to.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hang-On",
+      "https://arcade-museum.com/Videogame/out-run"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0034",
+    "question": "By what name is Mega Man known in Japan?",
+    "answer": "Rockman",
+    "acceptedAnswers": [
+      "Rock Man",
+      "Rockman"
+    ],
+    "wrongOptions": [
+      "Rock Boy",
+      "Iron Kid",
+      "Robo Knight"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "The Japanese names Rock and Roll reference rock and roll music, which is why Mega Man's sister is called Roll.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mega_Man_(character)",
+      "https://gameinformer.com/b/features/archive/2017/12/27/celebrating-mega-mans-30th-anniversary-by-examining-his-origins.aspx"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0035",
+    "question": "Which studio, led on its first hit by Masahiro Sakurai, developed Kirby's Dream Land?",
+    "answer": "HAL Laboratory",
+    "acceptedAnswers": [
+      "HAL",
+      "HAL Laboratory Inc."
+    ],
+    "wrongOptions": [
+      "Game Freak",
+      "Intelligent Systems",
+      "Treasure"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Sakurai was about 19 when he began the game, and Kirby started life as a placeholder character the team liked so much they kept him.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Land",
+      "https://www.gamesradar.com/the-ultimate-guide-to-the-kirby-games"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0036",
+    "question": "How many handles did the original Nintendo 64 controller have?",
+    "answer": "Three",
+    "acceptedAnswers": [
+      "3"
+    ],
+    "wrongOptions": [
+      "Two",
+      "Four",
+      "Five"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "The odd three-pronged shape lets players hold it in different ways, with the analog stick used in the middle grip.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nintendo_64_controller",
+      "https://nintendolife.com/news/2014/09/feature_the_nintendo_64_controller_and_the_rise_of_3d_gaming"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0037",
+    "question": "In which year did the North American video game industry crash, wiping out most of the market?",
+    "answer": "1983",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "1979",
+      "1985",
+      "1987"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "US industry revenues fell from roughly $3.2 billion in 1983 to about $100 million by 1985.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Video_game_crash_of_1983",
+      "https://www.historyhit.com/gaming/the-strange-and-surprising-history-of-the-1983-video-game-crash/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0038",
+    "question": "Which company made the Neo Geo, a 1990 console that brought arcade hardware into homes?",
+    "answer": "SNK",
+    "acceptedAnswers": [
+      "SNK Corporation"
+    ],
+    "wrongOptions": [
+      "NEC",
+      "Hudson Soft",
+      "Taito"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "The Neo Geo AES launched at about $650 in the United States, with games costing around $200 each.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Neo_Geo",
+      "https://www.techspot.com/trivia/3-how-much-did-neo-geo-game-console-cost/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0039",
+    "question": "Whose movements did Jordan Mechner film to create the fluid animation of Prince of Persia in 1989?",
+    "answer": "His younger brother David",
+    "acceptedAnswers": [
+      "His brother",
+      "David Mechner",
+      "His younger brother"
+    ],
+    "wrongOptions": [
+      "His father",
+      "His wife",
+      "His sister"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Mechner's earlier hit was the 1984 martial arts game Karateka, which also used rotoscoped animation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)",
+      "https://boingboing.net/2024/06/20/game-legend-jordan-mechner-rotoscoped-his-little-brother-david-for-1989s-prince-of-persia.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0040",
+    "question": "Which actor voiced Mario in Nintendo games from the 1990s until 2023?",
+    "answer": "Charles Martinet",
+    "acceptedAnswers": [
+      "Martinet"
+    ],
+    "wrongOptions": [
+      "Billy West",
+      "Tom Kenny",
+      "Jess Harnell"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Martinet also voiced Luigi, Wario and Waluigi, and after stepping down in 2023 he became a Nintendo ambassador called Mario Ambassador.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charles_Martinet",
+      "https://thenationalnews.com/arts-culture/2022/03/10/charles-martinet-on-30-years-of-voicing-nintendos-beloved-mario-its-such-an-honour"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0041",
+    "question": "Which engineer led the design of Nintendo's Famicom, released in 1983?",
+    "answer": "Masayuki Uemura",
+    "acceptedAnswers": [
+      "Uemura"
+    ],
+    "wrongOptions": [
+      "Gunpei Yokoi",
+      "Genyo Takeda",
+      "Satoru Okada"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "After retiring from Nintendo, Uemura became a professor at Ritsumeikan University in Kyoto.",
+    "sources": [
+      "https://www.npr.org/2021/12/10/1063204745/the-video-game-pioneer-behind-nintendos-groundbreaking-console-has-died",
+      "https://en.wikipedia.org/wiki/Masayuki_Uemura"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0042",
+    "question": "Which engineer led the team that created the Fairchild Channel F and its cartridge system?",
+    "answer": "Jerry Lawson",
+    "acceptedAnswers": [
+      "Gerald Lawson",
+      "Gerald A. Lawson"
+    ],
+    "wrongOptions": [
+      "Al Alcorn",
+      "Ralph Baer",
+      "Jay Miner"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "In 1980 Lawson founded Videosoft, one of the first Black-owned video game companies, which made Atari 2600 games.",
+    "sources": [
+      "https://www.thehenryford.org/collections/explore/articles/jerry-lawson-and-the-fairchild-channel-f-video-entertainment-system",
+      "https://en.wikipedia.org/wiki/Jerry_Lawson_(engineer)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0043",
+    "question": "Which MIT programmer led the creation of Spacewar! in 1962?",
+    "answer": "Steve Russell",
+    "acceptedAnswers": [
+      "Steve \"Slug\" Russell",
+      "Stephen Russell"
+    ],
+    "wrongOptions": [
+      "Ivan Sutherland",
+      "Ken Thompson",
+      "Douglas Engelbart"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Spacewar! was never sold, but it spread between computer labs and later inspired the arcade game Computer Space.",
+    "sources": [
+      "https://www.computerhistory.org/pdp-1/steve-slug-russell",
+      "https://www.historyofinformation.com/detail.php?id=790"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0044",
+    "question": "Who co-founded Atari with Nolan Bushnell in 1972?",
+    "answer": "Ted Dabney",
+    "acceptedAnswers": [
+      "Theodore Dabney"
+    ],
+    "wrongOptions": [
+      "Al Alcorn",
+      "Gene Lipkin",
+      "Steve Bristow"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Bushnell and Dabney first formed Syzygy Engineering; the name Atari comes from a term in the game Go.",
+    "sources": [
+      "https://www.npr.org/sections/thetwo-way/2018/06/01/616191252/ted-dabney-co-founder-of-atari-and-video-game-pioneer-dies-at-81",
+      "https://en.wikipedia.org/wiki/Ted_Dabney"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0045",
+    "question": "At what US price did Sega announce its Saturn console at the first E3 in 1995?",
+    "answer": "$399",
+    "acceptedAnswers": [
+      "399",
+      "$399 USD",
+      "399 dollars"
+    ],
+    "wrongOptions": [
+      "$299",
+      "$349",
+      "$499"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Moments later, Sony's Steve Race took the stage, said just '$299' for the PlayStation, and walked off to cheers.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/E3_1995",
+      "https://heise.de/-10379507"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0046",
+    "question": "Which toy company released the Intellivision console in 1979?",
+    "answer": "Mattel",
+    "acceptedAnswers": [
+      "Mattel Electronics"
+    ],
+    "wrongOptions": [
+      "Hasbro",
+      "Coleco",
+      "Milton Bradley"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Its console used a 16-bit processor, which Mattel advertised against the 8-bit Atari 2600.",
+    "sources": [
+      "https://gamedeveloper.com/console/a-history-of-gaming-platforms-mattel-intellivision",
+      "https://en.wikipedia.org/wiki/Intellivision"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0047",
+    "question": "Which Activision programmer wrote the 1982 Atari 2600 platformer Pitfall!?",
+    "answer": "David Crane",
+    "acceptedAnswers": [
+      "Crane"
+    ],
+    "wrongOptions": [
+      "Warren Robinett",
+      "Rob Fulop",
+      "Howard Scott Warshaw"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Its 255 screens were generated by a pseudo-random number routine and fit in a mere 4 KB cartridge.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pitfall!",
+      "https://gameinformer.com/b/features/archive/2013/08/02/the-pitfalls-of-atari-development-a-retrospective-on-the-industry-s-first-platformer"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0048",
+    "question": "Nintendo originally tried to license which cartoon sailor for the game that became Donkey Kong?",
+    "answer": "Popeye",
+    "acceptedAnswers": [
+      "Popeye the Sailor"
+    ],
+    "wrongOptions": [
+      "Superman",
+      "Mickey Mouse",
+      "Felix the Cat"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "When the deal fell through, Miyamoto swapped Popeye, Olive Oyl and Bluto for Jumpman, Pauline and Donkey Kong.",
+    "sources": [
+      "https://www.britannica.com/one-good-fact/donkey-kong-was-originally-based-on-what-classic-cartoon",
+      "https://www.nintendolife.com/news/2023/01/early-donkey-kong-design-document-from-miyamoto-showcases-popeye-origin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0049",
+    "question": "In which Konami game did the Up-Up-Down-Down-Left-Right-Left-Right-B-A code first appear?",
+    "answer": "Gradius",
+    "acceptedAnswers": [
+      "Gradius (NES)"
+    ],
+    "wrongOptions": [
+      "Contra",
+      "Castlevania",
+      "Metal Gear"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Programmer Kazuhisa Hashimoto added the code to make testing easier and forgot to remove it before release.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kazuhisa_Hashimoto",
+      "https://www.engadget.com/2012/01/16/the-origin-of-the-konami-code-as-told-by-its-inventor/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0050",
+    "question": "Which company co-developed the PC Engine with NEC in 1987?",
+    "answer": "Hudson Soft",
+    "acceptedAnswers": [
+      "Hudson"
+    ],
+    "wrongOptions": [
+      "Taito",
+      "Namco",
+      "Irem"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "The PC Engine's games came on HuCards, roughly the size of a credit card.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/TurboGrafx-16",
+      "https://gamezone.com/originals/a-look-back-pc-engine"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0051",
+    "question": "Which company created the battle royale hit Fortnite?",
+    "answer": "Epic Games",
+    "acceptedAnswers": [
+      "Epic"
+    ],
+    "wrongOptions": [
+      "Valve",
+      "Riot Games",
+      "Activision"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Fortnite Battle Royale launched in 2017 as a free mode added to a paid cooperative game, and it soon overshadowed the original.",
+    "sources": [
+      "https://kids.britannica.com/students/article/Fortnite/631912",
+      "https://en.wikipedia.org/wiki/Fortnite_Battle_Royale",
+      "https://www.pcgamer.com/uk/delayed-irrelevant-phenomenon-how-fortnite-became-the-biggest-game-in-the-world"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0052",
+    "question": "Which tech giant bought Mojang, the studio behind Minecraft, in 2014?",
+    "answer": "Microsoft",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Google",
+      "Sony",
+      "Apple"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "The deal was announced in September 2014 and valued at about $2.5 billion; Minecraft's creator Markus Persson left the company afterward.",
+    "sources": [
+      "https://news.microsoft.com/2014/09/15/minecraft-to-join-microsoft/",
+      "https://www.pbs.org/newshour/economy/minecraft-to-join-microsoft-in-2-5-billion-deal",
+      "https://www.npr.org/sections/alltechconsidered/2014/09/15/348740453/with-minecraft-microsoft-buys-a-doorway-to-millions-of-players"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0053",
+    "question": "Which company developed the augmented-reality game Pokémon Go, released in 2016?",
+    "answer": "Niantic",
+    "acceptedAnswers": [
+      "Niantic Inc.",
+      "Niantic Labs"
+    ],
+    "wrongOptions": [
+      "Nintendo",
+      "Zynga",
+      "Rovio"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Niantic began life inside Google and had already built a location-based game called Ingress before teaming up with The Pokémon Company.",
+    "sources": [
+      "https://pokemongo.com/post/launch?hl=en",
+      "https://fortune.com/2016/07/06/pokemon-go-ios-and-android-today",
+      "https://www.nintendo.com/en-gb/Games/Smart-device-games/Pokemon-GO-1112517.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0054",
+    "question": "Which small studio created the social deduction game Among Us?",
+    "answer": "Innersloth",
+    "acceptedAnswers": [
+      "Innersloth LLC"
+    ],
+    "wrongOptions": [
+      "Mediatonic",
+      "Supercell",
+      "Team Cherry"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Among Us came out in 2018 but only exploded in 2020, when streamers on Twitch and YouTube made it a lockdown-era hit.",
+    "sources": [
+      "https://www.cnbc.com/2020/10/14/how-among-us-became-a-mega-hit-thanks-to-amazon-twitch.html",
+      "https://qz.com/1911718/how-among-us-became-a-global-video-game-phenomenon",
+      "https://www.giantbomb.com/among-us/3030-70938/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0055",
+    "question": "In which country is Rovio, the studio that made Angry Birds, based?",
+    "answer": "Finland",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sweden",
+      "Denmark",
+      "Japan"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Rovio was founded in 2003 and Angry Birds, released in 2009, was reportedly the company's 52nd game.",
+    "sources": [
+      "https://rovio.com/rovio-history",
+      "https://phys.org/news/2011-04-finland-angry-birds-global-fame.html",
+      "https://www.pocketgamer.biz/mobile-masterworks-angry-birds/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0056",
+    "question": "Which company developed the match-three puzzle hit Candy Crush Saga?",
+    "answer": "King",
+    "acceptedAnswers": [
+      "King.com",
+      "King Digital Entertainment"
+    ],
+    "wrongOptions": [
+      "Zynga",
+      "Supercell",
+      "Gameloft"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Activision Blizzard bought King in 2015 for about $5.9 billion, and Microsoft later acquired it as part of its Activision Blizzard purchase.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/King.com",
+      "https://gameinformer.com/b/news/archive/2015/11/02/activision-acquires-candy-crush-developer-king-for-5-9-billion.aspx",
+      "https://www.pocketgamer.biz/mobile-masterworks-candy-crush/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0057",
+    "question": "Which studio developed The Elder Scrolls V: Skyrim?",
+    "answer": "Bethesda Game Studios",
+    "acceptedAnswers": [
+      "Bethesda",
+      "Bethesda Softworks"
+    ],
+    "wrongOptions": [
+      "BioWare",
+      "Obsidian Entertainment",
+      "CD Projekt Red"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Skyrim's main character is the Dragonborn, a hero who can absorb the power of slain dragons and use their 'Thu'um' shouts.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Skyrim",
+      "https://en.uesp.net/wiki/Skyrim:About",
+      "https://www.giantbomb.com/games/3030-33394/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0058",
+    "question": "Which company made the MMORPG World of Warcraft, launched in November 2004?",
+    "answer": "Blizzard Entertainment",
+    "acceptedAnswers": [
+      "Blizzard",
+      "Blizzard Entertainment, Inc."
+    ],
+    "wrongOptions": [
+      "Square Enix",
+      "Electronic Arts",
+      "Ubisoft"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "World of Warcraft reached a reported peak of about 12 million subscribers in 2010.",
+    "sources": [
+      "https://www.gamedeveloper.com/press-release/blizzard-entertainment-announces-world-of-warcraft-street-date-november-23-2004",
+      "https://worthplaying.com/article/2010/10/7/news/77390-world-of-warcraft-reaches-12-million-subscribers",
+      "https://ebsco.com/research-starters/visual-arts/world-warcraft-wow-electronic-game"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0059",
+    "question": "Which company developed the online game League of Legends?",
+    "answer": "Riot Games",
+    "acceptedAnswers": [
+      "Riot"
+    ],
+    "wrongOptions": [
+      "Blizzard Entertainment",
+      "Valve",
+      "Epic Games"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Riot Games was founded in 2006, and League of Legends launched in 2009 as a free-to-play spin on the Defense of the Ancients mod style of game.",
+    "sources": [
+      "https://www.redbull.com/gb-en/history-of-league-of-legends",
+      "https://wikiwand.com/en/League_of_Legends",
+      "https://giantbomb.com/wiki/Companies/Riot_Games"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0060",
+    "question": "What is the name of the virtual currency used on the Roblox platform?",
+    "answer": "Robux",
+    "acceptedAnswers": [
+      "R$"
+    ],
+    "wrongOptions": [
+      "V-Bucks",
+      "Minecoins",
+      "Gems"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Roblox launched in 2006, and most of its games are made by players, who can earn real money from the Robux their creations bring in.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roblox",
+      "https://roblox.fandom.com/wiki/Robux",
+      "https://beebom.com/when-was-roblox-made/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0061",
+    "question": "Which studio developed the first Halo game, Halo: Combat Evolved, for the original Xbox?",
+    "answer": "Bungie",
+    "acceptedAnswers": [
+      "Bungie Studios",
+      "Bungie Inc."
+    ],
+    "wrongOptions": [
+      "id Software",
+      "Rare",
+      "Naughty Dog"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Halo was originally planned as a Mac and PC game before Microsoft bought Bungie and made it an Xbox launch title in 2001.",
+    "sources": [
+      "https://artsandculture.google.com/asset/video-game-halo-combat-evolved/IQEJyGgSyE4NuQ?hl=en",
+      "https://www.halopedia.org/Halo:_Combat_Evolved",
+      "https://www.giantbomb.com/games/3030-2600/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0062",
+    "question": "Who is the designer behind the life-simulation game The Sims, first released in 2000?",
+    "answer": "Will Wright",
+    "acceptedAnswers": [
+      "William Wright"
+    ],
+    "wrongOptions": [
+      "Sid Meier",
+      "Peter Molyneux",
+      "Hideo Kojima"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Wright also created SimCity, and The Sims grew out of his idea for a 'virtual dollhouse' after he lost his home in a 1991 fire.",
+    "sources": [
+      "https://www.history.com/this-day-in-history/February-4/the-sims-game-released",
+      "https://www.smithsonianmag.com/smithsonian-institution/the-sims-turned-mere-mortals-into-gods-twenty-five-years-later-the-addictive-computer-game-is-still-going-strong-180985997/",
+      "https://en.wikipedia.org/wiki/The_Sims"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0063",
+    "question": "Who is the main character of Red Dead Redemption 2?",
+    "answer": "Arthur Morgan",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Dutch van der Linde",
+      "Micah Bell",
+      "Hosea Matthews"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Arthur is an enforcer in the Van der Linde gang, and the game is a prequel set in 1899 to the original Red Dead Redemption.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+      "https://playstation.com/en-ph/games/red-dead-redemption-2",
+      "https://www.giantbomb.com/red-dead-redemption-ii/3030-56725/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0064",
+    "question": "Which Polish studio developed The Witcher 3: Wild Hunt?",
+    "answer": "CD Projekt Red",
+    "acceptedAnswers": [
+      "CD Projekt RED",
+      "CDPR",
+      "CD Projekt"
+    ],
+    "wrongOptions": [
+      "Techland",
+      "11 bit studios",
+      "People Can Fly"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "The game follows the monster hunter Geralt of Rivia and was released in May 2015.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt",
+      "https://pcgamer.com/uk/the-witcher-books",
+      "https://www.giantbomb.com/wd/3030-41484"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0065",
+    "question": "Who created the farming game Stardew Valley, working mostly by himself?",
+    "answer": "Eric Barone",
+    "acceptedAnswers": [
+      "ConcernedApe",
+      "Eric 'ConcernedApe' Barone"
+    ],
+    "wrongOptions": [
+      "Toby Fox",
+      "Lucas Pope",
+      "Markus Persson"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Barone programmed, drew, composed and designed nearly everything in the game himself over roughly five years.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stardew_Valley",
+      "https://gog.com/news/a_look_back_at_the_amazing_stardew_valley_as_it_celebrates_its_5th_anniversary",
+      "https://pcgamer.com/stardew-valley-interview"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0066",
+    "question": "In which country was Dong Nguyen, the creator of the mobile hit Flappy Bird, living and working?",
+    "answer": "Vietnam",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Thailand",
+      "South Korea",
+      "Philippines"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "He pulled the game from app stores in February 2014, saying its success had ruined his simple life.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flappy_Bird",
+      "https://www.npr.org/sections/alltechconsidered/2014/02/08/273662615/creator-of-runaway-mobile-hit-flappy-bird-taking-game-down",
+      "https://www.pbs.org/newshour/economy/creator-popular-flappy-bird-discontinues-game"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0067",
+    "question": "The shooter Counter-Strike began as a fan-made modification of which Valve game?",
+    "answer": "Half-Life",
+    "acceptedAnswers": [
+      "Half Life"
+    ],
+    "wrongOptions": [
+      "Quake",
+      "Doom",
+      "Unreal Tournament"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Valve hired the mod's creators and released Counter-Strike as a standalone game in 2000; it became one of the most played PC shooters.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minh_Le",
+      "https://gamespot.com/articles/dust-to-dust-the-history-of-counter-strike/1100-6419676/",
+      "https://www.hp.com/us-en/shop/tech-takes/how-counter-strike-revolutionized-pc-gaming"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0068",
+    "question": "Which Hollywood actor plays Johnny Silverhand in Cyberpunk 2077?",
+    "answer": "Keanu Reeves",
+    "acceptedAnswers": [
+      "Reeves"
+    ],
+    "wrongOptions": [
+      "Johnny Depp",
+      "Idris Elba",
+      "Ryan Gosling"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "Reeves was announced for the role at E3 2019, and his surprise appearance on stage that day became a famous moment.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cyberpunk_2077",
+      "https://www.syfy.com/syfy-wire/cyberpunk-2077-critics-praise-keanu-reeves-johnny-silverhand",
+      "https://kvia.com/news/business-technology/2020/12/10/the-highly-anticipated-video-game-starring-keanu-reeves-is-finally-here/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0069",
+    "question": "Which company developed the open-world game Genshin Impact?",
+    "answer": "miHoYo",
+    "acceptedAnswers": [
+      "HoYoverse",
+      "MiHoYo"
+    ],
+    "wrongOptions": [
+      "NetEase",
+      "Nexon",
+      "Square Enix"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "It launched in September 2020 on PC, mobile and PlayStation 4, and was described by analysts as the biggest global launch of a Chinese game at the time.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Genshin_Impact",
+      "https://scmp.com/tech/apps-social/article/3103522/genshin-impact-works-its-magic-become-biggest-global-launch",
+      "https://gamespress.com/Genshin-Impact-Will-Launch-on-September-28th-on-PC-Android-and-iOS"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0070",
+    "question": "In Grand Theft Auto V, the city of Los Santos is part of which fictional US state?",
+    "answer": "San Andreas",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Vice State",
+      "Liberty",
+      "North Yankton"
+    ],
+    "category": "Video Games",
+    "difficulty": "easy",
+    "funFact": "The state is a parody of California and Nevada, and Los Santos is the game's version of Los Angeles.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+      "https://www.gamepressure.com/games/grand-theft-auto-v/",
+      "https://www.gtabase.com/grand-theft-auto-v/gtav-overview"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0071",
+    "question": "Which fantasy author is credited with writing the mythos and backstory for the game Elden Ring?",
+    "answer": "George R. R. Martin",
+    "acceptedAnswers": [
+      "George RR Martin",
+      "GRRM",
+      "George Martin"
+    ],
+    "wrongOptions": [
+      "Brandon Sanderson",
+      "Patrick Rothfuss",
+      "Neil Gaiman"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Martin wrote the world's backstory for FromSoftware years before release, while director Hidetaka Miyazaki wrote the in-game story.",
+    "sources": [
+      "https://www.pcgamer.com/uk/george-rr-martin-wrote-elden-rings-overarching-mythos",
+      "https://www.nme.com/news/george-r-r-martin-explains-why-he-worked-on-elden-ring-3122528",
+      "https://gamesradar.com/george-rr-martins-influence-on-elden-ring-is-subtle-and-thats-a-good-thing"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0072",
+    "question": "Which developer created and composed the music for the 2015 RPG Undertale?",
+    "answer": "Toby Fox",
+    "acceptedAnswers": [
+      "Tobias Fox"
+    ],
+    "wrongOptions": [
+      "Eric Barone",
+      "Lucas Pope",
+      "Jonatan Söderström"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Undertale was funded through Kickstarter in 2013 and lets players finish the game without killing any monster.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Undertale",
+      "https://www.pcgamer.com/uk/the-making-of-undertale/",
+      "https://scalar.usc.edu/works/game-changers-2016-exhibit/undertale"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0073",
+    "question": "In 2021, which video game became the first to win a Hugo Award?",
+    "answer": "Hades",
+    "acceptedAnswers": [
+      "Hades (video game)"
+    ],
+    "wrongOptions": [
+      "Disco Elysium",
+      "Hollow Knight",
+      "Celeste"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Supergiant Games' roguelike, in which Zagreus tries to escape the Underworld, won the new Hugo category for Best Video Game.",
+    "sources": [
+      "https://www.pcgamer.com/hades-is-the-first-videogame-to-win-a-hugo-award/",
+      "https://gizmodo.com/hades-makes-history-as-the-first-video-game-to-win-a-hu-1848241903",
+      "https://techradar.com/news/the-hugo-awards-first-ever-game-award-couldnt-have-gone-to-a-better-choice"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0074",
+    "question": "What is the name of the player character in BioWare's Mass Effect trilogy?",
+    "answer": "Commander Shepard",
+    "acceptedAnswers": [
+      "Shepard",
+      "Commander Shepard"
+    ],
+    "wrongOptions": [
+      "Captain Rex",
+      "Master Chief",
+      "Marcus Fenix"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Players can customise Shepard's appearance, background and gender, and the character is also known as FemShep or MaleShep to fans.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Commander_Shepard",
+      "https://www.pcgamer.com/au/remembering-mass-effect-ten-years-on",
+      "https://en.wikipedia.org/wiki/Mass_Effect"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0075",
+    "question": "What is the name of the sarcastic artificial intelligence that guides the player in Portal?",
+    "answer": "GLaDOS",
+    "acceptedAnswers": [
+      "Glados"
+    ],
+    "wrongOptions": [
+      "SHODAN",
+      "HAL 9000",
+      "Cortana"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "GLaDOS stands for Genetic Lifeform and Disk Operating System, and she is voiced by opera singer Ellen McLain.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/GLaDOS",
+      "https://en.wikipedia.org/wiki/Ellen_McLain",
+      "https://www.shacknews.com/article/101649/the-orange-box-turns-10-shacknews-salutes-glados"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0076",
+    "question": "Which Irish game designer, known online as PlayerUnknown, helped pioneer the battle royale genre and led the creation of PUBG?",
+    "answer": "Brendan Greene",
+    "acceptedAnswers": [
+      "Brendan 'PlayerUnknown' Greene"
+    ],
+    "wrongOptions": [
+      "Markus Persson",
+      "Tim Sweeney",
+      "Gabe Newell"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Greene first built battle royale mods for ARMA games, then worked with South Korea's Bluehole on PUBG, released in early access in 2017.",
+    "sources": [
+      "https://www.espn.com/esports/story/_/id/29364632/how-made-how-brendan-greene-pubg-revolutionized-gaming",
+      "https://en.wikipedia.org/wiki/PUBG",
+      "https://www.pcgamer.com/from-modder-to-pro-the-making-of-playerunknowns-battleground/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0077",
+    "question": "Which company bought the streaming platform Twitch in 2014 for about $970 million?",
+    "answer": "Amazon",
+    "acceptedAnswers": [
+      "Amazon.com"
+    ],
+    "wrongOptions": [
+      "Google",
+      "Microsoft",
+      "Facebook"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Google was reported to be the earlier suitor, but Twitch ultimately went to Amazon in August 2014.",
+    "sources": [
+      "https://time.com/3176912/amazon-twitch-970-million/",
+      "https://www.npr.org/sections/alltechconsidered/2014/08/25/343208186/amazon-buys-twitch-proving-gaming-live-streams-are-golden",
+      "https://www.engadget.com/2014/08/25/twitch-confirms-amazon-purchase/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0078",
+    "question": "Faker, the most famous League of Legends player, won his first world title in 2013 playing for which team?",
+    "answer": "SK Telecom T1",
+    "acceptedAnswers": [
+      "SKT",
+      "SKT T1",
+      "T1",
+      "SK Telecom"
+    ],
+    "wrongOptions": [
+      "Samsung Galaxy White",
+      "Cloud9",
+      "Fnatic"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Faker's real name is Lee Sang-hyeok, and the franchise later rebranded to simply T1.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Faker_(gamer)",
+      "https://www.sheepesports.com/articles/how-many-worlds-has-faker-won/en",
+      "https://www.redbull.com/fr-fr/faker-carriere-league-of-legends"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0079",
+    "question": "How much prize money did Kyle 'Bugha' Giersdorf win by taking the solo title at the 2019 Fortnite World Cup?",
+    "answer": "$3 million",
+    "acceptedAnswers": [
+      "3 million",
+      "$3,000,000",
+      "3 million dollars"
+    ],
+    "wrongOptions": [
+      "$1 million",
+      "$5 million",
+      "$10 million"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Bugha was 16 years old when he won, and his prize was larger than the first prize at that year's Masters golf tournament.",
+    "sources": [
+      "https://www.espn.com/gaming/story/_/page/FortWC_0428a",
+      "https://www.cnbc.com/amp/2019/07/29/fortnite-world-cup-us-teen-wins-3-million-at-video-game-tournament.html",
+      "https://www.engadget.com/2019-07-29-fortnite-world-cup-bugha-prize-money-esports.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0080",
+    "question": "Which team was the first to win The International, Dota 2's world championship, two years in a row?",
+    "answer": "OG",
+    "acceptedAnswers": [
+      "Team OG"
+    ],
+    "wrongOptions": [
+      "Team Liquid",
+      "Evil Geniuses",
+      "Team Secret"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "OG won in 2018 and 2019, and their 2019 prize of about $15 million was the largest ever for an esports team.",
+    "sources": [
+      "https://www.espn.com/esports/story/_/id/27461211/og-become-first-back-back-winners-international-9",
+      "https://en.wikipedia.org/wiki/OG_(esports)",
+      "https://www.pcgamer.com/og-dota-wins-the-international-for-the-second-year-in-a-row-claims-biggest-esports-prize-ever"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0081",
+    "question": "How many days did Grand Theft Auto V take to pass $1 billion in sales after its September 2013 release?",
+    "answer": "Three days",
+    "acceptedAnswers": [
+      "3",
+      "3 days",
+      "three"
+    ],
+    "wrongOptions": [
+      "Seven days",
+      "One day",
+      "Two weeks"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Take-Two said it was the fastest entertainment product ever to reach the billion-dollar mark.",
+    "sources": [
+      "https://www.bloomberg.com/news/articles/2013-09-20/take-two-says-grand-theft-auto-sales-top-1-billion-in-3-days",
+      "https://www.engadget.com/2013/09/20/gta-v-1-billion-in-3-days/",
+      "https://gameinformer.com/b/news/archive/2013/09/20/grand-theft-auto-v-hits-1-billion-in-three-days.aspx"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0082",
+    "question": "Robert Kurvitz, the lead writer behind the RPG Disco Elysium, comes from which country?",
+    "answer": "Estonia",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Latvia",
+      "Finland",
+      "Poland"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "The studio ZA/UM, founded in 2016 by Kurvitz, first worked from a squat in a former gallery in Tallinn before some staff moved to England.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Robert_Kurvitz",
+      "https://www.gamesradar.com/uk/the-making-of-disco-elysium-how-zaum-created-one-of-the-most-original-rpgs-of-the-decade/",
+      "https://estinst.ee/en/?p=6579"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0083",
+    "question": "What is the name of the fictional country where the player works as a border inspector in Papers, Please?",
+    "answer": "Arstotzka",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Kolechia",
+      "Obristan",
+      "Zubrowka"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Papers, Please was made almost single-handedly by Lucas Pope and released in 2013, drawing on his experience of crossing borders.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Papers,_Please",
+      "https://www.npr.org/sections/alltechconsidered/2013/11/10/244413539/papers-please-puts-your-loyalty-sympathy-to-the-test",
+      "https://docubase.mit.edu/project/papers-please/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0084",
+    "question": "Which game won Game of the Year at The Game Awards in 2023?",
+    "answer": "Baldur's Gate 3",
+    "acceptedAnswers": [
+      "Baldurs Gate 3",
+      "BG3"
+    ],
+    "wrongOptions": [
+      "Alan Wake 2",
+      "Starfield",
+      "Marvel's Spider-Man 2"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "It was developed by Belgian studio Larian and swept several categories that night.",
+    "sources": [
+      "https://www.npr.org/2023/12/08/1218063057/the-game-awards-recap-full-winners-big-moments",
+      "https://techradar.com/gaming/baldurs-gate-3-wins-game-of-the-year-at-the-game-awards-2023",
+      "https://www.gematsu.com/2023/12/the-game-awards-2023-winners-announced"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0085",
+    "question": "On what date was Skyrim released worldwide?",
+    "answer": "November 11, 2011",
+    "acceptedAnswers": [
+      "11/11/11",
+      "11 November 2011",
+      "11-11-11"
+    ],
+    "wrongOptions": [
+      "December 2, 2010",
+      "March 20, 2012",
+      "October 31, 2011"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "The 11-11-11 release date was revealed in the game's announcement trailer, and Skyrim went on to sell tens of millions of copies.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Skyrim",
+      "https://en.uesp.net/wiki/Skyrim:About",
+      "https://www.giantbomb.com/the-elder-scrolls-v-skyrim/3030-33394"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0086",
+    "question": "The Fallout 3 wasteland is built around the ruins of which US city?",
+    "answer": "Washington, D.C.",
+    "acceptedAnswers": [
+      "Washington DC",
+      "Washington",
+      "Washington D.C."
+    ],
+    "wrongOptions": [
+      "New York City",
+      "Los Angeles",
+      "Chicago"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "The game, released by Bethesda in 2008, lets players explore landmarks such as a ruined Washington Monument and Lincoln Memorial.",
+    "sources": [
+      "https://www.wikiwand.com/en/articles/Fallout_3",
+      "https://giantbomb.com/wiki/Games/Fallout_3",
+      "https://fallout.wiki/wiki/Fallout_3_Overview"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0087",
+    "question": "Which Polish author wrote the fantasy books that inspired The Witcher video games?",
+    "answer": "Andrzej Sapkowski",
+    "acceptedAnswers": [
+      "Sapkowski"
+    ],
+    "wrongOptions": [
+      "Stanisław Lem",
+      "Jacek Dukaj",
+      "Henryk Sienkiewicz"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Sapkowski's first Witcher stories were published in a Polish magazine in 1986.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andrzej_Sapkowski",
+      "https://www.pcgamer.com/the-witcher-books",
+      "https://hachettebookgroup.com/?p=707760"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0088",
+    "question": "Which Chinese tech company owns TiMi Studio, the developer of the mobile MOBA Honor of Kings?",
+    "answer": "Tencent",
+    "acceptedAnswers": [
+      "Tencent Games"
+    ],
+    "wrongOptions": [
+      "Alibaba",
+      "NetEase",
+      "ByteDance"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Honor of Kings launched in China in 2015 and became one of the world's most-played mobile games.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/King_of_Glory",
+      "https://www.tencent.com/en-us/articles/2201106.html",
+      "https://store.epicgames.com/news/how-timi-makes-honor-of-kings-the-world-s-most-played-mobile-moba"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0089",
+    "question": "How many concurrent players did Epic Games report for Travis Scott's April 2020 'Astronomical' event in Fortnite?",
+    "answer": "12.3 million",
+    "acceptedAnswers": [
+      "12.3",
+      "12 million"
+    ],
+    "wrongOptions": [
+      "3.1 million",
+      "27 million",
+      "50 million"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "Epic said it was a record for Fortnite at the time, and it ran encore shows throughout the weekend.",
+    "sources": [
+      "https://www.npr.org/sections/coronavirus-live-updates/2020/04/24/843631981/travis-scotts-fortnite-event-draws-record-audience",
+      "https://techcrunch.com/2020/04/24/fortnite-hosted-a-psychedelic-travis-scott-concert-and-12-3m-people-watched",
+      "https://www.engadget.com/fortnite-travis-scott-astronomical-051908825.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0090",
+    "question": "In which month and year was Cyberpunk 2077 finally released after several delays?",
+    "answer": "December 2020",
+    "acceptedAnswers": [
+      "Dec 2020",
+      "December 10, 2020"
+    ],
+    "wrongOptions": [
+      "April 2020",
+      "September 2020",
+      "March 2021"
+    ],
+    "category": "Video Games",
+    "difficulty": "medium",
+    "funFact": "It was first delayed from April 2020, and the console launch was so buggy that it was pulled from the PlayStation Store for several months.",
+    "sources": [
+      "https://www.pcgamesn.com/cyberpunk-2077/cyberpunk-2077-release-date",
+      "https://kvia.com/news/business-technology/2020/12/10/the-highly-anticipated-video-game-starring-keanu-reeves-is-finally-here/",
+      "https://en.bandainamcoent.eu/cyberpunk/news/cyberpunk-2077-out-now"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0091",
+    "question": "Which team won the first International Dota 2 tournament, held at Gamescom in Cologne in 2011?",
+    "answer": "Natus Vincere",
+    "acceptedAnswers": [
+      "Na'Vi",
+      "NaVi",
+      "Navi"
+    ],
+    "wrongOptions": [
+      "Invictus Gaming",
+      "Team Liquid",
+      "Fnatic"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Na'Vi, from Ukraine, took home $1 million, a huge prize at the time, and Valve revealed Dota 2 to the public at the event.",
+    "sources": [
+      "https://liquipedia.net/dota2/The_International_2011",
+      "https://worthplaying.com/article/2011/8/22/news/82951-dota-2-international-contest-captured-by-ukraine-team",
+      "https://www.gamesradar.com/uk/dota-2-to-publicly-debut-in-million-dollar-gamescom-tournament/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0092",
+    "question": "Which designer created Counter-Strike with Jess Cliffe, before Valve bought the project?",
+    "answer": "Minh Le",
+    "acceptedAnswers": [
+      "Gooseman",
+      "Minh Le (Gooseman)"
+    ],
+    "wrongOptions": [
+      "Gabe Newell",
+      "Brendan Greene",
+      "Robin Walker"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Le went by the nickname 'Gooseman' and began the mod in 1999 as a hobby while studying.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minh_Le",
+      "https://gamespot.com/articles/dust-to-dust-the-history-of-counter-strike/1100-6419676/",
+      "https://www.pcgamer.com/games/fps/counter-strike-co-creator-says-hes-happy-they-sold-the-game-to-valvethey-have-done-a-great-job-of-maintaining-the-legacy"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0093",
+    "question": "What was the original working title of Minecraft, when Markus Persson first built it in 2009?",
+    "answer": "Cave Game",
+    "acceptedAnswers": [
+      "Cave Game"
+    ],
+    "wrongOptions": [
+      "Block World",
+      "Digger",
+      "Craftland"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Persson released early versions in 2009 and the name was changed to Minecraft shortly after.",
+    "sources": [
+      "https://www.techradar.com/uk/news/the-history-of-minecraft",
+      "https://www.sportskeeda.com/minecraft-wiki/first-working-name-minecraft",
+      "https://www.redbull.com/us-en/history-of-minecraft"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0094",
+    "question": "Which game won Game of the Year at the very first Game Awards, in 2014?",
+    "answer": "Dragon Age: Inquisition",
+    "acceptedAnswers": [
+      "Dragon Age Inquisition"
+    ],
+    "wrongOptions": [
+      "Mario Kart 8",
+      "Alien: Isolation",
+      "Dark Souls II"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "The BioWare RPG beat rivals including Bayonetta 2 and Middle-earth: Shadow of Mordor at the debut ceremony.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Game_Awards_2014",
+      "https://gameinformer.com/b/news/archive/2014/12/05/here-are-the-winners-of-the-game-awards-2014.aspx",
+      "https://animationmagazine.net/2014/12/game-awards-honor-dragon-age-nintendo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0095",
+    "question": "Hollow Knight grew out of a game made for which game-jam competition?",
+    "answer": "Ludum Dare",
+    "acceptedAnswers": [
+      "Ludum Dare 27"
+    ],
+    "wrongOptions": [
+      "Global Game Jam",
+      "Indie Megabooth",
+      "Game Developers Rumble"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Team Cherry, from Adelaide in Australia, built the prototype 'Hungry Knight' in a 48-hour jam and later made it a full game.",
+    "sources": [
+      "https://www.acmi.net.au/stories-and-ideas/from-ludum-dare-to-pharloom/",
+      "https://www.gameinformer.com/2018/10/16/the-making-of-hollow-knight",
+      "https://mcvuk.com/when-we-made-hollow-knight/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0096",
+    "question": "The Elder Scrolls III: Morrowind takes place mostly on which island?",
+    "answer": "Vvardenfell",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Solstheim",
+      "Tamriel",
+      "Skyrim"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Morrowind was released in 2002, and its island setting is dominated by a volcano called Red Mountain.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Morrowind",
+      "https://en.uesp.net/wiki/Morrowind:Main_Page",
+      "https://www.pcgamer.com/the-evolution-of-the-elder-scrolls/3"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0097",
+    "question": "Who composed the music for the original Super Mario Bros. in 1985?",
+    "answer": "Koji Kondo",
+    "acceptedAnswers": [
+      "Kondo",
+      "Kōji Kondō"
+    ],
+    "wrongOptions": [
+      "Nobuo Uematsu",
+      "Hirokazu Tanaka",
+      "Yuzo Koshiro"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Kondo joined Nintendo in 1984 as its first dedicated composer, and his first assignment was the audio for the arcade game Punch-Out!!",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Koji_Kondo",
+      "https://www.dazeddigital.com/music/article/60133/1/an-introduction-to-koji-kondo-in-9-essential-nintendo-soundtracks-mario-bros",
+      "https://www.giantbomb.com/wd/3040-606/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0098",
+    "question": "Which company bought Mediatonic, the London studio behind Fall Guys, in 2021?",
+    "answer": "Epic Games",
+    "acceptedAnswers": [
+      "Epic"
+    ],
+    "wrongOptions": [
+      "Tencent",
+      "Microsoft",
+      "Ubisoft"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Epic announced the deal on 2 March 2021, and Fall Guys had launched in August 2020 as a surprise hit.",
+    "sources": [
+      "https://www.cnbc.com/2021/03/02/epic-games-buys-fall-guys-developer-mediatonic.html",
+      "https://en.wikipedia.org/wiki/Mediatonic",
+      "https://gameinformer.com/2021/03/02/fall-guys-studio-acquired-by-epic-games-as-mediatonic-shares-whats-next"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0099",
+    "question": "Which Capcom designer directed the original Resident Evil, released in 1996?",
+    "answer": "Shinji Mikami",
+    "acceptedAnswers": [
+      "Mikami"
+    ],
+    "wrongOptions": [
+      "Keiji Inafune",
+      "Yoshiki Okamoto",
+      "Hideki Kamiya"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Mikami first planned a haunted house with ghosts, but switched to zombies because shooting ghosts did not seem fun.",
+    "sources": [
+      "https://www.pcgamer.com/uk/resident-evil-and-the-birth-of-survival-horror/",
+      "https://en.wikipedia.org/wiki/Shinji_Mikami",
+      "https://www.gamesradar.com/making-of-resident-evil-shinji-mikami-interview"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "vid-0100",
+    "question": "Eric Barone has said he built Stardew Valley after being disappointed by a newer entry in which farming series?",
+    "answer": "Harvest Moon",
+    "acceptedAnswers": [
+      "Story of Seasons"
+    ],
+    "wrongOptions": [
+      "Animal Crossing",
+      "Rune Factory",
+      "Farmville"
+    ],
+    "category": "Video Games",
+    "difficulty": "hard",
+    "funFact": "Barone announced the project in 2012 and spent about five years on it; it became a runaway hit after its February 2016 release.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stardew_Valley",
+      "https://gamesradar.com/stardew-valley-how-one-of-the-best-indie-breakouts-in-years-came-from-one-fans-attempt-to-save-his-favourite-game",
+      "https://pcgamer.com/the-creators-of-stardew-valley-and-harvest-moon-talk-to-us-about-farm-games"
+    ],
+    "timeSensitive": false
+  }
+]

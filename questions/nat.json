@@ -1,0 +1,2172 @@
+[
+  {
+    "id": "nat-0001",
+    "question": "What is the fastest land animal on Earth?",
+    "answer": "Cheetah",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Lion",
+      "Pronghorn",
+      "Greyhound"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Unlike most cats, cheetahs can't fully retract their claws, so they grip the ground like a sprinter's running spikes.",
+    "sources": [
+      "https://www.britannica.com/animal/cheetah-mammal",
+      "https://www.guinnessworldrecords.com/world-records/70463-fastest-mammal-on-land-over-short-distances"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0002",
+    "question": "What is the largest living land animal?",
+    "answer": "African elephant",
+    "acceptedAnswers": [
+      "African bush elephant",
+      "Elephant",
+      "African savanna elephant"
+    ],
+    "wrongOptions": [
+      "White rhinoceros",
+      "Hippopotamus",
+      "Giraffe"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Elephants flap their huge ears to keep cool: blood running through the thin ear skin loses heat to the air.",
+    "sources": [
+      "https://www.nationalgeographic.com/animals/mammals/facts/african-elephant",
+      "https://www.guinnessworldrecords.com/world-records/523684-largest-land-based-animal-living"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0003",
+    "question": "What is the tallest living animal?",
+    "answer": "Giraffe",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "African elephant",
+      "Ostrich",
+      "Moose"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "A giraffe's tongue can be around 45 to 50 cm long, and its dark colour may help protect it from sunburn while feeding.",
+    "sources": [
+      "https://giraffeconservation.org/facts-about-giraffe/how-long-is-a-giraffes-tongue-what-color-is-it/",
+      "https://www.pbs.org/wnet/nature/blog/giraffe-fact-sheet",
+      "https://en.wikipedia.org/wiki/Giraffe"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0004",
+    "question": "Which group of mammals is the only one capable of true powered flight?",
+    "answer": "Bats",
+    "acceptedAnswers": [
+      "Bat",
+      "Chiroptera"
+    ],
+    "wrongOptions": [
+      "Flying squirrels",
+      "Sugar gliders",
+      "Colugos"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "There are more than 1,400 species of bat, roughly one in every five mammal species on Earth.",
+    "sources": [
+      "https://www.britannica.com/animal/bat-mammal",
+      "https://animaldiversity.org/accounts/Chiroptera/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0005",
+    "question": "What is a baby kangaroo called?",
+    "answer": "Joey",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Kit",
+      "Cub",
+      "Pup"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "A newborn kangaroo is about the size of a jelly bean and crawls up into its mother's pouch by itself.",
+    "sources": [
+      "https://www.australia.com/en/things-to-do/wildlife/kangaroo-interesting-facts.html",
+      "https://askabiologist.asu.edu/kangaroo-joey"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0006",
+    "question": "The kiwi, a flightless bird, is native to which country?",
+    "answer": "New Zealand",
+    "acceptedAnswers": [
+      "NZ",
+      "Aotearoa"
+    ],
+    "wrongOptions": [
+      "Australia",
+      "Papua New Guinea",
+      "South Africa"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Relative to its body size, the kiwi lays one of the biggest eggs of any bird, about a fifth of the mother's weight.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/83111-largest-bird-egg-relative-to-body-size",
+      "https://teara.govt.nz/mi/kiwi/print"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0007",
+    "question": "What is the name for a group of lions?",
+    "answer": "Pride",
+    "acceptedAnswers": [
+      "A pride"
+    ],
+    "wrongOptions": [
+      "Pack",
+      "Herd",
+      "Troop"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "In a lion pride, the lionesses do most of the hunting, often working together to ambush prey.",
+    "sources": [
+      "https://www.britannica.com/animal/lion",
+      "https://lioncenter.umn.edu/our-work/lion-research/evolution-group-living"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0008",
+    "question": "How many legs does a spider have?",
+    "answer": "8",
+    "acceptedAnswers": [
+      "Eight"
+    ],
+    "wrongOptions": [
+      "6",
+      "10",
+      "12"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Spiders are arachnids, not insects, and most spiders also have eight eyes.",
+    "sources": [
+      "https://www.britannica.com/animal/spider-arachnid",
+      "https://www.burkemuseum.org/static/spidermyth/myths/arachnid.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0009",
+    "question": "What is the name for the young, water-dwelling stage of a frog?",
+    "answer": "Tadpole",
+    "acceptedAnswers": [
+      "Polliwog",
+      "Pollywog"
+    ],
+    "wrongOptions": [
+      "Nymph",
+      "Fry",
+      "Maggot"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "A tadpole doesn't drop its tail when it becomes a frog: the body breaks it down and reabsorbs it.",
+    "sources": [
+      "https://www.britannica.com/science/animal-development/Metamorphosis",
+      "https://tadpoles.wp.st-andrews.ac.uk/from-tadpole-to-frog"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0010",
+    "question": "What plant makes up almost all of a giant panda's diet?",
+    "answer": "Bamboo",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Eucalyptus",
+      "Pine needles",
+      "Rice grass"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Because bamboo is so low in nutrients, a wild giant panda can spend up to 14 hours a day eating.",
+    "sources": [
+      "https://www.wwf.org.uk/sites/default/files/2018-01/WWF_WIW_2017_Factsheet_GiantPanda%20FINAL.pdf",
+      "https://kids.nationalgeographic.com/animals/mammals/giant-panda/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0011",
+    "question": "Which great ape lives in the wild only on the islands of Borneo and Sumatra?",
+    "answer": "Orangutan",
+    "acceptedAnswers": [
+      "Orang-utan",
+      "Orangutans"
+    ],
+    "wrongOptions": [
+      "Gorilla",
+      "Chimpanzee",
+      "Bonobo"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "The name orangutan comes from Malay words meaning 'person of the forest'.",
+    "sources": [
+      "https://www.britannica.com/animal/orangutan",
+      "https://www.worldwildlife.org/species/orangutan/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0012",
+    "question": "Which lizard is famous for changing its skin colour and moving each eye independently?",
+    "answer": "Chameleon",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Iguana",
+      "Gecko",
+      "Monitor lizard"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Some chameleons can shoot out a tongue up to about twice the length of their body to snatch insects.",
+    "sources": [
+      "https://www.nationalgeographic.com/animals/reptiles/facts/chameleons",
+      "https://animals.sandiegozoo.org/node/211"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0013",
+    "question": "Which tiny bird is able to hover in place and even fly backwards?",
+    "answer": "Hummingbird",
+    "acceptedAnswers": [
+      "Hummingbirds"
+    ],
+    "wrongOptions": [
+      "Sparrow",
+      "Kingfisher",
+      "Swallow"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "A hummingbird's heart can beat more than 1,000 times a minute when it is active.",
+    "sources": [
+      "https://audubon.org/news/hummingbird-hearts-beat-10-times-faster-yours",
+      "https://www.discovermagazine.com/planet-earth/watch-this-hummingbirds-fly-forwards-and-backwards-with-equal-ease",
+      "https://en.wikipedia.org/wiki/Hummingbird"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0014",
+    "question": "What does a camel actually store in its hump?",
+    "answer": "Fat",
+    "acceptedAnswers": [
+      "Fatty tissue"
+    ],
+    "wrongOptions": [
+      "Water",
+      "Milk",
+      "Blood"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "When a camel goes without food for a long time it uses up the fat, and the hump becomes floppy and droops.",
+    "sources": [
+      "https://www.britannica.com/story/do-camels-store-water-in-their-humps",
+      "https://www.loc.gov/everyday-mysteries/zoology/item/how-much-water-does-a-camels-hump-hold/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0015",
+    "question": "How many legs does an adult insect have?",
+    "answer": "6",
+    "acceptedAnswers": [
+      "Six"
+    ],
+    "wrongOptions": [
+      "4",
+      "8",
+      "10"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "An insect's body has three parts (head, thorax and abdomen), and all six legs are attached to the thorax.",
+    "sources": [
+      "https://www.britannica.com/animal/insect",
+      "https://kids.britannica.com/students/article/insect/275066"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0016",
+    "question": "What is the largest species of wild cat in the world?",
+    "answer": "Tiger",
+    "acceptedAnswers": [
+      "Panthera tigris"
+    ],
+    "wrongOptions": [
+      "Lion",
+      "Jaguar",
+      "Snow leopard"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "No two tigers share the same stripe pattern, so researchers can identify individuals from camera-trap photos.",
+    "sources": [
+      "https://www.britannica.com/animal/tiger",
+      "https://www.guinnessworldrecords.com/world-records/102489-largest-wild-cat"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0017",
+    "question": "Which large rodent is known for building dams across streams and rivers?",
+    "answer": "Beaver",
+    "acceptedAnswers": [
+      "Beavers"
+    ],
+    "wrongOptions": [
+      "Otter",
+      "Muskrat",
+      "Capybara"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Beaver teeth are orange because their enamel contains iron, which makes them tougher for gnawing wood.",
+    "sources": [
+      "https://www.mcgill.ca/oss/article/did-you-know/beavers-have-metal-teeth",
+      "https://nationalzoo.si.edu/animals/news/8-facts-celebrate-international-beaver-day"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0018",
+    "question": "On which continent do emperor penguins breed?",
+    "answer": "Antarctica",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "South America",
+      "Australia",
+      "Africa"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Male emperor penguins balance the egg on their feet through the dark Antarctic winter, eating nothing for about two months.",
+    "sources": [
+      "https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/",
+      "https://www.nationalgeographic.com/animals/birds/facts/emperor-penguin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0019",
+    "question": "What is the largest living bird?",
+    "answer": "Ostrich",
+    "acceptedAnswers": [
+      "Common ostrich"
+    ],
+    "wrongOptions": [
+      "Emu",
+      "Cassowary",
+      "Andean condor"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "An ostrich's eye is about 5 cm across, the largest of any land animal and bigger than its own brain.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/516760-largest-eyes-for-a-land-animal",
+      "https://www.guinnessworldrecords.com/world-records/516757-largest-eyes-for-a-bird",
+      "https://en.wikipedia.org/wiki/Common_ostrich"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0020",
+    "question": "Which large African mammal's name comes from the Greek for 'river horse'?",
+    "answer": "Hippopotamus",
+    "acceptedAnswers": [
+      "Hippo"
+    ],
+    "wrongOptions": [
+      "Rhinoceros",
+      "Zebra",
+      "Warthog"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Hippos ooze a reddish, oily fluid sometimes called 'blood sweat' that acts as a natural sunscreen.",
+    "sources": [
+      "https://www.nationalgeographic.com/animals/mammals/facts/hippopotamus",
+      "https://www.pbs.org/wnet/nature/blog/hippo-fact-sheet"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0021",
+    "question": "Which bird reaches the highest speed of any animal, topping 300 km/h (about 190 mph) when it stoops on prey?",
+    "answer": "Peregrine falcon",
+    "acceptedAnswers": [
+      "Peregrine"
+    ],
+    "wrongOptions": [
+      "Golden eagle",
+      "Common swift",
+      "Barn owl"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Peregrine falcons live on every continent except Antarctica, and many now nest on skyscrapers and bridges in big cities.",
+    "sources": [
+      "https://www.britannica.com/animal/peregrine-falcon",
+      "https://www.guinnessworldrecords.com/world-records/70929-fastest-bird-diving"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0022",
+    "question": "What is the largest living species of lizard, found on a handful of Indonesian islands?",
+    "answer": "Komodo dragon",
+    "acceptedAnswers": [
+      "Komodo monitor"
+    ],
+    "wrongOptions": [
+      "Green iguana",
+      "Gila monster",
+      "Frilled lizard"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Komodo dragons can grow about 3 m (10 ft) long, and females are able to lay fertile eggs without ever mating.",
+    "sources": [
+      "https://www.britannica.com/animal/Komodo-dragon",
+      "https://www.museum.zoo.cam.ac.uk/highlights/items/komodo-dragon"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0023",
+    "question": "A group of crows is traditionally known by what ominous collective noun?",
+    "answer": "A murder",
+    "acceptedAnswers": [
+      "Murder"
+    ],
+    "wrongOptions": [
+      "A parliament",
+      "A gaggle",
+      "A pride"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Many of these fanciful collective nouns date from 15th-century English books on hunting etiquette.",
+    "sources": [
+      "https://www.audubon.org/articles/birds/what-do-you-call-group-birds",
+      "https://www.merriam-webster.com/words-at-play/a-drudge-of-lexicographers-presents-collective-nouns"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0024",
+    "question": "Millions of monarch butterflies from eastern North America spend the winter clustered on fir trees in the mountains of which country?",
+    "answer": "Mexico",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Brazil",
+      "Cuba",
+      "Guatemala"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "No single butterfly makes the round trip: it takes several generations to fly north again in spring.",
+    "sources": [
+      "https://www.fs.usda.gov/wildflowers/pollinators/Monarch_Butterfly/migration/index.shtml",
+      "https://www.fws.gov/story/monarchs-arrive-day-dead"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0025",
+    "question": "Under its thick white-looking fur, what colour is a polar bear's skin?",
+    "answer": "Black",
+    "acceptedAnswers": [
+      "Dark",
+      "Black or dark grey"
+    ],
+    "wrongOptions": [
+      "Pink",
+      "White",
+      "Yellow"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Polar bear hairs are actually transparent, not white; the coat only looks white because the hairs scatter light.",
+    "sources": [
+      "https://www.gi.alaska.edu/alaska-science-forum/debunking-myth-polar-bear-hair",
+      "https://oceanconservancy.org/blog/2020/02/20/polar-bears-white-fur/",
+      "https://en.wikipedia.org/wiki/Polar_bear"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0026",
+    "question": "What name is given to the group of mammals, including the platypus and echidnas, that lay eggs?",
+    "answer": "Monotremes",
+    "acceptedAnswers": [
+      "Monotremata",
+      "Monotreme"
+    ],
+    "wrongOptions": [
+      "Marsupials",
+      "Placentals",
+      "Rodents"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Monotremes have no nipples: their young lap up milk that seeps from patches of skin on the mother's belly.",
+    "sources": [
+      "https://www.britannica.com/animal/monotreme",
+      "https://ucmp.berkeley.edu/mammal/monotreme.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0027",
+    "question": "Which land mammal has the longest pregnancy, lasting up to about 22 months?",
+    "answer": "Elephant",
+    "acceptedAnswers": [
+      "Elephants",
+      "African elephant",
+      "Asian elephant"
+    ],
+    "wrongOptions": [
+      "Giraffe",
+      "Blue whale",
+      "Rhinoceros"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Newborn elephant calves weigh roughly 70 to 160 kg (150 to 350 lb) and can stand within minutes of being born.",
+    "sources": [
+      "https://nationalzoo.si.edu/animals/asian-elephant-faqs",
+      "https://seaworld.org/animals/all-about/elephants/care-of-young/",
+      "https://en.wikipedia.org/wiki/Elephant"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0028",
+    "question": "Which seabird has the largest wingspan of any living bird, reaching about 3.5 m (11 ft)?",
+    "answer": "Wandering albatross",
+    "acceptedAnswers": [
+      "Albatross"
+    ],
+    "wrongOptions": [
+      "Andean condor",
+      "Great white pelican",
+      "Bald eagle"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Albatrosses can glide for hours without flapping, and some cover more than 10,000 km on a single foraging trip.",
+    "sources": [
+      "https://ocean.si.edu/ocean-life/seabirds/wandering-albatross",
+      "https://www.guinnessworldrecords.com/world-records/69469-largest-wingspan-of-any-living-species-of-bird",
+      "https://www.nationalgeographic.com/animals/article/how-giant-birds-can-fly-nearly-10-000-miles-in-one-go"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0029",
+    "question": "Which salamander, which keeps its feathery gills for life, lives in the wild only in the canals of Xochimilco near Mexico City?",
+    "answer": "Axolotl",
+    "acceptedAnswers": [
+      "Mexican walking fish"
+    ],
+    "wrongOptions": [
+      "Hellbender",
+      "Olm",
+      "Fire salamander"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Axolotls can regrow lost limbs, parts of their heart and even parts of their brain, making them stars of medical research.",
+    "sources": [
+      "https://www.nhm.ac.uk/discover/axolotls-amphibians-that-never-grow-up.html",
+      "https://www.nationalgeographic.com/animals/amphibians/facts/axolotl"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0030",
+    "question": "The bee hummingbird, the world's smallest bird, is found in the wild only in which Caribbean country?",
+    "answer": "Cuba",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Jamaica",
+      "Puerto Rico",
+      "Dominican Republic"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "An adult bee hummingbird weighs about 2 grams, less than a US dime, and is only about 5 cm long.",
+    "sources": [
+      "https://www.audubon.org/magazine/get-know-bee-hummingbird-worlds-smallest-bird",
+      "https://www.pbs.org/wnet/nature/meet-smallest-bird-earth-q1btcp/21346"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0031",
+    "question": "The okapi of Central Africa has zebra-like stripes on its legs, but its closest living relative is which animal?",
+    "answer": "Giraffe",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Zebra",
+      "Horse",
+      "Antelope"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Like a giraffe, the okapi has a very long tongue, long enough to clean its own eyes and ears.",
+    "sources": [
+      "https://www.zsl.org/okapi",
+      "https://www.britannica.com/animal/okapi",
+      "https://giraffeconservation.org/facts-about-giraffe/what-are-the-closest-relatives-of-giraffe/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0032",
+    "question": "Into how many compartments is a cow's stomach divided?",
+    "answer": "4",
+    "acceptedAnswers": [
+      "Four"
+    ],
+    "wrongOptions": [
+      "2",
+      "3",
+      "6"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "The largest compartment, the rumen, can hold 25 gallons (about 95 litres) or more and is packed with microbes that break down grass.",
+    "sources": [
+      "https://extension.umn.edu/dairy-nutrition/ruminant-digestive-system",
+      "https://www.fda.gov/animal-veterinary/animal-health-literacy/how-cows-eat-grass"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0033",
+    "question": "Which South American tarantula is the heaviest spider in the world?",
+    "answer": "Goliath birdeater",
+    "acceptedAnswers": [
+      "Goliath bird-eating spider",
+      "Theraphosa blondi"
+    ],
+    "wrongOptions": [
+      "Huntsman spider",
+      "Black widow",
+      "Brazilian wandering spider"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Despite its name it rarely eats birds; it mostly hunts worms, insects and frogs on the rainforest floor.",
+    "sources": [
+      "https://www.britannica.com/animal/goliath-birdeater-spider",
+      "https://www.nationalgeographic.com/animals/invertebrates/facts/goliath-birdeater"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0034",
+    "question": "Researchers found that some African dung beetles keep rolling in a straight line at night by using the glow of what?",
+    "answer": "The Milky Way",
+    "acceptedAnswers": [
+      "Milky Way"
+    ],
+    "wrongOptions": [
+      "The Moon",
+      "Fireflies",
+      "The Northern Lights"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "In a planetarium test, beetles wearing tiny cardboard caps that blocked their view of the sky got lost.",
+    "sources": [
+      "https://www.nationalgeographic.com/animals/article/dung-beetles-milky-way-navigation",
+      "https://www.smithsonianmag.com/legacy_blog/african-dung-beetles-navigate-at-night-using-the-milky-way/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0035",
+    "question": "Which group of primates, including the indri and the aye-aye, is found naturally only on Madagascar?",
+    "answer": "Lemurs",
+    "acceptedAnswers": [
+      "Lemur"
+    ],
+    "wrongOptions": [
+      "Lorises",
+      "Marmosets",
+      "Tarsiers"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Lemurs reached Madagascar millions of years ago, probably rafting on floating vegetation, and evolved into over 100 species.",
+    "sources": [
+      "https://animaldiversity.org/accounts/Lemuridae/",
+      "https://www.discoverwildlife.com/animal-facts/mammals/facts-about-lemurs"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0036",
+    "question": "Which bird makes the longest known yearly migration, flying between the Arctic and the Antarctic?",
+    "answer": "Arctic tern",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Barn swallow",
+      "Snow goose",
+      "Emperor penguin"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Birds fitted with tiny 1.4 g trackers were found to fly more than 70,000 km on their yearly pole-to-pole round trip.",
+    "sources": [
+      "https://phys.org/news/2010-01-arctic-terns-longest-animal-migration.html",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836663/",
+      "https://en.wikipedia.org/wiki/Arctic_tern"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0037",
+    "question": "Which venomous, bead-skinned lizard of the US Southwest inspired a diabetes drug based on a hormone in its saliva?",
+    "answer": "Gila monster",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Komodo dragon",
+      "Horned lizard",
+      "Chuckwalla"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "A Gila monster can swallow up to about a third of its body weight in one meal, storing the energy as fat in its thick tail.",
+    "sources": [
+      "https://www.amnh.org/explore/news-blogs/gila-monster-venom",
+      "https://www.nhm.ac.uk/discover/the-monster-whose-bite-saves-lives.html",
+      "https://home.nps.gov/sagu/learn/nature/gila-monster.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0038",
+    "question": "Which Australian marsupial is famous for producing cube-shaped droppings?",
+    "answer": "Wombat",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Koala",
+      "Kangaroo",
+      "Tasmanian devil"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Wombats stack their cubes on rocks and logs to mark territory, and the flat sides stop them rolling away.",
+    "sources": [
+      "https://www.smithsonianmag.com/smart-news/scientists-have-solved-mystery-how-wombats-poop-cubes-180976898/",
+      "https://www.utas.edu.au/news/2021/1/28/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0039",
+    "question": "Which bird, the common European species named after its call, lays its eggs in other birds' nests and lets them raise its chicks?",
+    "answer": "Cuckoo",
+    "acceptedAnswers": [
+      "Common cuckoo"
+    ],
+    "wrongOptions": [
+      "Magpie",
+      "Nightingale",
+      "Starling"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "A newly hatched cuckoo chick often pushes its host's eggs out of the nest so it gets all the food.",
+    "sources": [
+      "https://www.nationalgeographic.com/magazine/article/explore-bird-cuckoo-brood-parasitism",
+      "https://web.stanford.edu/group/stanfordbirds/text/essays/Brood_Parasitism.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0040",
+    "question": "Fireflies, also called lightning bugs, actually belong to which order of insects?",
+    "answer": "Beetles",
+    "acceptedAnswers": [
+      "Coleoptera",
+      "Beetle"
+    ],
+    "wrongOptions": [
+      "Flies",
+      "True bugs",
+      "Moths"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Each firefly species has its own pattern of flashes, which males and females use to find and recognise each other.",
+    "sources": [
+      "https://www.amnh.org/explore/news-blogs/firefly-flashes",
+      "https://www.britannica.com/animal/firefly",
+      "https://en.wikipedia.org/wiki/Firefly"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0041",
+    "question": "What is the name of the flightless, nocturnal parrot of New Zealand, the heaviest parrot in the world?",
+    "answer": "Kākāpō",
+    "acceptedAnswers": [
+      "Kakapo",
+      "Owl parrot"
+    ],
+    "wrongOptions": [
+      "Kea",
+      "Kākā",
+      "Takahē"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Every kākāpō wears a tiny radio-transmitter backpack, so rangers can track each of the surviving birds.",
+    "sources": [
+      "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/",
+      "https://www.britannica.com/animal/kakapo",
+      "https://www.nationalgeographic.com/animals/article/can-kakapo-survive-on-their-own"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0042",
+    "question": "Which bright yellow frog from Colombia's rainforests is often ranked as the most poisonous frog on Earth?",
+    "answer": "Golden poison frog",
+    "acceptedAnswers": [
+      "Golden poison dart frog",
+      "Phyllobates terribilis",
+      "Golden dart frog"
+    ],
+    "wrongOptions": [
+      "Red-eyed tree frog",
+      "Cane toad",
+      "Goliath frog"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Its toxin comes from its wild diet; golden poison frogs raised in captivity are harmless.",
+    "sources": [
+      "https://www.nationalgeographic.com/animals/amphibians/facts/golden-poison-frog",
+      "https://animaldiversity.org/site/accounts/information/Phyllobates_terribilis.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0043",
+    "question": "Which South American bird, nicknamed the 'stinkbird', has chicks born with claws on their wings to help them climb?",
+    "answer": "Hoatzin",
+    "acceptedAnswers": [
+      "Stinkbird"
+    ],
+    "wrongOptions": [
+      "Toucan",
+      "Oilbird",
+      "Potoo"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Hoatzins eat mostly leaves and ferment them in an enlarged crop, much as a cow does in its rumen, which causes their smell.",
+    "sources": [
+      "https://www.britannica.com/animal/hoatzin",
+      "https://www.audubon.org/magazine/hoatzin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0044",
+    "question": "Which insect defends itself by blasting a boiling-hot chemical spray from the tip of its abdomen?",
+    "answer": "Bombardier beetle",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Stag beetle",
+      "Stink bug",
+      "Praying mantis"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "The spray is produced in rapid pulses, hundreds per second, with an audible popping sound.",
+    "sources": [
+      "https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430",
+      "https://nhm.ac.uk/discover/bombardier-beetles-and-their-caustic-chemical-cannon.html",
+      "https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0045",
+    "question": "In which species of deer do both males and females normally grow antlers?",
+    "answer": "Reindeer",
+    "acceptedAnswers": [
+      "Caribou"
+    ],
+    "wrongOptions": [
+      "Moose",
+      "Red deer",
+      "White-tailed deer"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Males shed their antlers in early winter, but females keep theirs until spring, so Santa's antlered 'reindeer' were likely female.",
+    "sources": [
+      "https://www.britannica.com/animal/reindeer",
+      "https://www.discoverwildlife.com/animal-facts/mammals/why-do-female-reindeer-grow-antlers/",
+      "https://britannica.com/one-good-fact/why-are-santas-reindeer-likely-female"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0046",
+    "question": "Which monkey, whose males have a huge drooping nose, lives in the wild only on the island of Borneo?",
+    "answer": "Proboscis monkey",
+    "acceptedAnswers": [
+      "Long-nosed monkey",
+      "Nasalis larvatus"
+    ],
+    "wrongOptions": [
+      "Mandrill",
+      "Golden snub-nosed monkey",
+      "Gelada"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Proboscis monkeys are strong swimmers, with partly webbed feet, and often leap from trees into rivers.",
+    "sources": [
+      "https://primate.wisc.edu/primate-info-net/pin-factsheets/pin-factsheet-proboscis-monkey/",
+      "https://www.nationalgeographic.com/animals/mammals/facts/proboscis-monkey",
+      "https://animaldiversity.org/accounts/Nasalis_larvatus"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0047",
+    "question": "Which Australian songbird, named for the shape of the male's tail, is famous for mimicking other birds and even camera shutters?",
+    "answer": "Lyrebird",
+    "acceptedAnswers": [
+      "Superb lyrebird"
+    ],
+    "wrongOptions": [
+      "Bowerbird",
+      "Kookaburra",
+      "Lorikeet"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "The superb lyrebird appears on the reverse of Australia's 10-cent coin.",
+    "sources": [
+      "https://www.audubon.org/magazine/lyrebird",
+      "https://collections.museumsvictoria.com.au/items/75694",
+      "https://en.wikipedia.org/wiki/Australian_ten-cent_coin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0048",
+    "question": "Which small, wide-eyed Asian primate is the only known venomous primate, mixing toxin from a gland on its arm with its saliva?",
+    "answer": "Slow loris",
+    "acceptedAnswers": [
+      "Slow lorises",
+      "Nycticebus"
+    ],
+    "wrongOptions": [
+      "Tarsier",
+      "Bushbaby",
+      "Marmoset"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "When threatened, a slow loris raises its arms above its head to lick the venom gland, a pose that may mimic a cobra.",
+    "sources": [
+      "https://www.worldwildlife.org/magazine/articles/meet-the-slow-loris-a-cute-primate-with-a-toxic-bite",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3852360",
+      "https://www.smithsonianmag.com/smart-news/only-primate-toxic-bite-might-have-evolved-mimic-cobras-180952926/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0049",
+    "question": "Which long, thin-snouted crocodilian of South Asian rivers is named after the pot-shaped growth on the snout tip of adult males?",
+    "answer": "Gharial",
+    "acceptedAnswers": [
+      "Gavial"
+    ],
+    "wrongOptions": [
+      "Mugger crocodile",
+      "Caiman",
+      "Tomistoma"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Its narrow jaws hold about 110 sharp teeth, the most of any crocodilian, built for snapping fish and too weak for large prey.",
+    "sources": [
+      "https://www.britannica.com/animal/gavial",
+      "https://nationalzoo.si.edu/animals/gharial",
+      "https://www.guinnessworldrecords.com/world-records/677633-most-teeth-for-a-crocodilian"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0050",
+    "question": "Which lizard-like reptile, the last survivor of an ancient group that thrived alongside the dinosaurs, lives in the wild only in New Zealand?",
+    "answer": "Tuatara",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Thorny devil",
+      "Frilled lizard",
+      "Marine iguana"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Tuatara have a light-sensitive 'third eye' on top of the head; it is easiest to see in hatchlings and becomes hidden by scales with age.",
+    "sources": [
+      "https://www.britannica.com/animal/tuatara",
+      "https://www.tiritirimatangi.org.nz/blog/tuatara-a-three-eyed-monster/",
+      "https://animaldiversity.org/accounts/Sphenodon_punctatus/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0051",
+    "question": "What is the largest animal known to have ever lived on Earth?",
+    "answer": "Blue whale",
+    "acceptedAnswers": [
+      "Blue whales"
+    ],
+    "wrongOptions": [
+      "African elephant",
+      "Whale shark",
+      "Sperm whale"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "A blue whale's heart weighs about 400 pounds (180 kg), roughly as much as a studio piano.",
+    "sources": [
+      "https://www.fisheries.noaa.gov/feature-story/big-hearted-blue-whale",
+      "https://www.worldwildlife.org/resources/facts/whats-the-biggest-animal-that-has-ever-lived-and-other-blue-whale-facts/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0052",
+    "question": "What is the largest species of fish in the world?",
+    "answer": "Whale shark",
+    "acceptedAnswers": [
+      "Whale sharks"
+    ],
+    "wrongOptions": [
+      "Great white shark",
+      "Manta ray",
+      "Bluefin tuna"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Despite its huge size, it is a filter feeder that strains tiny plankton such as krill, fish eggs and crab larvae from the water.",
+    "sources": [
+      "https://www.nhm.ac.uk/discover/whale-sharks-worlds-biggest-shark.html",
+      "https://www.whoi.edu/ocean-learning-hub/ocean-facts/whale-shark"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0053",
+    "question": "Clownfish shelter among the stinging tentacles of which sea creatures?",
+    "answer": "Sea anemones",
+    "acceptedAnswers": [
+      "Anemones",
+      "Anemone",
+      "Sea anemone"
+    ],
+    "wrongOptions": [
+      "Jellyfish",
+      "Sea urchins",
+      "Sea cucumbers"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Clownfish start life as males. If a group's female dies, the largest male changes sex and becomes the new female.",
+    "sources": [
+      "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/clown-anemonefish/",
+      "https://www.britannica.com/animal/common-clown-fish"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0054",
+    "question": "In seahorses, which parent carries the eggs and gives birth to the young?",
+    "answer": "The father",
+    "acceptedAnswers": [
+      "Father",
+      "Male",
+      "The male"
+    ],
+    "wrongOptions": [
+      "The mother",
+      "Both parents equally",
+      "Neither, the eggs float freely"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "The female deposits her eggs in the male's belly pouch, and he can give birth to as many as 2,000 babies at a time.",
+    "sources": [
+      "https://www.nationalgeographic.com/pages/article/seahorse-fathers-take-reins-in-childbirth",
+      "https://utmsi.utexas.edu/science-and-the-sea/print-article/dad-does-the-dirty-work/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0055",
+    "question": "The Great Barrier Reef, the world's largest coral reef system, lies off the coast of which country?",
+    "answer": "Australia",
+    "acceptedAnswers": [
+      "Commonwealth of Australia"
+    ],
+    "wrongOptions": [
+      "Indonesia",
+      "Philippines",
+      "New Zealand"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "It is made up of nearly 3,000 individual reefs stretching about 2,300 km, and is big enough to be seen from space.",
+    "sources": [
+      "https://oceanservice.noaa.gov/facts/gbrlargeststructure.html",
+      "https://www.britannica.com/place/Great-Barrier-Reef"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0056",
+    "question": "Which whale species is famous for the long, complex songs sung by its males?",
+    "answer": "Humpback whale",
+    "acceptedAnswers": [
+      "Humpback",
+      "Humpbacks",
+      "Humpback whales"
+    ],
+    "wrongOptions": [
+      "Blue whale",
+      "Sperm whale",
+      "Killer whale"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Humpback songs spread like pop hits: a tune from an Indian Ocean population has been heard turning up among South Pacific humpbacks.",
+    "sources": [
+      "https://www.smithsonianmag.com/smart-news/whale-songs-undergo-cultural-revolutions-180970880/",
+      "https://www.npr.org/2015/08/06/427851306/it-took-a-musicians-ear-to-decode-the-complex-song-in-whale-calls"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0057",
+    "question": "Acorns are the nuts of which tree?",
+    "answer": "Oak",
+    "acceptedAnswers": [
+      "Oak tree",
+      "Oaks"
+    ],
+    "wrongOptions": [
+      "Chestnut",
+      "Beech",
+      "Walnut"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Every few years oaks have a 'mast year', dropping far more acorns than usual, often followed by a much smaller crop.",
+    "sources": [
+      "https://www.mass.gov/news/acorns-abound",
+      "https://www.woodlandtrust.org.uk/blog/2017/10/autumn-is-back/"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0058",
+    "question": "What word describes trees, like maples and oaks, that shed all their leaves each autumn?",
+    "answer": "Deciduous",
+    "acceptedAnswers": [
+      "Deciduous trees"
+    ],
+    "wrongOptions": [
+      "Evergreen",
+      "Coniferous",
+      "Perennial"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Autumn yellows and oranges are not new: those pigments sit in the leaf all summer, hidden until the green chlorophyll breaks down.",
+    "sources": [
+      "https://britannica.com/story/why-do-leaves-change-colour-in-the-fall",
+      "https://www.nps.gov/articles/why-do-leaves-change-in-the-fall.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0059",
+    "question": "What are tropical cyclones called when they form in the western North Pacific, near Japan and the Philippines?",
+    "answer": "Typhoons",
+    "acceptedAnswers": [
+      "Typhoon"
+    ],
+    "wrongOptions": [
+      "Hurricanes",
+      "Monsoons",
+      "Tornadoes"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Typhoons, hurricanes and cyclones are the same kind of storm: only the name changes depending on which ocean they form over.",
+    "sources": [
+      "https://www.nesdis.noaa.gov/news/hurricanes-cyclones-and-typhoons-whats-name",
+      "https://oceanservice.noaa.gov/facts/cyclone.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0060",
+    "question": "What instrument do weather forecasters use to measure air pressure?",
+    "answer": "Barometer",
+    "acceptedAnswers": [
+      "A barometer"
+    ],
+    "wrongOptions": [
+      "Anemometer",
+      "Hygrometer",
+      "Thermometer"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "The first mercury barometer was built in the 1640s by Evangelista Torricelli, an Italian physicist.",
+    "sources": [
+      "https://www.aps.org/apsnews/2012/10/torricelli-demonstrates-existence-vacuum",
+      "https://www.britannica.com/technology/mercury-barometer"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0061",
+    "question": "What is the popular name for the aurora borealis, the glowing curtains of light seen in Arctic skies?",
+    "answer": "Northern Lights",
+    "acceptedAnswers": [
+      "The Northern Lights",
+      "Northern Light"
+    ],
+    "wrongOptions": [
+      "Will-o'-the-wisp",
+      "St. Elmo's fire",
+      "Zodiacal light"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Its southern-hemisphere twin is the aurora australis, and the most common green glow comes from oxygen atoms high in the atmosphere.",
+    "sources": [
+      "https://science.nasa.gov/sun/auroras",
+      "https://www.nhm.ac.uk/discover/what-are-the-northern-lights-aurora-borealis-causes-explained.html",
+      "https://en.wikipedia.org/wiki/Aurora"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0062",
+    "question": "What is the highest category on the Saffir-Simpson scale used to rate hurricanes?",
+    "answer": "Category 5",
+    "acceptedAnswers": [
+      "5",
+      "Five",
+      "Cat 5"
+    ],
+    "wrongOptions": [
+      "Category 3",
+      "Category 7",
+      "Category 10"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "A Category 5 storm has sustained winds of at least 157 mph (252 km/h). There is no official Category 6.",
+    "sources": [
+      "https://www.weather.gov/mfl/saffirsimpson",
+      "https://www.britannica.com/science/Saffir-Simpson-hurricane-scale",
+      "https://en.wikipedia.org/wiki/Saffir%E2%80%93Simpson_scale"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0063",
+    "question": "How many sides or arms does a typical snowflake have?",
+    "answer": "6",
+    "acceptedAnswers": [
+      "Six"
+    ],
+    "wrongOptions": [
+      "4",
+      "5",
+      "8"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "The six-fold pattern comes from the way water molecules lock together into a hexagonal crystal lattice as they freeze.",
+    "sources": [
+      "https://www.smithsonianmag.com/smart-news/snowflakes-may-have-different-designs-but-they-always-have-six-sides-172052136/",
+      "https://www.metoffice.gov.uk/learning/snow/snowflake"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0064",
+    "question": "Established in 1872, which US park is widely regarded as the world's first national park?",
+    "answer": "Yellowstone",
+    "acceptedAnswers": [
+      "Yellowstone National Park"
+    ],
+    "wrongOptions": [
+      "Yosemite",
+      "Grand Canyon",
+      "Everglades"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "President Ulysses S. Grant signed it into law on 1 March 1872, and the park spreads across Wyoming, Montana and Idaho.",
+    "sources": [
+      "https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm",
+      "https://www.history.com/this-day-in-history/yellowstone-park-established"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0065",
+    "question": "What is the largest tropical rainforest in the world?",
+    "answer": "Amazon rainforest",
+    "acceptedAnswers": [
+      "Amazon",
+      "The Amazon",
+      "Amazonia"
+    ],
+    "wrongOptions": [
+      "Congo rainforest",
+      "Daintree Rainforest",
+      "Borneo rainforest"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "The Amazon spreads across nine countries, but around 60% of it lies within Brazil.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/83409-largest-tropical-rainforest",
+      "https://wwf.panda.org/knowledge_hub/where_we_work/amazon/about_the_amazon",
+      "https://en.wikipedia.org/wiki/Amazon_rainforest"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0066",
+    "question": "What is the largest hot desert in the world?",
+    "answer": "Sahara",
+    "acceptedAnswers": [
+      "Sahara Desert",
+      "The Sahara"
+    ],
+    "wrongOptions": [
+      "Gobi",
+      "Kalahari",
+      "Arabian Desert"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "It is roughly the size of the United States, yet the coldest deserts, Antarctica and the Arctic, are even larger.",
+    "sources": [
+      "https://www.livescience.com/23140-sahara-desert.html",
+      "https://www.guinnessworldrecords.com/world-records/largest-desert"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0067",
+    "question": "The Galápagos Islands, famous for their giant tortoises, belong to which country?",
+    "answer": "Ecuador",
+    "acceptedAnswers": [
+      "Republic of Ecuador"
+    ],
+    "wrongOptions": [
+      "Peru",
+      "Chile",
+      "Colombia"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Charles Darwin's visit in 1835 aboard HMS Beagle helped inspire his theory of evolution by natural selection.",
+    "sources": [
+      "https://www.britannica.com/summary/Galapagos-Islands",
+      "https://en.wikipedia.org/wiki/Gal%C3%A1pagos_Islands"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0068",
+    "question": "Which black-and-white animal appears on the logo of the conservation group WWF?",
+    "answer": "Giant panda",
+    "acceptedAnswers": [
+      "Panda"
+    ],
+    "wrongOptions": [
+      "Zebra",
+      "Orca",
+      "Penguin"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "The 1961 logo was inspired by Chi Chi, a giant panda living at London Zoo when WWF was founded.",
+    "sources": [
+      "https://www.worldwildlife.org/about/history-of-wwfs-panda-logo/",
+      "https://wwf.panda.org/knowledge_hub/history",
+      "https://en.wikipedia.org/wiki/Chi_Chi_(giant_panda)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0069",
+    "question": "What green pigment lets plants capture sunlight for photosynthesis?",
+    "answer": "Chlorophyll",
+    "acceptedAnswers": [
+      "Chlorophyl"
+    ],
+    "wrongOptions": [
+      "Melanin",
+      "Carotene",
+      "Hemoglobin"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "Leaves look green because chlorophyll absorbs mostly red and blue light and reflects the green.",
+    "sources": [
+      "https://hyperphysics.phy-astr.gsu.edu/hbase/Biology/pigpho.html",
+      "https://en.wikipedia.org/wiki/Chlorophyll"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0070",
+    "question": "Which carnivorous plant, native to the Carolinas in the US, snaps its hinged leaves shut to catch insects?",
+    "answer": "Venus flytrap",
+    "acceptedAnswers": [
+      "Venus fly trap",
+      "Flytrap",
+      "Dionaea muscipula"
+    ],
+    "wrongOptions": [
+      "Pitcher plant",
+      "Sundew",
+      "Bladderwort"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "easy",
+    "funFact": "The trap usually shuts only if its trigger hairs are touched twice in quick succession, so raindrops don't waste its energy.",
+    "sources": [
+      "https://cnr.ncsu.edu/news/2021/01/five-things-about-venus-flytraps",
+      "https://homegrown.extension.ncsu.edu/2022/09/the-venus-flytrap-a-north-carolina-native/",
+      "https://en.wikipedia.org/wiki/Venus_flytrap"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0071",
+    "question": "How many hearts does an octopus have?",
+    "answer": "3",
+    "acceptedAnswers": [
+      "Three"
+    ],
+    "wrongOptions": [
+      "1",
+      "2",
+      "8"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Two hearts pump blood through the gills and one serves the body. Its blood is blue because it uses copper-based hemocyanin to carry oxygen.",
+    "sources": [
+      "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+      "https://www.livescience.com/how-many-hearts-does-an-octopus-have"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0072",
+    "question": "The long spiral tusk of the narwhal is actually what kind of body part?",
+    "answer": "A tooth",
+    "acceptedAnswers": [
+      "Tooth",
+      "Canine tooth",
+      "An elongated tooth"
+    ],
+    "wrongOptions": [
+      "A horn",
+      "A modified nose bone",
+      "A fin spine"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "The tusk usually grows from the left side of the upper jaw, bursts through the lip and can reach about 3 m (10 ft) long.",
+    "sources": [
+      "https://www.si.edu/stories/understanding-narwhals-smile",
+      "https://www.discoverwildlife.com/animal-facts/marine-animals/narwhal-tusk"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0073",
+    "question": "Which marine mammal floats on its back and uses a rock to smash open clams and urchins?",
+    "answer": "Sea otter",
+    "acceptedAnswers": [
+      "Sea otters"
+    ],
+    "wrongOptions": [
+      "Harbor seal",
+      "Walrus",
+      "Manatee"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Many sea otters keep a favourite rock tucked in a loose pouch of skin under their forelimb.",
+    "sources": [
+      "https://www.nationalgeographic.com/animals/article/sea-otters-archaeology-tool-use-california",
+      "https://www.pbs.org/wgbh/nova/article/sea-otters-using-tools-millions-of-years",
+      "https://en.wikipedia.org/wiki/Tool_use_by_sea_otters"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0074",
+    "question": "Which 'living fossil' fish, thought to have died out with the dinosaurs, was found alive off South Africa in 1938?",
+    "answer": "Coelacanth",
+    "acceptedAnswers": [
+      "Coelacanths",
+      "Latimeria"
+    ],
+    "wrongOptions": [
+      "Lungfish",
+      "Sturgeon",
+      "Arapaima"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Museum curator Marjorie Courtenay-Latimer spotted it in a fisherman's catch, and the genus Latimeria is named after her.",
+    "sources": [
+      "https://www.nhm.ac.uk/discover/coelacanths-the-fish-that-outdid-the-loch-ness-monster.html",
+      "https://www.lindahall.org/marjorie-courtenay-latimer/",
+      "https://en.wikipedia.org/wiki/Marjorie_Courtenay-Latimer"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0075",
+    "question": "Hyperion, the tallest known living tree at about 116 m (380 ft), belongs to which species?",
+    "answer": "Coast redwood",
+    "acceptedAnswers": [
+      "Redwood",
+      "Sequoia sempervirens",
+      "California redwood"
+    ],
+    "wrongOptions": [
+      "Giant sequoia",
+      "Douglas fir",
+      "Mountain ash"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Its exact spot in Redwood National Park is kept off-limits, and visitors who go looking for it risk a fine of up to $5,000.",
+    "sources": [
+      "https://www.npr.org/2022/08/01/1114846960/hyperion-tree-off-limits-fine",
+      "https://www.guinnessworldrecords.com/world-records/tallest-tree-living",
+      "https://en.wikipedia.org/wiki/Hyperion_(tree)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0076",
+    "question": "The costly spice saffron is made from part of which flower?",
+    "answer": "Crocus",
+    "acceptedAnswers": [
+      "Saffron crocus",
+      "Crocus sativus"
+    ],
+    "wrongOptions": [
+      "Marigold",
+      "Tulip",
+      "Safflower"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Each flower gives only three thread-like stigmas, picked by hand, so tens of thousands of blooms go into a single pound.",
+    "sources": [
+      "https://www.britannica.com/topic/saffron",
+      "https://www.nationalgeographic.com/culture/article/history-origin-of-saffron-spice-iran"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0077",
+    "question": "Methuselah, one of the oldest known living trees at over 4,800 years old, is what kind of tree?",
+    "answer": "Great Basin bristlecone pine",
+    "acceptedAnswers": [
+      "Bristlecone pine",
+      "Pinus longaeva"
+    ],
+    "wrongOptions": [
+      "Giant sequoia",
+      "Olive tree",
+      "Yew"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "It grows in California's White Mountains, and its exact location is kept secret to protect it from vandals.",
+    "sources": [
+      "https://www.history.com/articles/oldest-tree",
+      "https://www.guinnessworldrecords.com/world-records/oldest-living-individual-tree-",
+      "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0078",
+    "question": "Most of the world's baobab tree species grow wild only on which island?",
+    "answer": "Madagascar",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sri Lanka",
+      "Borneo",
+      "Cuba"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "A 2024 study found baobabs began in Madagascar, and their seeds later drifted by sea to mainland Africa and Australia.",
+    "sources": [
+      "https://theconversation.com/baobab-trees-all-come-from-madagascar-new-study-reveals-that-their-seeds-and-seedlings-floated-to-mainland-africa-and-all-the-way-to-australia-231031",
+      "https://www.britannica.com/plant/baobab-tree-genus",
+      "https://www.cbsnews.com/news/baobab-tree-of-life-origin"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0079",
+    "question": "What type of towering, often anvil-topped cloud produces thunderstorms?",
+    "answer": "Cumulonimbus",
+    "acceptedAnswers": [
+      "Cumulonimbus cloud",
+      "Cb"
+    ],
+    "wrongOptions": [
+      "Cirrus",
+      "Stratus",
+      "Altocumulus"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "It is the only cloud type that produces hail, thunder and lightning, and its top can climb higher than Mount Everest.",
+    "sources": [
+      "https://www.metoffice.gov.uk/learning/clouds/low-level-clouds/cumulonimbus",
+      "https://en.wikipedia.org/wiki/Cumulonimbus_cloud"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0080",
+    "question": "Which scale, devised by a British naval officer in the early 1800s, rates wind strength from 0 (calm) to 12 (hurricane force)?",
+    "answer": "Beaufort scale",
+    "acceptedAnswers": [
+      "Beaufort",
+      "Beaufort wind force scale"
+    ],
+    "wrongOptions": [
+      "Fujita scale",
+      "Richter scale",
+      "Saffir-Simpson scale"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Francis Beaufort's early versions described each force by its effect on a Royal Navy frigate rather than by a measured wind speed.",
+    "sources": [
+      "https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/beaufort-scale",
+      "https://www.britannica.com/science/Beaufort-scale"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0081",
+    "question": "What name is given to the climate pattern in which the surface waters of the eastern tropical Pacific become unusually warm every few years?",
+    "answer": "El Niño",
+    "acceptedAnswers": [
+      "El Nino"
+    ],
+    "wrongOptions": [
+      "La Niña",
+      "Gulf Stream",
+      "Jet stream"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Spanish for 'the little boy', it refers to the Christ child, because Peruvian fishermen noticed the warm water around Christmas.",
+    "sources": [
+      "https://www.noaa.gov/jetstream/tropical/enso",
+      "https://www.britannica.com/summary/El-Nino",
+      "https://www.metoffice.gov.uk/learning/ocean/el-nino"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0082",
+    "question": "Where was the world's highest officially recognized air temperature, 134°F (56.7°C), recorded in 1913?",
+    "answer": "Death Valley",
+    "acceptedAnswers": [
+      "Death Valley, California",
+      "Furnace Creek",
+      "Furnace Creek, Death Valley"
+    ],
+    "wrongOptions": [
+      "Sahara Desert, Libya",
+      "Lut Desert, Iran",
+      "Outback, Australia"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "The World Meteorological Organization threw out an older 136°F reading from Libya in 2012, making Death Valley the record holder.",
+    "sources": [
+      "https://www.ncei.noaa.gov/news/earths-hottest-temperature",
+      "https://wmo.int/asu-map?map=Temp_001",
+      "https://www.nps.gov/deva/learn/nature/weather-and-climate.htm"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0083",
+    "question": "Which Tanzanian national park is famous for the yearly Great Migration of over a million wildebeest?",
+    "answer": "Serengeti",
+    "acceptedAnswers": [
+      "Serengeti National Park"
+    ],
+    "wrongOptions": [
+      "Kruger",
+      "Etosha",
+      "Kilimanjaro"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Its name is usually traced to a Maasai word meaning 'endless plains'.",
+    "sources": [
+      "https://livescience.com/23310-serengeti.html",
+      "https://www.nationalgeographic.com/travel/article/greatest-show-earth-tracking-wildebeest-migration-across-tanzanias-serengeti",
+      "https://en.wikipedia.org/wiki/Serengeti_National_Park"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0084",
+    "question": "Nicknamed the 'River of Grass', which Florida wetland is the only place where alligators and crocodiles live side by side in the wild?",
+    "answer": "Everglades",
+    "acceptedAnswers": [
+      "The Everglades",
+      "Everglades National Park",
+      "Florida Everglades"
+    ],
+    "wrongOptions": [
+      "Okefenokee Swamp",
+      "Atchafalaya Basin",
+      "Great Dismal Swamp"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "The Everglades is really a very wide, slow-moving river that flows south from Lake Okeechobee toward Florida Bay.",
+    "sources": [
+      "https://www.discoverwildlife.com/reptiles/can-crocodiles-and-alligators-co-exist",
+      "https://home.nps.gov/ever/learn/nature/crocodile.htm",
+      "https://www.livescience.com/29831-florida-everglades-wetlands.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0085",
+    "question": "The Sundarbans, the world's largest mangrove forest, is shared by India and which other country?",
+    "answer": "Bangladesh",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Myanmar",
+      "Sri Lanka",
+      "Nepal"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "The Sundarbans' Bengal tigers are strong swimmers, crossing tidal channels and even catching fish and crabs.",
+    "sources": [
+      "https://whc.unesco.org/en/list/798/",
+      "https://whc.unesco.org/en/list/452/",
+      "https://worldheritageoutlook.iucn.org/explore-sites/sundarbans"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0086",
+    "question": "What colour gives its name to the IUCN's global list rating how close species are to extinction?",
+    "answer": "Red",
+    "acceptedAnswers": [
+      "Red List"
+    ],
+    "wrongOptions": [
+      "Green",
+      "Black",
+      "Orange"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Founded in 1964, the list sorts species into categories ranging from Least Concern to Extinct.",
+    "sources": [
+      "https://www.britannica.com/science/endangered-species/IUCN-Red-List-of-Threatened-Species",
+      "https://en.wikipedia.org/wiki/IUCN_Red_List"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0087",
+    "question": "Which American biologist warned about the dangers of pesticides like DDT in her 1962 book 'Silent Spring'?",
+    "answer": "Rachel Carson",
+    "acceptedAnswers": [
+      "Carson"
+    ],
+    "wrongOptions": [
+      "Jane Goodall",
+      "Dian Fossey",
+      "Sylvia Earle"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "The book's alarm helped lead to the creation of the US Environmental Protection Agency and a US ban on DDT in 1972.",
+    "sources": [
+      "https://www.nrdc.org/stories/story-silent-spring",
+      "https://britannica.com/print/article/544081",
+      "https://en.wikipedia.org/wiki/Silent_Spring",
+      "https://www.acs.org/education/whatischemistry/landmarks/rachel-carson-silent-spring.html"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0088",
+    "question": "Which Kenyan founder of the tree-planting Green Belt Movement won the 2004 Nobel Peace Prize?",
+    "answer": "Wangari Maathai",
+    "acceptedAnswers": [
+      "Maathai",
+      "Wangarĩ Maathai"
+    ],
+    "wrongOptions": [
+      "Ellen Johnson Sirleaf",
+      "Leymah Gbowee",
+      "Graça Machel"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "She was the first African woman to win a Nobel Peace Prize, and her movement has planted tens of millions of trees.",
+    "sources": [
+      "https://www.nobelprize.org/prizes/peace/2004/maathai/facts/",
+      "https://www.britannica.com/biography/Wangari-Maathai"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0089",
+    "question": "The 'doomsday' Global Seed Vault, opened in 2008 to safeguard crop seeds, is dug into a mountain on which Arctic archipelago?",
+    "answer": "Svalbard",
+    "acceptedAnswers": [
+      "Spitsbergen"
+    ],
+    "wrongOptions": [
+      "Greenland",
+      "Franz Josef Land",
+      "Faroe Islands"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "It can hold 4.5 million seed samples, stored at about -18°C, and permafrost would keep them frozen even if the power failed.",
+    "sources": [
+      "https://www.seedvault.no/about/the-facility/",
+      "https://www.britannica.com/story/a-seed-filled-doomsday-fortress",
+      "https://www.npr.org/2008/02/26/38254288/doomsday-seed-vault-opens"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0090",
+    "question": "Which fast-growing woody plant, a member of the grass family, can shoot up nearly a metre in a single day?",
+    "answer": "Bamboo",
+    "acceptedAnswers": [],
+    "wrongOptions": [
+      "Sugarcane",
+      "Kudzu",
+      "Papyrus"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "medium",
+    "funFact": "Some bamboos can tower about 30 m tall, making them true giants of the grass family.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/fastest-growing-plant",
+      "https://www.discoverwildlife.com/plant-facts/fastest-growing-plant",
+      "https://en.wikipedia.org/wiki/Bamboo"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0091",
+    "question": "What is the world's smallest and most endangered porpoise, found only in the northern Gulf of California?",
+    "answer": "Vaquita",
+    "acceptedAnswers": [
+      "Phocoena sinus",
+      "Vaquitas"
+    ],
+    "wrongOptions": [
+      "Burmeister's porpoise",
+      "Finless porpoise",
+      "Dall's porpoise"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Its name is Spanish for 'little cow', and it is mainly threatened by drowning in illegal gillnets set for another fish, the totoaba.",
+    "sources": [
+      "https://www.fisheries.noaa.gov/species/vaquita",
+      "https://www.worldwildlife.org/species/vaquita",
+      "https://e360.yale.edu/features/mexican_fish_poachers_push_endangered_porpoise_to_brink_vaquita_gulf_of_california"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0092",
+    "question": "What is the common abbreviation for the 1973 treaty, signed in Washington, D.C., that controls international trade in endangered wild animals and plants?",
+    "answer": "CITES",
+    "acceptedAnswers": [
+      "Convention on International Trade in Endangered Species",
+      "Washington Convention"
+    ],
+    "wrongOptions": [
+      "Ramsar Convention",
+      "Kyoto Protocol",
+      "Montreal Protocol"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "It came into force in 1975 and now covers more than 40,000 species, from elephants to orchids.",
+    "sources": [
+      "https://news.un.org/en/story/2025/07/1165151",
+      "https://www.fws.gov/story/2023-03/cites-golden",
+      "https://www.britannica.com/topic/Convention-on-International-Trade-in-Endangered-Species"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0093",
+    "question": "The electric eel is not a true eel at all; it belongs to which group of South American fish?",
+    "answer": "Knifefish",
+    "acceptedAnswers": [
+      "Knifefishes",
+      "Neotropical knifefish",
+      "Gymnotiformes"
+    ],
+    "wrongOptions": [
+      "Catfish",
+      "Piranhas",
+      "Cichlids"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "In 2019 scientists described a new species, Electrophorus voltai, which can release shocks of up to 860 volts.",
+    "sources": [
+      "https://www.britannica.com/animal/Electrophorus-fish-genus",
+      "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-researchers-triple-number-electric-eel-fish-species-including-one-record-setting-shock-ability-180973079/",
+      "https://www.pbs.org/wgbh/nova/article/electric-eel-species"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0094",
+    "question": "Pando, a giant clonal colony in Utah and one of the heaviest living organisms, consists of which kind of tree?",
+    "answer": "Quaking aspen",
+    "acceptedAnswers": [
+      "Aspen",
+      "Trembling aspen",
+      "Populus tremuloides"
+    ],
+    "wrongOptions": [
+      "Lodgepole pine",
+      "Paper birch",
+      "Cottonwood"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Tens of thousands of stems share one root system spread over about 106 acres (43 hectares), and the clone weighs around 6,000 tonnes.",
+    "sources": [
+      "https://qanr.usu.edu/western-aspen-alliance/pando/sizing-up",
+      "https://www.livescience.com/planet-earth/plants/pando-the-worlds-largest-tree-and-heaviest-living-organism",
+      "https://en.wikipedia.org/wiki/Pando_(tree)"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0095",
+    "question": "Which Namib Desert plant grows only two leaves in its whole life, a life that can last more than a thousand years?",
+    "answer": "Welwitschia",
+    "acceptedAnswers": [
+      "Welwitschia mirabilis",
+      "Tree tumbo"
+    ],
+    "wrongOptions": [
+      "Quiver tree",
+      "Hoodia",
+      "Halfmens"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "The two leaves grow from the base for the plant's whole life, splitting and fraying into ragged strips over time.",
+    "sources": [
+      "https://conservatory.cals.cornell.edu/plants/welwitschia-mirabilis",
+      "https://www.npr.org/sections/krulwich/2014/05/21/314225165/so-what-if-its-ugly-it-just-keeps-on-going",
+      "https://en.wikipedia.org/wiki/Welwitschia"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0096",
+    "question": "The umbrella-shaped dragon's blood tree, which bleeds a deep red resin, grows wild only on which island?",
+    "answer": "Socotra",
+    "acceptedAnswers": [
+      "Soqotra",
+      "Socotra Island"
+    ],
+    "wrongOptions": [
+      "Madagascar",
+      "Mauritius",
+      "Zanzibar"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Socotra belongs to Yemen, and the tree's red resin has been prized since ancient times as a dye, varnish and medicine.",
+    "sources": [
+      "https://earthsky.org/earth/dragon-blood-tree-species-bleed/",
+      "https://www.bibalex.org/SCIplanet/en/Article/Details?id=13628",
+      "https://en.wikipedia.org/wiki/Dracaena_cinnabari"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0097",
+    "question": "Oregon's 'Humongous Fungus', ranked among the largest organisms on Earth, is a single individual of which type of mushroom?",
+    "answer": "Honey mushroom",
+    "acceptedAnswers": [
+      "Honey fungus",
+      "Armillaria",
+      "Armillaria ostoyae"
+    ],
+    "wrongOptions": [
+      "Fly agaric",
+      "Morel",
+      "Giant puffball"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "It spreads underground across about 2,385 acres of the Malheur National Forest and is thought to be thousands of years old.",
+    "sources": [
+      "https://www.oregonencyclopedia.org/articles/humongous-fungus-armillaria-ostoyae/",
+      "https://www.usda.gov/about-usda/news/blog/fungus-among-us-author-names-oregons-humongous-fungus-one-grossest-places-earth",
+      "https://en.wikipedia.org/wiki/Armillaria_ostoyae"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0098",
+    "question": "The near-nightly 'Catatumbo lightning' storms light up the sky over which lake?",
+    "answer": "Lake Maracaibo",
+    "acceptedAnswers": [
+      "Maracaibo"
+    ],
+    "wrongOptions": [
+      "Lake Titicaca",
+      "Lake Nicaragua",
+      "Lake Valencia"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "Guinness World Records names it the place with the highest concentration of lightning, with more than 200 flashes per square km each year.",
+    "sources": [
+      "https://www.guinnessworldrecords.com/world-records/highest-concentration-of-lightning",
+      "https://rmets.org/metmatters/catatumbo-everlasting-lightning",
+      "https://en.wikipedia.org/wiki/Catatumbo_lightning",
+      "https://www.aljazeera.com/news/2014/11/10/bright-spark-catatumbo-claims-record"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0099",
+    "question": "What name is given to the warm, dry wind that sweeps down the eastern slopes of the Rockies and is nicknamed the 'snow eater'?",
+    "answer": "Chinook",
+    "acceptedAnswers": [
+      "Chinook wind"
+    ],
+    "wrongOptions": [
+      "Sirocco",
+      "Mistral",
+      "Santa Ana"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "In January 1972 a chinook helped Loma, Montana, warm by 103°F (from -54°F to 49°F) in 24 hours, a US record.",
+    "sources": [
+      "https://www.ncdc.noaa.gov/monitoring-content/extremes/ncec/reports/lomamontana.pdf",
+      "https://www.popsci.com/one-wacky-month-in-montana/",
+      "https://weather.com/news/weather/news/2020-01-20-montana-canada-rapid-temperature-rise-chinook-winds"
+    ],
+    "timeSensitive": false
+  },
+  {
+    "id": "nat-0100",
+    "question": "The Okavango Delta, a vast inland delta whose river never reaches the sea, lies in which country?",
+    "answer": "Botswana",
+    "acceptedAnswers": [
+      "Republic of Botswana"
+    ],
+    "wrongOptions": [
+      "Namibia",
+      "Zambia",
+      "Zimbabwe"
+    ],
+    "category": "Nature & Animals",
+    "difficulty": "hard",
+    "funFact": "In 2014 it was named the 1,000th site on UNESCO's World Heritage List.",
+    "sources": [
+      "https://whc.unesco.org/en/list/1432",
+      "https://www.smithsonianmag.com/smart-news/unesco-just-announced-1000th-world-heritage-site-180951919/",
+      "https://en.wikipedia.org/wiki/Okavango_Delta"
+    ],
+    "timeSensitive": false
+  }
+]
