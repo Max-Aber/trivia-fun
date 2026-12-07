@@ -1,0 +1,104 @@
+// hostGame.test.ts
+// Checks the Game Master rules: scores, the 0 floor, undo, questions, winning and ending.
+
+import { describe, expect, it } from "vitest";
+import {
+  computeScores,
+  createHostGame,
+  findWinner,
+  hostGameReducer,
+  type HostAction,
+} from "./hostGame.ts";
+import type { HostGameState } from "../data/types.ts";
+
+// A fresh two-player game to 3 points.
+function newGame(): HostGameState {
+  return createHostGame({
+    players: ["Ana", "Ben"],
+    targetPoints: 3,
+    showOptionsOnTv: true,
+    categories: ["gen"],
+    difficulties: ["easy", "medium", "hard"],
+  });
+}
+
+// Applies several actions in order.
+function play(game: HostGameState, actions: HostAction[]): HostGameState {
+  return actions.reduce(hostGameReducer, game);
+}
+
+const plusAna: HostAction = { type: "changeScore", playerName: "Ana", delta: 1 };
+const minusAna: HostAction = { type: "changeScore", playerName: "Ana", delta: -1 };
+const plusBen: HostAction = { type: "changeScore", playerName: "Ben", delta: 1 };
+const question: HostAction = { type: "showQuestion", questionId: "gen-001", options: ["a", "b"] };
+
+describe("hostGameReducer", () => {
+  it("adds and subtracts points", () => {
+    const game = play(newGame(), [plusAna, plusAna, minusAna, plusBen]);
+    expect(computeScores(game)).toEqual([
+      { name: "Ana", score: 1 },
+      { name: "Ben", score: 1 },
+    ]);
+  });
+
+  it("never goes below 0 and does not record the ignored −1", () => {
+    const game = play(newGame(), [plusBen, minusAna]);
+    expect(game.scoreChanges).toEqual([{ playerName: "Ben", delta: 1 }]);
+    // Undo after the ignored −1 takes back Ben's real point.
+    const undone = hostGameReducer(game, { type: "undo" });
+    expect(computeScores(undone)).toEqual([
+      { name: "Ana", score: 0 },
+      { name: "Ben", score: 0 },
+    ]);
+  });
+
+  it("undoes the last change, and does nothing with no history", () => {
+    const game = play(newGame(), [plusAna, plusBen, { type: "undo" }]);
+    expect(computeScores(game)).toEqual([
+      { name: "Ana", score: 1 },
+      { name: "Ben", score: 0 },
+    ]);
+    expect(hostGameReducer(newGame(), { type: "undo" }).scoreChanges).toEqual([]);
+  });
+
+  it("ignores points for unknown players", () => {
+    const game = hostGameReducer(newGame(), { type: "changeScore", playerName: "Zed", delta: 1 });
+    expect(game.scoreChanges).toEqual([]);
+  });
+
+  it("shows a question unrevealed, reveals it, and skipping replaces it", () => {
+    const shown = play(newGame(), [question, { type: "reveal" }]);
+    expect(shown.isRevealed).toBe(true);
+    expect(shown.currentQuestionId).toBe("gen-001");
+    const skipped = hostGameReducer(shown, {
+      type: "showQuestion",
+      questionId: "gen-002",
+      options: ["c", "d"],
+    });
+    expect(skipped.currentQuestionId).toBe("gen-002");
+    expect(skipped.currentOptions).toEqual(["c", "d"]);
+    expect(skipped.isRevealed).toBe(false);
+    expect(skipped.questionsAsked).toBe(2);
+  });
+
+  it("ends the game when a player reaches the target", () => {
+    const game = play(newGame(), [plusAna, plusAna]);
+    expect(game.hasEnded).toBe(false);
+    expect(findWinner(game)).toBeNull();
+    const won = hostGameReducer(game, plusAna);
+    expect(won.hasEnded).toBe(true);
+    expect(findWinner(won)).toBe("Ana");
+  });
+
+  it("can be ended early with no winner", () => {
+    const game = play(newGame(), [plusBen, { type: "endGame" }]);
+    expect(game.hasEnded).toBe(true);
+    expect(findWinner(game)).toBeNull();
+  });
+
+  it("ignores every action after the end", () => {
+    const ended = play(newGame(), [question, { type: "endGame" }]);
+    const after = play(ended, [plusAna, { type: "undo" }, { type: "reveal" }, question]);
+    expect(after).toBe(ended);
+  });
+});
