@@ -7,13 +7,10 @@
     "node": ">=24"
   },
   "scripts": {
-    "predev": "node scripts/build-questions.ts",
-    "dev": "vite",
-    "prebuild": "node scripts/build-questions.ts",
-    "build": "tsc --noEmit && vite build",
+    "dev": "node scripts/build-questions.ts && vite",
+    "build": "node scripts/build-questions.ts && tsc --noEmit && vite build",
     "preview": "vite preview",
-    "pretest": "node scripts/build-questions.ts",
-    "test": "vitest run",
+    "test": "node scripts/build-questions.ts && vitest run",
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write .",
     "typecheck": "tsc --noEmit",

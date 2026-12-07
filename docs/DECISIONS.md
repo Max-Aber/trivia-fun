@@ -24,3 +24,10 @@ Short log of choices the build instructions did not settle, and why.
 - **"Reset my history" also resets settings.** Section 6.6 says to clear everything under the prefix.
 - **Host closing the window** sends a `tvState` message with an empty view, so the TV goes back to
   "Waiting for the host…" without a third message type.
+- **No `predev`/`prebuild`/`pretest` scripts.** `ignore-scripts=true` in `.npmrc` (a security rule)
+  also makes npm skip every `pre…` script, so the question build never ran. `dev`, `build` and
+  `test` now start with `node scripts/build-questions.ts &&` instead, which does the same job.
+- **Skip and Next question behave the same** in Game Master: both show a new question. Only the
+  button label and key differ.
+- **Personal bests use the number of questions actually played**, so a game capped to 14 saves
+  under "14 questions".
