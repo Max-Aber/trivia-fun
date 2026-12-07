@@ -9,7 +9,7 @@ import { ConfirmBox } from "../components/ConfirmBox.tsx";
 import { HostFinished } from "./HostFinished.tsx";
 import { HostQuestionArea } from "./HostQuestionArea.tsx";
 import { Scoreboard } from "../components/Scoreboard.tsx";
-import { QuestionLoadError, loadQuestions } from "../data/loadQuestions.ts";
+import { describeLoadError, loadQuestions } from "../data/loadQuestions.ts";
 import type { HostGameState, Question } from "../data/types.ts";
 import { computeScores, hostGameReducer } from "../game/hostGame.ts";
 import { pickQuestions } from "../game/pickQuestions.ts";
@@ -106,9 +106,7 @@ export function HostPlay(props: { initialGame: HostGameState; onNewGame: () => v
         if (isCancelled) {
           return;
         }
-        const message =
-          error instanceof QuestionLoadError ? error.message : "Could not load the questions.";
-        setLoadState({ status: "failed", message });
+        setLoadState({ status: "failed", message: describeLoadError(error) });
       });
     return () => {
       isCancelled = true;

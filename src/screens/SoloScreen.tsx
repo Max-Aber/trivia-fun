@@ -5,7 +5,7 @@
 
 import { useState } from "react";
 import { Button } from "../components/Button.tsx";
-import { loadQuestions } from "../data/loadQuestions.ts";
+import { describeLoadError, loadQuestions } from "../data/loadQuestions.ts";
 import type { PersonalBest, Question, ShownQuestion } from "../data/types.ts";
 import { pickQuestions } from "../game/pickQuestions.ts";
 import { showQuestion } from "../game/random.ts";
@@ -83,8 +83,7 @@ export function SoloScreen() {
       }
       setStage({ name: "playing", ...game });
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Could not load the questions.";
-      setStage({ name: "error", message });
+      setStage({ name: "error", message: describeLoadError(error) });
     }
   }
 

@@ -59,12 +59,14 @@ export function SoloPlay({
     if (isQuitOpen) {
       return;
     }
-    const nextGame = soloGameReducer(game, { type: "next", now: Date.now() });
+    // One action (one timestamp) for both the look-ahead and the real update.
+    const nextAction = { type: "next", now: Date.now() } as const;
+    const nextGame = soloGameReducer(game, nextAction);
     if (nextGame.phase === "finished") {
       onFinish(nextGame);
       return;
     }
-    dispatch({ type: "next", now: Date.now() });
+    dispatch(nextAction);
   }
 
   const timeLeftMs = useCountdown({

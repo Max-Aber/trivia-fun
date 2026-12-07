@@ -50,6 +50,14 @@ export async function loadQuestions(prefixes: readonly CategoryPrefix[]): Promis
   return perCategory.flat();
 }
 
+// The message to show the player when loading failed, whatever the error was.
+export function describeLoadError(error: unknown): string {
+  if (error instanceof QuestionLoadError) {
+    return error.message;
+  }
+  return "Could not load the questions. Check your connection.";
+}
+
 // Returns every question in every category (used by "Everything" and the Daily Challenge).
 export function loadAllQuestions(): Promise<Question[]> {
   return loadQuestions(CATEGORY_PREFIXES);

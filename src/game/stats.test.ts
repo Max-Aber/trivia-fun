@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   countScore,
   findBestStreak,
+  formatCountdown,
   formatDuration,
   isNewPersonalBest,
   personalBestKey,
@@ -19,6 +20,13 @@ describe("findBestStreak", () => {
     expect(findBestStreak([true, true, false, true])).toBe(2);
     expect(findBestStreak([true, false, true, true, true])).toBe(3);
     expect(findBestStreak([false, false])).toBe(0);
+  });
+});
+
+describe("formatCountdown", () => {
+  it("shows hours, minutes and seconds with two digits each", () => {
+    expect(formatCountdown(5 * 3600_000 + 12 * 60_000 + 9_000)).toBe("05:12:09");
+    expect(formatCountdown(-5)).toBe("00:00:00");
   });
 });
 

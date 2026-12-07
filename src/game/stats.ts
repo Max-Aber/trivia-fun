@@ -30,12 +30,30 @@ export function findBestStreak(answers: readonly boolean[]): number {
   return bestStreak;
 }
 
+const MS_PER_SECOND = 1000;
+const SECONDS_PER_MINUTE = 60;
+const SECONDS_PER_HOUR = 3600;
+
+// Whole seconds in a duration, never below zero.
+function wholeSeconds(totalMs: number): number {
+  return Math.floor(Math.max(0, totalMs) / MS_PER_SECOND);
+}
+
 // Shows a duration as minutes:seconds, e.g. "1:42" or "0:07"; an hour shows as "60:00".
 export function formatDuration(totalMs: number): string {
-  const totalSeconds = Math.floor(Math.max(0, totalMs) / 1000);
+  const totalSeconds = wholeSeconds(totalMs);
   const minutes = Math.floor(totalSeconds / 60);
   const seconds = totalSeconds % 60;
   return `${minutes}:${String(seconds).padStart(2, "0")}`;
+}
+
+// Shows a duration as hours:minutes:seconds, e.g. "05:12:09", for the daily countdown.
+export function formatCountdown(totalMs: number): string {
+  const totalSeconds = wholeSeconds(totalMs);
+  const hours = Math.floor(totalSeconds / SECONDS_PER_HOUR);
+  const minutes = Math.floor((totalSeconds % SECONDS_PER_HOUR) / SECONDS_PER_MINUTE);
+  const seconds = totalSeconds % SECONDS_PER_MINUTE;
+  return [hours, minutes, seconds].map((part) => String(part).padStart(2, "0")).join(":");
 }
 
 // The name a personal best is saved under, e.g. "choice-10".

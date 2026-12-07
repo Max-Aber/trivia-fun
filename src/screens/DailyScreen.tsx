@@ -5,7 +5,7 @@
 
 import { useEffect, useState } from "react";
 import { Button } from "../components/Button.tsx";
-import { loadAllQuestions } from "../data/loadQuestions.ts";
+import { describeLoadError, loadAllQuestions } from "../data/loadQuestions.ts";
 import type { DailyResult as SavedDailyResult, Question } from "../data/types.ts";
 import {
   countDailyStreak,
@@ -60,9 +60,8 @@ export function DailyScreen() {
         }
       })
       .catch((error: unknown) => {
-        const message = error instanceof Error ? error.message : "Could not load the questions.";
         if (isCurrent) {
-          setLoadState({ name: "error", message });
+          setLoadState({ name: "error", message: describeLoadError(error) });
         }
       });
     // Leaving the screen before loading ends must not update a screen that is gone.

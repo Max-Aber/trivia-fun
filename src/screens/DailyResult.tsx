@@ -7,18 +7,9 @@ import { useEffect, useState } from "react";
 import { Button } from "../components/Button.tsx";
 import type { DailyResult as SavedDailyResult, ShownQuestion } from "../data/types.ts";
 import { formatDailyShareText, millisecondsUntilNextDay, toDateKey } from "../game/daily.ts";
-import { findBestStreak, formatDuration } from "../game/stats.ts";
+import { findBestStreak, formatCountdown, formatDuration } from "../game/stats.ts";
 
 const COUNTDOWN_TICK_MS = 1000;
-
-// Turns milliseconds into "HH:MM:SS" for the countdown.
-function formatCountdown(totalMs: number): string {
-  const totalSeconds = Math.max(0, Math.floor(totalMs / 1000));
-  const hours = Math.floor(totalSeconds / 3600);
-  const minutes = Math.floor((totalSeconds % 3600) / 60);
-  const seconds = totalSeconds % 60;
-  return [hours, minutes, seconds].map((part) => String(part).padStart(2, "0")).join(":");
-}
 
 // "Next challenge in HH:MM:SS", updated every second; calls onNewDay once the date changes.
 function NextChallengeCountdown({ dateKey, onNewDay }: { dateKey: string; onNewDay: () => void }) {
