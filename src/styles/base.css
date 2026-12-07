@@ -1,5 +1,19 @@
 /* base.css
-   Layout, typography and buttons shared by every screen. Colours come from themes.css. */
+   Layout, typography, buttons and every shared class name the screens use.
+   Colours come only from the theme variables in themes.css. Mobile first: phone styles are
+   the default, wider screens are adjusted in @media blocks. Motion is off for reduced-motion users. */
+
+/* ---------- Page ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light dark;
+}
 
 body {
   margin: 0;
@@ -7,4 +21,693 @@ body {
   background: var(--color-bg);
   color: var(--color-text);
   font-family: ui-monospace, "Cascadia Code", "Roboto Mono", Menlo, Consolas, monospace;
+  font-size: 1rem;
+  line-height: 1.5;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+kbd {
+  font-family: inherit;
+  padding: 0.1em 0.45em;
+  border: 1px solid var(--color-muted);
+  border-radius: 4px;
+  color: var(--color-text);
+}
+
+/* ---------- Layout ---------- */
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.screen {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.screen-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.screen-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.muted {
+  color: var(--color-muted);
+}
+
+.note {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.error-message {
+  color: var(--color-wrong);
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-wrong);
+  border-radius: 8px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Home ---------- */
+
+.wordmark {
+  font-size: clamp(2.25rem, 9vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-align: center;
+  padding: 1.5rem 0 0.5rem;
+}
+
+.wordmark-accent {
+  color: var(--color-accent);
+}
+
+.home-links {
+  justify-content: center;
+}
+
+/* ---------- Buttons ---------- */
+
+.button,
+.chip,
+.link {
+  min-height: 44px;
+  font: inherit;
+  cursor: pointer;
+  border-radius: 8px;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease,
+    transform 150ms ease;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.25rem;
+  border: 2px solid transparent;
+  text-decoration: none;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.button-primary {
+  background: var(--color-accent);
+  color: var(--color-bg);
+  font-weight: 600;
+}
+
+.button-primary:hover:not(:disabled) {
+  background: var(--color-text);
+}
+
+.button-secondary {
+  background: var(--color-surface);
+  color: var(--color-text);
+  border-color: var(--color-muted);
+}
+
+.button-secondary:hover:not(:disabled) {
+  border-color: var(--color-accent);
+}
+
+.button-ghost {
+  background: transparent;
+  color: var(--color-muted);
+}
+
+.button-ghost:hover:not(:disabled) {
+  color: var(--color-text);
+}
+
+.button-big {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  width: 100%;
+  padding: 1.25rem 1.5rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  text-align: left;
+}
+
+.button-big:hover {
+  border-color: var(--color-accent);
+}
+
+.button-big-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-accent);
+}
+
+.button-big-description {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: transparent;
+  color: var(--color-muted);
+  border: 2px solid var(--color-surface);
+}
+
+.chip:hover {
+  color: var(--color-text);
+}
+
+.chip[aria-pressed="true"] {
+  color: var(--color-accent);
+  border-color: var(--color-accent);
+  background: var(--color-surface);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background: transparent;
+  border: none;
+  color: var(--color-muted);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--color-accent);
+}
+
+/* Small preview of a theme; data-theme on it makes the variables come from that theme. */
+.theme-swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 1px solid var(--color-muted);
+}
+
+.theme-swatch-accent {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+/* ---------- Forms ---------- */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  text-transform: lowercase;
+  letter-spacing: 0.04em;
+}
+
+.text-input {
+  min-height: 44px;
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 2px solid var(--color-surface);
+  border-radius: 8px;
+  transition: border-color 150ms ease;
+}
+
+.text-input:focus {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.field-error {
+  color: var(--color-wrong);
+  font-size: 0.875rem;
+}
+
+/* ---------- Question ---------- */
+
+.progress {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.question-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.question-meta {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.question-text {
+  font-size: clamp(1.25rem, 5vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* ---------- Options ---------- */
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.option-button {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 56px;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  text-align: left;
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition:
+    border-color 150ms ease,
+    background-color 200ms ease;
+}
+
+.option-button:hover:not(:disabled) {
+  border-color: var(--color-accent);
+}
+
+.option-button:disabled {
+  cursor: default;
+}
+
+.option-key {
+  flex-shrink: 0;
+  min-width: 1.75rem;
+  text-align: center;
+  color: var(--color-muted);
+  border: 1px solid var(--color-muted);
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.option-correct {
+  border-color: var(--color-correct);
+  color: var(--color-correct);
+}
+
+.option-wrong {
+  border-color: var(--color-wrong);
+  color: var(--color-wrong);
+}
+
+@media (min-width: 600px) {
+  .options-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ---------- Typed answer ---------- */
+
+.typed-answer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.typed-answer .text-input {
+  flex: 1 1 14rem;
+  width: auto;
+}
+
+/* ---------- Reveal ---------- */
+
+.answer-reveal {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background: var(--color-surface);
+}
+
+.result-correct {
+  color: var(--color-correct);
+  font-weight: 700;
+}
+
+.result-wrong {
+  color: var(--color-wrong);
+  font-weight: 700;
+}
+
+.fun-fact {
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+/* ---------- Timer ---------- */
+
+.timer-bar {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-surface);
+  overflow: hidden;
+}
+
+.timer-bar-fill {
+  height: 100%;
+  background: var(--color-accent);
+  transition:
+    width 100ms linear,
+    background-color 200ms ease;
+}
+
+.timer-bar-urgent .timer-bar-fill {
+  background: var(--color-wrong);
+}
+
+/* ---------- Scoreboard ---------- */
+
+.scoreboard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.scoreboard-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  background: var(--color-surface);
+}
+
+.scoreboard-name {
+  overflow-wrap: anywhere;
+}
+
+.scoreboard-score {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.scoreboard-leader {
+  color: var(--color-accent);
+}
+
+.score-bump {
+  display: inline-block;
+  animation: score-bump 250ms ease;
+}
+
+@keyframes score-bump {
+  50% {
+    transform: scale(1.35);
+    color: var(--color-accent);
+  }
+}
+
+/* ---------- Summary ---------- */
+
+.summary-score {
+  font-size: clamp(2.5rem, 12vw, 4rem);
+  font-weight: 700;
+  color: var(--color-accent);
+  text-align: center;
+}
+
+.summary-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  color: var(--color-muted);
+}
+
+.missed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ---------- TV (large screen first; sizes scale with the window) ---------- */
+
+.tv-screen {
+  min-height: 100vh;
+  padding: 3vw 4vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.5vw;
+  position: relative;
+}
+
+.tv-meta {
+  color: var(--color-muted);
+  font-size: clamp(1rem, 1.6vw, 2rem);
+}
+
+.tv-question {
+  font-size: clamp(1.75rem, 3.4vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.tv-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5vw;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tv-option {
+  padding: 1.2vw 1.6vw;
+  border-radius: 12px;
+  background: var(--color-surface);
+  font-size: clamp(1.25rem, 2.2vw, 3rem);
+}
+
+.tv-answer {
+  color: var(--color-accent);
+  font-size: clamp(2rem, 4vw, 5rem);
+  font-weight: 700;
+}
+
+.tv-fun-fact {
+  color: var(--color-muted);
+  font-size: clamp(1.1rem, 1.8vw, 2.25rem);
+  max-width: 60ch;
+}
+
+.tv-scoreboard {
+  font-size: clamp(1.1rem, 1.8vw, 2.25rem);
+}
+
+.tv-scoreboard .scoreboard-row {
+  padding: 0.6vw 1.2vw;
+}
+
+.tv-waiting {
+  color: var(--color-muted);
+  font-size: clamp(1.5rem, 3vw, 4rem);
+  text-align: center;
+}
+
+.tv-winner {
+  color: var(--color-accent);
+  font-size: clamp(2.5rem, 6vw, 8rem);
+  font-weight: 700;
+  text-align: center;
+}
+
+.tv-fullscreen-button {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  min-height: 44px;
+  padding: 0.4rem 0.8rem;
+  font: inherit;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+  background: transparent;
+  border: 1px solid var(--color-muted);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ---------- Dialogs ---------- */
+
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: color-mix(in srgb, var(--color-bg) 80%, transparent);
+  z-index: 10;
+}
+
+.dialog {
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-muted);
+}
+
+.shortcut-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.shortcut-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.shortcut-list dd {
+  margin: 0;
+  color: var(--color-muted);
+  text-align: right;
+}
+
+/* ---------- Animations ---------- */
+
+.flash-correct {
+  animation: flash-correct 250ms ease;
+}
+
+.flash-wrong {
+  animation: flash-wrong 250ms ease;
+}
+
+.fade-in {
+  animation: fade-in 200ms ease;
+}
+
+@keyframes flash-correct {
+  50% {
+    background-color: color-mix(in srgb, var(--color-correct) 30%, var(--color-surface));
+  }
+}
+
+@keyframes flash-wrong {
+  50% {
+    background-color: color-mix(in srgb, var(--color-wrong) 30%, var(--color-surface));
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
