@@ -13,8 +13,8 @@ const MODES = [
   { href: "#/host", title: "Game Master", description: "Run a room game with a TV screen." },
 ] as const;
 
-// The home screen. The shortcuts button only shows when onShowShortcuts is given.
-export function HomeScreen({ onShowShortcuts }: { onShowShortcuts?: () => void }) {
+// The home screen: the three game modes plus links to Settings and the shortcut help.
+export function HomeScreen({ onShowShortcuts }: { onShowShortcuts: () => void }) {
   return (
     <main className="screen fade-in">
       <h1 className="wordmark">
@@ -32,11 +32,9 @@ export function HomeScreen({ onShowShortcuts }: { onShowShortcuts?: () => void }
         <a className="link" href="#/settings">
           Settings
         </a>
-        {onShowShortcuts && (
-          <button type="button" className="link" onClick={onShowShortcuts}>
-            Shortcuts (?)
-          </button>
-        )}
+        <button type="button" className="link" onClick={onShowShortcuts}>
+          Shortcuts (?)
+        </button>
       </div>
     </main>
   );

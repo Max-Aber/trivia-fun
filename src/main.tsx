@@ -4,8 +4,12 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import { App } from "./App.tsx";
+import { loadSettings } from "./storage/storage.ts";
 import "./styles/themes.css";
 import "./styles/base.css";
+
+// Apply the saved theme before the first paint so the page never flashes the wrong colours.
+document.documentElement.dataset.theme = loadSettings().theme;
 
 const rootElement = document.getElementById("root");
 if (rootElement) {
