@@ -6,7 +6,7 @@
 import { loadSettings } from "../storage/storage.ts";
 
 // The sounds the game can play.
-export type SoundName = "correct" | "wrong" | "tick" | "win";
+type SoundName = "correct" | "wrong" | "tick" | "win";
 
 // Each sound is a list of notes (frequencies in Hz), played one after another.
 const NOTES: Record<SoundName, number[]> = {

@@ -141,7 +141,7 @@ export function parseQuestionFile(value: unknown, prefix: CategoryPrefix): Quest
 }
 
 // The result of checking a player name: the cleaned name, or a message to show the host.
-export type PlayerNameCheck = { isValid: true; name: string } | { isValid: false; message: string };
+type PlayerNameCheck = { isValid: true; name: string } | { isValid: false; message: string };
 
 // Cleans a typed player name and checks it is allowed next to the existing names.
 export function checkPlayerName(rawName: string, existingNames: string[]): PlayerNameCheck {

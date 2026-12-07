@@ -59,7 +59,7 @@ export function SettingsScreen() {
       <header className="screen-header">
         <h1 className="screen-title">Settings</h1>
         <a className="link" href="#/">
-          â† Home
+          ← Home
         </a>
       </header>
 

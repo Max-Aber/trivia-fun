@@ -56,7 +56,7 @@ export function HostSetup({ onStart }: { onStart: (setup: HostSetupChoices) => v
       <header className="screen-header">
         <h1 className="screen-title">Game Master</h1>
         <a className="link" href="#/">
-          Home
+          ← Home
         </a>
       </header>
       <PlayerEditor players={players} onChange={setPlayers} />

@@ -5,7 +5,7 @@
 import type { ComponentProps } from "react";
 
 // The three button looks: filled accent, outlined, or text-only.
-export type ButtonVariant = "primary" | "secondary" | "ghost";
+type ButtonVariant = "primary" | "secondary" | "ghost";
 
 // A button that takes every normal <button> prop plus a look.
 export function Button({
@@ -14,6 +14,7 @@ export function Button({
   type = "button",
   ...buttonProps
 }: ComponentProps<"button"> & { variant?: ButtonVariant }) {
+  // Gives the class button-primary, button-secondary or button-ghost (defined in base.css).
   const baseClasses = `button button-${variant}`;
   const classes = className ? `${baseClasses} ${className}` : baseClasses;
   return <button type={type} className={classes} {...buttonProps} />;

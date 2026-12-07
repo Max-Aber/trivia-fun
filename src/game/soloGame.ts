@@ -15,7 +15,7 @@ export interface SoloSettings {
 }
 
 // What happened on one question.
-export interface AnswerRecord {
+interface AnswerRecord {
   questionId: string;
   isCorrect: boolean;
   // null when time ran out before an answer.
@@ -26,7 +26,7 @@ export interface AnswerRecord {
 }
 
 // Where the game is: asking a question, showing its result, or over.
-export type SoloPhase = "question" | "revealed" | "finished";
+type SoloPhase = "question" | "revealed" | "finished";
 
 // Everything about a game in progress.
 export interface SoloGameState {

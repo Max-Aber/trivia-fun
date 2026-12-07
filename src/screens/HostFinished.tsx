@@ -20,7 +20,7 @@ export function HostFinished(props: { game: HostGameState; onNewGame: () => void
           New game
         </Button>
         <a className="link" href="#/">
-          Home
+          ← Home
         </a>
       </div>
     </main>

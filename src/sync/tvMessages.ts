@@ -21,17 +21,17 @@ const MAX_TV_OPTIONS = 4;
 const MAX_SCORE = 1000;
 
 // Which screen the TV shows: a question, or the final standings.
-export type TvPhase = "question" | "finished";
+type TvPhase = "question" | "finished";
 
 // The parts of a question the TV may always show.
-export interface TvQuestion {
+interface TvQuestion {
   text: string;
   category: string;
   difficulty: Difficulty;
 }
 
 // The parts of a question the TV may show only after the host clicks Reveal.
-export interface TvReveal {
+interface TvReveal {
   answer: string;
   funFact: string;
 }

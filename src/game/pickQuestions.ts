@@ -7,7 +7,7 @@ import type { Difficulty, Question } from "../data/types.ts";
 import { shuffle, type RandomNumber } from "./random.ts";
 
 // What the game wants: questions from the chosen categories, plus the other choices.
-export interface PickRequest {
+interface PickRequest {
   questions: readonly Question[];
   difficulties: readonly Difficulty[];
   count: number;
@@ -16,7 +16,7 @@ export interface PickRequest {
 }
 
 // The chosen questions, plus what the caller must tell the player and remove from history.
-export interface PickResult {
+interface PickResult {
   questions: Question[];
   // Display names of categories whose history was forgotten (empty if none).
   resetCategoryNames: string[];

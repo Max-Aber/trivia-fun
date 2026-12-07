@@ -5,7 +5,7 @@
 import { useEffect, useState } from "react";
 
 // Every screen address the app knows about.
-export const ROUTES = ["/", "/solo", "/daily", "/host", "/tv", "/settings"] as const;
+const ROUTES = ["/", "/solo", "/daily", "/host", "/tv", "/settings"] as const;
 
 // One of the known screen addresses.
 export type Route = (typeof ROUTES)[number];
@@ -34,9 +34,4 @@ export function useHashRoute(): Route {
   }, []);
 
   return route;
-}
-
-// Moves to another screen by changing the address.
-export function goTo(route: Route): void {
-  window.location.hash = route;
 }
