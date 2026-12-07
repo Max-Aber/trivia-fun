@@ -2,6 +2,8 @@
 // The first screen: the Trivia Fun wordmark and the three ways to play.
 // Each mode is a big link to its own screen address.
 
+import { isStorageAvailable } from "../storage/storage.ts";
+
 // The three modes shown as big buttons, in display order.
 const MODES = [
   { href: "#/solo", title: "Individual", description: "Play alone at your own pace." },
@@ -28,6 +30,12 @@ export function HomeScreen({ onShowShortcuts }: { onShowShortcuts: () => void })
           </a>
         ))}
       </nav>
+      {!isStorageAvailable() && (
+        <p className="note" role="status">
+          This browser is not letting Trivia Fun save anything (maybe a private window). You can
+          still play, but scores and settings won't be remembered.
+        </p>
+      )}
       <div className="row home-links">
         <a className="link" href="#/settings">
           Settings
