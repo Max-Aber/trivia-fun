@@ -1,0 +1,6 @@
+data/questions/
+public/questions/
+dist/
+package-lock.json
+all.json
+.github/

@@ -1,0 +1,14 @@
+/* themes.css
+   One block of colour variables per theme. The rest of the CSS only uses these variables.
+   Placeholder with the default theme; the full set of six themes comes later. */
+
+:root,
+[data-theme="charcoal-gold"] {
+  --color-bg: #323437;
+  --color-surface: #2c2e31;
+  --color-text: #d1d0c5;
+  --color-muted: #9a9b9e;
+  --color-accent: #e2b714;
+  --color-correct: #7fd18b;
+  --color-wrong: #f17a7a;
+}
