@@ -5,7 +5,9 @@
 
 import { useState, type FormEvent } from "react";
 import { Button } from "../components/Button.tsx";
-import { CATEGORIES, CATEGORY_PREFIXES } from "../data/categories.ts";
+import { CategoryPicker } from "../components/CategoryPicker.tsx";
+import { DifficultyPicker } from "../components/DifficultyPicker.tsx";
+import { CATEGORY_PREFIXES } from "../data/categories.ts";
 import type { CategoryPrefix, Difficulty } from "../data/types.ts";
 import {
   DIFFICULTIES,
@@ -28,58 +30,6 @@ const TARGET_INPUT_MAX_LENGTH = 3;
 // Opens the TV view in its own window. "noopener" keeps the two windows unlinked (sync is by channel).
 function openTvWindow() {
   window.open(new URL("#/tv", window.location.href).href, "trivia-fun-tv", "noopener");
-}
-
-// Adds the item if missing, removes it if present, keeping the order of allItems.
-function toggleItem<T>(allItems: readonly T[], selected: readonly T[], item: T): T[] {
-  const isSelected = selected.includes(item);
-  return allItems.filter((each) => (each === item ? !isSelected : selected.includes(each)));
-}
-
-// Replaced by CategoryPicker/DifficultyPicker at merge time.
-function TemporaryCategoryPicker(props: {
-  selected: readonly CategoryPrefix[];
-  onChange: (selected: CategoryPrefix[]) => void;
-}) {
-  return (
-    <div className="row" role="group" aria-label="Categories">
-      {CATEGORIES.map((category) => (
-        <button
-          key={category.prefix}
-          type="button"
-          className="chip"
-          aria-pressed={props.selected.includes(category.prefix)}
-          onClick={() =>
-            props.onChange(toggleItem(CATEGORY_PREFIXES, props.selected, category.prefix))
-          }
-        >
-          {category.emoji} {category.name}
-        </button>
-      ))}
-    </div>
-  );
-}
-
-// Replaced by CategoryPicker/DifficultyPicker at merge time.
-function TemporaryDifficultyPicker(props: {
-  selected: readonly Difficulty[];
-  onChange: (selected: Difficulty[]) => void;
-}) {
-  return (
-    <div className="row" role="group" aria-label="Difficulty">
-      {DIFFICULTIES.map((difficulty) => (
-        <button
-          key={difficulty}
-          type="button"
-          className="chip"
-          aria-pressed={props.selected.includes(difficulty)}
-          onClick={() => props.onChange(toggleItem(DIFFICULTIES, props.selected, difficulty))}
-        >
-          {difficulty}
-        </button>
-      ))}
-    </div>
-  );
 }
 
 // The setup form. Calls onStart with the host's choices once everything is valid.
@@ -113,11 +63,11 @@ export function HostSetup({ onStart }: { onStart: (setup: HostSetupChoices) => v
       <TargetPicker targetText={targetText} onChange={setTargetText} />
       <section className="stack" aria-label="Categories">
         <h2 className="field-label">Categories</h2>
-        <TemporaryCategoryPicker selected={categories} onChange={setCategories} />
+        <CategoryPicker selected={categories} onChange={setCategories} />
       </section>
       <section className="stack" aria-label="Difficulty">
         <h2 className="field-label">Difficulty</h2>
-        <TemporaryDifficultyPicker selected={difficulties} onChange={setDifficulties} />
+        <DifficultyPicker selected={difficulties} onChange={setDifficulties} />
       </section>
       <label className="row">
         <input
