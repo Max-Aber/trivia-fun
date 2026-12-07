@@ -107,9 +107,16 @@ function findOptionProblems(answer: unknown, accepted: unknown, wrong: unknown):
   if (!wrong.every((text) => isFilledText(text, MAX_QUESTION_TEXT_LENGTH))) {
     return [`"wrongOptions" must not contain empty text`];
   }
-  const rightAnswers = new Set([String(answer), ...accepted].map(normalise));
-  const clashes = wrong.filter((option) => rightAnswers.has(normalise(option)));
+  const rightAnswers = new Set([String(answer), ...accepted].map(comparableText));
+  const clashes = wrong.filter((option) => rightAnswers.has(comparableText(option)));
   return clashes.map((option) => `wrong option "${option}" is the same as a right answer`);
+}
+
+// The normalised text, or for symbol-only answers like "@" (which normalise to nothing)
+// the trimmed original, so "#" and "%" are not mistaken for the same answer.
+function comparableText(text: string): string {
+  const normalised = normalise(text);
+  return normalised === "" ? text.trim() : normalised;
 }
 
 // Checks a downloaded category file. Returns its questions, or null if anything is wrong.

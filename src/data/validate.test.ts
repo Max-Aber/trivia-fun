@@ -59,6 +59,18 @@ describe("findQuestionProblems", () => {
   });
 });
 
+describe("symbol answers", () => {
+  it("does not treat different symbols as equal", () => {
+    const symbols = {
+      ...goodQuestion,
+      answer: "@",
+      acceptedAnswers: [],
+      wrongOptions: ["#", "&", "%"],
+    };
+    expect(findQuestionProblems(symbols, false)).toEqual([]);
+  });
+});
+
 describe("parseQuestionFile", () => {
   it("returns the questions of a valid file", () => {
     expect(parseQuestionFile([goodQuestion], "gen")).toEqual([goodQuestion]);
