@@ -31,3 +31,13 @@ Short log of choices the build instructions did not settle, and why.
   button label and key differ.
 - **Personal bests use the number of questions actually played**, so a game capped to 14 saves
   under "14 questions".
+- **Extra screen files.** Screens over ~250 lines were split: `SoloSetup`, `SoloPlay`,
+  `SoloSummary`, `DailyResult`, `HostSetup`, `HostPlayers`, `HostPlay`, `HostQuestionArea`,
+  `HostFinished`. The Daily Challenge reuses `SoloPlay` unchanged.
+- **base.css split** into `base.css`, `controls.css`, `play.css`, `tv.css` and `motion.css`.
+- **Esc inside a text box** does not open "Quit game?" (the rule "shortcuts never fire while typing,
+  except Enter" wins). It works as soon as focus leaves the box.
+- **Questions of a quit Individual game stay "played"**: they are recorded when the game starts.
+- **Browser checks not done by the build session.** No browser could be driven, so the screens were
+  checked by tests, a production build and `curl` on the preview headers. The manual checklist in
+  `docs/TESTING.md` is still to run.

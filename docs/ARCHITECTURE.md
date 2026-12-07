@@ -46,7 +46,8 @@ src/main.tsx, App.tsx          start-up and screen choice (+ shortcut help panel
 src/screens/                   HomeScreen, SettingsScreen,
                                SoloScreen → SoloSetup / SoloPlay / SoloSummary,
                                DailyScreen → (SoloPlay) / DailyResult,
-                               HostScreen → HostSetup / HostPlay (→ HostQuestionArea, HostFinished),
+                               HostScreen → HostSetup (→ HostPlayers) / HostPlay (→ HostQuestionArea,
+                               HostFinished),
                                TvScreen
 src/components/                pieces used by more than one screen
 src/game/                      pure rules and reducers (+ tests)
@@ -55,8 +56,9 @@ src/storage/                   storage.ts
 src/sync/                      tvChannel.ts, tvMessages.ts
 src/sound/                     sounds.ts (Web Audio tones)
 src/hooks/                     useHashRoute, useKeyboard, useCountdown
-src/styles/                    base.css, themes.css (+ contrast test)
+src/styles/                    themes.css (+ contrast test), base.css, controls.css,
+                               play.css, tv.css, motion.css
 ```
 
-Screens that grew past ~250 lines were split into the extra `Solo*`, `Daily*` and `Host*` files
-above.
+Files that grew past ~250 lines were split: the extra `Solo*`, `Daily*` and `Host*` screen
+files, `validateSaved.ts` (out of `validate.ts`) and the five style files.

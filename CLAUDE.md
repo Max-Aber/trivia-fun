@@ -37,6 +37,8 @@ The owner is not a JavaScript developer. Readability, simplicity and safety beat
 - **Secrets:** any future key goes in environment variables and server-side code only, never in
   `src/` (everything in `src/` is shipped to the public).
 - Never edit `data/questions/` unless the owner asks.
+- Validators: `src/data/validate.ts` (questions, typed input), `src/data/validateSaved.ts`
+  (saved data), `src/sync/tvMessages.ts` (TV messages).
 
 ## Workflow
 
