@@ -5,3 +5,4 @@ public/questions/
 !.env.example
 .DS_Store
 coverage/
+.claude/

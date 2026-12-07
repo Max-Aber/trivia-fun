@@ -4,3 +4,4 @@ dist/
 package-lock.json
 all.json
 .github/
+.claude/

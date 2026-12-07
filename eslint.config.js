@@ -9,7 +9,7 @@ import tseslint from "typescript-eslint";
 const rawHtmlMessage = "Raw HTML is banned. Render text with React instead.";
 
 export default tseslint.config(
-  { ignores: ["dist", "public/questions", "node_modules", ".github"] },
+  { ignores: ["dist", "public/questions", "node_modules", ".github", ".claude"] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {
