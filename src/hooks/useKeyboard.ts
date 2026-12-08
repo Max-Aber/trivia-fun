@@ -6,7 +6,10 @@ import { useEffect, useRef } from "react";
 
 // The keys a screen can listen for; "mod+z" means Ctrl+Z or Cmd+Z.
 type KeyHandlers = Partial<
-  Record<"1" | "2" | "3" | "4" | "Enter" | "Escape" | "?" | "r" | "s" | "n" | "mod+z", () => void>
+  Record<
+    "1" | "2" | "3" | "4" | "Enter" | "Escape" | "?" | "r" | "c" | "s" | "n" | "mod+z",
+    () => void
+  >
 >;
 
 // The plain (no Ctrl/Cmd) keys that can be shortcuts.

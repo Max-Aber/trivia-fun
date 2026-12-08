@@ -26,6 +26,7 @@ export function createHostGame(setup: HostSetup): HostGameState {
     currentQuestionId: null,
     currentOptions: [],
     isRevealed: false,
+    areChoicesOnTv: false,
     questionsAsked: 0,
     hasEnded: false,
   };
@@ -37,6 +38,8 @@ export type HostAction =
   | { type: "showQuestion"; questionId: string; options: string[] }
   // Show the answer and fun fact (on the TV too).
   | { type: "reveal" }
+  // Show the four choices on the TV, as a hint when the room is stuck.
+  | { type: "showChoices" }
   // Give or take one point from a player.
   | { type: "changeScore"; playerName: string; delta: 1 | -1 }
   // Take back the last score change.
@@ -56,10 +59,14 @@ export function hostGameReducer(state: HostGameState, action: HostAction): HostG
         currentQuestionId: action.questionId,
         currentOptions: [...action.options],
         isRevealed: false,
+        // Each new question starts hidden unless the host chose "always show" at setup.
+        areChoicesOnTv: state.showOptionsOnTv,
         questionsAsked: state.questionsAsked + 1,
       };
     case "reveal":
       return { ...state, isRevealed: true };
+    case "showChoices":
+      return { ...state, areChoicesOnTv: true };
     case "changeScore":
       return changeScore(state, action.playerName, action.delta);
     case "undo":
