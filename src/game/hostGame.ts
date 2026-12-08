@@ -73,6 +73,10 @@ export function hostGameReducer(state: HostGameState, action: HostAction): HostG
       return { ...state, scoreChanges: state.scoreChanges.slice(0, -1) };
     case "endGame":
       return { ...state, hasEnded: true };
+    default:
+      // An action this version does not know (e.g. from an out-of-date page) changes nothing,
+      // instead of wiping the game and blanking the screen.
+      return state;
   }
 }
 

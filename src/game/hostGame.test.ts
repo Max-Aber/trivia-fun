@@ -42,6 +42,12 @@ describe("hostGameReducer", () => {
     expect(play(shown, [question]).areChoicesOnTv).toBe(false);
   });
 
+  it("ignores an unknown action instead of losing the game", () => {
+    const game = play(newGame(), [question]);
+    const unknown = { type: "somethingNew" } as unknown as HostAction;
+    expect(hostGameReducer(game, unknown)).toBe(game);
+  });
+
   it("shows the choices straight away when the host chose always show", () => {
     expect(play(newGame(), [question]).areChoicesOnTv).toBe(true);
   });
