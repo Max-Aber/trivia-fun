@@ -75,7 +75,7 @@ export function buildTvView(
       category: question.category,
       difficulty: question.difficulty,
     };
-    if (game.showOptionsOnTv) {
+    if (game.areChoicesOnTv) {
       view.options = [...game.currentOptions];
     }
     // Only add the answer once revealed, so it is never sent to the TV early.

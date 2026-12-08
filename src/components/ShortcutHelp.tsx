@@ -12,6 +12,7 @@ const SHORTCUTS = [
   ["Esc", "Quit the game"],
   ["?", "Show this help"],
   ["R", "Host: reveal the answer"],
+  ["C", "Host: show the four choices on the TV"],
   ["S", "Host: skip the question"],
   ["N", "Host: next question"],
   ["Ctrl/Cmd + Z", "Host: undo the last score change"],

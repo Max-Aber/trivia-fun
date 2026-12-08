@@ -41,3 +41,10 @@ Short log of choices the build instructions did not settle, and why.
 - **Browser checks not done by the build session.** No browser could be driven, so the screens were
   checked by tests, a production build and `curl` on the preview headers. The manual checklist in
   `docs/TESTING.md` is still to run.
+
+## Show choices button (Game Master)
+
+The host can press **Show choices** (or C) to put the four choices on the TV when the room is
+stuck. Choices start hidden on every new question. The setup checkbox "Always show the choices on
+TV" (off by default) keeps the old behaviour. Games saved before this change resume using their
+setup choice.
