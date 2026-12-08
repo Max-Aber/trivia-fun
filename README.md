@@ -144,3 +144,10 @@ src/styles/          themes.css (colours) + base, controls, play, tv, motion (la
    should show no errors on any screen.
 
 Netlify works the same way: it reads the same `public/_headers` file.
+
+## Publish on GitHub Pages
+
+`.github/workflows/pages.yml` builds and publishes the site on every push to `main`, at
+https://max-aber.github.io/trivia-fun/. One-time setup: **Settings → Pages → Source → GitHub
+Actions**. GitHub Pages cannot send the headers in `public/_headers`, so the site there has less
+browser protection than on Cloudflare Pages.
