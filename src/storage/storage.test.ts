@@ -102,7 +102,6 @@ describe("storage with a working localStorage", () => {
       currentQuestionId: null,
       currentOptions: [],
       isRevealed: false,
-      areChoicesOnTv: false,
       questionsAsked: 0,
       hasEnded: false,
     };

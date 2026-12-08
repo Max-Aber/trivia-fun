@@ -23,7 +23,6 @@ const goodHostGame: HostGameState = {
   currentQuestionId: "gen-0001",
   currentOptions: ["Yen", "Won", "Yuan", "Baht"],
   isRevealed: false,
-  areChoicesOnTv: false,
   questionsAsked: 1,
   hasEnded: false,
 };
@@ -83,13 +82,6 @@ describe("parseDailyHistory", () => {
 describe("parseHostGame", () => {
   it("reads a valid saved game", () => {
     expect(parseHostGame(goodHostGame)).toEqual(goodHostGame);
-  });
-
-  it("reads a game saved before Show choices existed, using the setup choice", () => {
-    const olderGame: Record<string, unknown> = { ...goodHostGame };
-    delete olderGame.areChoicesOnTv;
-    expect(parseHostGame(olderGame)?.areChoicesOnTv).toBe(goodHostGame.showOptionsOnTv);
-    expect(parseHostGame({ ...goodHostGame, areChoicesOnTv: "yes" })).toBeNull();
   });
 
   it("drops extra fields", () => {

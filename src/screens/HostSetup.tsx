@@ -36,7 +36,7 @@ export function HostSetup({ onStart }: { onStart: (setup: HostSetupChoices) => v
   const [targetText, setTargetText] = useState(String(DEFAULT_TARGET));
   const [categories, setCategories] = useState<CategoryPrefix[]>([...CATEGORY_PREFIXES]);
   const [difficulties, setDifficulties] = useState<Difficulty[]>([...DIFFICULTIES]);
-  const [showOptionsOnTv, setShowOptionsOnTv] = useState(false);
+  const [showOptionsOnTv, setShowOptionsOnTv] = useState(true);
 
   const targetPoints = parseTargetPoints(targetText);
   const hasEnoughPlayers = players.length >= MIN_PLAYERS;
@@ -73,7 +73,7 @@ export function HostSetup({ onStart }: { onStart: (setup: HostSetupChoices) => v
           checked={showOptionsOnTv}
           onChange={(event) => setShowOptionsOnTv(event.target.checked)}
         />
-        Always show the choices on TV (otherwise press Show choices when the room is stuck)
+        Show options on TV
       </label>
       <div className="row">
         <Button onClick={openTvWindow}>Open TV window</Button>

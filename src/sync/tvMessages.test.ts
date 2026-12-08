@@ -27,7 +27,6 @@ function makeGame(changes: Partial<HostGameState> = {}): HostGameState {
     currentQuestionId: "sci-0001",
     currentOptions: ["Venus", "Mars", "Saturn", "Jupiter"],
     isRevealed: false,
-    areChoicesOnTv: true,
     questionsAsked: 1,
     hasEnded: false,
     ...changes,
@@ -52,7 +51,7 @@ describe("buildTvView", () => {
   });
 
   it("does not contain the answer at all when options are hidden", () => {
-    const view = buildTvView(makeGame({ areChoicesOnTv: false }), question, scores);
+    const view = buildTvView(makeGame({ showOptionsOnTv: false }), question, scores);
     expect(JSON.stringify(view)).not.toContain("Mars");
     expect(view.options).toEqual([]);
   });

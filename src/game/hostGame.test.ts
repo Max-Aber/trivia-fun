@@ -33,19 +33,6 @@ const plusBen: HostAction = { type: "changeScore", playerName: "Ben", delta: 1 }
 const question: HostAction = { type: "showQuestion", questionId: "gen-001", options: ["a", "b"] };
 
 describe("hostGameReducer", () => {
-  it("shows the choices on the TV only after Show choices, and hides them for the next question", () => {
-    const setup = { ...newGame(), showOptionsOnTv: false };
-    const asked = play(setup, [question]);
-    expect(asked.areChoicesOnTv).toBe(false);
-    const shown = play(asked, [{ type: "showChoices" }]);
-    expect(shown.areChoicesOnTv).toBe(true);
-    expect(play(shown, [question]).areChoicesOnTv).toBe(false);
-  });
-
-  it("shows the choices straight away when the host chose always show", () => {
-    expect(play(newGame(), [question]).areChoicesOnTv).toBe(true);
-  });
-
   it("adds and subtracts points", () => {
     const game = play(newGame(), [plusAna, plusAna, minusAna, plusBen]);
     expect(computeScores(game)).toEqual([

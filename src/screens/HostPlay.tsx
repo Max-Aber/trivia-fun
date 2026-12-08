@@ -147,7 +147,6 @@ export function HostPlay(props: { initialGame: HostGameState; onNewGame: () => v
   useKeyboard(
     {
       r: () => dispatch({ type: "reveal" }),
-      c: () => dispatch({ type: "showChoices" }),
       s: handleNext,
       n: handleNext,
       "mod+z": () => dispatch({ type: "undo" }),
@@ -180,12 +179,6 @@ export function HostPlay(props: { initialGame: HostGameState; onNewGame: () => v
       <div className="row">
         <Button variant="primary" onClick={() => dispatch({ type: "reveal" })}>
           Reveal (R)
-        </Button>
-        <Button
-          disabled={game.areChoicesOnTv || game.currentQuestionId === null}
-          onClick={() => dispatch({ type: "showChoices" })}
-        >
-          {game.areChoicesOnTv ? "Choices on TV" : "Show choices (C)"}
         </Button>
         <Button onClick={handleNext}>Skip (S)</Button>
         <Button onClick={handleNext}>Next question (N)</Button>

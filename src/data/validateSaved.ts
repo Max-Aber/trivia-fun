@@ -136,7 +136,6 @@ export function parseHostGame(value: unknown): HostGameState | null {
     value.currentOptions.length <= WRONG_OPTION_COUNT + 1 &&
     value.currentOptions.every((option) => option.length <= MAX_QUESTION_TEXT_LENGTH) &&
     typeof value.isRevealed === "boolean" &&
-    (value.areChoicesOnTv === undefined || typeof value.areChoicesOnTv === "boolean") &&
     isWholeNumberBetween(value.questionsAsked, 0, MAX_QUESTIONS_ASKED) &&
     typeof value.hasEnded === "boolean";
   const targetPoints = isValid ? (value.targetPoints as number) : 0;
@@ -155,8 +154,6 @@ export function parseHostGame(value: unknown): HostGameState | null {
     currentQuestionId: value.currentQuestionId as string | null,
     currentOptions: value.currentOptions,
     isRevealed: value.isRevealed as boolean,
-    // Games saved before the Show choices button existed follow the setup choice.
-    areChoicesOnTv: (value.areChoicesOnTv ?? value.showOptionsOnTv) as boolean,
     questionsAsked: value.questionsAsked as number,
     hasEnded: value.hasEnded as boolean,
   };

@@ -56,7 +56,7 @@ adding real security. The real fix comes with a server in v2 (see the end of thi
 7. **Links.** The app has no external links. Any future one must use `rel="noopener noreferrer"`.
 8. **The TV never sees the answer early.** `buildTvView` only adds the answer and fun fact after
    Reveal; before that the message has no such fields at all, so developer tools on the TV show
-   nothing. (Once the host presses "Show choices", the answer is one of the four options, as it should be.)
+   nothing. (If "Show options on TV" is on, the answer is one of the four options, as it should be.)
 
 **CSRF and rate limiting** do not apply to v1: there is no server and no request that changes
 anything. They are listed as v2 requirements below, so nobody assumes they were forgotten.

@@ -102,8 +102,6 @@ export interface HostGameState {
   currentQuestionId: string | null;
   currentOptions: string[];
   isRevealed: boolean;
-  // Whether the TV shows the four choices for the current question (host pressed Show choices).
-  areChoicesOnTv: boolean;
   questionsAsked: number;
   hasEnded: boolean;
 }
