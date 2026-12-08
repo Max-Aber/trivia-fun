@@ -22,6 +22,7 @@ const PLAIN_KEYS: (keyof KeyHandlers)[] = [
   "Escape",
   "?",
   "r",
+  "c",
   "s",
   "n",
 ];
