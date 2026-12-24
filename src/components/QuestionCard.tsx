@@ -3,6 +3,7 @@
 // Used by the Individual game and the Daily Challenge; answers are shown by other components.
 
 import { findCategoryByName } from "../data/categories.ts";
+import { findLocalCategoryByName } from "../data/localQuestions.ts";
 import type { Question } from "../data/types.ts";
 
 // Shows where the player is in the game and the question being asked.
@@ -15,7 +16,9 @@ export function QuestionCard({
   questionNumber: number;
   totalQuestions: number;
 }) {
-  const category = findCategoryByName(question.category);
+  // The Daily Challenge still uses the old category names (temporary).
+  const category =
+    findCategoryByName(question.category) ?? findLocalCategoryByName(question.category);
   return (
     <section className="question-card" aria-label={`Question ${questionNumber}`}>
       <p className="progress">

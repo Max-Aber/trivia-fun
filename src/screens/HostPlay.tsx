@@ -9,109 +9,26 @@ import { ConfirmBox } from "../components/ConfirmBox.tsx";
 import { HostFinished } from "./HostFinished.tsx";
 import { HostQuestionArea } from "./HostQuestionArea.tsx";
 import { Scoreboard } from "../components/Scoreboard.tsx";
-import { describeLoadError, loadQuestions } from "../data/loadQuestions.ts";
-import type { HostGameState, Question } from "../data/types.ts";
+import type { HostGameState } from "../data/types.ts";
 import { computeScores, hostGameReducer } from "../game/hostGame.ts";
-import { pickQuestions } from "../game/pickQuestions.ts";
-import { showQuestion } from "../game/random.ts";
+import { useHostQuestions } from "../hooks/useHostQuestions.ts";
 import { useKeyboard } from "../hooks/useKeyboard.ts";
 import { playSound } from "../sound/sounds.ts";
-import {
-  addPlayedIds,
-  clearHostGame,
-  loadPlayedIds,
-  saveHostGame,
-  savePlayedIds,
-} from "../storage/storage.ts";
+import { clearHostGame, saveHostGame } from "../storage/storage.ts";
 import { openTvChannel, type TvChannel } from "../sync/tvChannel.ts";
 import { buildTvView, type TvView } from "../sync/tvMessages.ts";
-
-// Where the question download stands.
-export type LoadState =
-  | { status: "loading" }
-  | { status: "failed"; message: string }
-  | { status: "ready"; questions: Question[] };
 
 // Runs one game from the given state until someone wins or the host ends it.
 export function HostPlay(props: { initialGame: HostGameState; onNewGame: () => void }) {
   const [game, dispatch] = useReducer(hostGameReducer, props.initialGame);
-  const [loadState, setLoadState] = useState<LoadState>({ status: "loading" });
-  const [loadAttempt, setLoadAttempt] = useState(0);
-  const [freshNote, setFreshNote] = useState("");
-  const [hasNoMatch, setHasNoMatch] = useState(false);
   const [isQuitOpen, setIsQuitOpen] = useState(false);
-
-  const questions = loadState.status === "ready" ? loadState.questions : [];
-  const currentQuestion = questions.find((each) => each.id === game.currentQuestionId) ?? null;
+  const { supply, hasRepeats, showNext } = useHostQuestions(game, dispatch);
   const scores = computeScores(game);
   // Memoised so the TV is only messaged when something it shows actually changed.
   const tvView = useMemo(
-    () => buildTvView(game, currentQuestion, computeScores(game)),
-    [game, currentQuestion],
+    () => buildTvView(game, game.currentQuestion, computeScores(game)),
+    [game],
   );
-
-  // Picks an unplayed question that fits the filters and puts it on screen.
-  function showNextQuestion(allQuestions: readonly Question[]) {
-    const playedIds = loadPlayedIds();
-    const result = pickQuestions({
-      questions: allQuestions,
-      difficulties: game.difficulties,
-      count: 1,
-      playedIds: new Set(playedIds),
-      random: Math.random,
-    });
-    if (result.idsToForget.length > 0) {
-      savePlayedIds(playedIds.filter((id) => !result.idsToForget.includes(id)));
-      setFreshNote(
-        `Starting fresh! Questions repeat from ${result.resetCategoryNames.join(", ")}.`,
-      );
-    }
-    const picked = result.questions[0];
-    if (picked === undefined) {
-      setHasNoMatch(true);
-      return;
-    }
-    const shown = showQuestion(picked, Math.random);
-    addPlayedIds([picked.id]);
-    dispatch({ type: "showQuestion", questionId: picked.id, options: shown.options });
-  }
-
-  // Shows a first question, unless the resumed game's saved question is among the loaded ones.
-  function showFirstQuestionIfNeeded(loaded: readonly Question[]) {
-    const isOnScreen = loaded.some((each) => each.id === game.currentQuestionId);
-    if (!isOnScreen && !game.hasEnded) {
-      showNextQuestion(loaded);
-    }
-  }
-
-  // Kept in a ref so the download below always calls the newest version.
-  const showFirstRef = useRef(showFirstQuestionIfNeeded);
-  useEffect(() => {
-    showFirstRef.current = showFirstQuestionIfNeeded;
-  });
-
-  // Download the questions on start and on every "Try again". Categories never change mid-game.
-  const categories = game.categories;
-  useEffect(() => {
-    let isCancelled = false;
-    loadQuestions(categories)
-      .then((loaded) => {
-        if (isCancelled) {
-          return;
-        }
-        setLoadState({ status: "ready", questions: loaded });
-        showFirstRef.current(loaded);
-      })
-      .catch((error: unknown) => {
-        if (isCancelled) {
-          return;
-        }
-        setLoadState({ status: "failed", message: describeLoadError(error) });
-      });
-    return () => {
-      isCancelled = true;
-    };
-  }, [categories, loadAttempt]);
 
   // Save after every change; a finished game is cleared so it is not offered for resume.
   useEffect(() => {
@@ -134,8 +51,8 @@ export function HostPlay(props: { initialGame: HostGameState; onNewGame: () => v
 
   // Next question and Skip, from a button or a key.
   function handleNext() {
-    if (loadState.status === "ready" && !game.hasEnded) {
-      showNextQuestion(loadState.questions);
+    if (!game.hasEnded) {
+      showNext();
     }
   }
 
@@ -166,23 +83,19 @@ export function HostPlay(props: { initialGame: HostGameState; onNewGame: () => v
         <h1 className="screen-title">Question {game.questionsAsked}</h1>
         <span className="muted">First to {game.targetPoints} points</span>
       </header>
-      {freshNote && <p className="note">{freshNote}</p>}
+      {hasRepeats && <p className="note">Running low on new questions, so this one repeats.</p>}
       <HostQuestionArea
-        loadState={loadState}
-        question={currentQuestion}
+        supply={supply}
+        question={game.currentQuestion}
         options={game.currentOptions}
-        hasNoMatch={hasNoMatch}
-        onRetry={() => {
-          setLoadState({ status: "loading" });
-          setLoadAttempt((attempt) => attempt + 1);
-        }}
+        onRetry={showNext}
       />
       <div className="row">
         <Button variant="primary" onClick={() => dispatch({ type: "reveal" })}>
           Reveal (R)
         </Button>
         <Button
-          disabled={game.areChoicesOnTv || game.currentQuestionId === null}
+          disabled={game.areChoicesOnTv || game.currentQuestion === null}
           onClick={() => dispatch({ type: "showChoices" })}
         >
           {game.areChoicesOnTv ? "Choices on TV" : "Show choices (C)"}

@@ -5,8 +5,8 @@
 import { Button } from "../components/Button.tsx";
 import { CategoryPicker } from "../components/CategoryPicker.tsx";
 import { DifficultyPicker } from "../components/DifficultyPicker.tsx";
-import { CATEGORY_PREFIXES } from "../data/categories.ts";
-import type { AnswerType, CategoryPrefix, Difficulty } from "../data/types.ts";
+import { CATEGORY_IDS } from "../data/categories.ts";
+import type { AnswerType, CategoryId, Difficulty } from "../data/types.ts";
 import { DIFFICULTIES } from "../data/validate.ts";
 
 // ---- Individual game choices (null seconds = no timer) ----
@@ -23,7 +23,7 @@ export interface SoloChoices {
   secondsPerQuestion: number | null;
   answerType: AnswerType;
   questionCount: number;
-  categories: CategoryPrefix[];
+  categories: CategoryId[];
   difficulties: Difficulty[];
 }
 
@@ -32,7 +32,7 @@ export const DEFAULT_SOLO_CHOICES: SoloChoices = {
   secondsPerQuestion: 20,
   answerType: "choice",
   questionCount: 10,
-  categories: [...CATEGORY_PREFIXES],
+  categories: [...CATEGORY_IDS],
   difficulties: [...DIFFICULTIES],
 };
 

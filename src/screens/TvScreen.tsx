@@ -88,7 +88,7 @@ function TvContent({ view }: { view: TvView | null }) {
           {view.reveal && (
             <>
               <p className="tv-answer">{view.reveal.answer}</p>
-              <p className="tv-fun-fact">{view.reveal.funFact}</p>
+              {view.reveal.funFact && <p className="tv-fun-fact">{view.reveal.funFact}</p>}
             </>
           )}
         </section>

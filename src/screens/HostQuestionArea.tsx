@@ -4,29 +4,28 @@
 
 import { Button } from "../components/Button.tsx";
 import type { Question } from "../data/types.ts";
-import type { LoadState } from "./HostPlay.tsx";
+import type { SupplyState } from "../hooks/useHostQuestions.ts";
 
 // The question, answer, options and fun fact, or why they can't be shown.
 export function HostQuestionArea(props: {
-  loadState: LoadState;
+  supply: SupplyState;
   question: Question | null;
   options: readonly string[];
-  hasNoMatch: boolean;
   onRetry: () => void;
 }) {
-  const { loadState, question } = props;
-  if (loadState.status === "failed") {
+  const { supply, question } = props;
+  if (supply.status === "failed") {
     return (
       <div className="stack">
-        <p className="error-message">{loadState.message}</p>
+        <p className="error-message">{supply.message}</p>
         <Button onClick={props.onRetry}>Try again</Button>
       </div>
     );
   }
-  if (props.hasNoMatch) {
+  if (supply.status === "noMatch") {
     return <p className="error-message">No questions match these categories and difficulties.</p>;
   }
-  if (loadState.status === "loading" || question === null) {
+  if (supply.status === "loading" || question === null) {
     return <p className="muted">Loading questions…</p>;
   }
   return (
@@ -46,7 +45,7 @@ export function HostQuestionArea(props: {
         Answer: {question.answer}
         {question.acceptedAnswers.length > 0 && ` (also: ${question.acceptedAnswers.join(", ")})`}
       </p>
-      <p className="fun-fact">{question.funFact}</p>
+      {question.funFact && <p className="fun-fact">{question.funFact}</p>}
     </section>
   );
 }

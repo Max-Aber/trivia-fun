@@ -9,7 +9,7 @@ import {
   hostGameReducer,
   type HostAction,
 } from "./hostGame.ts";
-import type { HostGameState } from "../data/types.ts";
+import type { HostGameState, Question } from "../data/types.ts";
 
 // A fresh two-player game to 3 points.
 function newGame(): HostGameState {
@@ -17,7 +17,7 @@ function newGame(): HostGameState {
     players: ["Ana", "Ben"],
     targetPoints: 3,
     showOptionsOnTv: true,
-    categories: ["gen"],
+    categories: ["general_knowledge"],
     difficulties: ["easy", "medium", "hard"],
   });
 }
@@ -30,7 +30,25 @@ function play(game: HostGameState, actions: HostAction[]): HostGameState {
 const plusAna: HostAction = { type: "changeScore", playerName: "Ana", delta: 1 };
 const minusAna: HostAction = { type: "changeScore", playerName: "Ana", delta: -1 };
 const plusBen: HostAction = { type: "changeScore", playerName: "Ben", delta: 1 };
-const question: HostAction = { type: "showQuestion", questionId: "gen-001", options: ["a", "b"] };
+// A made-up question with the given ID.
+function makeQuestion(id: string): Question {
+  return {
+    id,
+    question: "?",
+    answer: "a",
+    acceptedAnswers: [],
+    wrongOptions: ["b", "c", "d"],
+    category: "Science",
+    difficulty: "easy",
+    funFact: "",
+  };
+}
+
+const question: HostAction = {
+  type: "showQuestion",
+  question: makeQuestion("question-1"),
+  options: ["a", "b"],
+};
 
 describe("hostGameReducer", () => {
   it("shows the choices on the TV only after Show choices, and hides them for the next question", () => {
@@ -88,13 +106,13 @@ describe("hostGameReducer", () => {
   it("shows a question unrevealed, reveals it, and skipping replaces it", () => {
     const shown = play(newGame(), [question, { type: "reveal" }]);
     expect(shown.isRevealed).toBe(true);
-    expect(shown.currentQuestionId).toBe("gen-001");
+    expect(shown.currentQuestion?.id).toBe("question-1");
     const skipped = hostGameReducer(shown, {
       type: "showQuestion",
-      questionId: "gen-002",
+      question: makeQuestion("question-2"),
       options: ["c", "d"],
     });
-    expect(skipped.currentQuestionId).toBe("gen-002");
+    expect(skipped.currentQuestion?.id).toBe("question-2");
     expect(skipped.currentOptions).toEqual(["c", "d"]);
     expect(skipped.isRevealed).toBe(false);
     expect(skipped.questionsAsked).toBe(2);

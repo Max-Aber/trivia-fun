@@ -48,3 +48,18 @@ The host can press **Show choices** (or C) to put the four choices on the TV whe
 stuck. Choices start hidden on every new question. The setup checkbox "Always show the choices on
 TV" (off by default) keeps the old behaviour. Games saved before this change resume using their
 setup choice.
+
+## Questions from The Trivia API (2026-12-23)
+
+- **Free, keyless requests** straight from the browser. Its no-repeat "sessions" need a paid key,
+  so the app records seen IDs itself.
+- **Seen history is no longer reset by category.** If few unseen questions turn up, seen ones fill
+  the gap and the screen says so.
+- **At most 3 requests of 50 per game**, to stay well within the API's rate limit.
+- **Typed mode skips "of these / of the following / which is not" questions**, which need choices.
+- **A missing or very long explanation means no fun fact**, rather than dropping the question.
+- **Game Master saves the whole current question**, because it cannot be looked up again by ID.
+  Games saved in the old format are discarded.
+- **Daily Challenge keeps the old files for now**: everyone must get the same 10 questions, which
+  needs a server. The old code sits in `src/data/localQuestions.ts` until then.
+- **GitHub Pages publishing removed**; the site is on Cloudflare Pages, which applies our headers.

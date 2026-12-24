@@ -6,9 +6,14 @@
 
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { CATEGORIES } from "../src/data/categories.ts";
-import { findQuestionProblems, isRecord } from "../src/data/validate.ts";
-import type { CategoryIndexEntry, MasterQuestion, Question } from "../src/data/types.ts";
+import {
+  findQuestionProblems,
+  LOCAL_CATEGORIES,
+  type CategoryIndexEntry,
+  type MasterQuestion,
+} from "../src/data/localQuestions.ts";
+import type { Question } from "../src/data/types.ts";
+import { isRecord } from "../src/data/validate.ts";
 
 const SOURCE_FOLDER = "data/questions";
 const OUTPUT_FOLDER = "public/questions";
@@ -22,12 +27,12 @@ export function buildQuestions(sourceFolder: string, outputFolder: string): void
 
   const fileNames = readdirSync(sourceFolder).filter((name) => name.endsWith(".json"));
   for (const fileName of fileNames) {
-    if (!CATEGORIES.some((category) => `${category.prefix}.json` === fileName)) {
+    if (!LOCAL_CATEGORIES.some((category) => `${category.prefix}.json` === fileName)) {
       problems.push(`${fileName}: is not a known category file`);
     }
   }
 
-  for (const category of CATEGORIES) {
+  for (const category of LOCAL_CATEGORIES) {
     const fileName = `${category.prefix}.json`;
     if (!fileNames.includes(fileName)) {
       problems.push(`${fileName}: file is missing`);

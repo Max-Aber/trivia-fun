@@ -1,7 +1,9 @@
 # Trivia Fun
 
-A fast, good-looking trivia game for a group of friends. It runs entirely in the browser: no
-sign-up, no server, no database. Three ways to play:
+A fast, good-looking trivia game for a group of friends, at https://trivia-licious.com. It runs in
+the browser: no sign-up and no server of our own (accounts are planned). Questions come from
+[The Trivia API](https://the-trivia-api.com) (free for non-commercial use, CC BY-NC 4.0). Three
+ways to play:
 
 - **Individual**: play alone; choose the timer, multiple choice or typed answers, how many
   questions, categories and difficulty. Personal bests are saved.
@@ -34,36 +36,14 @@ npm run dev   # start the local site, then open the address it prints
 `npm test` runs the automated tests in a few seconds. `docs/TESTING.md` has a checklist for trying
 every screen by hand.
 
-## Add or edit questions
+## Questions
 
-Questions live in `data/questions/`, one file per category (`gen.json`, `sci.json`, …). Edit them
-there, never in `public/questions/` (that folder is rebuilt every time).
+Individual and Game Master get their questions from The Trivia API, in the categories listed in
+`src/data/categories.ts`. There is nothing to edit by hand.
 
-Each question needs every field shown below, and nothing else:
-
-```json
-{
-  "id": "gen-0101",
-  "question": "What is the official currency of Japan?",
-  "answer": "Yen",
-  "acceptedAnswers": ["Japanese yen", "JPY"],
-  "wrongOptions": ["Won", "Yuan", "Baht"],
-  "category": "General Knowledge",
-  "difficulty": "easy",
-  "funFact": "Japan's 1-yen coin weighs exactly 1 gram.",
-  "sources": ["https://en.wikipedia.org/wiki/1_yen_coin"],
-  "timeSensitive": false
-}
-```
-
-- `id` starts with the file name and has 4 digits, and is never reused or changed.
-- Exactly 3 `wrongOptions`, none of them equal to the answer.
-- `difficulty` is `easy`, `medium` or `hard`.
-- `sources` and `timeSensitive` are for editors and are never sent to players.
-
-Run `npm test`. If anything is wrong, the message names the question ID and the problem. Changing
-questions can change the Daily Challenge for some dates; if `daily.test.ts` then fails, update the
-expected IDs in that test.
+**Temporary:** the Daily Challenge still uses the old files in `data/questions/`, checked by
+`src/data/localQuestions.ts`. They go away when the Daily Challenge moves to a server. Changing
+them can change some dates' questions; if `daily.test.ts` then fails, update its expected IDs.
 
 ## Where do I change…?
 
@@ -80,7 +60,8 @@ expected IDs in that test.
 | A screen's text                                   | That screen's file in `src/screens/` (e.g. `HomeScreen.tsx`)                                               |
 | The shortcut help text                            | `src/components/ShortcutHelp.tsx`                                                                          |
 | Category names and emoji                          | `src/data/categories.ts`                                                                                   |
-| The questions                                     | `data/questions/<prefix>.json`                                                                             |
+| How questions are requested                       | The constants at the top of `src/data/loadQuestions.ts`                                                    |
+| The Daily Challenge questions (temporary)         | `data/questions/<prefix>.json`                                                                             |
 | Security headers                                  | `public/_headers`                                                                                          |
 
 ## How to read this code
@@ -104,7 +85,7 @@ connect.
 ## Folder map
 
 ```
-data/questions/      MASTER question files (with sources). Edit questions here.
+data/questions/      Old question files, used only by the Daily Challenge (temporary).
 scripts/             build-questions.ts: checks the questions, writes slim copies (+ its test)
 public/              _headers (security), favicon.svg, questions/ (GENERATED, not in git)
 docs/                ARCHITECTURE, DECISIONS, SECURITY, TESTING
@@ -121,33 +102,15 @@ src/data/            Types, categories, validators (validate.ts, validateSaved.t
 src/storage/         storage.ts: the only file that touches localStorage
 src/sync/            tvChannel.ts (BroadcastChannel) and tvMessages.ts (what the TV may see)
 src/sound/           sounds.ts: sound effects made in code
-src/hooks/           useHashRoute, useKeyboard, useCountdown
+src/hooks/           useHashRoute, useKeyboard, useCountdown, useHostQuestions
 src/styles/          themes.css (colours) + base, controls, play, tv, motion (layout)
 ```
 
-## Deploy to Cloudflare Pages
+## Deploy
 
-1. Push this repository to GitHub.
-2. In the Cloudflare dashboard: **Workers & Pages → Create → Pages → Connect to Git**, and pick the
-   repository.
-3. Build settings:
-   - Framework preset: **None**
-   - Build command: `npm run build`
-   - Build output directory: `dist`
-   - Environment variable: `NODE_VERSION` = `24`
-4. Save and deploy. Every push to `main` deploys again automatically.
-5. After the first deploy, check the security headers: open the site, open the browser's developer
-   tools → **Network**, reload, click the first request (the page itself) and check that the
-   response headers include `Content-Security-Policy`, `X-Content-Type-Options`,
-   `Referrer-Policy`, `Permissions-Policy`, `Cross-Origin-Opener-Policy` and
-   `Strict-Transport-Security`. Or run `curl -I https://<your-site>.pages.dev`. The **Console**
-   should show no errors on any screen.
+Cloudflare Pages builds and publishes every push to `main` to https://trivia-licious.com.
 
-Netlify works the same way: it reads the same `public/_headers` file.
-
-## Publish on GitHub Pages
-
-`.github/workflows/pages.yml` builds and publishes the site on every push to `main`, at
-https://max-aber.github.io/trivia-fun/. One-time setup: **Settings → Pages → Source → GitHub
-Actions**. GitHub Pages cannot send the headers in `public/_headers`, so the site there has less
-browser protection than on Cloudflare Pages.
+- Build command: `npm run build`; output directory: `dist`; environment variable
+  `NODE_VERSION` = `24`.
+- Security headers come from `public/_headers`. Check them with
+  `curl -I https://trivia-licious.com`.

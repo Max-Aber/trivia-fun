@@ -18,9 +18,10 @@ import {
   isRecord,
   isStringArray,
   isWholeNumberBetween,
+  parseQuestion,
 } from "./validate.ts";
 import type {
-  CategoryPrefix,
+  CategoryId,
   DailyResult,
   Difficulty,
   HostGameState,
@@ -124,15 +125,16 @@ export function parseHostGame(value: unknown): HostGameState | null {
     players.every((name, index) => checkPlayerName(name, players.slice(0, index)).isValid);
   const categories = Array.isArray(value.categories) ? value.categories : [];
   const difficulties = Array.isArray(value.difficulties) ? value.difficulties : [];
+  const currentQuestion = parseQuestion(value.currentQuestion);
   const isValid =
     hasValidPlayers &&
     isWholeNumberBetween(value.targetPoints, MIN_TARGET_POINTS, MAX_TARGET_POINTS) &&
     typeof value.showOptionsOnTv === "boolean" &&
     categories.length > 0 &&
     difficulties.length > 0 &&
-    categories.every((prefix) => findCategory(String(prefix)) !== undefined) &&
+    categories.every((id) => findCategory(String(id)) !== undefined) &&
     difficulties.every((level) => DIFFICULTIES.some((known) => known === level)) &&
-    (value.currentQuestionId === null || isQuestionId(value.currentQuestionId)) &&
+    (value.currentQuestion === null || currentQuestion !== null) &&
     value.currentOptions.length <= WRONG_OPTION_COUNT + 1 &&
     value.currentOptions.every((option) => option.length <= MAX_QUESTION_TEXT_LENGTH) &&
     typeof value.isRevealed === "boolean" &&
@@ -149,10 +151,10 @@ export function parseHostGame(value: unknown): HostGameState | null {
     players,
     targetPoints: value.targetPoints as number,
     showOptionsOnTv: value.showOptionsOnTv as boolean,
-    categories: categories as CategoryPrefix[],
+    categories: categories as CategoryId[],
     difficulties: difficulties as Difficulty[],
     scoreChanges,
-    currentQuestionId: value.currentQuestionId as string | null,
+    currentQuestion,
     currentOptions: value.currentOptions,
     isRevealed: value.isRevealed as boolean,
     // Games saved before the Show choices button existed follow the setup choice.

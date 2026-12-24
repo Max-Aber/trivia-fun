@@ -1,13 +1,13 @@
 // SoloScreen.tsx
 // The Individual mode at #/solo: setup → loading → play → summary.
-// It loads and picks the questions (skipping ones already played) and saves personal bests;
+// It fetches and picks the questions (unseen ones first) and saves personal bests;
 // the game itself is played by SoloPlay.
 
 import { useState } from "react";
 import { Button } from "../components/Button.tsx";
-import { describeLoadError, loadQuestions } from "../data/loadQuestions.ts";
+import { describeLoadError, loadApiQuestions } from "../data/loadQuestions.ts";
 import type { PersonalBest, Question, ShownQuestion } from "../data/types.ts";
-import { pickQuestions } from "../game/pickQuestions.ts";
+import { pickQuestions, worksWithoutChoices } from "../game/pickQuestions.ts";
 import { showQuestion } from "../game/random.ts";
 import { summariseSoloGame, type SoloGameState, type SoloSummary } from "../game/soloGame.ts";
 import { isNewPersonalBest, personalBestKey } from "../game/stats.ts";
@@ -17,7 +17,6 @@ import {
   loadPersonalBests,
   loadPlayedIds,
   savePersonalBest,
-  savePlayedIds,
 } from "../storage/storage.ts";
 import { DEFAULT_SOLO_CHOICES, SoloSetup, type SoloChoices } from "./SoloSetup.tsx";
 import { SoloPlay } from "./SoloPlay.tsx";
@@ -36,26 +35,27 @@ type Stage =
       previousBest: PersonalBest | undefined;
     };
 
-// Picks the questions for a game from the loaded ones, updating the played history.
-function prepareGame(loaded: Question[], choices: SoloChoices) {
-  const playedIds = loadPlayedIds();
+// Fetches and picks the questions for a game, and records them as seen.
+async function prepareGame(choices: SoloChoices) {
+  const playedIds = new Set(loadPlayedIds());
+  const isTyped = choices.answerType === "typed";
+  const isUsable = (question: Question) => !isTyped || worksWithoutChoices(question);
+  const loaded = await loadApiQuestions(choices.categories, choices.difficulties, (questions) => {
+    const unseen = questions.filter((each) => isUsable(each) && !playedIds.has(each.id));
+    return unseen.length >= choices.questionCount;
+  });
   const result = pickQuestions({
-    questions: loaded,
-    difficulties: choices.difficulties,
+    questions: loaded.filter(isUsable),
     count: choices.questionCount,
-    playedIds: new Set(playedIds),
+    playedIds,
     random: Math.random,
   });
   const notes: string[] = [];
-  if (result.questions.length > 0 && result.matchingCount < choices.questionCount) {
-    notes.push(`Only ${result.matchingCount} questions match. Playing ${result.matchingCount}.`);
+  if (result.questions.length < choices.questionCount) {
+    notes.push(`Only ${result.questions.length} questions found. Playing those.`);
   }
-  if (result.resetCategoryNames.length > 0) {
-    const forget = new Set(result.idsToForget);
-    savePlayedIds(playedIds.filter((id) => !forget.has(id)));
-    notes.push(
-      `You've seen almost everything in ${result.resetCategoryNames.join(", ")}. Starting fresh!`,
-    );
+  if (result.hasRepeats) {
+    notes.push("Running low on new questions, so you have seen some of these before.");
   }
   addPlayedIds(result.questions.map((question) => question.id));
   const questions = result.questions.map((question) => showQuestion(question, Math.random));
@@ -74,8 +74,7 @@ export function SoloScreen() {
   async function startGame() {
     setStage({ name: "loading" });
     try {
-      const loaded = await loadQuestions(choices.categories);
-      const game = prepareGame(loaded, choices);
+      const game = await prepareGame(choices);
       if (game.questions.length === 0) {
         const message = "No questions match these choices. Try more categories or difficulties.";
         setStage({ name: "setup", message });

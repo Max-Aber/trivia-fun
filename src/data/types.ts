@@ -5,28 +5,18 @@
 // How hard a question is.
 export type Difficulty = "easy" | "medium" | "hard";
 
-// The short code of a category, which is also its file name (gen.json, sci.json, …).
-export type CategoryPrefix =
-  | "gen"
-  | "sci"
-  | "nat"
-  | "bod"
-  | "his"
-  | "geo"
-  | "mov"
-  | "tv"
-  | "mus"
-  | "lit"
-  | "art"
-  | "spo"
-  | "vid"
-  | "tec"
-  | "foo"
-  | "lan"
-  | "myt"
-  | "pol"
-  | "pop"
-  | "mat";
+// The API's name for a category.
+export type CategoryId =
+  | "general_knowledge"
+  | "science"
+  | "history"
+  | "geography"
+  | "film_and_tv"
+  | "music"
+  | "arts_and_literature"
+  | "sport_and_leisure"
+  | "food_and_drink"
+  | "society_and_culture";
 
 // One question as the players receive it (no editor-only fields).
 export interface Question {
@@ -38,19 +28,6 @@ export interface Question {
   category: string;
   difficulty: Difficulty;
   funFact: string;
-}
-
-// One question as stored in data/questions/, with the editor-only fields.
-export interface MasterQuestion extends Question {
-  sources: string[];
-  timeSensitive: boolean;
-}
-
-// One line of public/questions/index.json: a category and how many questions it has.
-export interface CategoryIndexEntry {
-  prefix: CategoryPrefix;
-  name: string;
-  counts: Record<Difficulty, number>;
 }
 
 // Whether the player picks from 4 options or types the answer.
@@ -95,11 +72,12 @@ export interface HostGameState {
   players: string[];
   targetPoints: number;
   showOptionsOnTv: boolean;
-  categories: CategoryPrefix[];
+  categories: CategoryId[];
   difficulties: Difficulty[];
   scoreChanges: ScoreChange[];
-  // The question on screen, by ID, with its options in the shuffled order shown.
-  currentQuestionId: string | null;
+  // The question on screen (kept whole, so a resumed game needs no download), with its options
+  // in the shuffled order shown.
+  currentQuestion: Question | null;
   currentOptions: string[];
   isRevealed: boolean;
   // Whether the TV shows the four choices for the current question (host pressed Show choices).

@@ -1,12 +1,11 @@
 // validate.ts
-// Checks data that comes from outside the code: question files,
-// player names, target points and typed answers. Bad data is rejected, so a tampered file
-// can never break the app. Also used by scripts/build-questions.ts.
-// Saved data is checked in validateSaved.ts; TV messages in src/sync/tvMessages.ts.
+// Checks data that comes from outside the code: questions from The Trivia API, player names,
+// target points and typed answers. Bad data is rejected, so a strange reply can never break
+// the app. Saved data is checked in validateSaved.ts; TV messages in src/sync/tvMessages.ts.
 
-import { findCategory, findCategoryByName } from "./categories.ts";
+import { findCategory } from "./categories.ts";
 import { normalise } from "../game/answerCheck.ts";
-import type { CategoryPrefix, Difficulty, Question } from "./types.ts";
+import type { Difficulty, Question } from "./types.ts";
 
 // --- Limits. Change these to change what the app accepts. ---
 // Longest question, answer or fun fact allowed in the data files.
@@ -26,10 +25,10 @@ export const MAX_TYPED_ANSWER_LENGTH = 100;
 export const WRONG_OPTION_COUNT = 3;
 
 export const DIFFICULTIES: readonly Difficulty[] = ["easy", "medium", "hard"];
-const PLAYER_FIELDS = ["id", "question", "answer", "acceptedAnswers", "wrongOptions"];
-const QUESTION_FIELDS = [...PLAYER_FIELDS, "category", "difficulty", "funFact"];
-const MASTER_FIELDS = [...QUESTION_FIELDS, "sources", "timeSensitive"];
-const QUESTION_ID_PATTERN = /^([a-z]{2,3})-\d{4}$/;
+// Longest category name accepted.
+export const MAX_CATEGORY_NAME_LENGTH = 50;
+// API IDs are 24 letters and digits; this leaves a little room without allowing anything odd.
+const QUESTION_ID_PATTERN = /^[A-Za-z0-9_-]{8,64}$/;
 // Control characters (tabs, newlines, invisible codes) are removed from names.
 const CONTROL_CHARACTERS = /\p{Cc}/gu;
 
@@ -44,7 +43,7 @@ export function isStringArray(value: unknown): value is string[] {
 }
 
 // True when the value is a string that is not blank and not longer than the limit.
-function isFilledText(value: unknown, maxLength: number): value is string {
+export function isFilledText(value: unknown, maxLength: number): value is string {
   return typeof value === "string" && value.trim() !== "" && value.length <= maxLength;
 }
 
@@ -53,91 +52,85 @@ export function isWholeNumberBetween(value: unknown, min: number, max: number): 
   return typeof value === "number" && Number.isInteger(value) && value >= min && value <= max;
 }
 
-// Lists every problem with one question. An empty list means the question is fine.
-// isMaster: true for data/questions/ files (with sources), false for the slim player files.
-export function findQuestionProblems(value: unknown, isMaster: boolean): string[] {
-  if (!isRecord(value)) {
-    return ["is not an object"];
-  }
-  const problems: string[] = [];
-  const expectedFields = isMaster ? MASTER_FIELDS : QUESTION_FIELDS;
-  for (const field of expectedFields) {
-    if (!(field in value)) problems.push(`is missing the field "${field}"`);
-  }
-  for (const field of Object.keys(value)) {
-    if (!expectedFields.includes(field)) problems.push(`has an unexpected field "${field}"`);
-  }
-  problems.push(...findIdProblems(value.id, value.category));
-  for (const field of ["question", "answer", "funFact"]) {
-    if (!isFilledText(value[field], MAX_QUESTION_TEXT_LENGTH)) {
-      problems.push(`"${field}" must be text, not empty, under ${MAX_QUESTION_TEXT_LENGTH} chars`);
-    }
-  }
-  if (!DIFFICULTIES.some((difficulty) => difficulty === value.difficulty)) {
-    problems.push(`"difficulty" must be easy, medium or hard`);
-  }
-  problems.push(...findOptionProblems(value.answer, value.acceptedAnswers, value.wrongOptions));
-  if (isMaster && !isStringArray(value.sources)) problems.push(`"sources" must be a list of text`);
-  if (isMaster && typeof value.timeSensitive !== "boolean") {
-    problems.push(`"timeSensitive" must be true or false`);
-  }
-  return problems;
-}
-
-// Checks the ID format and that the category name belongs to the ID's prefix.
-function findIdProblems(id: unknown, categoryName: unknown): string[] {
-  const match = typeof id === "string" ? QUESTION_ID_PATTERN.exec(id) : null;
-  const prefix = match?.[1];
-  if (prefix === undefined || findCategory(prefix) === undefined) {
-    return [`"id" must look like gen-0001 with a known category prefix`];
-  }
-  if (findCategoryByName(String(categoryName))?.prefix !== prefix) {
-    return [`"category" must be "${findCategory(prefix)?.name}" for prefix "${prefix}"`];
-  }
-  return [];
-}
-
-// Checks the accepted answers and the wrong options, including that no wrong option is
-// secretly the right answer.
-function findOptionProblems(answer: unknown, accepted: unknown, wrong: unknown): string[] {
-  if (!isStringArray(accepted) || !accepted.every((text) => isFilledText(text, 500))) {
-    return [`"acceptedAnswers" must be a list of non-empty text`];
-  }
-  if (!isStringArray(wrong) || wrong.length !== WRONG_OPTION_COUNT) {
-    return [`"wrongOptions" must be a list of exactly ${WRONG_OPTION_COUNT} texts`];
-  }
-  if (!wrong.every((text) => isFilledText(text, MAX_QUESTION_TEXT_LENGTH))) {
-    return [`"wrongOptions" must not contain empty text`];
-  }
-  const rightAnswers = new Set([String(answer), ...accepted].map(comparableText));
-  const clashes = wrong.filter((option) => rightAnswers.has(comparableText(option)));
-  return clashes.map((option) => `wrong option "${option}" is the same as a right answer`);
-}
-
 // The normalised text, or for symbol-only answers like "@" (which normalise to nothing)
 // the trimmed original, so "#" and "%" are not mistaken for the same answer.
-function comparableText(text: string): string {
+export function comparableText(text: string): string {
   const normalised = normalise(text);
   return normalised === "" ? text.trim() : normalised;
 }
 
-// Checks a downloaded category file. Returns its questions, or null if anything is wrong.
-export function parseQuestionFile(value: unknown, prefix: CategoryPrefix): Question[] | null {
+// True when the value looks like a question ID.
+export function isQuestionId(value: unknown): value is string {
+  return typeof value === "string" && QUESTION_ID_PATTERN.test(value);
+}
+
+// True when there are exactly 3 wrong options, all different from each other and the answer.
+function isWrongOptionList(value: unknown, answer: string): value is string[] {
+  if (!isStringArray(value) || value.length !== WRONG_OPTION_COUNT) {
+    return false;
+  }
+  if (!value.every((option) => isFilledText(option, MAX_QUESTION_TEXT_LENGTH))) {
+    return false;
+  }
+  return new Set([answer, ...value]).size === WRONG_OPTION_COUNT + 1;
+}
+
+// Checks one question in the app's own shape. Returns a clean copy, or null if anything is wrong.
+export function parseQuestion(value: unknown): Question | null {
+  if (!isRecord(value)) {
+    return null;
+  }
+  const { id, question, answer, acceptedAnswers, wrongOptions, category, funFact } = value;
+  const difficulty = DIFFICULTIES.find((known) => known === value.difficulty);
+  if (
+    !isQuestionId(id) ||
+    !isFilledText(question, MAX_QUESTION_TEXT_LENGTH) ||
+    !isFilledText(answer, MAX_QUESTION_TEXT_LENGTH) ||
+    !isStringArray(acceptedAnswers) ||
+    !isWrongOptionList(wrongOptions, answer) ||
+    !isFilledText(category, MAX_CATEGORY_NAME_LENGTH) ||
+    difficulty === undefined ||
+    typeof funFact !== "string" ||
+    funFact.length > MAX_QUESTION_TEXT_LENGTH
+  ) {
+    return null;
+  }
+  return { id, question, answer, acceptedAnswers, wrongOptions, category, difficulty, funFact };
+}
+
+// Converts one question as The Trivia API sends it into the app's shape, or null.
+function parseApiQuestion(value: unknown): Question | null {
+  if (!isRecord(value) || !isRecord(value.question)) {
+    return null;
+  }
+  const explanation = typeof value.explanation === "string" ? value.explanation : "";
+  return parseQuestion({
+    id: value.id,
+    question: value.question.text,
+    answer: value.correctAnswer,
+    acceptedAnswers: [],
+    wrongOptions: value.incorrectAnswers,
+    category: findCategory(String(value.category))?.name,
+    difficulty: value.difficulty,
+    // A missing or very long explanation just means no fun fact.
+    funFact: explanation.length <= MAX_QUESTION_TEXT_LENGTH ? explanation : "",
+  });
+}
+
+// Checks a reply from the API. Bad questions are left out; returns null if the reply as a
+// whole is not what we expect.
+export function parseApiQuestions(value: unknown): Question[] | null {
   if (!Array.isArray(value)) {
     return null;
   }
   const questions: Question[] = [];
   for (const item of value) {
-    if (findQuestionProblems(item, false).length > 0 || !isRecord(item)) {
-      return null;
+    const question = parseApiQuestion(item);
+    if (question !== null) {
+      questions.push(question);
     }
-    if (!String(item.id).startsWith(`${prefix}-`)) {
-      return null;
-    }
-    // Safe: findQuestionProblems has just confirmed every field and type.
-    questions.push(item as unknown as Question);
   }
-  return questions;
+  return value.length > 0 && questions.length === 0 ? null : questions;
 }
 
 // The result of checking a player name: the cleaned name, or a message to show the host.
@@ -174,8 +167,4 @@ export function parseTargetPoints(rawValue: string): number | null {
 // Cuts a typed answer to the maximum length before it is checked.
 export function cleanTypedAnswer(rawAnswer: string): string {
   return rawAnswer.slice(0, MAX_TYPED_ANSWER_LENGTH);
-}
-// True when the value looks like a question ID (gen-0001).
-export function isQuestionId(value: unknown): value is string {
-  return typeof value === "string" && QUESTION_ID_PATTERN.test(value);
 }

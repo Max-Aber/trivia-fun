@@ -1,16 +1,18 @@
 # Architecture
 
-Trivia Fun is a static website. Everything runs in the player's browser; there is no server.
+Trivia Fun is a static website. Everything runs in the player's browser; there is no server of our
+own.
 
 ## How the pieces connect
 
 ```
-data/questions/*.json          master questions (with sources, for editors)
+The Trivia API                 questions for Individual and Game Master
+data/questions/*.json          old files, Daily Challenge only (temporary), slimmed into
+        │                      public/questions/ by scripts/build-questions.ts
+        ▼
+src/data/loadQuestions.ts      (the only fetch; every reply is checked)
         │
-        ▼  scripts/build-questions.ts   (checks every question, drops editor-only fields)
-public/questions/*.json        slim copies + index.json (generated, not in git)
-        │
-        ▼  src/data/loadQuestions.ts    (the only fetch; re-checks every file)
+        ▼
 src/game/*                     pure rules: pick questions, check answers, daily set,
         │                      game reducers (soloGame, hostGame), stats
         ▼
@@ -55,7 +57,7 @@ src/data/                      types, categories, validators, question loader
 src/storage/                   storage.ts
 src/sync/                      tvChannel.ts, tvMessages.ts
 src/sound/                     sounds.ts (Web Audio tones)
-src/hooks/                     useHashRoute, useKeyboard, useCountdown
+src/hooks/                     useHashRoute, useKeyboard, useCountdown, useHostQuestions
 src/styles/                    themes.css (+ contrast test), base.css, controls.css,
                                play.css, tv.css, motion.css
 ```

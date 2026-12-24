@@ -2,25 +2,23 @@
 // Chips for choosing categories: "Everything" plus one chip per category.
 // Pressed chips are marked with aria-pressed, which the CSS also uses for the look.
 
-import { CATEGORIES, CATEGORY_PREFIXES } from "../data/categories.ts";
-import type { CategoryPrefix } from "../data/types.ts";
+import { CATEGORIES, CATEGORY_IDS } from "../data/categories.ts";
+import type { CategoryId } from "../data/types.ts";
 
-// Lets the player pick any mix of the 20 categories, or all of them at once.
+// Lets the player pick any mix of the categories, or all of them at once.
 export function CategoryPicker({
   selected,
   onChange,
 }: {
-  selected: readonly CategoryPrefix[];
-  onChange: (selected: CategoryPrefix[]) => void;
+  selected: readonly CategoryId[];
+  onChange: (selected: CategoryId[]) => void;
 }) {
-  const isEverything = CATEGORY_PREFIXES.every((prefix) => selected.includes(prefix));
+  const isEverything = CATEGORY_IDS.every((id) => selected.includes(id));
 
   // Keeps the list in display order whatever order the chips were clicked in.
-  function toggle(prefix: CategoryPrefix) {
-    const isOn = selected.includes(prefix);
-    onChange(
-      CATEGORY_PREFIXES.filter((each) => (each === prefix ? !isOn : selected.includes(each))),
-    );
+  function toggle(id: CategoryId) {
+    const isOn = selected.includes(id);
+    onChange(CATEGORY_IDS.filter((each) => (each === id ? !isOn : selected.includes(each))));
   }
 
   return (
@@ -29,17 +27,17 @@ export function CategoryPicker({
         type="button"
         className="chip"
         aria-pressed={isEverything}
-        onClick={() => onChange(isEverything ? [] : [...CATEGORY_PREFIXES])}
+        onClick={() => onChange(isEverything ? [] : [...CATEGORY_IDS])}
       >
         Everything
       </button>
       {CATEGORIES.map((category) => (
         <button
-          key={category.prefix}
+          key={category.id}
           type="button"
           className="chip"
-          aria-pressed={selected.includes(category.prefix)}
-          onClick={() => toggle(category.prefix)}
+          aria-pressed={selected.includes(category.id)}
+          onClick={() => toggle(category.id)}
         >
           <span aria-hidden="true">{category.emoji}</span>
           {category.name}

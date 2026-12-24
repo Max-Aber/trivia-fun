@@ -44,7 +44,7 @@ export function AnswerReveal({
       <p>
         Answer: <strong>{question.answer}</strong>
       </p>
-      <p className="fun-fact">{question.funFact}</p>
+      {question.funFact && <p className="fun-fact">{question.funFact}</p>}
       <div className="row">
         {onMarkRight && !isCorrect && <Button onClick={onMarkRight}>I was right</Button>}
         <Button variant="primary" onClick={onNext}>

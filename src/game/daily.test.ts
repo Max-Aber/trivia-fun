@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { CATEGORY_PREFIXES } from "../data/categories.ts";
+import { LOCAL_CATEGORY_PREFIXES } from "../data/localQuestions.ts";
 import type { Question } from "../data/types.ts";
 import {
   countDailyStreak,
@@ -13,7 +13,7 @@ import {
 // The real question data, written to public/questions/ by `npm run pretest`.
 function loadRealQuestions(): Question[] {
   const questions: Question[] = [];
-  for (const prefix of CATEGORY_PREFIXES) {
+  for (const prefix of LOCAL_CATEGORY_PREFIXES) {
     const text = readFileSync(`public/questions/${prefix}.json`, "utf8");
     questions.push(...(JSON.parse(text) as Question[]));
   }

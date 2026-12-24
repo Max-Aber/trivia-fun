@@ -1,85 +1,64 @@
 // validate.test.ts
-// Tests for the question, player name, target points and typed answer checks.
+// Tests for the API question, player name, target points and typed answer checks.
 
 import { describe, expect, it } from "vitest";
 import {
   checkPlayerName,
   cleanTypedAnswer,
-  findQuestionProblems,
-  parseQuestionFile,
+  parseApiQuestions,
   parseTargetPoints,
 } from "./validate.ts";
 
-const goodQuestion = {
-  id: "gen-0001",
-  question: "What is the official currency of Japan?",
-  answer: "Yen",
-  acceptedAnswers: ["Japanese yen", "JPY"],
-  wrongOptions: ["Won", "Yuan", "Baht"],
-  category: "General Knowledge",
+const apiQuestion = {
+  id: "622a1c377cc59eab6f95055f",
+  category: "science",
   difficulty: "easy",
-  funFact: "Japan's 1-yen coin weighs exactly 1 gram.",
+  question: { text: "What is dialectology the study of?" },
+  correctAnswer: "Dialects",
+  incorrectAnswers: ["X-Rays", "Drugs", "Clouds"],
+  explanation: "Dialectology studies regional forms of a language.",
+  tags: ["category:science"],
 };
 
-describe("findQuestionProblems", () => {
-  it("accepts a correct player question", () => {
-    expect(findQuestionProblems(goodQuestion, false)).toEqual([]);
+describe("parseApiQuestions", () => {
+  it("converts an API question into the app's shape", () => {
+    expect(parseApiQuestions([apiQuestion])).toEqual([
+      {
+        id: apiQuestion.id,
+        question: "What is dialectology the study of?",
+        answer: "Dialects",
+        acceptedAnswers: [],
+        wrongOptions: ["X-Rays", "Drugs", "Clouds"],
+        category: "Science",
+        difficulty: "easy",
+        funFact: "Dialectology studies regional forms of a language.",
+      },
+    ]);
   });
 
-  it("accepts a correct master question with sources", () => {
-    const master = { ...goodQuestion, sources: ["https://example.org"], timeSensitive: false };
-    expect(findQuestionProblems(master, true)).toEqual([]);
-  });
-
-  it("rejects editor-only fields in player files", () => {
-    const problems = findQuestionProblems({ ...goodQuestion, sources: [] }, false);
-    expect(problems.join()).toContain("unexpected field");
-  });
-
-  it("rejects things that are not objects", () => {
-    expect(findQuestionProblems("hello", false)).not.toEqual([]);
-    expect(findQuestionProblems(null, false)).not.toEqual([]);
-  });
-
-  it("rejects wrong types, bad IDs, wrong categories and huge text", () => {
-    const badQuestions = [
-      { ...goodQuestion, answer: 42 },
-      { ...goodQuestion, id: "xyz-0001" },
-      { ...goodQuestion, category: "Science" },
-      { ...goodQuestion, difficulty: "impossible" },
-      { ...goodQuestion, question: "x".repeat(600) },
-      { ...goodQuestion, funFact: "   " },
-      { ...goodQuestion, wrongOptions: ["Won", "Yuan"] },
-      { ...goodQuestion, wrongOptions: ["Won", "Yuan", "yen!"] },
-      { ...goodQuestion, wrongOptions: ["Won", "Yuan", "JPY"] },
-    ];
-    for (const question of badQuestions) {
-      expect(findQuestionProblems(question, false)).not.toEqual([]);
+  it("uses no fun fact when the explanation is missing or too long", () => {
+    for (const explanation of [undefined, "x".repeat(600)]) {
+      expect(parseApiQuestions([{ ...apiQuestion, explanation }])?.[0]?.funFact).toBe("");
     }
   });
-});
 
-describe("symbol answers", () => {
-  it("does not treat different symbols as equal", () => {
-    const symbols = {
-      ...goodQuestion,
-      answer: "@",
-      acceptedAnswers: [],
-      wrongOptions: ["#", "&", "%"],
-    };
-    expect(findQuestionProblems(symbols, false)).toEqual([]);
-  });
-});
-
-describe("parseQuestionFile", () => {
-  it("returns the questions of a valid file", () => {
-    expect(parseQuestionFile([goodQuestion], "gen")).toEqual([goodQuestion]);
+  it("leaves out bad questions and keeps the good ones", () => {
+    const bad = [
+      { ...apiQuestion, id: "<b>" },
+      { ...apiQuestion, category: "unknown" },
+      { ...apiQuestion, difficulty: "extreme" },
+      { ...apiQuestion, question: "not an object" },
+      { ...apiQuestion, correctAnswer: "x".repeat(600) },
+      { ...apiQuestion, incorrectAnswers: ["A", "B"] },
+      { ...apiQuestion, incorrectAnswers: ["A", "B", "Dialects"] },
+    ];
+    expect(parseApiQuestions([...bad, apiQuestion])).toHaveLength(1);
   });
 
-  it("rejects the whole file if anything is wrong", () => {
-    expect(parseQuestionFile({ questions: [] }, "gen")).toBeNull();
-    expect(parseQuestionFile([goodQuestion, { id: "gen-0002" }], "gen")).toBeNull();
-    expect(parseQuestionFile([goodQuestion], "sci")).toBeNull();
+  it("rejects a reply that is not what we expect", () => {
+    expect(parseApiQuestions({ message: "oops" })).toBeNull();
+    expect(parseApiQuestions([{ nonsense: true }])).toBeNull();
+    expect(parseApiQuestions([])).toEqual([]);
   });
 });
 

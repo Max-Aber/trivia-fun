@@ -7,8 +7,8 @@ import { useState } from "react";
 import { Button } from "../components/Button.tsx";
 import { CategoryPicker } from "../components/CategoryPicker.tsx";
 import { DifficultyPicker } from "../components/DifficultyPicker.tsx";
-import { CATEGORY_PREFIXES } from "../data/categories.ts";
-import type { CategoryPrefix, Difficulty } from "../data/types.ts";
+import { CATEGORY_IDS } from "../data/categories.ts";
+import type { CategoryId, Difficulty } from "../data/types.ts";
 import {
   DIFFICULTIES,
   MAX_TARGET_POINTS,
@@ -34,7 +34,7 @@ function openTvWindow() {
 export function HostSetup({ onStart }: { onStart: (setup: HostSetupChoices) => void }) {
   const [players, setPlayers] = useState<string[]>([]);
   const [targetText, setTargetText] = useState(String(DEFAULT_TARGET));
-  const [categories, setCategories] = useState<CategoryPrefix[]>([...CATEGORY_PREFIXES]);
+  const [categories, setCategories] = useState<CategoryId[]>([...CATEGORY_IDS]);
   const [difficulties, setDifficulties] = useState<Difficulty[]>([...DIFFICULTIES]);
   const [showOptionsOnTv, setShowOptionsOnTv] = useState(false);
 

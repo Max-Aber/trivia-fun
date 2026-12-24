@@ -3,14 +3,20 @@
 // Scores are never stored directly; they are worked out from the list of score changes,
 // so Undo just removes the last change. Used by the Host screens.
 
-import type { CategoryPrefix, Difficulty, HostGameState, PlayerScore } from "../data/types.ts";
+import type {
+  CategoryId,
+  Difficulty,
+  HostGameState,
+  PlayerScore,
+  Question,
+} from "../data/types.ts";
 
 // What the host chose on the setup screen.
 export interface HostSetup {
   players: string[];
   targetPoints: number;
   showOptionsOnTv: boolean;
-  categories: CategoryPrefix[];
+  categories: CategoryId[];
   difficulties: Difficulty[];
 }
 
@@ -23,7 +29,7 @@ export function createHostGame(setup: HostSetup): HostGameState {
     categories: [...setup.categories],
     difficulties: [...setup.difficulties],
     scoreChanges: [],
-    currentQuestionId: null,
+    currentQuestion: null,
     currentOptions: [],
     isRevealed: false,
     areChoicesOnTv: false,
@@ -35,7 +41,7 @@ export function createHostGame(setup: HostSetup): HostGameState {
 // Everything the host can do to the game.
 export type HostAction =
   // Put a new question on screen (Next question / Skip / first question), unrevealed.
-  | { type: "showQuestion"; questionId: string; options: string[] }
+  | { type: "showQuestion"; question: Question; options: string[] }
   // Show the answer and fun fact (on the TV too).
   | { type: "reveal" }
   // Show the four choices on the TV, as a hint when the room is stuck.
@@ -56,7 +62,7 @@ export function hostGameReducer(state: HostGameState, action: HostAction): HostG
     case "showQuestion":
       return {
         ...state,
-        currentQuestionId: action.questionId,
+        currentQuestion: action.question,
         currentOptions: [...action.options],
         isRevealed: false,
         // Each new question starts hidden unless the host chose "always show" at setup.

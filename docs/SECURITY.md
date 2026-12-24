@@ -2,7 +2,7 @@
 
 ## The honest threat model
 
-Trivia Fun is a static site with no server, no accounts, no passwords, no payments and no personal
+Trivia Fun is a static site with no server of its own, no accounts, no passwords, no payments and no personal
 data. That removes most kinds of attack: there is nothing to log into, no database to steal, and
 nothing that runs on a server. What remains, and how each risk is handled:
 
@@ -45,15 +45,18 @@ adding real security. The real fix comes with a server in v2 (see the end of thi
    | Target points                                                        | `parseTargetPoints` (whole number 1–100)                        | `validate.test.ts`                            |
    | Typed answers                                                        | `cleanTypedAnswer` (max 100 characters)                         | `validate.test.ts`, `answerCheck.test.ts`     |
    | Inputs also have `maxLength`, but the code never relies on it alone. |
-4. **No external requests.** The site loads only its own files: no analytics, trackers, CDNs,
-   embeds or web fonts. `connect-src 'self'` enforces this. Only `loadQuestions.ts` calls `fetch`.
+4. **One external service.** The site loads its own files and asks The Trivia API for questions,
+   nothing else: no analytics, trackers, CDNs, embeds or web fonts. `connect-src` enforces this.
+   Only `loadQuestions.ts` calls `fetch`, and every reply is checked by `validate.ts`. The API
+   sees each player's IP address and the categories asked for, but nothing we save.
 5. **No secrets.** v1 needs none. `.env*` (except `.env.example`) is in `.gitignore`, and
    `CLAUDE.md` says any future key goes in environment variables and server code only, never in
    `src/`, because everything in `src/` is public.
 6. **Dependency hygiene.** Exact versions, committed `package-lock.json`, install with `npm ci`,
    `ignore-scripts=true` in `.npmrc` (no package needs an install script; see DECISIONS.md),
    `npm audit --audit-level=moderate` clean.
-7. **Links.** The app has no external links. Any future one must use `rel="noopener noreferrer"`.
+7. **Links.** The only external links are the question credit on the home screen. Every external
+   link must use `rel="noopener noreferrer"`.
 8. **The TV never sees the answer early.** `buildTvView` only adds the answer and fun fact after
    Reveal; before that the message has no such fields at all, so developer tools on the TV show
    nothing. (Once the host presses "Show choices", the answer is one of the four options, as it should be.)

@@ -44,6 +44,21 @@ export function HomeScreen({ onShowShortcuts }: { onShowShortcuts: () => void })
           Shortcuts (?)
         </button>
       </div>
+      <p className="muted">
+        Questions from{" "}
+        <a href="https://the-trivia-api.com" target="_blank" rel="noopener noreferrer">
+          The Trivia API
+        </a>{" "}
+        (
+        <a
+          href="https://creativecommons.org/licenses/by-nc/4.0/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          CC BY-NC 4.0
+        </a>
+        )
+      </p>
     </main>
   );
 }

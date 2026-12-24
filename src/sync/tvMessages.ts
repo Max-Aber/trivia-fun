@@ -6,6 +6,7 @@
 import type { Difficulty, HostGameState, PlayerScore, Question } from "../data/types.ts";
 import {
   DIFFICULTIES,
+  MAX_CATEGORY_NAME_LENGTH,
   MAX_PLAYER_NAME_LENGTH,
   MAX_PLAYERS,
   MAX_QUESTION_TEXT_LENGTH,
@@ -16,7 +17,6 @@ import {
 
 // Limits for TV messages. Anything outside them is treated as a broken or fake message.
 const MAX_TV_TEXT_LENGTH = MAX_QUESTION_TEXT_LENGTH; // question, answer, fun fact, each option
-const MAX_CATEGORY_NAME_LENGTH = 50;
 const MAX_TV_OPTIONS = 4;
 const MAX_SCORE = 1000;
 

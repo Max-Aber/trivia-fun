@@ -25,7 +25,8 @@ Run `npm run build` then `npm run preview`, open the address it prints, and tick
 - [ ] Summary shows the right score, time, best streak and missed questions.
 - [ ] A personal best is saved, and beating it shows "New personal best!".
 - [ ] Two games in a row in the same category don't repeat questions.
-- [ ] Choosing a filter with few questions shows "Only N questions match".
+- [ ] With the network off, Start shows a friendly error and "Try again" works once back online.
+- [ ] Typed games never ask "Which of these…".
 
 ### Daily Challenge
 
