@@ -1,4 +1,4 @@
-# Trivia Fun
+# Trivia-licious
 
 A fast, good-looking trivia game for a group of friends, at https://trivia-licious.com. It runs in
 the browser: no sign-up and no server of our own (accounts are planned). Questions come from

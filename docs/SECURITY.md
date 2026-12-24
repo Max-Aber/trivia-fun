@@ -2,7 +2,7 @@
 
 ## The honest threat model
 
-Trivia Fun is a static site with no server of its own, no accounts, no passwords, no payments and no personal
+Trivia-licious is a static site with no server of its own, no accounts, no passwords, no payments and no personal
 data. That removes most kinds of attack: there is nothing to log into, no database to steal, and
 nothing that runs on a server. What remains, and how each risk is handled:
 

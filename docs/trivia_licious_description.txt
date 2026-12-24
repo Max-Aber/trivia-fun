@@ -1,5 +1,5 @@
-TRIVIA FUN
-Trivia Fun is a web app for playing trivia with your friends. It should be intuitive, easy to use, fun and simple. No sign-up is needed to play.
+TRIVIA-LICIOUS
+Trivia-licious is a web app for playing trivia with your friends. It should be intuitive, easy to use, fun and simple. No sign-up is needed to play.
 GAME MODES
 There are three ways to play:
 - 

@@ -1,6 +1,6 @@
 # Architecture
 
-Trivia Fun is a static website. Everything runs in the player's browser; there is no server of our
+Trivia-licious is a static website. Everything runs in the player's browser; there is no server of our
 own.
 
 ## How the pieces connect

@@ -104,7 +104,7 @@ describe("formatDailyShareText", () => {
   it("matches the exact share format", () => {
     const answers = [true, true, false, true, true, true, false, true, true, true];
     expect(formatDailyShareText("2026-12-07", answers, 102_000)).toBe(
-      "Trivia Fun daily 2026-12-07: 8/10 in 1:42\n🟩🟩🟥🟩🟩🟩🟥🟩🟩🟩",
+      "Trivia-licious daily 2026-12-07: 8/10 in 1:42\n🟩🟩🟥🟩🟩🟩🟥🟩🟩🟩",
     );
   });
 });

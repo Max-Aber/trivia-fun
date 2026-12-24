@@ -1,5 +1,5 @@
 // HomeScreen.tsx
-// The first screen: the Trivia Fun wordmark and the three ways to play.
+// The first screen: the Trivia-licious wordmark and the three ways to play.
 // Each mode is a big link to its own screen address.
 
 import { isStorageAvailable } from "../storage/storage.ts";
@@ -20,7 +20,7 @@ export function HomeScreen({ onShowShortcuts }: { onShowShortcuts: () => void })
   return (
     <main className="screen fade-in">
       <h1 className="wordmark">
-        trivia<span className="wordmark-accent">fun</span>
+        Trivia-<span className="wordmark-accent">licious</span>
       </h1>
       <nav className="stack" aria-label="Game modes">
         {MODES.map((mode) => (
@@ -32,7 +32,7 @@ export function HomeScreen({ onShowShortcuts }: { onShowShortcuts: () => void })
       </nav>
       {!isStorageAvailable() && (
         <p className="note" role="status">
-          This browser is not letting Trivia Fun save anything (maybe a private window). You can
+          This browser is not letting Trivia-licious save anything (maybe a private window). You can
           still play, but scores and settings won't be remembered.
         </p>
       )}

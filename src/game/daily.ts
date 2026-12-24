@@ -96,7 +96,7 @@ function previousDay(date: Date): Date {
 }
 
 // The text a player copies to share their daily result, e.g.
-// "Trivia Fun daily 2026-12-07: 8/10 in 1:42" then one 🟩 (right) or 🟥 (wrong) per question.
+// "Trivia-licious daily 2026-12-07: 8/10 in 1:42" then one 🟩 (right) or 🟥 (wrong) per question.
 export function formatDailyShareText(
   dateKey: string,
   answers: readonly boolean[],
@@ -105,5 +105,5 @@ export function formatDailyShareText(
   const squares = answers.map((isCorrect) => (isCorrect ? "🟩" : "🟥")).join("");
   const score = countScore(answers);
   const time = formatDuration(totalTimeMs);
-  return `Trivia Fun daily ${dateKey}: ${score}/${answers.length} in ${time}\n${squares}`;
+  return `Trivia-licious daily ${dateKey}: ${score}/${answers.length} in ${time}\n${squares}`;
 }

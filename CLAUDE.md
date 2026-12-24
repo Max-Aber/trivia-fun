@@ -1,4 +1,4 @@
-# Rules for AI sessions working on Trivia Fun
+# Rules for AI sessions working on Trivia-licious
 
 The owner is not a JavaScript developer. Readability, simplicity and safety beat cleverness.
 
