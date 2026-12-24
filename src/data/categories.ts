@@ -5,7 +5,7 @@
 import type { CategoryId } from "./types.ts";
 
 // A category as shown in the pickers.
-export interface Category {
+interface Category {
   id: CategoryId;
   name: string;
   emoji: string;

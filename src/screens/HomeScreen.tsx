@@ -1,5 +1,5 @@
 // HomeScreen.tsx
-// The first screen: the Trivia-licious wordmark and the three ways to play.
+// The first screen: the Trivialicious wordmark and the three ways to play.
 // Each mode is a big link to its own screen address.
 
 import { isStorageAvailable } from "../storage/storage.ts";
@@ -20,7 +20,7 @@ export function HomeScreen({ onShowShortcuts }: { onShowShortcuts: () => void })
   return (
     <main className="screen fade-in">
       <h1 className="wordmark">
-        Trivia-<span className="wordmark-accent">licious</span>
+        Trivia<span className="wordmark-accent">licious</span>
       </h1>
       <nav className="stack" aria-label="Game modes">
         {MODES.map((mode) => (

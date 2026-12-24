@@ -75,7 +75,7 @@ export function loadPlayedIds(): string[] {
 }
 
 // Replaces the played list (used when a category's history is reset), keeping the newest IDs.
-export function savePlayedIds(playedIds: string[]): void {
+function savePlayedIds(playedIds: string[]): void {
   writeJson(PLAYED_IDS_KEY, playedIds.slice(-MAX_PLAYED_IDS));
 }
 
