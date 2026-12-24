@@ -42,6 +42,8 @@ The owner is not a JavaScript developer. Readability, simplicity and safety beat
 
 ## Workflow
 
+- Start every new step or change on its own branch (e.g. `feat/accounts`), never directly on
+  `main`. Merge into `main` only when the owner says so: a push to `main` goes live.
 - `npm run check` must pass before every commit. Never `--no-verify`.
 - Small Conventional Commits: `feat(solo): …`, `fix(tv): …`, `docs: …`.
 - Log non-obvious choices in `docs/DECISIONS.md`.
