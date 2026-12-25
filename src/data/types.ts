@@ -52,15 +52,6 @@ export interface PersonalBest {
 // Personal bests keyed by "<answerType>-<questionCount>", for example "choice-10".
 export type PersonalBests = Record<string, PersonalBest>;
 
-// One finished Daily Challenge.
-export interface DailyResult {
-  dateKey: string;
-  score: number;
-  totalTimeMs: number;
-  // true for each question answered correctly, in order.
-  answers: boolean[];
-}
-
 // One +1 or −1 given to a player by the host. Undo removes the last one.
 export interface ScoreChange {
   playerName: string;

@@ -30,7 +30,8 @@ The owner is not a JavaScript developer. Readability, simplicity and safety beat
 - Only `src/storage/storage.ts` touches localStorage. Only `src/sync/tvChannel.ts` touches
   BroadcastChannel. Only `src/data/loadQuestions.ts` calls `fetch`. Only `src/accounts/` talks to
   Supabase; its library also keeps the sign-in token in localStorage by itself.
-- Any database change goes in `supabase/schema.sql`, with row-level security, closed by default.
+- Any database change goes in the `.sql` files in `supabase/`, with row-level security, closed by
+  default. Keep tables normalised.
 - `src/game/` is pure: no React, no browser APIs.
 - Never use raw HTML (`dangerouslySetInnerHTML`, `innerHTML`, `eval`, `new Function`, …), or
   `alert`/`confirm`/`prompt`. ESLint enforces this.
@@ -39,7 +40,6 @@ The owner is not a JavaScript developer. Readability, simplicity and safety beat
 - **Secrets:** any future key goes in environment variables and server-side code only, never in
   `src/` (everything in `src/` is shipped to the public). The Supabase _publishable_ key is not a
   secret; the `sb_secret_` key and Google client secret are.
-- Never edit `data/questions/` unless the owner asks.
 - Validators: `src/data/validate.ts` (API questions, typed input), `src/data/validateSaved.ts`
   (saved data), `src/sync/tvMessages.ts` (TV messages).
 

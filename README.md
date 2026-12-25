@@ -41,9 +41,16 @@ every screen by hand.
 Individual and Game Master get their questions from The Trivia API, in the categories listed in
 `src/data/categories.ts`. There is nothing to edit by hand.
 
-**Temporary:** the Daily Challenge still uses the old files in `data/questions/`, checked by
-`src/data/localQuestions.ts`. They go away when the Daily Challenge moves to a server. Changing
-them can change some dates' questions; if `daily.test.ts` then fails, update its expected IDs.
+The Daily Challenge questions come from the same API, picked once a day by the server.
+
+## Daily Challenge setup
+
+1. In the Supabase SQL Editor, run `schema.sql`, `daily_tables.sql`, `daily_play.sql` and
+   `daily_scores.sql` from `supabase/`, in that order. All are safe to run again.
+2. In Edge Functions, deploy a function named `create-daily` with the code in
+   `supabase/functions/create-daily/index.ts`, and switch its "Verify JWT" setting off.
+
+To remove a player from the leaderboard, tick `is_hidden` on their row in the `profiles` table.
 
 ## Where do I change…?
 
@@ -52,7 +59,7 @@ them can change some dates' questions; if `daily.test.ts` then fails, update its
 | The colours / themes                              | `src/styles/themes.css` (names in `src/data/validateSaved.ts`, labels in `src/screens/SettingsScreen.tsx`) |
 | Layout, sizes, spacing                            | `src/styles/base.css`, `controls.css`, `play.css`, `tv.css`, `motion.css`                                  |
 | The timer, answer-type and question-count choices | `TIMER_CHOICES` etc. at the top of `src/screens/SoloSetup.tsx`                                             |
-| The daily rules (mix, seconds, seed)              | `DAILY_MIX` etc. at the top of `src/game/daily.ts`                                                         |
+| The daily rules (mix, seconds, scoring)           | `supabase/daily_tables.sql`, `daily_play.sql` (seconds also in `src/game/daily.ts`)                        |
 | The typo tolerance                                | Constants at the top of `src/game/answerCheck.ts`                                                          |
 | Max players, name length, target points           | The limits block at the top of `src/data/validate.ts`                                                      |
 | Target point choices (5, 10, 15…)                 | `TARGET_CHOICES` at the top of `src/screens/HostSetup.tsx`                                                 |
@@ -61,7 +68,6 @@ them can change some dates' questions; if `daily.test.ts` then fails, update its
 | The shortcut help text                            | `src/components/ShortcutHelp.tsx`                                                                          |
 | Category names and emoji                          | `src/data/categories.ts`                                                                                   |
 | How questions are requested                       | The constants at the top of `src/data/loadQuestions.ts`                                                    |
-| The Daily Challenge questions (temporary)         | `data/questions/<prefix>.json`                                                                             |
 | Security headers                                  | `public/_headers`                                                                                          |
 
 ## How to read this code
@@ -85,16 +91,14 @@ connect.
 ## Folder map
 
 ```
-supabase/            schema.sql: the database for accounts and its access rules.
-data/questions/      Old question files, used only by the Daily Challenge (temporary).
-scripts/             build-questions.ts: checks the questions, writes slim copies (+ its test)
+supabase/            The database (accounts and Daily Challenge) and the create-daily server function.
 public/              _headers (security), favicon.svg, questions/ (GENERATED, not in git)
 docs/                ARCHITECTURE, DECISIONS, SECURITY, TESTING
 src/main.tsx         Starts React, applies the saved theme
 src/App.tsx          Picks the screen from the address (#/solo, #/daily, …) + shortcut help
 src/screens/         One file per screen; big screens are split:
                      SoloScreen → SoloSetup, SoloPlay, SoloSummary
-                     DailyScreen → DailyResult (and reuses SoloPlay)
+                     DailyScreen → DailyStart, DailyPlay, DailyResult; StatsScreen
                      HostScreen → HostSetup (→ HostPlayers), HostPlay (→ HostQuestionArea,
                      HostFinished); AccountScreen (→ NicknameForm); PrivacyScreen; TvScreen; HomeScreen;
                      SettingsScreen

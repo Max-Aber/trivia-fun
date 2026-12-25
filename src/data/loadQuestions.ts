@@ -1,13 +1,8 @@
 // loadQuestions.ts
-// Gets the questions: from The Trivia API for Individual and Game Master, and from the site's
-// own files for the Daily Challenge (temporary). This is the only file that calls fetch.
+// Gets the questions for Individual and Game Master from The Trivia API. This is the only file
+// in the app that calls fetch.
 // Failures become a QuestionLoadError, which screens catch and show as a friendly message.
 
-import {
-  LOCAL_CATEGORY_PREFIXES,
-  parseQuestionFile,
-  type LocalCategoryPrefix,
-} from "./localQuestions.ts";
 import type { CategoryId, Difficulty, Question } from "./types.ts";
 import { parseApiQuestions } from "./validate.ts";
 
@@ -80,47 +75,10 @@ export async function loadApiQuestions(
   return [...collected.values()];
 }
 
-// Files already downloaded (or downloading), so each one is fetched at most once.
-const cache = new Map<LocalCategoryPrefix, Promise<Question[]>>();
-
-// Downloads and checks one of the site's own category files.
-async function fetchCategory(prefix: LocalCategoryPrefix): Promise<Question[]> {
-  const response = await fetch(`${import.meta.env.BASE_URL}questions/${prefix}.json`);
-  if (!response.ok) {
-    throw new QuestionLoadError(`Could not download the ${prefix} questions.`);
-  }
-  const questions = parseQuestionFile(await response.json(), prefix);
-  if (questions === null) {
-    throw new QuestionLoadError(`The ${prefix} question file is damaged.`);
-  }
-  return questions;
-}
-
-// Returns the questions of one category file, downloading it only the first time.
-function loadCategory(prefix: LocalCategoryPrefix): Promise<Question[]> {
-  const cached = cache.get(prefix);
-  if (cached) {
-    return cached;
-  }
-  const loading = fetchCategory(prefix).catch((error: unknown) => {
-    // Forget the failure so a later try can download it again.
-    cache.delete(prefix);
-    throw error;
-  });
-  cache.set(prefix, loading);
-  return loading;
-}
-
 // The message to show the player when loading failed, whatever the error was.
 export function describeLoadError(error: unknown): string {
   if (error instanceof QuestionLoadError) {
     return error.message;
   }
   return "Could not load the questions. Check your connection.";
-}
-
-// Returns every question in the site's own files (used by the Daily Challenge).
-export async function loadAllQuestions(): Promise<Question[]> {
-  const perCategory = await Promise.all(LOCAL_CATEGORY_PREFIXES.map(loadCategory));
-  return perCategory.flat();
 }

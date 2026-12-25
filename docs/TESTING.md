@@ -8,9 +8,7 @@ npm run check    # type-check + lint + formatting + tests: run before every comm
 ```
 
 Tests sit next to the file they test (`answerCheck.ts` → `answerCheck.test.ts`). They never use
-the network. The daily test also locks in the question IDs for 2026-12-07, so an accidental change
-to the daily rules (or to the questions) shows up as a failure. If you change questions on purpose,
-update that list in `src/game/daily.test.ts`.
+the network.
 
 ## Manual checklist
 
@@ -30,11 +28,11 @@ Run `npm run build` then `npm run preview`, open the address it prints, and tick
 
 ### Daily Challenge
 
-- [ ] Reloading shows the same 10 questions in the same order.
-- [ ] After finishing, the screen shows the result, not a new game.
-- [ ] "Copy result" copies the two-line text with the coloured squares.
-- [ ] The countdown to the next challenge is shown and ticks.
-- [ ] Changing the computer's date to tomorrow gives a new set.
+- Signed out: "Play as guest" or "Sign in"; after 10 questions, the sign-up message shows.
+- Signed in: your result appears on the leaderboard; a second try the same day is impossible.
+- Two players on the same date get the same 10 questions.
+- Reload mid-question: it carries on with less time.
+- Sign in after playing as a guest: the game shows in Stats but not on the leaderboard.
 
 ### Game Master
 

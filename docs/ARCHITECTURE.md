@@ -8,13 +8,12 @@ a nickname, and the seen-question list kept in step between devices.
 
 ```
 The Trivia API                 questions for Individual and Game Master
-data/questions/*.json          old files, Daily Challenge only (temporary), slimmed into
-        │                      public/questions/ by scripts/build-questions.ts
+        │                      (the Daily's are fetched by the server: see below)
         ▼
 src/data/loadQuestions.ts      (the only fetch; every reply is checked)
         │
         ▼
-src/game/*                     pure rules: pick questions, check answers, daily set,
+src/game/*                     pure rules: pick questions, check answers, dates,
         │                      game reducers (soloGame, hostGame), stats
         ▼
 src/screens/*                  what the player sees; dispatches actions to the reducers
@@ -26,11 +25,22 @@ src/screens/*                  what the player sees; dispatches actions to the r
                  host window  ◀── tvHello ──  TV window (asks for the current state)
 ```
 
+## Daily Challenge
+
+```
+browser ──▶ create-daily function ──▶ Trivia API     (first player of a day only)
+                    └──▶ save_daily_set (picks 4 easy, 4 medium, 2 hard, never used before)
+browser ──▶ daily_start / daily_question / daily_answer ──▶ database (times and marks)
+```
+
+The browser gets one question at a time, without its answer or API ID. Scores, streaks and the
+leaderboard are calculated from the stored answers, never saved as totals.
+
 ## The main ideas
 
 - **Pure game rules.** `src/game/` has no React and no browser code, so every rule is tested
   quickly with Vitest and can be read on its own.
-- **Reducers for game flow.** `soloGame.ts` (Individual and Daily) and `hostGame.ts` (Game Master)
+- **Reducers for game flow.** `soloGame.ts` (Individual) and `hostGame.ts` (Game Master)
   are each one function: _current state + action → new state_. Screens show the state and send
   actions such as `answer`, `timeUp`, `reveal` or `undo`.
 - **One door per risky boundary.** Only `loadQuestions.ts` downloads, only `storage.ts` saves, only
@@ -48,7 +58,7 @@ src/screens/*                  what the player sees; dispatches actions to the r
 src/main.tsx, App.tsx          start-up and screen choice (+ shortcut help panel)
 src/screens/                   HomeScreen, SettingsScreen,
                                SoloScreen → SoloSetup / SoloPlay / SoloSummary,
-                               DailyScreen → (SoloPlay) / DailyResult,
+                               DailyScreen → DailyStart / DailyPlay / DailyResult, StatsScreen,
                                HostScreen → HostSetup (→ HostPlayers) / HostPlay (→ HostQuestionArea,
                                HostFinished),
                                TvScreen

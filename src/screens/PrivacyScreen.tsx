@@ -14,8 +14,9 @@ export function PrivacyScreen() {
       </header>
       <h2 className="field-label">Without an account</h2>
       <p>
-        Your settings, scores and seen questions stay in this browser. Nothing about you is sent to
-        us.
+        Your settings, scores and seen questions stay in this browser. If you play the Daily
+        Challenge, your answers and times are also saved on our database, under a random code that
+        does not say who you are. They are deleted after you stop playing for 7 days.
       </p>
       <h2 className="field-label">With an account</h2>
       <p>
@@ -23,7 +24,10 @@ export function PrivacyScreen() {
         and the basic profile Google shares, such as your name and picture. It keeps them privately
         for sign-in. The app never shows them to other players.
       </p>
-      <p>We also store the nickname you choose and which questions you have seen.</p>
+      <p>
+        We also store the nickname you choose, which questions you have seen and your Daily
+        Challenge answers. The public leaderboard shows your nickname, score, time and streak.
+      </p>
       <h2 className="field-label">Other services</h2>
       <p>
         Questions come from The Trivia API and the site is hosted by Cloudflare. Both see your IP

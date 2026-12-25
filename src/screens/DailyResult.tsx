@@ -1,13 +1,17 @@
 // DailyResult.tsx
 // The Daily Challenge result: score, time, streak, the 10 questions with right/wrong marks,
-// a "Copy result" button and a live countdown to the next challenge.
-// Used by DailyScreen after finishing, or when today's result was already saved.
+// a "Copy result" button, the leaderboard and a countdown to the next challenge.
+// Guests are invited to sign up so their streak is kept.
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import { signInWithGoogle } from "../accounts/accountApi.ts";
+import { loadDailyOutcome } from "../accounts/dailyApi.ts";
 import { Button } from "../components/Button.tsx";
-import type { DailyResult as SavedDailyResult, ShownQuestion } from "../data/types.ts";
+import { Leaderboard } from "../components/Leaderboard.tsx";
+import type { DailyOutcome } from "../data/validateDaily.ts";
 import { formatDailyShareText, millisecondsUntilNextDay, toDateKey } from "../game/daily.ts";
 import { findBestStreak, formatCountdown, formatDuration } from "../game/stats.ts";
+import { useLoaded } from "../hooks/useLoaded.ts";
 
 const COUNTDOWN_TICK_MS = 1000;
 
@@ -61,59 +65,93 @@ function CopyResultButton({ shareText }: { shareText: string }) {
   );
 }
 
-// The result screen for one day's challenge.
-export function DailyResult({
-  result,
-  questions,
-  streak,
-  onNewDay,
-}: {
-  result: SavedDailyResult;
-  questions: ShownQuestion[];
-  streak: number;
-  onNewDay: () => void;
-}) {
-  const shareText = formatDailyShareText(result.dateKey, result.answers, result.totalTimeMs);
+// Score, time and streaks.
+function Numbers({ outcome }: { outcome: DailyOutcome }) {
   return (
-    <main className="screen fade-in">
-      <header className="screen-header">
-        <h1 className="screen-title">Daily {result.dateKey}</h1>
-        <a className="link" href="#/">
-          ← Home
-        </a>
-      </header>
+    <>
       <p className="summary-score">
-        {result.score} / {result.answers.length}
+        {outcome.score} / {outcome.review.length}
       </p>
       <dl className="summary-stats">
         <div>
           <dt>Total time</dt>
-          <dd>{formatDuration(result.totalTimeMs)}</dd>
+          <dd>{formatDuration(outcome.totalTimeMs)}</dd>
         </div>
         <div>
           <dt>Best streak</dt>
-          <dd>{findBestStreak(result.answers)}</dd>
+          <dd>{findBestStreak(outcome.review.map((item) => item.isCorrect))}</dd>
         </div>
         <div>
           <dt>Daily streak</dt>
-          <dd>{streak}</dd>
+          <dd>{outcome.streak}</dd>
         </div>
       </dl>
+    </>
+  );
+}
+
+// Shown to guests after finishing.
+function SignUpPrompt() {
+  return (
+    <section className="stack">
+      <p>
+        <strong>Create a free account to start tracking your stats and streaks.</strong>
+      </p>
+      <p className="muted">You need one to track your stats online.</p>
+      <div className="row">
+        <Button variant="primary" onClick={() => void signInWithGoogle().catch(() => {})}>
+          Sign in with Google
+        </Button>
+      </div>
+    </section>
+  );
+}
+
+// Everything shown once the result has loaded.
+function Outcome({ outcome, dateKey }: { outcome: DailyOutcome; dateKey: string }) {
+  const marks = outcome.review.map((item) => item.isCorrect);
+  return (
+    <>
+      <Numbers outcome={outcome} />
       <ol className="missed-list">
-        {questions.map((shown, index) => {
-          const isCorrect = result.answers[index] === true;
-          return (
-            <li key={shown.question.id}>
-              <span className={isCorrect ? "result-correct" : "result-wrong"}>
-                {isCorrect ? "✓ Right" : "✗ Wrong"}
-              </span>{" "}
-              {shown.question.question} <strong>{shown.question.answer}</strong>
-            </li>
-          );
-        })}
+        {outcome.review.map((item) => (
+          <li key={item.question}>
+            <span className={item.isCorrect ? "result-correct" : "result-wrong"}>
+              {item.isCorrect ? "✓ Right" : "✗ Wrong"}
+            </span>{" "}
+            {item.question} <strong>{item.answer}</strong>
+          </li>
+        ))}
       </ol>
-      <CopyResultButton shareText={shareText} />
-      <NextChallengeCountdown dateKey={result.dateKey} onNewDay={onNewDay} />
+      <CopyResultButton shareText={formatDailyShareText(dateKey, marks, outcome.totalTimeMs)} />
+    </>
+  );
+}
+
+// The result screen for one day's challenge.
+export function DailyResult(props: { dateKey: string; isGuest: boolean; onNewDay: () => void }) {
+  const { dateKey } = props;
+  const load = useCallback(() => loadDailyOutcome(dateKey), [dateKey]);
+  const { state, retry } = useLoaded(load);
+  return (
+    <main className="screen fade-in">
+      <header className="screen-header">
+        <h1 className="screen-title">Daily {dateKey}</h1>
+        <a className="link" href="#/">
+          ← Home
+        </a>
+      </header>
+      {state.name === "loading" && <p className="muted">Loading your result…</p>}
+      {state.name === "failed" && (
+        <div className="row">
+          <span className="field-error">Could not load your result.</span>
+          <Button onClick={retry}>Try again</Button>
+        </div>
+      )}
+      {state.name === "ready" && <Outcome outcome={state.value} dateKey={dateKey} />}
+      {props.isGuest ? <SignUpPrompt /> : <a href="#/stats">See your stats</a>}
+      <Leaderboard dateKey={dateKey} />
+      <NextChallengeCountdown dateKey={dateKey} onNewDay={props.onNewDay} />
     </main>
   );
 }

@@ -14,6 +14,7 @@ import { HostScreen } from "./screens/HostScreen.tsx";
 import { PrivacyScreen } from "./screens/PrivacyScreen.tsx";
 import { SettingsScreen } from "./screens/SettingsScreen.tsx";
 import { SoloScreen } from "./screens/SoloScreen.tsx";
+import { StatsScreen } from "./screens/StatsScreen.tsx";
 import { TvScreen } from "./screens/TvScreen.tsx";
 
 // The whole app: one screen at a time, picked from the route, plus the help panel.
@@ -64,7 +65,9 @@ function CurrentScreen(props: {
     case "/solo":
       return <SoloScreen />;
     case "/daily":
-      return <DailyScreen />;
+      return <DailyScreen account={account} />;
+    case "/stats":
+      return <StatsScreen account={account} />;
     case "/host":
       return <HostScreen />;
     case "/tv":

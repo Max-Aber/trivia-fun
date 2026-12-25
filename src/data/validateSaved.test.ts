@@ -6,7 +6,6 @@ import type { HostGameState } from "./types.ts";
 import {
   DEFAULT_SETTINGS,
   MAX_PLAYED_IDS,
-  parseDailyHistory,
   parseHostGame,
   parsePersonalBests,
   parsePlayedIds,
@@ -72,20 +71,6 @@ describe("parsePersonalBests", () => {
     };
     expect(parsePersonalBests(saved)).toEqual({ "choice-10": { score: 8, totalTimeMs: 60000 } });
     expect(parsePersonalBests([])).toEqual({});
-  });
-});
-
-describe("parseDailyHistory", () => {
-  it("keeps valid days and drops broken ones", () => {
-    const good = { dateKey: "2026-12-07", score: 1, totalTimeMs: 5000, answers: [true, false] };
-    const saved = [
-      good,
-      { ...good, dateKey: "yesterday" },
-      { ...good, score: 3 },
-      { ...good, answers: ["yes"] },
-    ];
-    expect(parseDailyHistory(saved)).toEqual([good]);
-    expect(parseDailyHistory({})).toEqual([]);
   });
 });
 

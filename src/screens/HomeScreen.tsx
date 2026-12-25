@@ -44,6 +44,9 @@ export function HomeScreen(props: { account: Account; onShowShortcuts: () => voi
         </p>
       )}
       <div className="row home-links">
+        <a className="link" href="#/stats">
+          Stats
+        </a>
         <a className="link" href="#/settings">
           Settings
         </a>

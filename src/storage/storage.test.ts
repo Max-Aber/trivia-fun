@@ -6,14 +6,13 @@ import {
   addPlayedIds,
   clearHostGame,
   isStorageAvailable,
-  loadDailyHistory,
+  loadGuestCode,
   loadHostGame,
   loadPersonalBests,
   loadPlayedIds,
   onPlayedIdsAdded,
   loadSettings,
   resetEverything,
-  saveDailyResult,
   saveHostGame,
   savePersonalBest,
   saveSettings,
@@ -89,11 +88,10 @@ describe("storage with a working localStorage", () => {
     expect(heard).toEqual([["gen-0001"], ["gen-0002"]]);
   });
 
-  it("keeps one daily result per date", () => {
-    const result = { dateKey: "2026-12-07", score: 2, totalTimeMs: 1000, answers: [true, true] };
-    saveDailyResult({ ...result, score: 1, answers: [true, false] });
-    saveDailyResult(result);
-    expect(loadDailyHistory()).toEqual([result]);
+  it("makes a guest code once and then keeps it", () => {
+    const code = loadGuestCode();
+    expect(code).toMatch(/^[0-9a-f-]{36}$/);
+    expect(loadGuestCode()).toBe(code);
   });
 
   it("saves personal bests per key", () => {

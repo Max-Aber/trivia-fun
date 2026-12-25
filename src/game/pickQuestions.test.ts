@@ -1,7 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Difficulty, Question } from "../data/types.ts";
 import { pickQuestions, worksWithoutChoices } from "./pickQuestions.ts";
-import { createSeededRandom } from "./random.ts";
 
 function makeQuestion(id: string, category: string, difficulty: Difficulty): Question {
   return {
@@ -35,7 +34,7 @@ describe("pickQuestions", () => {
       questions: QUESTIONS,
       count,
       playedIds: new Set(playedIds),
-      random: createSeededRandom("t"),
+      random: () => 0.3,
     });
   }
 

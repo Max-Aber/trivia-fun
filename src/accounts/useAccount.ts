@@ -4,6 +4,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { addPlayedIds, onPlayedIdsAdded } from "../storage/storage.ts";
+import { claimGuestResults } from "./dailyApi.ts";
 import { loadNickname, loadSeenIds, saveSeenIds, watchSignIn } from "./accountApi.ts";
 
 // Where the player is in signing in.
@@ -36,7 +37,10 @@ export function useAccount(isEnabled: boolean): { account: Account; refresh: () 
       return;
     }
     let isCurrent = true;
-    loadNickname(userId)
+    // Guest results move to the account first, so the Daily screen sees them. Failing is not fatal.
+    claimGuestResults()
+      .catch(() => {})
+      .then(() => loadNickname(userId))
       .then((nickname) => {
         if (!isCurrent) return;
         setAccount(

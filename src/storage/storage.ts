@@ -3,17 +3,9 @@
 // localStorage. Every read is checked (src/data/validateSaved.ts) and every access is wrapped
 // in try/catch, so private browsing, full storage or hand-edited values never break the game.
 
-import type {
-  DailyResult,
-  HostGameState,
-  PersonalBest,
-  PersonalBests,
-  Settings,
-} from "../data/types.ts";
+import type { HostGameState, PersonalBest, PersonalBests, Settings } from "../data/types.ts";
 import {
-  MAX_DAILY_HISTORY_DAYS,
   MAX_PLAYED_IDS,
-  parseDailyHistory,
   parseHostGame,
   parsePersonalBests,
   parsePlayedIds,
@@ -25,8 +17,9 @@ const KEY_PREFIX = "trivia-fun:v1:";
 const SETTINGS_KEY = `${KEY_PREFIX}settings`;
 const PLAYED_IDS_KEY = `${KEY_PREFIX}played-ids`;
 const PERSONAL_BESTS_KEY = `${KEY_PREFIX}personal-bests`;
-const DAILY_HISTORY_KEY = `${KEY_PREFIX}daily-history`;
+const GUEST_CODE_KEY = `${KEY_PREFIX}guest-code`;
 const HOST_GAME_KEY = `${KEY_PREFIX}host-game`;
+const GUEST_CODE_PATTERN = /^[0-9a-f-]{36}$/;
 
 // Reads and parses a saved value. Returns undefined if it is missing, unreadable or not JSON.
 function readJson(key: string): unknown {
@@ -110,15 +103,15 @@ export function savePersonalBest(key: string, best: PersonalBest): void {
   writeJson(PERSONAL_BESTS_KEY, { ...loadPersonalBests(), [key]: best });
 }
 
-// Every saved Daily Challenge result, oldest first.
-export function loadDailyHistory(): DailyResult[] {
-  return parseDailyHistory(readJson(DAILY_HISTORY_KEY));
-}
-
-// Saves a Daily Challenge result, replacing any result for the same date.
-export function saveDailyResult(result: DailyResult): void {
-  const others = loadDailyHistory().filter((saved) => saved.dateKey !== result.dateKey);
-  writeJson(DAILY_HISTORY_KEY, [...others, result].slice(-MAX_DAILY_HISTORY_DAYS));
+// The random code that identifies this browser's guest games. Made the first time it is needed.
+export function loadGuestCode(): string {
+  const saved = readJson(GUEST_CODE_KEY);
+  if (typeof saved === "string" && GUEST_CODE_PATTERN.test(saved)) {
+    return saved;
+  }
+  const code = globalThis.crypto.randomUUID();
+  writeJson(GUEST_CODE_KEY, code);
+  return code;
 }
 
 // The Game Master game in progress, or null if there is none (or it was damaged).

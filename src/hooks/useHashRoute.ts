@@ -14,6 +14,7 @@ const ROUTES = [
   "/settings",
   "/account",
   "/privacy",
+  "/stats",
 ] as const;
 
 // One of the known screen addresses.

@@ -27,7 +27,7 @@ export function AnswerReveal({
   onMarkRight,
   nextLabel = "Next",
 }: {
-  question: Question;
+  question: Pick<Question, "answer" | "funFact">;
   isCorrect: boolean;
   isTimeUp: boolean;
   onNext: () => void;

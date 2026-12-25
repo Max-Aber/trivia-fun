@@ -1,32 +1,11 @@
 import { describe, expect, it } from "vitest";
 import type { Question } from "../data/types.ts";
-import { createSeededRandom, showQuestion, shuffle } from "./random.ts";
-
-describe("createSeededRandom", () => {
-  it("gives the same numbers for the same seed", () => {
-    const first = createSeededRandom("hello");
-    const second = createSeededRandom("hello");
-    for (let index = 0; index < 20; index++) {
-      expect(first()).toBe(second());
-    }
-  });
-  it("gives different numbers for different seeds", () => {
-    expect(createSeededRandom("a")()).not.toBe(createSeededRandom("b")());
-  });
-  it("stays between 0 and 1", () => {
-    const random = createSeededRandom("range");
-    for (let index = 0; index < 1000; index++) {
-      const value = random();
-      expect(value).toBeGreaterThanOrEqual(0);
-      expect(value).toBeLessThan(1);
-    }
-  });
-});
+import { showQuestion, shuffle } from "./random.ts";
 
 describe("shuffle", () => {
   it("returns a new array with the same items", () => {
     const items = [1, 2, 3, 4, 5, 6, 7, 8];
-    const shuffled = shuffle(items, createSeededRandom("x"));
+    const shuffled = shuffle(items, () => 0.3);
     expect(shuffled).not.toBe(items);
     expect([...shuffled].sort((a, b) => a - b)).toEqual(items);
     expect(items).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
@@ -45,7 +24,7 @@ describe("showQuestion", () => {
       difficulty: "easy",
       funFact: "",
     };
-    const shown = showQuestion(question, createSeededRandom("q"));
+    const shown = showQuestion(question, () => 0.3);
     expect(shown.question).toBe(question);
     expect([...shown.options].sort()).toEqual(["A", "B", "C", "D"]);
   });

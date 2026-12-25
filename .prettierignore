@@ -1,5 +1,3 @@
-data/questions/
-public/questions/
 dist/
 package-lock.json
 .claude/

@@ -56,8 +56,9 @@ setup choice.
 - **At most 3 requests of 50 per game**, to stay well within the API's rate limit.
 - **Typed mode skips "of these / of the following / which is not" questions**, which need choices.
 - **A missing or very long explanation means no fun fact**, rather than dropping the question.
-- **Game Master saves the whole current question**, because it cannot be looked up again by ID.
-  Games saved in the old format are discarded.
+- **Game Master saves the whole current question**, so resuming needs no network and the question
+  cannot change under a running game. (The API can look one up by ID; an earlier note here said it
+  could not, which was wrong.) Games saved in the old format are discarded.
 - **Daily Challenge keeps the old files for now**: everyone must get the same 10 questions, which
   needs a server. The old code sits in `src/data/localQuestions.ts` until then.
 - **GitHub Pages publishing removed**; the site is on Cloudflare Pages, which applies our headers.
@@ -70,3 +71,14 @@ setup choice.
 - **A new account takes over this browser's seen questions**, then history is kept in step.
 - **History is capped at 10000 per account** and written only through a database function.
 - **Nicknames are 3–20 plain letters, numbers, spaces, dots, - or _**, to stop look-alike names.
+
+## Daily Challenge on the server (2026-12-25)
+
+- **One set per date, made by the first player's request** (no timer job needed).
+- **A new day starts at midnight on each player's clock**; the server accepts only dates that are
+  "today" somewhere.
+- **Guest games are never ranked.** Unclaimed guests are deleted after 7 days without playing.
+- **Full questions are saved**, so a day's quiz cannot change or fail if the API does.
+- **Tables are normalised**; scores, totals and streaks are calculated when asked.
+- **Question files, their build step and the seeded picking were removed.** Earlier local Daily
+  results are no longer shown.

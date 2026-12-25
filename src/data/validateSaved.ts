@@ -22,7 +22,6 @@ import {
 } from "./validate.ts";
 import type {
   CategoryId,
-  DailyResult,
   Difficulty,
   HostGameState,
   PersonalBests,
@@ -33,11 +32,6 @@ import type {
 
 // --- Limits on how much history is kept on the device. ---
 export const MAX_PLAYED_IDS = 10000;
-export const MAX_DAILY_HISTORY_DAYS = 400;
-// Largest number of answers a saved daily result may list.
-const MAX_DAILY_ANSWERS = 50;
-
-const DATE_KEY_PATTERN = /^\d{4}-\d{2}-\d{2}$/;
 
 // Every valid theme name, in the order Settings shows them.
 export const THEME_NAMES: readonly ThemeName[] = [
@@ -83,34 +77,6 @@ export function parsePersonalBests(value: unknown): PersonalBests {
     }
   }
   return bests;
-}
-
-// Reads the saved Daily Challenge history, keeping only valid days and only the newest ones.
-export function parseDailyHistory(value: unknown): DailyResult[] {
-  if (!Array.isArray(value)) {
-    return [];
-  }
-  const results: DailyResult[] = [];
-  for (const item of value) {
-    if (isRecord(item) && typeof item.dateKey === "string" && DATE_KEY_PATTERN.test(item.dateKey)) {
-      const answers = item.answers;
-      const hasValidAnswers =
-        Array.isArray(answers) &&
-        answers.length <= MAX_DAILY_ANSWERS &&
-        answers.every((a) => a === true || a === false);
-      if (hasValidAnswers && isWholeNumberBetween(item.score, 0, answers.length)) {
-        if (isWholeNumberBetween(item.totalTimeMs, 0, Number.MAX_SAFE_INTEGER)) {
-          results.push({
-            dateKey: item.dateKey,
-            score: item.score,
-            totalTimeMs: item.totalTimeMs,
-            answers,
-          });
-        }
-      }
-    }
-  }
-  return results.slice(-MAX_DAILY_HISTORY_DAYS);
 }
 
 // Reads a saved Game Master game. Returns null if any part of it is missing or invalid.

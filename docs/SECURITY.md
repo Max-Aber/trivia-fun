@@ -13,15 +13,18 @@ The other risks, and how each is handled:
 | Clickjacking                 | Another site framing ours                             | `frame-ancestors 'none'`                                                       |
 | Tampered stored data         | Someone editing localStorage                          | Every read checked; bad values fall back to defaults                           |
 | Fake TV messages             | Another tab on the same site                          | Every message checked; the TV only displays                                    |
-| Cheating                     | Players reading answers in the downloaded files       | Accepted limit for v1 (below)                                                  |
+| Cheating                     | Players faking scores or looking up answers           | Server times and marks the Daily (below)                                       |
 
-### About cheating ("client-trusted scoring")
+### About cheating
 
-Everything runs in the browser, so a determined player can always find the answers in the
-downloaded question files or edit their own personal best. In v1 this only affects their own
-device: there is no shared leaderboard to cheat on, and Daily Challenge comparisons are on honour,
-like Wordle. We deliberately do **not** obfuscate or "encrypt" answers: that would add code without
-adding real security. The real fix comes with a server in v2 (see the end of this file).
+- **Daily Challenge:** the server keeps the clock and marks each answer. The browser never gets
+  the answer or the API's question ID (which would reveal it) before answering. Only games started
+  while signed in are ranked.
+- **Accepted limits:** someone can play first as a guest to learn the answers, use a second account,
+  or search the web. A player who changes their clock can reach the neighbouring day's quiz.
+- **Individual and Game Master** run in the browser and can be cheated; only that device is affected.
+- Tables are closed to browsers; only the functions in `supabase/` reach them. Guests are limited
+  to 5000 new games a day, but there is no per-person rate limit.
 
 ## Protections in place
 
@@ -36,14 +39,13 @@ adding real security. The real fix comes with a server in v2 (see the end of thi
    script or style. The TV window opens with `window.open(url, "trivia-fun-tv", "noopener")` and
    syncs over BroadcastChannel, so `Cross-Origin-Opener-Policy: same-origin` does not break it.
 3. **Input checked at every boundary**, each with tests:
-   | Boundary                                                             | Checked by                                                      | Tests                                         |
-   | -------------------------------------------------------------------- | --------------------------------------------------------------- | --------------------------------------------- |
-   | Question files                                                       | `scripts/build-questions.ts` (build), `validate.ts` (runtime)   | `build-questions.test.ts`, `validate.test.ts` |
-   | localStorage reads                                                   | `src/data/validateSaved.ts` via `storage.ts`                    | `validateSaved.test.ts`, `storage.test.ts`    |
-   | TV messages                                                          | `parseTvMessage` in `src/sync/tvMessages.ts`                    | `tvMessages.test.ts`, `tvChannel.test.ts`     |
-   | Player names                                                         | `checkPlayerName` (trim, 1–24, no control chars, no duplicates) | `validate.test.ts`                            |
-   | Target points                                                        | `parseTargetPoints` (whole number 1–100)                        | `validate.test.ts`                            |
-   | Typed answers                                                        | `cleanTypedAnswer` (max 100 characters)                         | `validate.test.ts`, `answerCheck.test.ts`     |
+   | Boundary                                                             | Checked by                                                      | Tests                                      |
+   | -------------------------------------------------------------------- | --------------------------------------------------------------- | ------------------------------------------ |
+   | localStorage reads                                                   | `src/data/validateSaved.ts` via `storage.ts`                    | `validateSaved.test.ts`, `storage.test.ts` |
+   | TV messages                                                          | `parseTvMessage` in `src/sync/tvMessages.ts`                    | `tvMessages.test.ts`, `tvChannel.test.ts`  |
+   | Player names                                                         | `checkPlayerName` (trim, 1–24, no control chars, no duplicates) | `validate.test.ts`                         |
+   | Target points                                                        | `parseTargetPoints` (whole number 1–100)                        | `validate.test.ts`                         |
+   | Typed answers                                                        | `cleanTypedAnswer` (max 100 characters)                         | `validate.test.ts`, `answerCheck.test.ts`  |
    | Inputs also have `maxLength`, but the code never relies on it alone. |
 4. **Two external services.** The site loads its own files, asks The Trivia API for questions and
    talks to Supabase for accounts, nothing else: no analytics, trackers, CDNs, embeds or web fonts. `connect-src` enforces this.
@@ -111,7 +113,7 @@ window (no browser was available to the build session). This is in the manual ch
 
 ## Rules for what is not built yet
 
-When shared leaderboards or phone buzzers are added:
+When phone buzzers are added:
 
 - Scores are calculated on the server from the player's answers, never accepted from the browser.
 - Answers are never sent to the browser before the question closes.
