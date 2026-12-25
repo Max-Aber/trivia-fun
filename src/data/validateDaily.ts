@@ -24,7 +24,7 @@ export interface DailyVerdict {
 }
 
 // One question in the finished quiz's review.
-export interface ReviewedQuestion {
+interface ReviewedQuestion {
   question: string;
   answer: string;
   isCorrect: boolean;

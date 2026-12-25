@@ -5,7 +5,7 @@
 import { useCallback, useEffect, useState } from "react";
 
 // The three things a screen can show while fetching something.
-export type Loaded<T> = { name: "loading" } | { name: "failed" } | { name: "ready"; value: T };
+type Loaded<T> = { name: "loading" } | { name: "failed" } | { name: "ready"; value: T };
 
 // load must stay the same between renders (wrap it in useCallback) or it would reload forever.
 export function useLoaded<T>(load: () => Promise<T>): { state: Loaded<T>; retry: () => void } {

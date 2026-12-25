@@ -4,7 +4,6 @@
 // the app. Saved data is checked in validateSaved.ts; TV messages in src/sync/tvMessages.ts.
 
 import { findCategory } from "./categories.ts";
-import { normalise } from "../game/answerCheck.ts";
 import type { Difficulty, Question } from "./types.ts";
 
 // --- Limits. Change these to change what the app accepts. ---
@@ -43,20 +42,13 @@ export function isStringArray(value: unknown): value is string[] {
 }
 
 // True when the value is a string that is not blank and not longer than the limit.
-export function isFilledText(value: unknown, maxLength: number): value is string {
+function isFilledText(value: unknown, maxLength: number): value is string {
   return typeof value === "string" && value.trim() !== "" && value.length <= maxLength;
 }
 
 // True when the value is a whole number between min and max (inclusive).
 export function isWholeNumberBetween(value: unknown, min: number, max: number): value is number {
   return typeof value === "number" && Number.isInteger(value) && value >= min && value <= max;
-}
-
-// The normalised text, or for symbol-only answers like "@" (which normalise to nothing)
-// the trimmed original, so "#" and "%" are not mistaken for the same answer.
-export function comparableText(text: string): string {
-  const normalised = normalise(text);
-  return normalised === "" ? text.trim() : normalised;
 }
 
 // True when the value looks like a question ID.

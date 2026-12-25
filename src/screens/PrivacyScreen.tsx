@@ -14,18 +14,15 @@ export function PrivacyScreen() {
       </header>
       <h2 className="field-label">Sign In</h2>
       <p>
-        When you sign in we receive your email address
-        and the basic profile. It keeps them privately
-        for sign-in. The app never shows them to other players.
+        When you sign in we receive your email address and the basic profile. It keeps them
+        privately for sign-in. The app never shows them to other players.
       </p>
       <p>
         We also store the nickname you choose, which questions you have seen and your Daily
         Challenge answers. The public leaderboard shows your nickname, score, time and streak.
       </p>
       <h2 className="field-label">Other services</h2>
-      <p>
-        Questions come from The Trivia API. There are no ads or trackers, and nothing is sold.
-      </p>
+      <p>Questions come from The Trivia API. There are no ads or trackers, and nothing is sold.</p>
       <h2 className="field-label">Deleting your data</h2>
       <p>
         "Delete account" on the Account screen erases your account, nickname and history. "Reset my

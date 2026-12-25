@@ -22,7 +22,7 @@ import { supabase } from "./supabaseClient.ts";
 const FAILED_MESSAGE = "Could not reach the Daily Challenge. Try again soon.";
 
 // Where today's attempt stands.
-export type DailyStatus = "none" | "playing" | "finished";
+type DailyStatus = "none" | "playing" | "finished";
 
 // Calls one database function and returns its raw reply.
 async function call(name: string, args: Record<string, unknown>): Promise<unknown> {
