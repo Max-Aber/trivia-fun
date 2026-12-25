@@ -1,7 +1,7 @@
 # Trivia-licious
 
 A fast, good-looking trivia game for a group of friends, at https://trivia-licious.com. It runs in
-the browser: no sign-up and no server of our own (accounts are planned). Questions come from
+the browser: no sign-up needed to play (Google sign-in is optional) and no server of our own. Questions come from
 [The Trivia API](https://the-trivia-api.com) (free for non-commercial use, CC BY-NC 4.0). Three
 ways to play:
 
@@ -85,6 +85,7 @@ connect.
 ## Folder map
 
 ```
+supabase/            schema.sql: the database for accounts and its access rules.
 data/questions/      Old question files, used only by the Daily Challenge (temporary).
 scripts/             build-questions.ts: checks the questions, writes slim copies (+ its test)
 public/              _headers (security), favicon.svg, questions/ (GENERATED, not in git)
@@ -95,16 +96,23 @@ src/screens/         One file per screen; big screens are split:
                      SoloScreen → SoloSetup, SoloPlay, SoloSummary
                      DailyScreen → DailyResult (and reuses SoloPlay)
                      HostScreen → HostSetup (→ HostPlayers), HostPlay (→ HostQuestionArea,
-                     HostFinished); TvScreen; HomeScreen; SettingsScreen
+                     HostFinished); AccountScreen (→ NicknameForm); PrivacyScreen; TvScreen; HomeScreen;
+                     SettingsScreen
 src/components/      Pieces used by more than one screen (buttons, question card, pickers, …)
 src/game/            Pure game rules and reducers (no React, no browser). Fully tested.
 src/data/            Types, categories, validators (validate.ts, validateSaved.ts), loader
 src/storage/         storage.ts: the only file that touches localStorage
+src/accounts/        The only code that talks to Supabase: sign-in, nickname, synced history
 src/sync/            tvChannel.ts (BroadcastChannel) and tvMessages.ts (what the TV may see)
 src/sound/           sounds.ts: sound effects made in code
 src/hooks/           useHashRoute, useKeyboard, useCountdown, useHostQuestions
 src/styles/          themes.css (colours) + base, controls, play, tv, motion (layout)
 ```
+
+## Accounts
+
+Optional Google sign-in through Supabase. To set up the database, paste `supabase/schema.sql` into
+the Supabase SQL Editor and run it; run it again whenever the file changes.
 
 ## Deploy
 

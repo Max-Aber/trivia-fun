@@ -1,7 +1,8 @@
 # Architecture
 
-Trivia-licious is a static website. Everything runs in the player's browser; there is no server of our
-own.
+Trivia-licious is a static website. The game runs in the player's browser; there is no server of our
+own. Optional accounts use Supabase (`src/accounts/`, database in `supabase/schema.sql`): sign-in,
+a nickname, and the seen-question list kept in step between devices.
 
 ## How the pieces connect
 

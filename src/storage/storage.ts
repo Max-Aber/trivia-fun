@@ -79,11 +79,25 @@ function savePlayedIds(playedIds: string[]): void {
   writeJson(PLAYED_IDS_KEY, playedIds.slice(-MAX_PLAYED_IDS));
 }
 
+// Who wants to hear about newly played questions (the account's history sync).
+const playedIdListeners = new Set<(ids: string[]) => void>();
+
+// Calls the listener with each batch of newly played IDs. Returns a function that stops it.
+export function onPlayedIdsAdded(listener: (ids: string[]) => void): () => void {
+  playedIdListeners.add(listener);
+  return () => playedIdListeners.delete(listener);
+}
+
 // Adds newly played question IDs to the saved list.
 export function addPlayedIds(newIds: string[]): void {
   const known = new Set(loadPlayedIds());
   const added = newIds.filter((id) => !known.has(id));
   savePlayedIds([...known, ...added]);
+  if (added.length > 0) {
+    for (const listener of playedIdListeners) {
+      listener(added);
+    }
+  }
 }
 
 // All personal bests, keyed like "choice-10".

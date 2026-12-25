@@ -2,9 +2,9 @@
 
 ## The honest threat model
 
-Trivia-licious is a static site with no server of its own, no accounts, no passwords, no payments and no personal
-data. That removes most kinds of attack: there is nothing to log into, no database to steal, and
-nothing that runs on a server. What remains, and how each risk is handled:
+Trivia-licious is a static site. Playing needs no account. Optional accounts use Supabase for
+Google sign-in and a database, so there is now some personal data to protect: see "Accounts" below.
+The other risks, and how each is handled:
 
 | Risk                         | Where it could come from                              | Defence                                                                        |
 | ---------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------ |
@@ -45,11 +45,11 @@ adding real security. The real fix comes with a server in v2 (see the end of thi
    | Target points                                                        | `parseTargetPoints` (whole number 1–100)                        | `validate.test.ts`                            |
    | Typed answers                                                        | `cleanTypedAnswer` (max 100 characters)                         | `validate.test.ts`, `answerCheck.test.ts`     |
    | Inputs also have `maxLength`, but the code never relies on it alone. |
-4. **One external service.** The site loads its own files and asks The Trivia API for questions,
-   nothing else: no analytics, trackers, CDNs, embeds or web fonts. `connect-src` enforces this.
+4. **Two external services.** The site loads its own files, asks The Trivia API for questions and
+   talks to Supabase for accounts, nothing else: no analytics, trackers, CDNs, embeds or web fonts. `connect-src` enforces this.
    Only `loadQuestions.ts` calls `fetch`, and every reply is checked by `validate.ts`. The API
    sees each player's IP address and the categories asked for, but nothing we save.
-5. **No secrets.** v1 needs none. `.env*` (except `.env.example`) is in `.gitignore`, and
+5. **No secrets in the app.** The Supabase publishable key is public by design. `.env*` (except `.env.example`) is in `.gitignore`, and
    `CLAUDE.md` says any future key goes in environment variables and server code only, never in
    `src/`, because everything in `src/` is public.
 6. **Dependency hygiene.** Exact versions, committed `package-lock.json`, install with `npm ci`,
@@ -61,8 +61,25 @@ adding real security. The real fix comes with a server in v2 (see the end of thi
    Reveal; before that the message has no such fields at all, so developer tools on the TV show
    nothing. (Once the host presses "Show choices", the answer is one of the four options, as it should be.)
 
-**CSRF and rate limiting** do not apply to v1: there is no server and no request that changes
-anything. They are listed as v2 requirements below, so nobody assumes they were forgotten.
+## Accounts
+
+| What                  | Protection                                                                          |
+| --------------------- | ----------------------------------------------------------------------------------- |
+| Passwords             | None: Google sign-in only                                                           |
+| Email, Google profile | Held in Supabase's private sign-in table; no app table copies them                  |
+| Other players' data   | Row-level security: you reach only your own rows; signed-out visitors reach nothing |
+| Filling the database  | History is written only through a function, capped at 10000 rows per account        |
+| Impersonation         | Nicknames are unique ignoring capitals, plain letters and numbers only              |
+| Deleting data         | "Delete account" removes the sign-in record; profile and history go with it         |
+
+All rules are in `supabase/schema.sql`. They were tried on 2026-12-24 against a local Postgres
+stand-in (another player and a signed-out visitor could not read or change anything). They still
+need the same test on the real project with two accounts.
+
+The sign-in token is kept in localStorage by the Supabase library, so a script injection would be
+serious; this is why the raw-HTML ban and Content Security Policy matter.
+
+Rate limiting of sign-in is Supabase's. The database functions have no per-minute limit of our own.
 
 ## Security review — 2026-12-07
 
@@ -92,9 +109,9 @@ Not yet checked by hand: the browser Network and Console panels in all three mod
 window (no browser was available to the build session). This is in the manual checklist in
 `docs/TESTING.md`.
 
-## Rules for v2 (not built yet)
+## Rules for what is not built yet
 
-When accounts, shared leaderboards or phone buzzers are added:
+When shared leaderboards or phone buzzers are added:
 
 - Scores are calculated on the server from the player's answers, never accepted from the browser.
 - Answers are never sent to the browser before the question closes.

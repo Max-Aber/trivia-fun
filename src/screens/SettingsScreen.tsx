@@ -3,6 +3,8 @@
 // Changes apply instantly and are remembered on this device.
 
 import { useState } from "react";
+import { forgetSeenIds } from "../accounts/accountApi.ts";
+import type { Account } from "../accounts/useAccount.ts";
 import { Button } from "../components/Button.tsx";
 import { ConfirmBox } from "../components/ConfirmBox.tsx";
 import type { Settings, ThemeName } from "../data/types.ts";
@@ -26,10 +28,10 @@ function showTheme(theme: ThemeName): void {
 }
 
 // The settings screen.
-export function SettingsScreen() {
+export function SettingsScreen({ account }: { account: Account }) {
   const [settings, setSettings] = useState<Settings>(loadSettings);
   const [isConfirmOpen, setIsConfirmOpen] = useState(false);
-  const [hasReset, setHasReset] = useState(false);
+  const [resetMessage, setResetMessage] = useState("");
 
   // Applies and remembers new settings.
   function applySettings(newSettings: Settings) {
@@ -51,7 +53,12 @@ export function SettingsScreen() {
     showTheme(DEFAULT_SETTINGS.theme);
     setSettings(DEFAULT_SETTINGS);
     setIsConfirmOpen(false);
-    setHasReset(true);
+    setResetMessage("Your history was reset.");
+    if (account.status === "signedIn") {
+      forgetSeenIds(account.userId).catch(() =>
+        setResetMessage("This device was reset, but your account's history could not be cleared."),
+      );
+    }
   }
 
   return (
@@ -111,9 +118,9 @@ export function SettingsScreen() {
         <div className="row">
           <Button onClick={() => setIsConfirmOpen(true)}>Reset my history</Button>
         </div>
-        {hasReset && (
+        {resetMessage && (
           <p className="note" role="status">
-            Your history was reset.
+            {resetMessage}
           </p>
         )}
       </section>
@@ -121,7 +128,7 @@ export function SettingsScreen() {
       <ConfirmBox
         isOpen={isConfirmOpen}
         title="Reset everything?"
-        message="This erases all your saved history and settings on this device. It cannot be undone."
+        message="This erases your saved history and settings on this device, and your account's seen questions if you are signed in. It cannot be undone."
         confirmLabel="Reset"
         onConfirm={confirmReset}
         onCancel={() => setIsConfirmOpen(false)}

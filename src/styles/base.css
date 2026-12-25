@@ -140,6 +140,11 @@ kbd {
   color: var(--color-accent);
 }
 
+.home-account {
+  display: flex;
+  justify-content: flex-end;
+}
+
 .home-links {
   justify-content: center;
 }

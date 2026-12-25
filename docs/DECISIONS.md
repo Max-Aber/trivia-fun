@@ -61,3 +61,12 @@ setup choice.
 - **Daily Challenge keeps the old files for now**: everyone must get the same 10 questions, which
   needs a server. The old code sits in `src/data/localQuestions.ts` until then.
 - **GitHub Pages publishing removed**; the site is on Cloudflare Pages, which applies our headers.
+
+## Accounts (2026-12-24)
+
+- **Supabase address and publishable key are written in `src/accounts/supabaseClient.ts`.** They
+  are public by design, so environment variables would add setup without protecting anything.
+- **PKCE sign-in**, so Google's reply does not collide with the `#/` screen addresses.
+- **A new account takes over this browser's seen questions**, then history is kept in step.
+- **History is capped at 10000 per account** and written only through a database function.
+- **Nicknames are 3–20 plain letters, numbers, spaces, dots, - or _**, to stop look-alike names.

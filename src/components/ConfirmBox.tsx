@@ -12,6 +12,8 @@ export function ConfirmBox(props: {
   message?: string;
   confirmLabel: string;
   cancelLabel?: string;
+  // Paints the confirm button bright red, for things that cannot be undone.
+  isDangerous?: boolean;
   onConfirm: () => void;
   onCancel: () => void;
 }) {
@@ -55,7 +57,7 @@ export function ConfirmBox(props: {
           <Button ref={cancelButtonRef} onClick={onCancel}>
             {cancelLabel}
           </Button>
-          <Button variant="primary" onClick={onConfirm}>
+          <Button variant={props.isDangerous ? "danger" : "primary"} onClick={onConfirm}>
             {confirmLabel}
           </Button>
         </div>

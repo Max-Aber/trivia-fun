@@ -62,6 +62,31 @@
   color: var(--color-text);
 }
 
+/* Filled bright red: signing out, and the final "Delete" confirmation. */
+.button-danger {
+  background: var(--color-danger);
+  color: var(--color-on-danger);
+  font-weight: 700;
+}
+
+.button-danger:hover:not(:disabled) {
+  border-color: var(--color-text);
+}
+
+/* Thick red outline: opens the delete question, without looking like Sign out. */
+.button-danger-outline {
+  background: transparent;
+  color: var(--color-text);
+  border-color: var(--color-danger);
+  border-width: 3px;
+  font-weight: 700;
+}
+
+.button-danger-outline:hover:not(:disabled) {
+  background: var(--color-danger);
+  color: var(--color-on-danger);
+}
+
 .button-big {
   flex-direction: column;
   align-items: flex-start;

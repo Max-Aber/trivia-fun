@@ -5,7 +5,16 @@
 import { useEffect, useState } from "react";
 
 // Every screen address the app knows about.
-const ROUTES = ["/", "/solo", "/daily", "/host", "/tv", "/settings"] as const;
+const ROUTES = [
+  "/",
+  "/solo",
+  "/daily",
+  "/host",
+  "/tv",
+  "/settings",
+  "/account",
+  "/privacy",
+] as const;
 
 // One of the known screen addresses.
 export type Route = (typeof ROUTES)[number];

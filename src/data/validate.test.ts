@@ -1,8 +1,9 @@
 // validate.test.ts
-// Tests for the API question, player name, target points and typed answer checks.
+// Tests for the API question, player name, nickname, target points and typed answer checks.
 
 import { describe, expect, it } from "vitest";
 import {
+  checkNickname,
   checkPlayerName,
   cleanTypedAnswer,
   parseApiQuestions,
@@ -99,5 +100,17 @@ describe("cleanTypedAnswer", () => {
   it("cuts answers to 100 characters", () => {
     expect(cleanTypedAnswer("a".repeat(500))).toHaveLength(100);
     expect(cleanTypedAnswer("Paris")).toBe("Paris");
+  });
+});
+
+describe("checkNickname", () => {
+  it("trims and accepts a plain nickname", () => {
+    expect(checkNickname("  Quiz_Fan 9 ")).toEqual({ isValid: true, name: "Quiz_Fan 9" });
+  });
+
+  it("rejects names that are too short, too long or use look-alike symbols", () => {
+    for (const name of ["ab", "a".repeat(21), "аdmin", "tab\there", "x\u200byz", "<b>hi</b>"]) {
+      expect(checkNickname(name).isValid).toBe(false);
+    }
   });
 });

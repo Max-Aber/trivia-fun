@@ -2,6 +2,7 @@
 // The first screen: the Trivialicious wordmark and the three ways to play.
 // Each mode is a big link to its own screen address.
 
+import type { Account } from "../accounts/useAccount.ts";
 import { isStorageAvailable } from "../storage/storage.ts";
 
 // The three modes shown as big buttons, in display order.
@@ -16,9 +17,15 @@ const MODES = [
 ] as const;
 
 // The home screen: the three game modes plus links to Settings and the shortcut help.
-export function HomeScreen({ onShowShortcuts }: { onShowShortcuts: () => void }) {
+export function HomeScreen(props: { account: Account; onShowShortcuts: () => void }) {
+  const { account, onShowShortcuts } = props;
   return (
     <main className="screen fade-in">
+      <div className="home-account">
+        <a className="button button-secondary" href="#/account">
+          {account.status === "signedIn" ? account.nickname : "Sign in"}
+        </a>
+      </div>
       <h1 className="wordmark">
         Trivia<span className="wordmark-accent">licious</span>
       </h1>
@@ -57,7 +64,7 @@ export function HomeScreen({ onShowShortcuts }: { onShowShortcuts: () => void })
         >
           CC BY-NC 4.0
         </a>
-        )
+        ) · <a href="#/privacy">Privacy</a>
       </p>
     </main>
   );

@@ -14,6 +14,12 @@
   --color-wrong: #f58585;
 }
 
+/* The same bright red in every theme, for signing out and deleting. White text stays readable. */
+:root {
+  --color-danger: #e60000;
+  --color-on-danger: #ffffff;
+}
+
 [data-theme="paper-light"] {
   --color-bg: #f5f3ee;
   --color-surface: #ffffff;

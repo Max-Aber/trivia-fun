@@ -133,6 +133,26 @@ export function parseApiQuestions(value: unknown): Question[] | null {
   return value.length > 0 && questions.length === 0 ? null : questions;
 }
 
+// Account nicknames: plain letters only, so nobody can fake another name with look-alike symbols.
+export const MAX_NICKNAME_LENGTH = 20;
+const MIN_NICKNAME_LENGTH = 3;
+const NICKNAME_PATTERN = /^[A-Za-z0-9 _.-]+$/;
+
+// Cleans an account nickname and checks it (supabase/schema.sql enforces the same rules).
+export function checkNickname(rawName: string): PlayerNameCheck {
+  const name = rawName.trim();
+  if (name.length < MIN_NICKNAME_LENGTH || name.length > MAX_NICKNAME_LENGTH) {
+    return {
+      isValid: false,
+      message: `Use ${MIN_NICKNAME_LENGTH} to ${MAX_NICKNAME_LENGTH} characters.`,
+    };
+  }
+  if (!NICKNAME_PATTERN.test(name)) {
+    return { isValid: false, message: "Use letters, numbers, spaces, dots, - or _ only." };
+  }
+  return { isValid: true, name };
+}
+
 // The result of checking a player name: the cleaned name, or a message to show the host.
 type PlayerNameCheck = { isValid: true; name: string } | { isValid: false; message: string };
 

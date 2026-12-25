@@ -60,3 +60,13 @@ Run `npm run build` then `npm run preview`, open the address it prints, and tick
 - [ ] In the preview, the Network panel shows the security headers and the Console shows no errors
       or Content Security Policy warnings on any screen, including the TV window.
 - [ ] A private browsing window still plays (Home shows a note that nothing will be saved).
+
+## Accounts
+
+Use two Google accounts (the second in a private window).
+
+- Sign in: the nickname screen opens; a taken name (any capitals) is refused.
+- Play a few questions, sign in on another browser: they are not repeated there.
+- Rename, sign out, sign in again: the new nickname is still there.
+- "Delete account": the next sign-in asks for a nickname again.
+- Signed out, all three game modes work as before.

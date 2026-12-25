@@ -10,6 +10,7 @@ import {
   loadHostGame,
   loadPersonalBests,
   loadPlayedIds,
+  onPlayedIdsAdded,
   loadSettings,
   resetEverything,
   saveDailyResult,
@@ -76,6 +77,16 @@ describe("storage with a working localStorage", () => {
     addPlayedIds(["gen-0001", "gen-0002"]);
     addPlayedIds(["gen-0002", "sci-0001"]);
     expect(loadPlayedIds()).toEqual(["gen-0001", "gen-0002", "sci-0001"]);
+  });
+
+  it("tells listeners only about new IDs, until they stop listening", () => {
+    const heard: string[][] = [];
+    const stop = onPlayedIdsAdded((ids) => heard.push(ids));
+    addPlayedIds(["gen-0001"]);
+    addPlayedIds(["gen-0001", "gen-0002"]);
+    stop();
+    addPlayedIds(["gen-0003"]);
+    expect(heard).toEqual([["gen-0001"], ["gen-0002"]]);
   });
 
   it("keeps one daily result per date", () => {
